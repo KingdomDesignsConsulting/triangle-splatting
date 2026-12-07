@@ -13,7 +13,7 @@
 <br>
 
 <div align="center">
-  <img src="assets/teaser.png" width="800" height="304" alt="Abstract Image">
+  <img src="Production/assets/teaser.png" width="800" height="304" alt="Abstract Image">
 </div>
 
 
@@ -45,7 +45,7 @@ Finally, you can compile the custom CUDA kernels by running the following comman
 
 ```bash
 bash compile.sh
-cd submodules/simple-knn
+cd Production/submodules/simple-knn
 pip install .
 ```
 
