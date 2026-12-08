@@ -1,0 +1,75 @@
+{
+  "status": "INCOMPLETE",
+  "archived_identity": {
+    "__init__.py": [
+      {
+        "archive": "Archive/triangle-splatting-10-29-2026-2450.zip",
+        "timestamp": [
+          2026,
+          9,
+          30,
+          2,
+          48,
+          16
+        ],
+        "sha256": "aab75b61ca819f5a76c0ad72e4a2e186b4742f0d9233efe2f29eac057a744125",
+        "matches_active": true
+      },
+      {
+        "archive": "Archive/2026-12-07-fork-preservation/untracked-local-source.zip",
+        "timestamp": [
+          2026,
+          9,
+          30,
+          2,
+          48,
+          14
+        ],
+        "sha256": "aab75b61ca819f5a76c0ad72e4a2e186b4742f0d9233efe2f29eac057a744125",
+        "matches_active": true
+      }
+    ],
+    "metal_raster_tilelist_tmp.mm": [
+      {
+        "archive": "Archive/triangle-splatting-10-29-2026-2450.zip",
+        "timestamp": [
+          2026,
+          9,
+          30,
+          19,
+          55,
+          46
+        ],
+        "sha256": "8fb7a924377d2760dc19efa3b453b3742b8c4f72cee49b2ff102f63d11f4fd6b",
+        "matches_active": true
+      },
+      {
+        "archive": "Archive/2026-12-07-fork-preservation/untracked-local-source.zip",
+        "timestamp": [
+          2026,
+          9,
+          30,
+          19,
+          55,
+          44
+        ],
+        "sha256": "8fb7a924377d2760dc19efa3b453b3742b8c4f72cee49b2ff102f63d11f4fd6b",
+        "matches_active": true
+      }
+    ]
+  },
+  "pinned_wrapper_sha256": "caaca1cabe18627b7d867df45fc63faa380b842779b2800dcf2745f7ce1714a4",
+  "active_wrapper_sha256": "aab75b61ca819f5a76c0ad72e4a2e186b4742f0d9233efe2f29eac057a744125",
+  "common_top_level_definitions": {
+    "TriangleRasterizationSettings": true,
+    "TriangleRasterizer": false
+  },
+  "longest_common_stripped_noncomment_run": 5,
+  "longest_common_stripped_noncomment_run_with_root_sh_helper": 2,
+  "licenses": {
+    "LICENSE.md": "483246737d4e18f4ab3b040f4df37c6c48855e9e6e6683456085eb6e5e74fc90",
+    "LICENSE_GS.md": "c2297cb5b2dd996979a6031ae7c5e112be310f87595c1dc40340be820e0d67e5"
+  },
+  "limitation": "Matching archives establish prior bytes, not authorship. Different implementations of shared public classes do not establish independent authorship for all code.",
+  "replacement": "A minimal new wrapper around the documented settings, tensor contracts, and native entry points could replace uncertain Python portions. Native host and Metal provenance must be resolved separately before public GPU qualification."
+}

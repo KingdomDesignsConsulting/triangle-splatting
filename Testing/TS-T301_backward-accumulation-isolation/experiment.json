@@ -1,0 +1,24 @@
+{
+  "id": "TS-T301",
+  "branch": "experiment/ts-t301-backward-isolation",
+  "status": "PASS",
+  "purpose": "Localize backward gradient variation at native boundary",
+  "latest_branch": "experiment/ts-t301-backward-isolation",
+  "source_publication_base": "d215d886b5e4ef603f1191381795959235b826b6",
+  "latest_result": "Native edge outputs varied under identical arguments. Bounded individual pixel values repeated bitwise and float32 order accounted for the measured aggregate spread.",
+  "next_action": "Extend the bounded diagnostic to other vertices if required for performance or equivalence.",
+  "directory": "Testing/TS-T301_backward-accumulation-isolation",
+  "output_hashes": {
+    "Testing/TS-T301_backward-accumulation-isolation/summary.json": "f76e1ea9135c1364650696700d064f6558265295d22ce1441f13773be99ea61d"
+  },
+  "parent_experiments": [
+    "TS-T296",
+    "TS-T297",
+    "TS-T298"
+  ],
+  "hypothesis": "A bounded native gradient can vary because of floating-point accumulation order.",
+  "baseline": "Installed production renderer with the isolated diagnostic wrapper",
+  "commands": [
+    "python -B Testing/run.py Testing/TS-T301_backward-accumulation-isolation/contributions.py --output RUN --stability CALM"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "TS-T302",
+  "status": "INCOMPLETE",
+  "source_publication_base": "d215d886b5e4ef603f1191381795959235b826b6",
+  "branch": "experiment/ts-t301-backward-isolation",
+  "parent_experiments": [
+    "TS-T296",
+    "TS-T297",
+    "TS-T298",
+    "TS-T299",
+    "TS-T301"
+  ],
+  "order": [
+    "original-a",
+    "simd-a",
+    "simd-b",
+    "original-b",
+    "simd-c",
+    "original-c",
+    "original-d",
+    "simd-d"
+  ],
+  "steps": [
+    2501,
+    2510
+  ],
+  "checkpoint_sha256": "2245b70246af13b83c56ad9d9da4aae2f191e083bee4d71dc24ac3f128333e00",
+  "controls": "Stock training loop and exact checkpoint restoration. Only the tile-list builder differs.",
+  "numeric_screen": "Require exact restored state, matching camera sequences and population, and finite losses. Report historical strict tolerances. Compare candidate median per-step loss and per-group final parameter and Adam-moment RMS displacement against the full range of the four run-level original controls. Any excursion triggers review. The original range is a descriptive screen with four controls.",
+  "development_quality_screen": "Use the same three fixed training-view probe cameras for all final states. Report per-camera PSNR relative to ground truth. A candidate median outside the original control span triggers review. The final 37-camera evaluation set stays sealed.",
+  "performance_scope": "Record stock basic-profile observations, with three warmup iterations omitted. The short instrumented runs are exploratory.",
+  "qualification_scope": "This screen can identify failures or justify a larger confirmatory campaign. This sample size and the installed native binary do not qualify production training.",
+  "latest_branch": "experiment/ts-t301-backward-isolation",
+  "latest_result": "Four original and four SIMD ten-step runs completed. Eight median metrics triggered the prospective control-span screen.",
+  "next_action": "Freeze a practically meaningful margin and broaden the original control sample before training qualification.",
+  "directory": "Testing/TS-T302_continued-training-equivalence",
+  "output_hashes": {
+    "Testing/TS-T302_continued-training-equivalence/development-eval/summary.json": "a21fcbc1c2351c7096f941935578209a95bf7303cf7223e7a0cf3942f2ea4489"
+  },
+  "screen_disposition": "REVIEW",
+  "excursions": [
+    "loss/2504",
+    "loss/2509",
+    "adam/f_dc/exp_avg_sq",
+    "adam/f_rest/exp_avg",
+    "adam/mask/exp_avg_sq",
+    "psnr/DSCF5592",
+    "psnr/DSCF5750",
+    "psnr/DSCF5828"
+  ],
+  "completed_runs": 8,
+  "commands": [
+    "python -B Testing/run.py Testing/TS-T302_continued-training-equivalence/continued.py --arm ARM --output RUN --stability CALM",
+    "python -B Testing/run.py Testing/TS-T302_continued-training-equivalence/evaluate.py --output RUN --stability CALM"
+  ]
+}

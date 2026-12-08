@@ -27,10 +27,11 @@
   "status": "INCOMPLETE",
   "output_hashes": {
     "Testing/TS-T300_metal-public-source-audit/source-audit.json": "7e5b10933f75269c08e5c1ae769a6612eaee1f9dc33390647f0d49f9bd6710e0",
-    "Testing/TS-T300_metal-public-source-audit/host-build-verification.json": "ffb21c532ea7df12bf35885200d172952389640c459f3a7289b26d5bc834e83f"
+    "Testing/TS-T300_metal-public-source-audit/host-build-verification.json": "ffb21c532ea7df12bf35885200d172952389640c459f3a7289b26d5bc834e83f",
+    "Testing/TS-T300_metal-public-source-audit/history-scan.json": "31c6532ef6cb85f24c67b91d7f4a3f855c0863279c08f8b2c805a17deca04e0a"
   },
   "summary": "Full embedded shader programs matched both active binaries. The private production host build compiled and imported with 13 symbols.",
-  "next_action": "Establish file-level provenance and preserve notices before any public source build.",
+  "next_action": "Establish the Python and native file provenance or replace the unresolved components.",
   "source_git_branch": "main",
   "numerical_timing_scope": "Correctness only. No performance claim.",
   "gpu_gate": "CPU only",
@@ -39,5 +40,8 @@
     "Production/triangle_renderer/__init__.py": "9d036ffcd7f5e03160d126bef1af4064f2a42c403d4026fde409a2778e171899",
     "Production/scene/triangle_model.py": "445b1ac176baf188e853f3ef15b0b388b46a71caf4d1eafa4fc6c965ffb741ca",
     "diagnostics/dec04_heldout/train_run.py": "167bc0280d7b6b0718abebe332a12817a1d6faf0344610b7aae40226ce77070c"
-  }
+  },
+  "latest_branch": "experiment/ts-t301-backward-isolation",
+  "source_publication_base": "d215d886b5e4ef603f1191381795959235b826b6",
+  "latest_result": "Archived copies verified, but 34 commit trees contained no matching source paths."
 }

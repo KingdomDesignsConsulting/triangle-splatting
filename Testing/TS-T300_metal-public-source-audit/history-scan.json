@@ -1,0 +1,21 @@
+{
+  "active_source_blobs": {
+    "__init__.py": {
+      "blob": "1d6befe0f9106bb5a3127a2442802d117a78dad7",
+      "present_in_active_object_database": true,
+      "archived_pack_matches": 1,
+      "archived_index_path_found": false
+    },
+    "metal_raster_tilelist_tmp.mm": {
+      "blob": "24a3eb50c0019b743ca9f6d8e05553a15e8de483",
+      "present_in_active_object_database": true,
+      "archived_pack_matches": 1,
+      "archived_index_path_found": false
+    }
+  },
+  "archived_pack_indexes": 3,
+  "candidate_source_commit": "f220dc12d576b07cbf4560d040cae508af3b39e8",
+  "scope": "Archived pack indexes and working index were read without extracting a repository.",
+  "local_git_commit_trees_examined": 34,
+  "matching_commit_paths": []
+}

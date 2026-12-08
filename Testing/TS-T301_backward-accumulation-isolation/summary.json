@@ -1,0 +1,234 @@
+{
+  "workloads": [
+    {
+      "state": "late",
+      "camera": "DSCF5592",
+      "resolution": [
+        780,
+        520
+      ],
+      "forward_and_loss_bitwise_exact": true,
+      "comparison_summary": {
+        "original": {
+          "pairs": 4,
+          "max_abs": 1.862645149230957e-08,
+          "max_relative_l2": 2.923076085838306e-06,
+          "max_rms": 7.657429447812677e-11,
+          "max_norm_difference": 8.559341360681039e-10,
+          "violations": 0,
+          "nonfinite": 0,
+          "bitwise_exact_tensors": 0,
+          "total_tensors": 24,
+          "zero_mask_differences": 0
+        },
+        "simd": {
+          "pairs": 4,
+          "max_abs": 1.5599653124809265e-08,
+          "max_relative_l2": 2.8919812456746982e-06,
+          "max_rms": 7.575972119798103e-11,
+          "max_norm_difference": 4.1534917866181686e-10,
+          "violations": 0,
+          "nonfinite": 0,
+          "bitwise_exact_tensors": 0,
+          "total_tensors": 24,
+          "zero_mask_differences": 0
+        },
+        "cross": {
+          "pairs": 8,
+          "max_abs": 1.816079020500183e-08,
+          "max_relative_l2": 2.94126754966537e-06,
+          "max_rms": 7.705084690405155e-11,
+          "max_norm_difference": 7.758544154357061e-10,
+          "violations": 0,
+          "nonfinite": 0,
+          "bitwise_exact_tensors": 0,
+          "total_tensors": 48,
+          "zero_mask_differences": 0
+        }
+      }
+    },
+    {
+      "state": "late",
+      "camera": "DSCF5750",
+      "resolution": [
+        780,
+        520
+      ],
+      "forward_and_loss_bitwise_exact": true,
+      "comparison_summary": {
+        "original": {
+          "pairs": 4,
+          "max_abs": 2.034357748925686e-08,
+          "max_relative_l2": 3.827448886705926e-06,
+          "max_rms": 1.1560513592214372e-10,
+          "max_norm_difference": 1.077578852537453e-09,
+          "violations": 0,
+          "nonfinite": 0,
+          "bitwise_exact_tensors": 0,
+          "total_tensors": 24,
+          "zero_mask_differences": 0
+        },
+        "simd": {
+          "pairs": 4,
+          "max_abs": 2.034357748925686e-08,
+          "max_relative_l2": 3.784834436241978e-06,
+          "max_rms": 1.1431800063407073e-10,
+          "max_norm_difference": 6.90404941550149e-10,
+          "violations": 0,
+          "nonfinite": 0,
+          "bitwise_exact_tensors": 0,
+          "total_tensors": 24,
+          "zero_mask_differences": 0
+        },
+        "cross": {
+          "pairs": 8,
+          "max_abs": 2.034357748925686e-08,
+          "max_relative_l2": 3.819602614136691e-06,
+          "max_rms": 1.1536814519739295e-10,
+          "max_norm_difference": 5.519002685416829e-10,
+          "violations": 0,
+          "nonfinite": 0,
+          "bitwise_exact_tensors": 0,
+          "total_tensors": 48,
+          "zero_mask_differences": 0
+        }
+      }
+    },
+    {
+      "state": "late",
+      "camera": "DSCF5828",
+      "resolution": [
+        390,
+        260
+      ],
+      "forward_and_loss_bitwise_exact": true,
+      "comparison_summary": {
+        "original": {
+          "pairs": 4,
+          "max_abs": 1.0244548320770264e-08,
+          "max_relative_l2": 1.7298318461845268e-06,
+          "max_rms": 4.604655396306867e-11,
+          "max_norm_difference": 2.762306000256287e-09,
+          "violations": 0,
+          "nonfinite": 0,
+          "bitwise_exact_tensors": 0,
+          "total_tensors": 24,
+          "zero_mask_differences": 0
+        },
+        "simd": {
+          "pairs": 4,
+          "max_abs": 1.0244548320770264e-08,
+          "max_relative_l2": 1.7827995172780315e-06,
+          "max_rms": 4.745650494772335e-11,
+          "max_norm_difference": 2.1200096331219775e-09,
+          "violations": 0,
+          "nonfinite": 0,
+          "bitwise_exact_tensors": 0,
+          "total_tensors": 24,
+          "zero_mask_differences": 0
+        },
+        "cross": {
+          "pairs": 8,
+          "max_abs": 1.0244548320770264e-08,
+          "max_relative_l2": 1.8062747917863902e-06,
+          "max_rms": 4.8081395265704495e-11,
+          "max_norm_difference": 3.3916964375935166e-09,
+          "violations": 0,
+          "nonfinite": 0,
+          "bitwise_exact_tensors": 0,
+          "total_tensors": 48,
+          "zero_mask_differences": 0
+        }
+      }
+    },
+    {
+      "state": "resume",
+      "camera": "DSCF5592",
+      "resolution": [
+        780,
+        520
+      ],
+      "forward_and_loss_bitwise_exact": true,
+      "comparison_summary": {
+        "original": {
+          "pairs": 4,
+          "max_abs": 8.789356797933578e-09,
+          "max_relative_l2": 3.0083297411281813e-06,
+          "max_rms": 6.860416638111343e-11,
+          "max_norm_difference": 6.693212720176867e-10,
+          "violations": 0,
+          "nonfinite": 0,
+          "bitwise_exact_tensors": 0,
+          "total_tensors": 24,
+          "zero_mask_differences": 0
+        },
+        "simd": {
+          "pairs": 4,
+          "max_abs": 9.167706593871117e-09,
+          "max_relative_l2": 3.005781346443179e-06,
+          "max_rms": 6.8546050113306e-11,
+          "max_norm_difference": 3.8310226171955897e-10,
+          "violations": 0,
+          "nonfinite": 0,
+          "bitwise_exact_tensors": 0,
+          "total_tensors": 24,
+          "zero_mask_differences": 0
+        },
+        "cross": {
+          "pairs": 8,
+          "max_abs": 8.905772119760513e-09,
+          "max_relative_l2": 3.0253144342739183e-06,
+          "max_rms": 6.899149789491536e-11,
+          "max_norm_difference": 1.0508602044101423e-09,
+          "violations": 0,
+          "nonfinite": 0,
+          "bitwise_exact_tensors": 0,
+          "total_tensors": 48,
+          "zero_mask_differences": 0
+        }
+      }
+    }
+  ],
+  "native_same_input_max_abs": {
+    "edge_normals": 3.725290298461914e-09,
+    "edge_offsets": 1.4551915228366852e-11,
+    "phi_center": 4.547473508864641e-12,
+    "sigma": 1.7462298274040222e-10,
+    "opacity": 2.3283064365386963e-09,
+    "colors": 1.862645149230957e-09,
+    "depths": 0.0,
+    "normal_view": 0.0,
+    "background": 5.820766091346741e-09
+  },
+  "bounded_contribution": {
+    "triangle": 51522,
+    "edge": 0,
+    "axis": 0,
+    "full_seed_orig_repeat_max": 1.862645149230957e-09,
+    "trace_scope": "Individual VJPs use the stock native kernel with all seeds zero except one pixel. The bounded aggregate keeps exactly these pixel seeds.",
+    "pixel_bitwise_exact": true,
+    "nonzero_contributions": 25,
+    "float64_reference": -0.004383890102872101,
+    "float32_forward": -0.0043838913552463055,
+    "float32_reverse": -0.004383890423923731,
+    "float32_order_min": -0.0043838913552463055,
+    "float32_order_max": -0.004383889492601156,
+    "native_aggregates": [
+      -0.004383889492601156,
+      -0.0043838899582624435,
+      -0.0043838899582624435,
+      -0.0043838899582624435,
+      -0.0043838899582624435,
+      -0.0043838899582624435,
+      -0.004383890423923731,
+      -0.004383890423923731,
+      -0.0043838899582624435,
+      -0.0043838899582624435,
+      -0.0043838899582624435,
+      -0.004383889492601156
+    ],
+    "native_in_sampled_float32_range": true,
+    "camera": "DSCF5592",
+    "captured_pixels": 48
+  }
+}

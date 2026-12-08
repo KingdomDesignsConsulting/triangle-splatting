@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T301",
+  "next_id": "TS-T303",
   "entries": [
     {
       "id": "TS-T001",
@@ -3566,9 +3566,10 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Original repeats had 53 RGB values outside tolerance at step 2502 and nine vertex-gradient differences above tolerance.",
-      "phase_status": "INCOMPLETE",
-      "branch": "experiment/ts-t296-training-first-divergence"
+      "dependency_status": "Four fixed-state original workloads passed with eight draws each.",
+      "phase_status": "PASS",
+      "branch": "experiment/ts-t296-training-first-divergence",
+      "latest_branch": "experiment/ts-t301-backward-isolation"
     },
     {
       "id": "TS-T298",
@@ -3580,9 +3581,10 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "SIMD repeats had three RGB values outside tolerance at step 2502 and nine vertex-gradient differences above tolerance. The shared-state comparison passed.",
-      "phase_status": "INCOMPLETE",
-      "branch": "experiment/ts-t296-training-first-divergence"
+      "dependency_status": "Four fixed-state SIMD workloads passed with eight draws each.",
+      "phase_status": "PASS",
+      "branch": "experiment/ts-t296-training-first-divergence",
+      "latest_branch": "experiment/ts-t301-backward-isolation"
     },
     {
       "id": "TS-T299",
@@ -3608,9 +3610,40 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Full embedded shader programs matched both active binaries. The private production host build compiled and imported with 13 symbols.",
+      "dependency_status": "Archived copies verified, but 34 commit trees contained no matching source paths.",
       "phase_status": "INCOMPLETE",
-      "branch": "experiment/ts-t296-training-first-divergence"
+      "branch": "experiment/ts-t296-training-first-divergence",
+      "latest_branch": "experiment/ts-t301-backward-isolation"
+    },
+    {
+      "id": "TS-T301",
+      "original_path": "Testing/TS-T301_backward-accumulation-isolation",
+      "new_path": "Testing/TS-T301_backward-accumulation-isolation",
+      "proposed_path": "Testing/TS-T301_backward-accumulation-isolation",
+      "experiment": "Native backward accumulation isolation",
+      "date": "2026-12-08",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Native edge outputs varied under identical arguments. Bounded individual pixel values repeated bitwise and float32 order accounted for the measured aggregate spread.",
+      "phase_status": "PASS",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation"
+    },
+    {
+      "id": "TS-T302",
+      "original_path": "Testing/TS-T302_continued-training-equivalence",
+      "new_path": "Testing/TS-T302_continued-training-equivalence",
+      "proposed_path": "Testing/TS-T302_continued-training-equivalence",
+      "experiment": "Controlled ten-step training continuation",
+      "date": "2026-12-08",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Four original and four SIMD ten-step runs completed. Eight median metrics triggered the prospective control-span screen.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation"
     }
   ]
 }

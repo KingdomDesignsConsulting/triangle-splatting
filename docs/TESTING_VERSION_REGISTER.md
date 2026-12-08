@@ -2,14 +2,14 @@
 
 **Architect-approved and assigned · December 7, 2026**
 
-This register covers 300 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
+This register covers 302 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
 
-- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T301`.
+- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T303`.
 - **Current revision** records an explicit `v1`, `v2`, or similar suffix already present in the folder name. A dash means the folder has no such suffix.
 - **Date** uses the run record when available, shown in America/Los_Angeles. Approximate dates come from named result files or matching logs. Undated rows require architect review. A folder's name can carry a campaign date while its recorded run occurred on another date.
 - **Experiment** comes from the run name and the linked research reports. Run numbers, native build tags, and variant suffixes retain their existing meanings.
 
-Of the 300 dated rows, 174 use run records or reports and 126 use file timestamps.
+Of the 302 dated rows, 176 use run records or reports and 126 use file timestamps.
 
 ## Review sources
 
@@ -363,10 +363,12 @@ Of the 300 dated rows, 174 use run records or reports and 126 use file timestamp
 | Version | Date | Experiment | Original revision | Original folder | Final folder | Status | Date evidence |
 |---|---|---|---|---|---|---|---|
 | `TS-T296` | 2026-12-07 | First training divergence localization | — | `Testing/TS-T296_training-first-divergence` | `Testing/TS-T296_training-first-divergence` | Registered · PASS | Experiment manifest |
-| `TS-T297` | 2026-12-07 | Original Metal renderer repeatability | — | `Testing/TS-T297_original-repeatability` | `Testing/TS-T297_original-repeatability` | Registered · INCOMPLETE | Experiment manifest |
-| `TS-T298` | 2026-12-07 | SIMD renderer repeatability | — | `Testing/TS-T298_simd-repeatability` | `Testing/TS-T298_simd-repeatability` | Registered · INCOMPLETE | Experiment manifest |
+| `TS-T297` | 2026-12-07 | Original Metal renderer repeatability | — | `Testing/TS-T297_original-repeatability` | `Testing/TS-T297_original-repeatability` | Registered · PASS | Experiment manifest |
+| `TS-T298` | 2026-12-07 | SIMD renderer repeatability | — | `Testing/TS-T298_simd-repeatability` | `Testing/TS-T298_simd-repeatability` | Registered · PASS | Experiment manifest |
 | `TS-T299` | 2026-12-07 | Independent Adam optimizer replay | — | `Testing/TS-T299_adam-replay` | `Testing/TS-T299_adam-replay` | Registered · PASS | Experiment manifest |
 | `TS-T300` | 2026-12-07 | Apple Silicon renderer public-source audit | — | `Testing/TS-T300_metal-public-source-audit` | `Testing/TS-T300_metal-public-source-audit` | Registered · INCOMPLETE | Experiment manifest |
+| `TS-T301` | 2026-12-08 | Native backward accumulation isolation | — | `Testing/TS-T301_backward-accumulation-isolation` | `Testing/TS-T301_backward-accumulation-isolation` | Registered · PASS | Experiment manifest |
+| `TS-T302` | 2026-12-08 | Controlled ten-step training continuation | — | `Testing/TS-T302_continued-training-equivalence` | `Testing/TS-T302_continued-training-equivalence` | Registered · INCOMPLETE | Experiment manifest |
 
 ## Containers and shared resources
 
