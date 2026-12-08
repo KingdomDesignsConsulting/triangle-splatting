@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T296",
+  "next_id": "TS-T301",
   "entries": [
     {
       "id": "TS-T001",
@@ -3541,6 +3541,76 @@
       "proposed_path": "Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/TS-T295_integration",
       "assignment_status": "renamed",
       "dependency_status": "legacy relative alias retained"
+    },
+    {
+      "id": "TS-T296",
+      "original_path": "Testing/TS-T296_training-first-divergence",
+      "new_path": "Testing/TS-T296_training-first-divergence",
+      "proposed_path": "Testing/TS-T296_training-first-divergence",
+      "experiment": "First training divergence localization",
+      "date": "2026-12-07",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "First bitwise differences were in step-2501 gradients. The first tolerance crossing was in step-2502 forward with independently updated states. Shared-state forward outputs matched exactly.",
+      "phase_status": "PASS",
+      "branch": "experiment/ts-t296-training-first-divergence"
+    },
+    {
+      "id": "TS-T297",
+      "original_path": "Testing/TS-T297_original-repeatability",
+      "new_path": "Testing/TS-T297_original-repeatability",
+      "proposed_path": "Testing/TS-T297_original-repeatability",
+      "experiment": "Original Metal renderer repeatability",
+      "date": "2026-12-07",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Original repeats had 53 RGB values outside tolerance at step 2502 and nine vertex-gradient differences above tolerance.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t296-training-first-divergence"
+    },
+    {
+      "id": "TS-T298",
+      "original_path": "Testing/TS-T298_simd-repeatability",
+      "new_path": "Testing/TS-T298_simd-repeatability",
+      "proposed_path": "Testing/TS-T298_simd-repeatability",
+      "experiment": "SIMD renderer repeatability",
+      "date": "2026-12-07",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "SIMD repeats had three RGB values outside tolerance at step 2502 and nine vertex-gradient differences above tolerance. The shared-state comparison passed.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t296-training-first-divergence"
+    },
+    {
+      "id": "TS-T299",
+      "original_path": "Testing/TS-T299_adam-replay",
+      "new_path": "Testing/TS-T299_adam-replay",
+      "proposed_path": "Testing/TS-T299_adam-replay",
+      "experiment": "Independent Adam optimizer replay",
+      "date": "2026-12-07",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Four independent CPU Adam replays had zero values outside tolerance.",
+      "phase_status": "PASS",
+      "branch": "experiment/ts-t296-training-first-divergence"
+    },
+    {
+      "id": "TS-T300",
+      "original_path": "Testing/TS-T300_metal-public-source-audit",
+      "new_path": "Testing/TS-T300_metal-public-source-audit",
+      "proposed_path": "Testing/TS-T300_metal-public-source-audit",
+      "experiment": "Apple Silicon renderer public-source audit",
+      "date": "2026-12-07",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Full embedded shader programs matched both active binaries. The private production host build compiled and imported with 13 symbols.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t296-training-first-divergence"
     }
   ]
 }

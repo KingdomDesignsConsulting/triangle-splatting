@@ -1,0 +1,10 @@
+# Experiment ledger
+
+| Date | Experiment | Result |
+|---|---|---|
+| 2026-12-07 | [TS-T296–TS-T300, first training divergence and Metal source audit](reports/2026-12-07_SIMD_FIRST_DIVERGENCE.md) | Shared-state forward parity reproduced. CPU Adam replay and private Metal host build passed. Training qualification and public source clearance remain open. |
+| 2026-12-07 | [Fork migration and expanded SIMD qualification](reports/2026-12-07_FORK_AND_SIMD.md) | Sustained rendering passed. Matched training showed lower step latency and unresolved parameter drift. |
+| 2026-12-07 | [Initial isolated SIMD qualification](reports/Testing/dec07_simd_qualification_v1/completed/REPORT.md) | Synthetic, gradient and paired quiet timing results. |
+| 2026-12-04 | [Held-out Bonsai baseline and resume](reports/diagnostics/dec04_heldout/REPORT.md) | Training-only reconstruction and resumable baseline validated. |
+
+Older evidence remains in the [research report collection](reports/) and [archive index](ARCHIVE_INDEX.md).

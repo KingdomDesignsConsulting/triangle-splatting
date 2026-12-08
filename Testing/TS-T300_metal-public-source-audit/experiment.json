@@ -1,0 +1,43 @@
+{
+  "id": "TS-T300",
+  "name": "Apple Silicon renderer public-source audit",
+  "created": "2026-12-07T18:47:41.496994-08:00",
+  "directory": "Testing/TS-T300_metal-public-source-audit",
+  "branch": "experiment/ts-t296-training-first-divergence",
+  "training_source_commit": "7d53742518d61ca4a1da96ada4a1df3c5d20f2af",
+  "parents": [
+    "TS-T271",
+    "TS-T272"
+  ],
+  "hypothesis": "Identify active native and Python sources and resolve public provenance.",
+  "baseline": "Verified step-2500 checkpoint or resolved installed renderer",
+  "controls": [
+    "exact restore and immutable source hashes"
+  ],
+  "input_artifacts": {
+    "resume_2500.pt": "2245b70246af13b83c56ad9d9da4aae2f191e083bee4d71dc24ac3f128333e00",
+    "production_metal_raster": "3e97595e39034e0cb69bbfa9c19ec0fbc89868f54a55d769695f3d7618720fc7",
+    "simd_candidate": "ccc73c92e721536b0362e1848adf05a0f3e36cf899f91a482f108590d1a0b88c",
+    "Production/diff_triangle_rasterization/metal_raster_tilelist_tmp.mm": "8fb7a924377d2760dc19efa3b453b3742b8c4f72cee49b2ff102f63d11f4fd6b"
+  },
+  "commands": [
+    "From Testing/TS-T300_metal-public-source-audit/build-src with local tmp/cache env: python -B setup_metal_tilelist.py build_ext --build-temp objects --build-lib lib"
+  ],
+  "resource_requirements": "CPU audit or gated Metal diagnostic as applicable",
+  "status": "INCOMPLETE",
+  "output_hashes": {
+    "Testing/TS-T300_metal-public-source-audit/source-audit.json": "7e5b10933f75269c08e5c1ae769a6612eaee1f9dc33390647f0d49f9bd6710e0",
+    "Testing/TS-T300_metal-public-source-audit/host-build-verification.json": "ffb21c532ea7df12bf35885200d172952389640c459f3a7289b26d5bc834e83f"
+  },
+  "summary": "Full embedded shader programs matched both active binaries. The private production host build compiled and imported with 13 symbols.",
+  "next_action": "Establish file-level provenance and preserve notices before any public source build.",
+  "source_git_branch": "main",
+  "numerical_timing_scope": "Correctness only. No performance claim.",
+  "gpu_gate": "CPU only",
+  "training_source_sha256": {
+    "train.py": "9756c14451478f2be37013f47b31a3dc6e5397b3d9685592d68972d10b6b8570",
+    "Production/triangle_renderer/__init__.py": "9d036ffcd7f5e03160d126bef1af4064f2a42c403d4026fde409a2778e171899",
+    "Production/scene/triangle_model.py": "445b1ac176baf188e853f3ef15b0b388b46a71caf4d1eafa4fc6c965ffb741ca",
+    "diagnostics/dec04_heldout/train_run.py": "167bc0280d7b6b0718abebe332a12817a1d6faf0344610b7aae40226ce77070c"
+  }
+}

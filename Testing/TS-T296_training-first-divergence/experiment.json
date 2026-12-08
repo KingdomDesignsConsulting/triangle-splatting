@@ -1,0 +1,57 @@
+{
+  "id": "TS-T296",
+  "name": "First training divergence localization",
+  "created": "2026-12-07T18:45:23.908692-08:00",
+  "directory": "Testing/TS-T296_training-first-divergence",
+  "branch": "experiment/ts-t296-training-first-divergence",
+  "training_source_commit": "7d53742518d61ca4a1da96ada4a1df3c5d20f2af",
+  "parents": [
+    "TS-T251",
+    "TS-T268",
+    "TS-T269",
+    "TS-T270"
+  ],
+  "hypothesis": "Differences can first appear in backward gradient accumulation even with exact forward outputs.",
+  "baseline": "Original production builder from the immutable Bonsai step-2500 full-state checkpoint",
+  "controls": [
+    "original-a",
+    "simd-a",
+    "simd-b",
+    "original-b"
+  ],
+  "status": "PASS",
+  "input_artifacts": {
+    "resume_2500.pt": "2245b70246af13b83c56ad9d9da4aae2f191e083bee4d71dc24ac3f128333e00",
+    "production_metal_raster": "3e97595e39034e0cb69bbfa9c19ec0fbc89868f54a55d769695f3d7618720fc7",
+    "simd_candidate": "ccc73c92e721536b0362e1848adf05a0f3e36cf899f91a482f108590d1a0b88c",
+    "frozen_original_resume_2501.pt": "7334732bf36596cb9bf16cc7860b9b598f5165afb13dc3f18fc14c42ac01e886"
+  },
+  "commands": [
+    "python -B Testing/run.py Testing/TS-T296_training-first-divergence/probe.py --arm ARM --output RUN --stability CALM --steps 1",
+    "Repeat with --frozen-step2501 for the shared-state step-2502 comparison.",
+    "python -B Testing/TS-T296_training-first-divergence/compare.py --iteration 2502 --output COMPARISON ARM_DIR ARM_DIR"
+  ],
+  "resource_requirements": "Apple MPS, four spaced samples and eight immediate GPU readings below 30 percent; no timing claim",
+  "output_hashes": {
+    "Testing/TS-T296_training-first-divergence/step1-comparison.json": "4348674e1ecf1d97db94de61994234fee98b52aa14e8ac5c74c07342f13f8194",
+    "Testing/TS-T296_training-first-divergence/step2-comparison-2501.json": "ac07a750b3bcbbea8f7f18c6ffec223f1fdac4e542e5a0bb02b5fff81141301f",
+    "Testing/TS-T296_training-first-divergence/step2-comparison-2502.json": "6cedb82c7d9bbfd516a4ac2aadf175ac69c8ef0495251b457390e2677b4a8f97",
+    "Testing/TS-T296_training-first-divergence/frozen2501-comparison.json": "a917549b252713de413c62d3de7094633455443fb2561c564aad362134e50316"
+  },
+  "summary": "First bitwise differences were in step-2501 gradients. The first tolerance crossing was in step-2502 forward with independently updated states. Shared-state forward outputs matched exactly.",
+  "next_action": "Trace the affected triangle-vertex gradient path; freeze a wider repeatability protocol.",
+  "source_git_branch": "main",
+  "numerical_timing_scope": "Correctness only. No performance claim.",
+  "gpu_gate": "PASSED for every Metal diagnostic",
+  "training_source_sha256": {
+    "train.py": "9756c14451478f2be37013f47b31a3dc6e5397b3d9685592d68972d10b6b8570",
+    "Production/triangle_renderer/__init__.py": "9d036ffcd7f5e03160d126bef1af4064f2a42c403d4026fde409a2778e171899",
+    "Production/scene/triangle_model.py": "445b1ac176baf188e853f3ef15b0b388b46a71caf4d1eafa4fc6c965ffb741ca",
+    "diagnostics/dec04_heldout/train_run.py": "167bc0280d7b6b0718abebe332a12817a1d6faf0344610b7aae40226ce77070c"
+  },
+  "probe_revisions": {
+    "Testing/TS-T296_training-first-divergence/probe.py": "19154447b97af456ddcba90de897fbc6221bb1aaa70f094f08a0b8857460a0a0",
+    "Testing/TS-T296_training-first-divergence/probe-first-windows.py": "a4e11ba2cbdecca856c9c307941a798d77c74d49a6df82f07cad1d2b87a9ea7a",
+    "Testing/TS-T296_training-first-divergence/compare.py": "5ce4f4266efccd46abc003cdde40dd6078a239e8d3e19ad89fc734b2efda28a9"
+  }
+}
