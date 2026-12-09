@@ -1,0 +1,58 @@
+# Current technical state
+
+Evidence snapshot: 2026-12-09; newest research commit independently read from the fork is [9052813](https://github.com/KingdomDesignsConsulting/triangle-splatting/commit/9052813a6b4e8d85d9461b0c254e379063fc7535), dated December 8. This is a snapshot, not a release assertion. Refresh branch heads, local source and the register before any work. Local filesystem, binary and GPU results are worker-reported unless a specific published record is cited; a remote inspection does not rerun the tests.
+
+## Source identities and repository state
+
+| Identity | Scope |
+|---|---|
+| [c3b6e9c](https://github.com/KingdomDesignsConsulting/triangle-splatting/commit/c3b6e9cc3429cf380224275aaae20595b75c5f28) | Audited Production layout and qualification note; codex/production-layout-public |
+| [f685b17](https://github.com/KingdomDesignsConsulting/triangle-splatting/commit/f685b17a834b24d0ffcab837c1e1ce192b757f73) | Permanent Testing register and migration tooling; codex/testing-version-register |
+| [d215d88](https://github.com/KingdomDesignsConsulting/triangle-splatting/commit/d215d886b5e4ef603f1191381795959235b826b6) | TS-T296–300; first divergence and Adam replay |
+| [9052813](https://github.com/KingdomDesignsConsulting/triangle-splatting/commit/9052813a6b4e8d85d9461b0c254e379063fc7535) | TS-T297–302 follow-up; experiment/ts-t301-backward-isolation |
+| 7d53742518d61ca4a1da96ada4a1df3c5d20f2af | Reported local runtime main used for December 8 experiments; not assumed published |
+| 4699df9d93a26013de03b03c2491443f1dd73cd5 | Public main at snapshot; not the qualified local Metal runtime |
+
+Public fork: KingdomDesignsConsulting/triangle-splatting; upstream: trianglesplatting/triangle-splatting. Fresh public layout clone resolved nine compatibility links and initialized pinned rasterizer, GLM and simple-knn submodules. Private native build is not a public GPU qualification. Version migration assigned 295 permanent IDs, renamed 294 folders (TS-T271 retained nested checkout), and reportedly verified 16,352 files, five checkpoints, 294 new aliases and 279 existing symlinks. Map subsequently extends through TS-T302; next observed ID TS-T303. See [map](../TESTING_VERSION_MAP.json) and [maintenance](../TESTING_VERSION_MAINTENANCE.md).
+
+## Qualified evidence, by scope
+
+| Capability | Evidence and boundary |
+|---|---|
+| SIMD tile-list forward | Exact candidate IDs/order, rendered tensors in tested cameras; five additional Bonsai training cameras at two resolutions; 100 renders 109.55→68.63 ms (37.35%); 300 renders 108.57→67.80 ms (37.55%); sampled RGB exact, reported driver allocation constant after warmup. Fixed 780×520 sustained camera; not universal inference release. |
+| Fixed-state gradients | TS-T297/298 PASS: eight draws per builder on four frozen workloads, three training cameras, 390×260–780×520; forward/loss bitwise exact; maxima <=2.03e-8, all gradients within original tolerances. Limited workload/overlap scope. |
+| First divergence | TS-T296 PASS: step 2501 backward differs across original repeats and cross-builder while within tolerance; independent step 2502 forward crosses tolerance; shared checkpoint replay exact forward/loss. No demonstrated SIMD forward defect on tested path. |
+| Optimizer replay | TS-T299 PASS: four CPU single-tensor Adam replays, beta .9/.999, eps 1e-15, zero weight decay; maximum parameter discrepancy 9.54e-7; no out-of-tolerance value. Scope is captured first-step inputs. |
+| Native backward isolation | TS-T301 PASS: raster_backward_full_tilelist_simd returns varying native gradients before PyTorch transforms; SIMD sums followed by relaxed CAS additions. For one edge-normal component on triangle 51522, 48 masked pixels (25 nonzero) repeated contributions bitwise, 12 Metal totals fell within float32 summation-order range. Supports rounding mechanism for this bounded entry, not proof for all gradients or actual atomic arrival order. |
+| Private native host build | 13 imports, Python 3.11.16/PyTorch 2.4.0; embedded Metal matches local source. Rebuild SHA-256 a66e72fe8bcf0ca1c8f4ddc0734429214a880cd53e7983485ec2516d4194338f. No GPU execution from rebuild. |
+| Prior diagnostic tools | Contributor tracing (first-K accepted contributions, actual alpha×pre-transmittance, omitted/background accounting), RGB attribution, per-vertex appearance, preservation-aware fitting, parent-equivalent optical subdivision, independent child insertion and sorting validated in bounded experiments. Not equivalent to production adoption or demonstrated reconstruction gains. |
+| Held-out baseline/resume | Training-only initialization registered 255 cameras, 132,065 points; 37 held-out localized independently. Completed 3000-step training; 35 saved tensors restored exactly in experimental wrapper; exact subsequent trajectory not established. |
+
+## Outstanding numerical and performance limits
+
+TS-T302 INCOMPLETE: four original/four SIMD ten-step continuations from step 2500. Eight candidate medians outside prespecified original min–max screen (two loss steps, three Adam moments, three development-camera PSNRs). Six parameter-group RMS displacement medians inside original spans; maximum PSNR shortfall about 0.000006 dB. Small control sample and exact-range criterion warrant review, not proof of degradation or equivalence. No final-view selection. Exploratory medians 162.00→148.15 ms (8.5%), peak RSS approximately 2.40–2.46 GB original vs 2.42–2.47 GB candidate. Earlier 50-step test 170.91–171.99→153.91 ms also unresolved. Need prospectively defined practical margin, larger independent controls and confirmation; retain prior screen result. Fixed-state tolerances: gradient atol 1e-6, rtol 1e-5; forward/optimizer atol 2e-6, rtol 2e-5. Do not silently relax.
+
+TS-T300 INCOMPLETE: historical archive exact wrapper/Objective-C++ bytes and archived Git blobs found, but no matching source paths in 34 examined commit trees. Upstream typed settings class structurally identical and upstream wrapper carries Apache and Gaussian Splatting notices. File authorship/redistribution not established for native host/embedded Metal or local wrapper. SIMD generator's provenance does not clear its native input. Obtain authorization/history or independently specified compliant replacement; no unaudited public source. Clean public GPU build, inference qualification, training qualification and integration remain open. Production unchanged in latest report.
+
+## Immutable model references
+
+| Artifact | Identity or metrics |
+|---|---|
+| Original source | state dictionary SHA-256 601084c074ad01e3b29ac26989f96ff927b11223879b3516d5a85a6d0ab6f917; historical output/9a168a98-9-approx-importance-v2/point_cloud/iteration_3000 |
+| Approved refined | 276,454 triangles; SHA-256 66af1c72ce026aac93e6a20d4c98af4e5a875bf2a1561aa2b146a721745a08bd; historical pruning_diagnostics/refinement_late_lr_sweep/late_lr_0.10/annealed_residual/best_psnr/point_cloud/iteration_3000 |
+| Held-out evaluated | 142,192 pre-prune triangles; PSNR 25.67064 dB, SSIM .82988, LPIPS .26269, MAE .03150, detail MAE .09345, fine-band relative error .74645, edge amplitude ratio .54858, two-sided profile MAE .09211 |
+| Held-out resume | 127,907 post-prune triangles; full optimizer state, distinct from evaluated snapshot; historically ~4.54 MiB exact reconstruction patch |
+
+Resolve current locations and remaining protected hashes using local manifests and the version map; do not guess. Prior fixed training-camera PSNR 23.969/25.770/26.518 at 1K/2K/3K; detail MAE .10234/.09091/.08596 and fine error .83216/.76579/.71815. Training improvement is not proof of held-out gains. Stock capture/restore omitted key triangle tensors and had incompatible restore signature; full versioned production resume still requires structural-event, interruption and corruption qualification.
+
+## Rejected or bounded research
+
+Do not repeat global sharpening, global translation, local subpixel correction, broad opacity adjustment, area-only suppression, sparse uniform/DC or per-vertex appearance fitting, preservation-aware sparse fitting, parent-slot subdivision or independent native child sparse fitting unchanged. These tested interventions failed established adoption gates; they do not rule out broader joint training, improved objectives or training-time subdivision. The independent child initialization/sorting capability remains useful. Area alone is not a reliable importance metric. The 29-camera original-trained diagnostics are not held-out evaluation. First-K traces are not strongest-K traces. Preserve negatives and controls in the ledger.
+
+## Evidence navigation
+
+- [December 8 backward isolation report](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/9052813a6b4e8d85d9461b0c254e379063fc7535/docs/reports/2026-12-08_SIMD_BACKWARD_ISOLATION.md) — numerical controls, provenance, commands.
+- [December 7 first divergence report](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/d215d886b5e4ef603f1191381795959235b826b6/docs/reports/2026-12-07_SIMD_FIRST_DIVERGENCE.md).
+- [Published SIMD qualification note](../METAL_SIMD_QUALIFICATION_2026-12-07.md).
+- [Experiment ledger](../EXPERIMENT_LEDGER.md), [register](../TESTING_VERSION_REGISTER.md), [JSON map](../TESTING_VERSION_MAP.json).
+- Historical local reports referenced by ledger (including held-out, attribution and subdivision reports) may not be published; worker must verify archive paths and evidence before claiming independent reproduction.

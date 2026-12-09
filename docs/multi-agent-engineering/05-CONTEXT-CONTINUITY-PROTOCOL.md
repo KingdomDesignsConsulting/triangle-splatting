@@ -1,0 +1,72 @@
+# Context continuity and lead-architect succession
+
+Status: standing continuity procedure. The repository is the durable memory of the project; a conversation, model instance, worker summary or shared chat link is not a substitute for source/evidence. Future leads should be able to resume from these files without rediscovering rejected research or repeating qualified work.
+
+## Read order on succession
+
+1. Confirm this is Triangle Splatting, not Splat-Apple. Read the owner's latest instructions and local AGENTS.md. Resolve the authorized checkout.
+2. Read [constitution](01-PROJECT-CONSTITUTION.md) for non-negotiable boundaries and release authority.
+3. Read [current technical state](02-CURRENT-TECHNICAL-STATE.md) and compare its evidence snapshot to actual local and remote heads.
+4. Read [experiment ledger](../EXPERIMENT_LEDGER.md), [Testing register](../TESTING_VERSION_REGISTER.md), [JSON map](../TESTING_VERSION_MAP.json) and [maintenance](../TESTING_VERSION_MAINTENANCE.md).
+5. Reopen latest relevant reports, manifests, raw summaries and exact source identities. Verify missing local inputs via archive-aware references; do not fabricate missing artifacts.
+6. Read [operating protocol](03-MULTI-AGENT-OPERATING-PROTOCOL.md) and [adaptive roadmap](04-ADAPTIVE-PHASES-ROADMAP.md). Recover active tasks, ownership leases, blockers and next safe work.
+7. Verify dirty state, worktrees, protected binaries/checkpoints and actual resource access. Reconcile discrepancies before writing or assigning IDs.
+
+## Persistent decision register
+
+These decisions survive a change of lead. Record subsequent amendments below or in a linked append-only decision log; never erase superseded evidence.
+
+| ID | Decision | Reason / scope | Authority or evidence |
+|---|---|---|---|
+| ADR-001 | GitHub authoritative; no Google Drive development workspace | Prior storage constraints; audited public fork preserves upstream relationship | Owner direction; c3b6e9c |
+| ADR-002 | Separate Triangle Splatting from Splat-Apple; strict checkout confinement | Prevent cross-project changes and external project writes | Owner direction; constitution |
+| ADR-003 | Permanent TS-T IDs and versioned Testing directory for every new experiment/branch | Stable references, reproducible paths and worker isolation | Owner direction; f685b17 and register |
+| ADR-004 | Preserve reorganized Production layout, relative aliases, archives, protected checkpoints | Avoid loss and breakage of historical reproduction | Root layout and migration receipts; f685b17 |
+| ADR-005 | Idle GPU gate and exclusive timing lease | Control contention; defer rather than terminate unrelated jobs | Existing validated monitor; owner/project safeguards |
+| ADR-006 | Independent inference/training qualification with fallback | Forward parity does not imply training equivalence | Architect decision; d215d88, 9052813 |
+| ADR-007 | Do not require bitwise training trajectory as universal release criterion; use justified prospective envelope and practical quality margins | Original also varies; bounded rounding mechanism; screen remains unresolved | Architect decision, not blanket waiver; TS-T296–302 |
+| ADR-008 | Public source clearance is independent of successful private build | Native provenance incomplete; preserve licenses/attribution or replace compliantly | TS-T300, release constitution |
+| ADR-009 | Frozen 255/37 protocol; no final-view tuning | Avoid leakage and overstated generalization | Held-out baseline protocol |
+| ADR-010 | Do not rerun rejected sparse interventions unchanged; reuse validated diagnostic/child infrastructure for broader training | Negative results distinguish implementation validity from research value | Prior ledger/report history |
+| ADR-011 | Lead delegates, coordinates and verifies; independent review before consequential promotion | Prevent duplicated work and unsupported claims | Owner role instruction; operating protocol |
+
+ADR-006/007/011 are operating architectural decisions, not authorization to weaken release constraints. Permanent policy amendments need explicit owner authorization; include date, prior/new rule, rationale and commit. Preserve contradictory or superseded findings with links.
+
+## Session handoff packet
+
+Every worker and outgoing lead writes a durable report in the checkout; publish audited compact contents to GitHub. Include:
+
+    Date/time and role:
+    Repository / branch / base and head SHA:
+    Local runtime and native digest (if different from public source):
+    Assigned TS-T IDs and physical project-relative paths:
+    Task/branch ownership and active leases:
+    Completed work and exact scope:
+    Tests actually run / environment / commands / input hashes:
+    Measured results and original acceptance criteria:
+    PASS / FAIL / INCOMPLETE / DEFERRED / qualification scope:
+    Rejected hypotheses and limitations:
+    Protected checkpoint / binary / alias verification:
+    Remote commit verification and unpushed changes:
+    Local-only evidence and restoration requirements:
+    Jobs still active (normally none) / GPU state / storage growth:
+    Blockers, permission requirements and owner decisions:
+    Next discriminating experiment / exact continuation command:
+    Suggested independent reviewer and rollback:
+
+Attach actual evidence references and link to the experiment manifest. Separate observations, worker reports, independently reproduced facts, inferences and proposals. Do not represent GitHub existence as proof of local test execution or private artifact backup.
+
+## Persistent state maintenance
+
+- Constitution: only update on explicit authorized policy changes; do not mix transient metrics.
+- Technical state: update after consequential milestones with as-of date, source SHA, evidence scope, qualified/rejected/blocked state and immutable artifact identities. Never silently claim a later local commit is public.
+- Ledger/register/map: update for every new experiment and branch before publication; allocate next unused ID centrally. Preserve historical paths, hashes and approximate date confidence.
+- Roadmap: revise priorities and gates based on findings; retain negative results and decision rationale.
+- Operating protocol: improve coordination with explicit review; don't weaken safety/owner boundaries.
+- Continuity: append decisions and link closeout packets. Store project-relative paths in public records; private input locations/credentials remain local. Verify remote publication and avoid unrelated edits.
+
+## Onboarding or recovery after context loss
+
+New lead first reports the last independently verifiable milestone, open blockers, existing worker ownership and next action. Use a source-specific question only if an essential detail is genuinely missing after reading records. If branches diverge, inspect ancestry and coordinate with owners rather than resetting. If GPU or local source inaccessible, delegate to a worker with actual access; do not claim a test ran or promise background work. Continue independent CPU work and mark blocked gates. Do not restart the full roadmap or reassign existing IDs.
+
+Latest known transition at this document's creation: December 8 evidence at 9052813, TS-T297/298/301 passed bounded tests, TS-T300 provenance and TS-T302 training equivalence incomplete, next observed ID TS-T303. The next lead must refresh this state, not assume this paragraph remains current. Use independent inference qualification after cleared clean GPU build, and continue training analysis in parallel. No production change was authorized by the December 8 evidence.
