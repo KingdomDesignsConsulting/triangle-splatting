@@ -2,6 +2,8 @@
 
 Evidence snapshot: 2026-12-09; newest research commit independently read from the fork is [9052813](https://github.com/KingdomDesignsConsulting/triangle-splatting/commit/9052813a6b4e8d85d9461b0c254e379063fc7535), dated December 8. This is a snapshot, not a release assertion. Refresh branch heads, local source and the register before any work. Local filesystem, binary and GPU results are worker-reported unless a specific published record is cited; a remote inspection does not rerun the tests.
 
+The [December 9 succession checkpoint](06-2026-12-09_LEAD-SUCCESSION-CHECKPOINT.md) independently reconciles the fork branches and TS-T302 summary, closes one public provenance lead and records a replay-harness defect and public resume gaps. The local checkout and GPU could not be verified in that session. The experimental evidence and status below still apply.
+
 ## Source identities and repository state
 
 | Identity | Scope |

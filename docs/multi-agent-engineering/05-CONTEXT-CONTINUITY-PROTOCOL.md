@@ -29,6 +29,9 @@ These decisions survive a change of lead. Record subsequent amendments below or 
 | ADR-009 | Frozen 255/37 protocol; no final-view tuning | Avoid leakage and overstated generalization | Held-out baseline protocol |
 | ADR-010 | Do not rerun rejected sparse interventions unchanged; reuse validated diagnostic/child infrastructure for broader training | Negative results distinguish implementation validity from research value | Prior ledger/report history |
 | ADR-011 | Lead delegates, coordinates and verifies; independent review before consequential promotion | Prevent duplicated work and unsupported claims | Owner role instruction; operating protocol |
+| ADR-012 | Retain TS-T300 quarantine and keep the independent public inference path gated on source clearance or compliant replacement | The investigated upstream Metal draft contains neither disputed blob | [December 9 succession checkpoint](06-2026-12-09_LEAD-SUCCESSION-CHECKPOINT.md#adr-012--public-renderer-source-clearance-and-inference) |
+| ADR-013 | Keep TS-T302 open and require campaign-bound receipts before fresh training confirmation | The historical evaluator reads fixed arm directories and the original control-span screen remains descriptive | [December 9 succession checkpoint](06-2026-12-09_LEAD-SUCCESSION-CHECKPOINT.md#adr-013--fresh-simd-training-evidence) |
+| ADR-014 | Gate 4K same-schedule continuation on independently verified post-prune checkpoint and run history | Public inference save and terminal optimizer behavior differ from the required resume contract | [December 9 succession checkpoint](06-2026-12-09_LEAD-SUCCESSION-CHECKPOINT.md#adr-014--resume-and-reconstruction) |
 
 ADR-006/007/011 are operating architectural decisions, not authorization to weaken release constraints. Permanent policy amendments need explicit owner authorization; include date, prior/new rule, rationale and commit. Preserve contradictory or superseded findings with links.
 
