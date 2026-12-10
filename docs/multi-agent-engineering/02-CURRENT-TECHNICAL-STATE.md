@@ -4,6 +4,8 @@ Evidence snapshot: 2026-12-09; newest research commit independently read from th
 
 The [December 9 succession checkpoint](06-2026-12-09_LEAD-SUCCESSION-CHECKPOINT.md) independently reconciles the fork branches and TS-T302 summary, closes one public provenance lead and records a replay-harness defect and public resume gaps. The local checkout and GPU could not be verified in that session. The experimental evidence and status below still apply.
 
+The [host verification and receipt preflight](07-2026-12-09_HOST_VERIFICATION_AND_RECEIPT_PREFLIGHT.md) restores local read evidence. It records the tree with no commit ancestry containing both disputed renderer files, CPU verification of the post-prune resume, and synthetic validation of campaign-bound receipts. TS-T300 and TS-T302 stay open. Local writes, fresh GPU runs, and public renderer qualification remain pending.
+
 ## Source identities and repository state
 
 | Identity | Scope |
