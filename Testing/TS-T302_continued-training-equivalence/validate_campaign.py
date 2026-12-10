@@ -64,6 +64,10 @@ def gate_times(data, count, spacing, max_samples):
     times = [stamp(row["utc"]) for row in rows]
     require(all((b-a).total_seconds() >= spacing for a, b in zip(times, times[1:])),
             "GPU samples are too close or out of order")
+    if max_samples > count:
+        calm_start = len(rows) - count
+        require(not any(all(row["percent"] < 30 for row in rows[i:i + count])
+                        for i in range(calm_start)), "GPU gate did not stop at the first calm streak")
     return times
 
 
@@ -109,7 +113,9 @@ def validate_campaign(campaign, expected_sha, experiment_dir):
     require(loss_components and len(set(loss_components)) == len(loss_components),
             "Invalid loss component manifest")
     entries = manifest["runs"]
-    require(entries and len({e["id"] for e in entries}) == len(entries), "Duplicate or empty run list")
+    require(len({e["id"] for e in entries}) == len(entries)
+            and {e["arm"] for e in entries} == {"original", "simd"},
+            "Run list requires unique IDs and both builder arms")
     results = []
     previous_finish = frozen
     for entry in entries:
@@ -120,36 +126,46 @@ def validate_campaign(campaign, expected_sha, experiment_dir):
         folder = checked_path(campaign / run_id, directory=True)
         receipt = read(folder / "receipt.json")
         require(receipt["campaign_sha256"] == expected_sha and receipt["run_id"] == run_id
-                and receipt["arm"] == arm and receipt["inputs"] == inputs,
+                and receipt["arm"] == arm and receipt["inputs"] == inputs
+                and receipt["builder_sha256"] == inputs[
+                    "original_engine" if arm == "original" else "simd_candidate"],
                 "Run receipt does not bind the campaign, run, arm and inputs")
         started = stamp(receipt["started_utc"])
         finished = stamp(receipt["finished_utc"])
         require(previous_finish <= started < finished, "Run order or duration mismatch")
-        artifacts = (*FILE_NAMES, "resume_2510.json", "resume_2510.pt")
-        require(set(receipt["sha256"]) == set(artifacts), "Missing or unexpected run artifacts")
-        for name in artifacts:
-            require(digest(checked_path(folder / name)) == receipt["sha256"][name],
+        json_names = (*FILE_NAMES, "resume_2510.json")
+        checkpoint = checked_path(folder / "resume_2510.pt")
+        hashes = receipt["sha256"]
+        require(set(hashes) == {*json_names, checkpoint.name}, "Missing or unexpected run artifacts")
+        documents = {}
+        for name in json_names:
+            data = checked_path(folder / name).read_bytes()
+            require(hashlib.sha256(data).hexdigest() == hashes[name],
                     f"Run artifact hash mismatch: {run_id}/{name}")
-        slow = gate_times(read(folder / "gpu_slow_gate.json"), 4, 30, 4)
-        immediate = read(folder / "gpu_gate.json")
+            documents[name] = json.loads(data)
+        require(digest(checkpoint) == hashes[checkpoint.name],
+                f"Run artifact hash mismatch: {run_id}/{checkpoint.name}")
+        slow = gate_times(documents["gpu_slow_gate.json"], 4, 30, 4)
+        immediate = documents["gpu_gate.json"]
         fast = gate_times(immediate, 8, 1, 40)
+        checked_at = stamp(receipt["slow_gate_checked_utc"])
         require(immediate["passed"] is True and frozen <= slow[0]
-                and timedelta(0) <= fast[0] - slow[-1] <= timedelta(seconds=300)
-                and started <= fast[0] <= fast[-1] <= finished
-                and slow[-1] <= fast[0], "GPU receipts do not match the run interval")
-        protocol = read(folder / "protocol.json")
+                and timedelta(0) <= checked_at - slow[-1] <= timedelta(seconds=300)
+                and started <= checked_at <= fast[0] <= fast[-1] <= finished,
+                "GPU receipts do not match the run interval")
+        protocol = documents["protocol.json"]
         binding = protocol["binding"]
         require(protocol["resume_sha256"] == inputs["checkpoint"] and protocol["until"] == 2510
                 and binding["split_sha256"] == inputs["split"]
                 and binding["renderer_sha256"] == inputs["original_engine"]
-                and digest(folder / "protocol.json") == inputs["training_protocol"],
+                and hashes["protocol.json"] == inputs["training_protocol"],
                 "Training protocol does not match the pinned inputs")
-        restore = read(folder / "restore_exact.json")
+        restore = documents["restore_exact.json"]
         require(restore["status"] == "PASS" and restore["iteration"] == 2500
                 and restore["tensors_exact"] == 35, "Exact restore evidence is missing")
-        validate_rows(read(folder / "steps_complete.json"), expected, set(loss_components))
-        final = read(folder / "resume_2510.json")
-        summary = read(folder / "summary.json")
+        validate_rows(documents["steps_complete.json"], expected, set(loss_components))
+        final = documents["resume_2510.json"]
+        summary = documents["summary.json"]
         require(final["resumable"] is True and final["iteration"] == 2510
                 and final["sha256"] == receipt["sha256"]["resume_2510.pt"]
                 and final["bytes"] == (folder / "resume_2510.pt").stat().st_size

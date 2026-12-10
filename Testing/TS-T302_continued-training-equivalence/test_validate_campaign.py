@@ -41,12 +41,25 @@ class CampaignTest(unittest.TestCase):
                                      population=142192))
         self.manifest = dict(schema=1, experiment_id="TS-T302", campaign_id=self.campaign.name,
                              frozen_utc=self.utc(0), inputs=inputs, steps=steps,
-                             loss_components=["image"], runs=[dict(id="run-a", arm="original")])
+                             loss_components=["image"], runs=[dict(id="run-a", arm="original"),
+                                                            dict(id="run-b", arm="simd")])
         self.save(self.campaign / "campaign.json", self.manifest)
         self.expected_sha = self.sha(self.campaign / "campaign.json")
         self.receipt = dict(campaign_sha256=self.expected_sha, run_id="run-a", arm="original",
-                            inputs=inputs, started_utc=self.utc(91), finished_utc=self.utc(103))
+                            inputs=inputs, started_utc=self.utc(91), finished_utc=self.utc(103),
+                            builder_sha256=inputs["original_engine"], slow_gate_checked_utc=self.utc(92))
         self.seal()
+        self.second = self.campaign / "run-b"
+        for path, data in list(self.files.items()):
+            if path.parent == self.folder:
+                self.files[self.second / path.name] = data
+        fast = self.second / "gpu_gate.json"
+        self.save(fast, self.gate(393, 1, [8] * 8))
+        receipt = dict(self.receipt, run_id="run-b", arm="simd", started_utc=self.utc(388),
+                       finished_utc=self.utc(403), builder_sha256=inputs["simd_candidate"],
+                       slow_gate_checked_utc=self.utc(389),
+                       sha256=dict(self.receipt["sha256"], **{"gpu_gate.json": self.sha(fast)}))
+        self.save(self.second / "receipt.json", receipt)
         stack = self.enterContext(ExitStack())
         stack.enter_context(patch.object(validator, "checked_path", side_effect=self.check))
         stack.enter_context(patch.object(Path, "read_bytes", lambda path: self.files[path]))
@@ -57,7 +70,7 @@ class CampaignTest(unittest.TestCase):
             if path in self.files else original_stat(path, **kw)))
 
     def check(self, path, *, directory=False):
-        if path in self.files or (directory and path in (self.campaign, self.folder)):
+        if path in self.files or (directory and path in (self.campaign, self.folder, self.second)):
             return path
         raise FileNotFoundError(path.name)
 
@@ -89,12 +102,26 @@ class CampaignTest(unittest.TestCase):
         return validator.validate_campaign(self.campaign, sha or self.expected_sha, self.experiment)
 
     def test_accepts_fresh_receipt_with_initial_busy_reading(self):
-        self.assertEqual(self.validate()["runs"][0]["checkpoint"], "run-a/resume_2510.pt")
+        result = self.validate()
+        self.assertEqual([run["arm"] for run in result["runs"]], ["original", "simd"])
+        self.assertEqual(result["runs"][0]["checkpoint"], "run-a/resume_2510.pt")
 
     def test_rejects_stale_receipt(self):
         self.receipt["campaign_sha256"] = "f" * 64
         self.seal()
         with self.assertRaisesRegex(ValueError, "Run receipt does not bind"):
+            self.validate()
+
+    def test_rejects_wrong_builder(self):
+        self.receipt["builder_sha256"] = "d" * 64
+        self.seal()
+        with self.assertRaisesRegex(ValueError, "Run receipt does not bind"):
+            self.validate()
+
+    def test_rejects_gate_that_missed_earlier_calm_streak(self):
+        self.put("gpu_gate.json", self.gate(92, 1, [8] * 9))
+        self.seal()
+        with self.assertRaisesRegex(ValueError, "first calm streak"):
             self.validate()
 
     def test_rejects_changed_artifact(self):
