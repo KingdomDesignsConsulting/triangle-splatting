@@ -14,7 +14,7 @@ import re
 
 EXPERIMENT = "TS-T302"
 FILE_NAMES = ("protocol.json", "restore_exact.json", "steps_complete.json",
-              "gpu_slow_gate.json", "gpu_gate.json", "summary.json")
+              "gpu_slow_gate.json", "gpu_gate.json", "summary.json", "step_diagnostics.json")
 GROUPS = {"triangles_points", "f_dc", "f_rest", "opacity", "sigma", "mask"}
 IOREG = "ioreg AGXAccelerator Device Utilization %"
 
@@ -163,7 +163,12 @@ def validate_campaign(campaign, expected_sha, experiment_dir):
         restore = documents["restore_exact.json"]
         require(restore["status"] == "PASS" and restore["iteration"] == 2500
                 and restore["tensors_exact"] == 35, "Exact restore evidence is missing")
-        validate_rows(documents["steps_complete.json"], expected, set(loss_components))
+        diagnostic = documents["step_diagnostics.json"]
+        validate_rows(diagnostic, expected, set(loss_components))
+        baseline = documents["steps_complete.json"]
+        require(len(baseline) == len(diagnostic) and all(
+            all(old[key] == new[key] for key in ("iteration", "camera", "population", "loss"))
+            for old, new in zip(baseline, diagnostic, strict=True)), "Run step receipts disagree")
         final = documents["resume_2510.json"]
         summary = documents["summary.json"]
         require(final["resumable"] is True and final["iteration"] == 2510

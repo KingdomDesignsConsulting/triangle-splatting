@@ -6,6 +6,8 @@ The [December 9 succession checkpoint](06-2026-12-09_LEAD-SUCCESSION-CHECKPOINT.
 
 The [host verification and receipt preflight](07-2026-12-09_HOST_VERIFICATION_AND_RECEIPT_PREFLIGHT.md) restores local read evidence. It records the tree with no commit ancestry containing both disputed renderer files, CPU verification of the post-prune resume, and synthetic validation of campaign-bound receipts. TS-T300 and TS-T302 stay open. Local writes, fresh GPU runs, and public renderer qualification remain pending.
 
+The [campaign evaluation draft](08-2026-12-09_TS-T302_EVALUATION_DRAFT.md) and [launcher handoff](09-2026-12-09_TS-T302_LAUNCHER_HANDOFF.md) add the TS-T302 campaign launcher and evaluator drafts. The restored Mac shell ran 15 Python tests, the independent historical camera replay and the CPU Adam hook rehearsal. The real pilot still needs a synchronized writable checkout and GPU lease. No TS-T303 reservation was made.
+
 ## Source identities and repository state
 
 | Identity | Scope |

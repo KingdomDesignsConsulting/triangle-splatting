@@ -30,6 +30,7 @@ class CampaignTest(unittest.TestCase):
             dict(step, loss=0.02, loss_components={"image": 0.02},
                  gradient={k: {"rms": .01, "max_abs": .03} for k in validator.GROUPS})
             for step in steps])
+        self.files[self.folder / "step_diagnostics.json"] = self.files[self.folder / "steps_complete.json"]
         self.put("gpu_slow_gate.json", self.gate(0, 30, [8, 8, 8, 8]))
         self.put("gpu_gate.json", self.gate(92, 1, [62, 9, 9, 9, 9, 9, 9, 9, 9]))
         self.put("restore_exact.json", dict(status="PASS", tensors_exact=35, iteration=2500))
@@ -136,9 +137,9 @@ class CampaignTest(unittest.TestCase):
             self.validate()
 
     def test_rejects_population_or_topology_change(self):
-        rows = json.loads(self.files[self.folder / "steps_complete.json"])
+        rows = json.loads(self.files[self.folder / "step_diagnostics.json"])
         rows[2]["structural_events"] = ["prune"]
-        self.put("steps_complete.json", rows)
+        self.put("step_diagnostics.json", rows)
         self.seal()
         with self.assertRaisesRegex(ValueError, "structural event mismatch"):
             self.validate()
@@ -148,9 +149,9 @@ class CampaignTest(unittest.TestCase):
             self.validate("0" * 64)
 
     def test_rejects_missing_gradient_metrics(self):
-        rows = json.loads(self.files[self.folder / "steps_complete.json"])
+        rows = json.loads(self.files[self.folder / "step_diagnostics.json"])
         rows[5]["gradient"].pop("mask")
-        self.put("steps_complete.json", rows)
+        self.put("step_diagnostics.json", rows)
         self.seal()
         with self.assertRaisesRegex(ValueError, "gradient evidence"):
             self.validate()
