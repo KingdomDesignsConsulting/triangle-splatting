@@ -1,0 +1,163 @@
+{
+  "status": "PASS",
+  "scope": "deterministic physical 4K structural resume bridge readback",
+  "boundary_sha256": "c3e247650ac8dc84c7245a03c0d5e3d606c6196e3bc80d63fe356e21d7fbbc4f",
+  "population_before": 142192,
+  "population_after": 127919,
+  "keep_sha256": "d1df727a4bfc1f10ea80b24e45aa38541d8ee54742c6f4af5ab1f6b66b4184ed",
+  "zero_effect_adam_calls_at_prune": 1,
+  "suffix_steps": 61,
+  "end_adam_counter": 3058,
+  "refill_iteration": 3061,
+  "terminal_pending_cameras": 254,
+  "max_loss_delta": 4.409998655319214e-05,
+  "terminal_arrays": {
+    "_triangles_points": {
+      "exact": false,
+      "max_abs": 0.03971385955810547,
+      "rms": 0.0003703265192812567
+    },
+    "_sigma": {
+      "exact": false,
+      "max_abs": 0.01396893709897995,
+      "rms": 0.00012908064706389222
+    },
+    "_features_dc": {
+      "exact": false,
+      "max_abs": 0.029969632625579834,
+      "rms": 0.0003084067883101748
+    },
+    "_features_rest": {
+      "exact": false,
+      "max_abs": 0.007013112306594849,
+      "rms": 5.051066423403347e-05
+    },
+    "_opacity": {
+      "exact": false,
+      "max_abs": 0.37068964540958405,
+      "rms": 0.0023212530781428643
+    },
+    "max_radii2D": {
+      "exact": true,
+      "max_abs": 0.0,
+      "rms": 0.0
+    },
+    "max_density_factor": {
+      "exact": true,
+      "max_abs": 0.0,
+      "rms": 0.0
+    },
+    "denom": {
+      "exact": true,
+      "max_abs": 0.0,
+      "rms": 0.0
+    },
+    "_mask": {
+      "exact": true,
+      "max_abs": 0.0,
+      "rms": 0.0
+    },
+    "max_scaling": {
+      "exact": true,
+      "max_abs": 0.0,
+      "rms": 0.0
+    },
+    "_num_points_per_triangle": {
+      "exact": true
+    },
+    "_cumsum_of_points_per_triangle": {
+      "exact": true
+    },
+    "triangle_area": {
+      "exact": false,
+      "max_abs": 1.0,
+      "rms": 0.03740752610226571
+    },
+    "image_size": {
+      "exact": false,
+      "max_abs": 55.0,
+      "rms": 0.2568490510956616
+    },
+    "importance_score": {
+      "exact": false,
+      "max_abs": 0.22029834985733032,
+      "rms": 0.0021608908373619046
+    }
+  },
+  "terminal_adam_moments": {
+    "f_dc": {
+      "exp_avg": {
+        "exact": false,
+        "max_abs": 1.588448867551051e-06,
+        "rms": 9.792856767170693e-09
+      },
+      "exp_avg_sq": {
+        "exact": false,
+        "max_abs": 2.5659890878770852e-12,
+        "rms": 9.37448180587155e-15
+      }
+    },
+    "f_rest": {
+      "exp_avg": {
+        "exact": false,
+        "max_abs": 2.4058972485363483e-06,
+        "rms": 9.525033317007287e-09
+      },
+      "exp_avg_sq": {
+        "exact": false,
+        "max_abs": 1.167438368199214e-11,
+        "rms": 1.4825539805976303e-14
+      }
+    },
+    "opacity": {
+      "exp_avg": {
+        "exact": false,
+        "max_abs": 4.233578465573373e-07,
+        "rms": 9.499401072637995e-09
+      },
+      "exp_avg_sq": {
+        "exact": false,
+        "max_abs": 1.7053025658242404e-12,
+        "rms": 8.542577796599055e-15
+      }
+    },
+    "triangles_points": {
+      "exp_avg": {
+        "exact": false,
+        "max_abs": 0.0001495294927735813,
+        "rms": 1.3751770863417046e-06
+      },
+      "exp_avg_sq": {
+        "exact": false,
+        "max_abs": 6.837424848527007e-09,
+        "rms": 1.489762011786583e-11
+      }
+    },
+    "sigma": {
+      "exp_avg": {
+        "exact": false,
+        "max_abs": 8.676420293340925e-07,
+        "rms": 1.5573604037405743e-08
+      },
+      "exp_avg_sq": {
+        "exact": false,
+        "max_abs": 8.22453216642316e-13,
+        "rms": 5.437031409168293e-15
+      }
+    },
+    "mask": {
+      "exp_avg": {
+        "exact": false,
+        "max_abs": 2.130147009893335e-07,
+        "rms": 3.773542435737811e-09
+      },
+      "exp_avg_sq": {
+        "exact": false,
+        "max_abs": 7.860379014346108e-14,
+        "rms": 4.4401412174261345e-16
+      }
+    }
+  },
+  "atomic_generation_manifest_sha256": "b525ea73f6581e6da33796dcce44de3f424b3bc6a9a46870af1d48828d15a1b2",
+  "campaign_manifest_sha256": "ee3ff8a02f834a013b0512fa731105abba5cbfcf39b2c0f0adb01991360ca625"
+}

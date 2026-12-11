@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "campaign_sha256": "ee3ff8a02f834a013b0512fa731105abba5cbfcf39b2c0f0adb01991360ca625",
+  "scores": {
+    "continuous": {
+      "checkpoint_sha256": "21a87dd375ef97371f9c44e6b410fac19de9904f206ae0d09b7caff2a4f33014",
+      "psnr_db": {
+        "DSCF5592": 26.730831842342624,
+        "DSCF5750": 27.4821899986279,
+        "DSCF5828": 28.06901944503579
+      }
+    },
+    "resumed": {
+      "checkpoint_sha256": "b6875981d60d0912f7afe4b40b4e2898cc5a2033e4e5c098f2ac0ce5d4458fa7",
+      "psnr_db": {
+        "DSCF5592": 26.728308980669656,
+        "DSCF5750": 27.479309640249486,
+        "DSCF5828": 28.067761420743928
+      }
+    }
+  },
+  "delta_psnr_db": {
+    "DSCF5592": -0.002522861672968446,
+    "DSCF5750": -0.0028803583784124953,
+    "DSCF5828": -0.0012580242918609486
+  },
+  "mean_psnr_delta_db": -0.00222041478108063
+}

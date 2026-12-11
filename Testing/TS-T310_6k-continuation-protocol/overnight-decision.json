@@ -18,17 +18,104 @@
     },
     "deferrals": 25,
     "status": "PASS",
-    "reason": "All bounded replay and cross-arm development gates passed.",
-    "result_sha256": "53c0b302133ad47aa862268486bbe41e68c117e93cfabf4a615ea2fdfee79979",
-    "passing_blocks": 3
+    "passing_blocks": 3,
+    "result_sha256": "53c0b302133ad47aa862268486bbe41e68c117e93cfabf4a615ea2fdfee79979"
   },
   "TS-T309": {
-    "status": "INCOMPLETE",
-    "reason": "The registered bridge execution needs recovery or verification."
+    "status": "HOLD",
+    "reason": "Both lineages reached step 4000. At least one frozen development quality gate was missed.",
+    "development_evaluations": {
+      "continuous": {
+        "resource": {
+          "wall_seconds": 160.0787455419777,
+          "rss_peak_bytes": 2762702848,
+          "steps": 939,
+          "population": 123690
+        },
+        "checkpoint_4000_sha256": "a108461f626cbaab48ed4d9cc91a74ddda50d424a4ae78c9fe7e066a04f50c8f",
+        "quality_checks": {
+          "detail": false,
+          "fine": true,
+          "majority": true,
+          "mean_psnr": true,
+          "worst_psnr": false,
+          "ssim": true,
+          "lpips": true,
+          "worst_detail": true
+        },
+        "mean_delta": {
+          "coarse_cosine": 0.00766208980522332,
+          "coarse_projection": 0.030958083903387737,
+          "coarse_relative_error": -0.02172701842412249,
+          "detail_mae": -0.003337061355996991,
+          "edge_amplitude_ratio": 0.029489424444753536,
+          "edge_profile_mae": -0.004070897837573081,
+          "fine_cosine": 0.02393999538660782,
+          "fine_projection": 0.028756924813776286,
+          "fine_relative_error": -0.028412770010977723,
+          "lpips": -0.017379396905501682,
+          "mae": -0.0013244662588496922,
+          "mid_cosine": 0.015594664530941932,
+          "mid_projection": 0.03636367515902292,
+          "mid_relative_error": -0.03305369326505291,
+          "psnr": 0.4086229994990151,
+          "signed_directional_error": -0.002642015726846476,
+          "ssim": 0.010340008355832514
+        },
+        "relative_delta": {
+          "detail_mae": -0.0397239091155683,
+          "fine_relative_error": -0.04096822089384503
+        },
+        "evaluation_sha256": "fe812a1646e9727d27c3a93480fad92faee069c4227d8613647af54217710611"
+      },
+      "resumed": {
+        "resource": {
+          "wall_seconds": 159.7169086249778,
+          "rss_peak_bytes": 2897068032,
+          "steps": 939,
+          "population": 123671
+        },
+        "checkpoint_4000_sha256": "27cb69e96cb9b2a34952a7a5224964eb472eabcd18ba2f4d5506b76c4fe5ba39",
+        "quality_checks": {
+          "detail": false,
+          "fine": true,
+          "majority": true,
+          "mean_psnr": true,
+          "worst_psnr": false,
+          "ssim": true,
+          "lpips": true,
+          "worst_detail": true
+        },
+        "mean_delta": {
+          "coarse_cosine": 0.01009554087040041,
+          "coarse_projection": 0.03355124288353812,
+          "coarse_relative_error": -0.02542381655378927,
+          "detail_mae": -0.0035999959484440485,
+          "edge_amplitude_ratio": 0.030044554892118543,
+          "edge_profile_mae": -0.004341223016612826,
+          "fine_cosine": 0.02930483351848458,
+          "fine_projection": 0.03056845945833095,
+          "fine_relative_error": -0.03326155892311956,
+          "lpips": -0.017534104486306507,
+          "mae": -0.0013220804721288993,
+          "mid_cosine": 0.02051271059381661,
+          "mid_projection": 0.039190612654304215,
+          "mid_relative_error": -0.038542236831781644,
+          "psnr": 0.419545758658358,
+          "signed_directional_error": -0.002786511864766585,
+          "ssim": 0.010440632527023245
+        },
+        "relative_delta": {
+          "detail_mae": -0.04292801207096111,
+          "fine_relative_error": -0.04694209095277705
+        },
+        "evaluation_sha256": "5cf4d92a84c96b04c2b9fc515ac36c8d6fdca75537912d6b69b0d4ebde0caab1"
+      }
+    },
+    "result_sha256": "e1827e75c7139ca5defe43930c5ea76e4137434aadb1c39b629f87b0c3335e63"
   },
   "TS-T310": {
     "status": "HOLD",
-    "reason": "Requires 4K quality qualification and a live 4K horizon-transfer proof."
-  },
-  "execution_note": "Command '['/opt/homebrew/Caskroom/miniconda/base/envs/triangle_splatting/bin/python', '-B', 'Testing/run.py', './Testing/TS-T309_4k-structural-resume-bridge/bridge.py', 'run', './Testing/TS-T309_4k-structural-resume-bridge/campaign-4000-20261211', '--manifest-sha256', 'ee3ff8a02f834a013b0512fa731105abba5cbfcf39b2c0f0adb01991360ca625', '--deadline-utc', '2026-12-11T16:20:00+00:00', '--torch-cache', './Testing/TS-T309_4k-structural-resume-bridge/weight-cache/torch']' returned non-zero exit status 1."
+    "reason": "The 4K quality and resource gate has not passed."
+  }
 }
