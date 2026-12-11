@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T311",
+  "next_id": "TS-T312",
   "entries": [
     {
       "id": "TS-T001",
@@ -3773,6 +3773,24 @@
       "original_revision": null,
       "assignment_status": "registered",
       "dependency_status": "The 4K quality and resource gate has not passed.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T309"
+      ]
+    },
+    {
+      "id": "TS-T311",
+      "original_path": "Testing/TS-T311_4k-prune-quality-attribution",
+      "new_path": "Testing/TS-T311_4k-prune-quality-attribution",
+      "proposed_path": "Testing/TS-T311_4k-prune-quality-attribution",
+      "experiment": "Bonsai 4K pre/post-prune development quality attribution",
+      "date": "2026-12-11",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Verify saved checkpoints and reproduce all twelve development views under the original Metal engine.",
       "phase_status": "INCOMPLETE",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
