@@ -373,8 +373,8 @@ Of the 310 dated rows, 184 use run records or reports and 126 use file timestamp
 | `TS-T304` | 2026-12-10 | Atomic CPU checkpoint and resume prototype | — | `Testing/TS-T304_atomic-resume-cpu` | `Testing/TS-T304_atomic-resume-cpu` | Registered · INCOMPLETE | Experiment manifest |
 | `TS-T305` | 2026-12-10 | SIMD longer-window training confirmation | — | `Testing/TS-T305_longer-training-confirmation` | `Testing/TS-T305_longer-training-confirmation` | Registered · PASS (50-step development scope) | Experiment manifest |
 | `TS-T306` | 2026-12-11 | Live post-prune checkpoint and camera refill | — | `Testing/TS-T306_live-prune-resume` | `Testing/TS-T306_live-prune-resume` | Registered · PASS (legacy restore integrity scope) | Experiment manifest |
-| `TS-T307` | 2026-12-11 | Post-prune repeat controls and live atomic resume | — | `Testing/TS-T307_resume-repeat-atomic` | `Testing/TS-T307_resume-repeat-atomic` | Registered · INCOMPLETE | Experiment manifest |
-| `TS-T308` | 2026-12-11 | Independent standalone CPU RGB/alpha renderer reference | — | `Testing/TS-T308_cpu-renderer-oracle` | `Testing/TS-T308_cpu-renderer-oracle` | Registered · INCOMPLETE | Experiment manifest |
+| `TS-T307` | 2026-12-11 | Post-prune repeat controls and live atomic resume | — | `Testing/TS-T307_resume-repeat-atomic` | `Testing/TS-T307_resume-repeat-atomic` | Registered · PASS (recorded bounded scope) | Experiment manifest |
+| `TS-T308` | 2026-12-11 | Independent standalone CPU RGB/alpha renderer reference | — | `Testing/TS-T308_cpu-renderer-oracle` | `Testing/TS-T308_cpu-renderer-oracle` | Registered · PASS (20 CPU fixtures) | Experiment manifest |
 | `TS-T309` | 2026-12-11 | Nominal 4000 structural resume bridge and development comparison | — | `Testing/TS-T309_4k-structural-resume-bridge` | `Testing/TS-T309_4k-structural-resume-bridge` | Registered · INCOMPLETE | Experiment manifest |
 | `TS-T310` | 2026-12-11 | Nominal 6001 recipe and 6000-step continuation protocol | — | `Testing/TS-T310_6k-continuation-protocol` | `Testing/TS-T310_6k-continuation-protocol` | Registered · INCOMPLETE | Experiment manifest |
 

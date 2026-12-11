@@ -1,0 +1,34 @@
+{
+  "TS-T307": {
+    "manifest_sha256": "ae647d9a0e8edd2e1551c04d48d7d6fc50178547a2884f7bd479417311b773c1",
+    "sealed_gpu_arms": 12,
+    "arm_receipts": {
+      "block-01/atomic-resumed-sealed.json": "e71ff4ab9ea94041d7213c8412570d8df72ef4ab7ab292d8fb89d3358673e254",
+      "block-01/continuous-sealed.json": "7a7902d6329add04f96cca5ad04bfc1164534d9d79d4fa6510369b3863409697",
+      "block-01/legacy-a-sealed.json": "05cb7696e3aaff1c3b0c532a30d47035dbb4c2b12bb4766710805c530454b8c3",
+      "block-01/legacy-b-sealed.json": "c437ca58f1f60c60eddc40c2b38315c838981ca794267bd5a26621da54a109c1",
+      "block-02/atomic-resumed-sealed.json": "24786b711610d251b19eb3532b82d0475ce7203707751a6137395d35438564bd",
+      "block-02/continuous-sealed.json": "1f3d2f54c79314e5d2623cdf83edf36e476f6508b9a33519479509e3c5376472",
+      "block-02/legacy-a-sealed.json": "f13e874e8ed32388d5815fb1b9842b4a6d0f64bea9fc85b82887384db8ec5828",
+      "block-02/legacy-b-sealed.json": "8dc1eee28610bcbd987a3443697c8ebbc8b20c9a0fc8d3fe587489f162b33c66",
+      "block-03/atomic-resumed-sealed.json": "4d6fc4a9715826c2d0a60c11440ad2dfd9f2ef08e47ef697939623b2f6682d7d",
+      "block-03/continuous-sealed.json": "b4945fa61c11e10a52b8c6b187f0e2c742938002c36a43c2014b361333d183b3",
+      "block-03/legacy-a-sealed.json": "4fdb054cd21f575bccee43544aef8033da33f4a8e2670a428197d95a7237be86",
+      "block-03/legacy-b-sealed.json": "aa4fecd6d95299f43f0924fa33137ef744fe1f6da569c5da1f65813fb4cb58eb"
+    },
+    "deferrals": 25,
+    "status": "PASS",
+    "reason": "All bounded replay and cross-arm development gates passed.",
+    "result_sha256": "53c0b302133ad47aa862268486bbe41e68c117e93cfabf4a615ea2fdfee79979",
+    "passing_blocks": 3
+  },
+  "TS-T309": {
+    "status": "INCOMPLETE",
+    "reason": "The registered bridge execution needs recovery or verification."
+  },
+  "TS-T310": {
+    "status": "HOLD",
+    "reason": "Requires 4K quality qualification and a live 4K horizon-transfer proof."
+  },
+  "execution_note": "Command '['/opt/homebrew/Caskroom/miniconda/base/envs/triangle_splatting/bin/python', '-B', 'Testing/run.py', './Testing/TS-T309_4k-structural-resume-bridge/bridge.py', 'run', './Testing/TS-T309_4k-structural-resume-bridge/campaign-4000-20261211', '--manifest-sha256', 'ee3ff8a02f834a013b0512fa731105abba5cbfcf39b2c0f0adb01991360ca625', '--deadline-utc', '2026-12-11T16:20:00+00:00', '--torch-cache', './Testing/TS-T309_4k-structural-resume-bridge/weight-cache/torch']' returned non-zero exit status 1."
+}
