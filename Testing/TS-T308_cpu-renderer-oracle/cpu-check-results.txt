@@ -1,0 +1,25 @@
+test_alpha_cutoff_is_strict_and_binary32 (test_oracle.StandaloneOracleTests.test_alpha_cutoff_is_strict_and_binary32) ... ok
+test_composites_two_centered_layers_in_depth_order (test_oracle.StandaloneOracleTests.test_composites_two_centered_layers_in_depth_order) ... ok
+test_edge_outside_and_winding (test_oracle.StandaloneOracleTests.test_edge_outside_and_winding) ... ok
+test_empty_behind_and_degenerate_return_background (test_oracle.StandaloneOracleTests.test_empty_behind_and_degenerate_return_background) ... ok
+test_finite_area_does_not_hide_overflow_in_edge_distance (test_oracle.StandaloneOracleTests.test_finite_area_does_not_hide_overflow_in_edge_distance) ... ok
+test_finite_colors_cannot_overflow_the_returned_pixel (test_oracle.StandaloneOracleTests.test_finite_colors_cannot_overflow_the_returned_pixel) ... ok
+test_finite_input_cannot_overflow_projected_triangle_area (test_oracle.StandaloneOracleTests.test_finite_input_cannot_overflow_projected_triangle_area) ... ok
+test_four_samples_across_tile_seams_and_non_square_viewport (test_oracle.StandaloneOracleTests.test_four_samples_across_tile_seams_and_non_square_viewport) ... ok
+test_negative_w_and_near_crossing_are_explicitly_unsupported (test_oracle.StandaloneOracleTests.test_negative_w_and_near_crossing_are_explicitly_unsupported) ... ok
+test_one_binary32_depth_ulp_beats_input_order (test_oracle.StandaloneOracleTests.test_one_binary32_depth_ulp_beats_input_order) ... ok
+test_opacity_cap (test_oracle.StandaloneOracleTests.test_opacity_cap) ... ok
+test_output_plane_shape (test_oracle.StandaloneOracleTests.test_output_plane_shape) ... ok
+test_projection_uses_its_matrix_and_divides_by_w (test_oracle.StandaloneOracleTests.test_projection_uses_its_matrix_and_divides_by_w) ... ok
+test_rejects_bad_layout_and_nonfinite_values (test_oracle.StandaloneOracleTests.test_rejects_bad_layout_and_nonfinite_values) ... ok
+test_same_depth_order_is_input_order (test_oracle.StandaloneOracleTests.test_same_depth_order_is_input_order) ... ok
+test_sigma_and_partial_offscreen_coverage (test_oracle.StandaloneOracleTests.test_sigma_and_partial_offscreen_coverage) ... ok
+test_tie_is_from_centroid_even_with_different_vertex_depths (test_oracle.StandaloneOracleTests.test_tie_is_from_centroid_even_with_different_vertex_depths) ... ok
+test_transmittance_cutoff_is_strict_and_excludes_the_stopping_layer (test_oracle.StandaloneOracleTests.test_transmittance_cutoff_is_strict_and_excludes_the_stopping_layer) ... ok
+test_transposed_camera_storage_is_converted_to_column_convention (test_oracle.StandaloneOracleTests.test_transposed_camera_storage_is_converted_to_column_convention) ... ok
+test_view_rotates_depth_order_independently_of_projection (test_oracle.StandaloneOracleTests.test_view_rotates_depth_order_independently_of_projection) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.008s
+
+OK

@@ -1,0 +1,20 @@
+test_anchor_rejects_ambiguous_text (test_horizon.HorizonTests.test_anchor_rejects_ambiguous_text) ... ok
+test_checkpoint_identity_fails_closed (test_horizon.HorizonTests.test_checkpoint_identity_fails_closed) ... ok
+test_cpu_projection_serializes_exact_payload (test_horizon.HorizonTests.test_cpu_projection_serializes_exact_payload) ... ok
+test_exact_notices_signed_zero (test_horizon.HorizonTests.test_exact_notices_signed_zero) ... ok
+test_external_or_existing_output_rejected (test_horizon.HorizonTests.test_external_or_existing_output_rejected) ... ok
+test_nominal_and_effective_stop_are_distinct (test_horizon.HorizonTests.test_nominal_and_effective_stop_are_distinct) ... ok
+test_other_horizons_rejected (test_horizon.HorizonTests.test_other_horizons_rejected) ... ok
+test_recipe_projection_leaves_other_values_identical (test_horizon.HorizonTests.test_recipe_projection_leaves_other_values_identical) ... ok
+test_source_anchors_and_stock_source_compile (test_horizon.HorizonTests.test_source_anchors_and_stock_source_compile) ... ok
+test_actual_project_image_bytes_and_pinned_runtime (test_evaluate_training_quality.ContractTest.test_actual_project_image_bytes_and_pinned_runtime) ... ok
+test_correct_provenance_passes (test_evaluate_training_quality.ContractTest.test_correct_provenance_passes) ... ok
+test_frozen_training_inventory_ignores_external_source_path (test_evaluate_training_quality.ContractTest.test_frozen_training_inventory_ignores_external_source_path) ... ok
+test_hash_checked_before_checkpoint_deserialization (test_evaluate_training_quality.ContractTest.test_hash_checked_before_checkpoint_deserialization) ... ok
+test_paired_comparison_finite_and_same_views (test_evaluate_training_quality.ContractTest.test_paired_comparison_finite_and_same_views) ... ok
+test_wrong_nominal_class_or_checkpoint_fails (test_evaluate_training_quality.ContractTest.test_wrong_nominal_class_or_checkpoint_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.240s
+
+OK

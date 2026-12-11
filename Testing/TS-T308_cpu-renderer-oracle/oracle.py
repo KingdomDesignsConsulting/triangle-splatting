@@ -1,6 +1,8 @@
 """Independent, bounded scalar RGB/alpha reference for TS-T300.
 
 Matrices are row-major and multiply column vectors. Camera +Z points forward.
+The adapter for Production camera tensors must transpose those stored transposed
+tensors before supplying matrices to this oracle.
 Inputs and depth keys use binary32. Coverage geometry uses Python double
 precision. Compositing rounds individual operations to binary32 without FMA.
 This is a behavior oracle, so it does not emulate legacy rectangle culling,
@@ -25,6 +27,12 @@ def _f32(value):
         return _FLOAT32.unpack(_FLOAT32.pack(value))[0]
     except OverflowError:
         return math.copysign(math.inf, value)
+
+
+def _finite(value, label):
+    if not math.isfinite(value):
+        raise ValueError(f"{label} exceeds the finite numerical range")
+    return value
 
 
 _ALPHA_CAP = _f32(0.99)
@@ -88,11 +96,13 @@ class _ProjectedTriangle:
         ):
             cross = _cross(end[0] - start[0], end[1] - start[1],
                            column - start[0], row - start[1])
-            distances.append(self.orientation * cross / length)
+            distance = self.orientation * cross / length
+            distances.append(_finite(distance, "projected edge distance"))
         nearest = min(distances)
         if nearest <= 0.0:
             return 0.0
-        return min(1.0, nearest / self.inradius) ** self.sigma
+        normalized = _finite(nearest / self.inradius, "projected normalized coverage")
+        return min(1.0, normalized) ** self.sigma
 
 
 def _project(vertices, width, height, view, world_to_clip, near):
@@ -111,23 +121,25 @@ def _project(vertices, width, height, view, world_to_clip, near):
             raise ValueError("homogeneous projection requires positive w")
         x = ((clip_x / clip_w + 1.0) * width - 1.0) / 2.0
         y = ((clip_y / clip_w + 1.0) * height - 1.0) / 2.0
-        points.append((x, y))
+        points.append((_finite(x, "projected x"), _finite(y, "projected y")))
 
     a, b, c = points
     doubled_area = _cross(b[0] - a[0], b[1] - a[1], c[0] - a[0], c[1] - a[1])
+    _finite(doubled_area, "projected triangle area")
     if doubled_area == 0.0:
         return None
     edge_lengths = tuple(
-        math.hypot(end[0] - start[0], end[1] - start[1])
+        _finite(math.hypot(end[0] - start[0], end[1] - start[1]), "projected edge length")
         for start, end in zip(points, points[1:] + points[:1])
     )
     if any(length == 0.0 for length in edge_lengths):
         return None
-    depth = _f32(math.fsum(camera_depths) / 3.0)
-    if not math.isfinite(depth):
-        raise ValueError("camera centroid depth exceeds binary32 range")
+    inradius = _finite(abs(doubled_area) / sum(edge_lengths), "projected triangle inradius")
+    if inradius == 0.0:
+        raise ValueError("projected triangle inradius underflows to zero")
+    depth = _finite(_f32(math.fsum(camera_depths) / 3.0), "camera centroid depth")
     orientation = math.copysign(1.0, doubled_area)
-    return tuple(points), edge_lengths, orientation, abs(doubled_area) / sum(edge_lengths), depth
+    return tuple(points), edge_lengths, orientation, inradius, depth
 
 
 def _sample(triangles, column, row, background):
@@ -143,11 +155,13 @@ def _sample(triangles, column, row, background):
             break
         weight = _f32(alpha * transmittance)
         for channel, component in enumerate(triangle.color):
-            color[channel] = _f32(color[channel] + _f32(weight * component))
+            color[channel] = _finite(
+                _f32(color[channel] + _f32(weight * component)), "RGB accumulation"
+            )
         transmittance = next_transmittance
 
     rgb = tuple(
-        _f32(component + _f32(transmittance * backdrop))
+        _finite(_f32(component + _f32(transmittance * backdrop)), "RGB output")
         for component, backdrop in zip(color, background)
     )
     return rgb, _f32(1.0 - transmittance)
@@ -160,7 +174,8 @@ def render(width, height, vertices, rgb, opacity, sigma, background,
     Vertices are [P,3,3]; RGB [P,3]; opacity and sigma [P]. Vertex, color and
     matrix inputs are rounded once to finite binary32. Near crossing or
     non-positive clip w in visible geometry raises ValueError. Entirely
-    behind-near and projected degenerate triangles contribute zero.
+    behind-near and projected degenerate triangles contribute zero. Projected
+    geometry and RGB arithmetic outside finite numerical range raise ValueError.
     """
     if (type(width) is not int or type(height) is not int
             or min(width, height) <= 0 or width * height > _MAX_PIXELS):

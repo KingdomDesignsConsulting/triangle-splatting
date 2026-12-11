@@ -1,6 +1,6 @@
 # TS-T308 standalone CPU RGB/alpha fixture manifest
 
-Inputs are the TS-T300 behavior contract, its pinned public CUDA behavior reference, and independent analytic fixtures. Matrices use row-major Python sequences that multiply column vectors, with an affine camera transform and +Z camera depth. The near plane defaults to float32 0.2. Fully behind triangles are culled. Near-crossing triangles and visible geometry with nonpositive homogeneous w raise an error. Integer centers follow the contract's NDC map. Coverage and projection arithmetic use Python double; inputs, depth keys, and separately rounded compositor arithmetic use IEEE binary32 without FMA. Equal float32 camera-centroid depths sort by original input index. Legacy tile/bounding rectangle culling and historical GPU intermediate rounding are outside this standalone reference.
+Inputs are the TS-T300 behavior contract, its pinned public CUDA behavior reference, and independent analytic fixtures. Matrices use row-major Python sequences that multiply column vectors, with an affine camera transform and +Z camera depth. Production stores transposed camera tensors. The adapter transposes those tensors before passing matrices in the oracle's column-vector convention. The standalone near plane defaults to float32 0.2. Fully behind triangles are culled. Near-crossing triangles and visible geometry with nonpositive homogeneous w raise an error. Integer centers follow the contract's NDC map. Coverage and projection arithmetic use Python double; inputs, depth keys, and separately rounded compositor arithmetic use IEEE binary32 without FMA. Equal float32 camera-centroid depths sort by original input index. Finite inputs that exceed the numerical range for derived geometry or binary32 RGB compositing raise ValueError. Legacy tile/bounding rectangle culling and historical GPU intermediate rounding are outside this standalone reference.
 
 Run from this experiment directory with `python3 -B -m unittest -v test_oracle`. All fixtures are synthetic and consume no native or historical renderer.
 
@@ -21,6 +21,10 @@ Run from this experiment directory with `python3 -B -m unittest -v test_oracle`.
 | Transmittance stop and adjacent opacity values | The stopping layer is excluded only when prospective transmittance is below float32(1e-4), with equality explicitly reached. |
 | Opacity cap | A unit-opacity centered layer contributes float32(.99). |
 | Layout and numerical validation | Nonpositive or excessive dimensions, invalid shapes and values, opacity outside range, and nonpositive sigma raise ValueError. |
+| Finite vertices and matrix with overflowing projected area | Explicit ValueError before orientation or coverage calculation. |
+| Finite projected area with overflowing edge distance | Explicit ValueError before coverage reduction. |
+| Finite layer and backdrop colors with overflowing RGB result | Explicit ValueError before returning the nonfinite pixel. |
+| Transposed camera storage adapter fixture | Transposing the stored affine and full projective tensors gives RGB (.5, .5, .5) and alpha .5. |
 | Planar output | RGB [3,H,W] and alpha [1,H,W]. |
 
 The oracle uses analytic winding-normalized edge distances and the triangle inradius, computed as twice-area divided by perimeter. Fixture values are independent of the implementation and use closed-form 3-4-5 triangles.

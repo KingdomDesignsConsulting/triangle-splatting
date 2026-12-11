@@ -173,6 +173,52 @@ class StandaloneOracleTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "positive"):
             sample([projected_triangle()], [RED], [0.5], sigma=[0])
 
+    def test_finite_input_cannot_overflow_projected_triangle_area(self):
+        limit = float.fromhex("0x1.fffffep127")
+        subnormal = float.fromhex("0x1p-149")
+        view = ((1, 0, 0, 0), (0, 0, -1, 0), (0, 1, 0, 1), (0, 0, 0, 1))
+        projection = ((limit, 0, 0, 0), (0, 0, limit, 0),
+                      (0, 0, 1, 0), (0, subnormal, 0, 0))
+        vertices = ((-limit / 8, subnormal, -limit / 8),
+                    (7 * limit / 8, subnormal, -limit / 8),
+                    (-limit / 8, subnormal, 5 * limit / 8))
+        with self.assertRaisesRegex(ValueError, "projected triangle area"):
+            sample([vertices], [RED], [0.5], view=view, projection=projection)
+
+    def test_finite_area_does_not_hide_overflow_in_edge_distance(self):
+        limit = float.fromhex("0x1.fffffep127")
+        subnormal = float.fromhex("0x1p-149")
+        small = float.fromhex("0x1p-120")
+        coordinate = limit / 2
+        adjacent = next_f32(coordinate, 16)
+        view = IDENTITY[:2] + ((0, 0, 1, 1), IDENTITY[3])
+        projection = ((limit, 0, 0, 0), (0, limit, 0, 0),
+                      (0, 0, 1, 0), (0, 0, small, 0))
+        vertices = ((coordinate, coordinate, subnormal),
+                    (adjacent, coordinate, subnormal),
+                    (coordinate, adjacent, subnormal))
+        with self.assertRaisesRegex(ValueError, "projected edge distance"):
+            sample([vertices], [RED], [0.5], view=view, projection=projection)
+
+    def test_finite_colors_cannot_overflow_the_returned_pixel(self):
+        limit = float.fromhex("0x1.fffffep127")
+        maximum_red = (limit, 0, 0)
+        vertices = [projected_triangle()] * 2
+        with self.assertRaisesRegex(ValueError, "RGB output"):
+            sample(vertices, [maximum_red] * 2,
+                   [0.396058242610681, 0.15497227080241027], background=maximum_red)
+
+    def test_transposed_camera_storage_is_converted_to_column_convention(self):
+        stored_view = ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (1, -2, 1, 1))
+        stored_world_to_clip = ((2, 0, 0, 0), (0, 4, 0, 0),
+                                (0, 0, 2, 1), (2, -8, 1, 1))
+        vertices = ((-3, 1, 1), (5, 1, 1), (-3, 4, 1))
+        self.assertEqual(
+            sample([vertices], [(1, 1, 1)], [0.5], background=BLACK,
+                   view=tuple(zip(*stored_view)), projection=tuple(zip(*stored_world_to_clip))),
+            ((0.5, 0.5, 0.5), 0.5),
+        )
+
     def test_output_plane_shape(self):
         rendered = render(3, 2, [], [], [], [], BLUE, IDENTITY, IDENTITY)
         rgb, alpha = rendered

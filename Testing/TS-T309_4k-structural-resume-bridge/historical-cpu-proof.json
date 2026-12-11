@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "scope": "historical legacy step-3000 fixture and CPU Adam",
+  "postprune_sha256": "4aaddefebd1e23ef708835eb9b23e263e43f25418922ad18dee8ee577f3c0af3",
+  "preprune_sha256": "f5c405bfdfe192a8c14bf1c8eef83ba1ab4b41703e87aedefc6e61c90f1cd2f8",
+  "population_before": 142192,
+  "population_after": 127907,
+  "keep_sha256": "9afe3d708a6341a11261eed22534780478afc76a7ea49c264a9a03779283e0e8",
+  "retained_parameter_groups_exact": 6,
+  "reset_buffers": [
+    "triangle_area",
+    "image_size",
+    "importance_score"
+  ],
+  "pending_cameras": 60,
+  "no_gradient_call": {
+    "calls": 1,
+    "groups_with_gradient": 0,
+    "before": 2997,
+    "after": 2997,
+    "parameter_and_moment_fingerprints_unchanged": true
+  },
+  "positive_control_counter": 2998,
+  "device": "cpu",
+  "torch": "2.4.0"
+}
