@@ -1,0 +1,12 @@
+{
+  "id": "TS-T305",
+  "directory": "Testing/TS-T305_longer-training-confirmation",
+  "branch": "experiment/ts-t301-backward-isolation",
+  "source_publication_base": "e751468e45fbdced4fb19ee2b6a42e4aa93bd9c3",
+  "parent_experiments": [
+    "TS-T250",
+    "TS-T303"
+  ],
+  "status": "INCOMPLETE",
+  "scope": "50-step window from frozen Bonsai 1500 with a verified camera refill at 1531; 16 balanced blocks with no structural updates."
+}

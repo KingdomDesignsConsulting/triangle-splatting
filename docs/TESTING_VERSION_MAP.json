@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T305",
+  "next_id": "TS-T306",
   "entries": [
     {
       "id": "TS-T001",
@@ -3671,6 +3671,21 @@
       "original_revision": null,
       "assignment_status": "registered",
       "dependency_status": "Synthetic CPU checkpoint publication, corruption recovery and structural rebinding.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation"
+    },
+    {
+      "id": "TS-T305",
+      "original_path": "Testing/TS-T305_longer-training-confirmation",
+      "new_path": "Testing/TS-T305_longer-training-confirmation",
+      "proposed_path": "Testing/TS-T305_longer-training-confirmation",
+      "experiment": "SIMD longer-window training confirmation",
+      "date": "2026-12-10",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "50-step window from frozen Bonsai 1500 with a verified camera refill at 1531; 16 balanced blocks with no structural updates.",
       "phase_status": "INCOMPLETE",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation"
