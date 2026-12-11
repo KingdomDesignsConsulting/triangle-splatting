@@ -14,6 +14,8 @@ The [December 10 overnight closeout](13-2026-12-10_OVERNIGHT_CLOSEOUT.md) adds a
 
 The [completed TS-T303 first-window result](16-2026-12-10_TS-T303_CONFIRMATION_RESULTS.md) supersedes the unlaunched overnight status. All 48 slots and the original-renderer evaluator passed receipt verification, and 16 of 16 blocks cleared the prespecified quality screen. The longer independent training comparison and public source clearance remain open.
 
+The [TS-T305 longer-window confirmation](18-2026-12-10_TS-T305_LONGER_WINDOW_RESULTS.md) passed all 16 blocks from the independently verified step-1500 state. All 48 arms exercised the camera refill with 50 actual updates. Together with TS-T303 this provides two bounded development-image qualification windows on Bonsai. Structural transitions, final-view evaluation, throughput, and source clearance remain open.
+
 ## Source identities and repository state
 
 | Identity | Scope |

@@ -371,7 +371,7 @@ Of the 305 dated rows, 179 use run records or reports and 126 use file timestamp
 | `TS-T302` | 2026-12-08 | Controlled ten-step training continuation | — | `Testing/TS-T302_continued-training-equivalence` | `Testing/TS-T302_continued-training-equivalence` | Registered · INCOMPLETE | Experiment manifest |
 | `TS-T303` | 2026-12-10 | SIMD first-window training confirmation | — | `Testing/TS-T303_simd-training-confirmation` | `Testing/TS-T303_simd-training-confirmation` | Registered · INCOMPLETE | Experiment manifest |
 | `TS-T304` | 2026-12-10 | Atomic CPU checkpoint and resume prototype | — | `Testing/TS-T304_atomic-resume-cpu` | `Testing/TS-T304_atomic-resume-cpu` | Registered · INCOMPLETE | Experiment manifest |
-| `TS-T305` | 2026-12-10 | SIMD longer-window training confirmation | — | `Testing/TS-T305_longer-training-confirmation` | `Testing/TS-T305_longer-training-confirmation` | Registered · INCOMPLETE | Experiment manifest |
+| `TS-T305` | 2026-12-10 | SIMD longer-window training confirmation | — | `Testing/TS-T305_longer-training-confirmation` | `Testing/TS-T305_longer-training-confirmation` | Registered · PASS (50-step development scope) | Experiment manifest |
 
 ## Containers and shared resources
 

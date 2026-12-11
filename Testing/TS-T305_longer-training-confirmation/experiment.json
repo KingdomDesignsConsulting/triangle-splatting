@@ -7,6 +7,13 @@
     "TS-T250",
     "TS-T303"
   ],
-  "status": "INCOMPLETE",
-  "scope": "50-step window from frozen Bonsai 1500 with a verified camera refill at 1531; 16 balanced blocks with no structural updates."
+  "status": "PASS",
+  "scope": "50-step window from frozen Bonsai 1500 with a verified camera refill at 1531; 16 balanced blocks with no structural updates.",
+  "qualification_scope": "50-step TS-T305 development PSNR from the frozen 1500 state",
+  "broader_training_qualification": "INCOMPLETE",
+  "campaign_sha256": "7555bc655fdd8707a142f943e18e8b322271b7e2bd817f6127f4c3dd1bc94bb8",
+  "completed_slots": 48,
+  "expected_slots": 48,
+  "report": "docs/multi-agent-engineering/18-2026-12-10_TS-T305_LONGER_WINDOW_RESULTS.md",
+  "evidence": "Testing/TS-T305_longer-training-confirmation/confirmation-result-20261210.json"
 }
