@@ -1,6 +1,6 @@
 # Triangle Splatting roadmap and execution plan
 
-December 11, 2026 Pacific. Evidence baseline [`024013c`](https://github.com/KingdomDesignsConsulting/triangle-splatting/commit/024013ca055bda56fcd74ab2fb663f2dcea23308) on `experiment/ts-t301-backward-isolation`. The time ranges below are planning horizons. GPU access and observed results determine when each gate can close. The architecture handoff sets the priorities. The constitution and succession protocol govern experimentation, publication and promotion. [Project constitution](01-PROJECT-CONSTITUTION.md) · [Succession protocol](05-CONTEXT-CONTINUITY-PROTOCOL.md)
+December 11, 2026 Pacific. Evidence baseline [`024013c`](https://github.com/KingdomDesignsConsulting/triangle-splatting/commit/024013ca055bda56fcd74ab2fb663f2dcea23308) on `experiment/ts-t301-backward-isolation`. Start the ready work in the current session. GPU access and observed results determine when dependent work can start. The architecture handoff sets the priorities. The constitution and succession protocol govern experimentation, publication and promotion. [Project constitution](01-PROJECT-CONSTITUTION.md) · [Succession protocol](05-CONTEXT-CONTINUITY-PROTOCOL.md)
 
 ## Current decisions
 
@@ -10,7 +10,7 @@ December 11, 2026 Pacific. Evidence baseline [`024013c`](https://github.com/King
 
 ## Completion of previously established goals
 
-Each engineering goal has five milestones worth 20 percentage points each. The score counts the completed milestones in the table. The percentages score completed evidence milestones. The milestones vary in effort and calendar time. A bounded result earns credit for that exact scope. The earlier goals and their rationale are preserved in the [historical roadmap](04-ADAPTIVE-PHASES-ROADMAP.md).
+Each engineering goal has five milestones worth 20 percentage points each. The score counts completed evidence milestones. The milestones vary in effort and calendar time. A bounded result earns credit for that exact scope. The earlier goals and their rationale are preserved in the [historical roadmap](04-ADAPTIVE-PHASES-ROADMAP.md).
 
 | Previous goal | Complete | Milestones with evidence | Milestones still to earn |
 |---|---:|---|---|
@@ -39,14 +39,14 @@ Reaching 4,000 is about **67%** of the 6,000-step count. The 40% reconstruction 
 
 ## Roadmap
 
-### Short term · first 1–3 working days with eligible GPU time
+### Short term · current session and first eligible GPU window
 
 1. **Finish TS-T311.** Render five sealed states across the same 12 development cameras. Reproduce the earlier endpoint metrics before using either pre/post comparison. In both lineages, quantify the 3,000 post → 4,000 pre and 4,000 pre → post effects. Identify the DSCF5566 regions driving the loss and report DSCF5644 as the secondary regression.
 2. **Pick the next 4,000-step experiment from those results.** If the decline is already present pre-prune, study the training interval with the original prune held fixed. If the prune crosses the quality boundary in both matched comparisons, design one contribution-aware retention hypothesis with a matched triangle budget. If attribution is mixed or inconsistent, seek one smaller discriminating control first.
 3. **Prepare the first public Metal candidate.** Register an isolated experiment after a live register check. Freeze the source allowlist, toolchain, geometry envelope, CPU oracle and numerical expectations. Build and run a bounded native fixture smoke when the GPU is available. The CPU oracle caps images at 262,144 pixels. A 780×520 Bonsai view has 405,600 pixels and belongs to representative qualification.
 4. **Prepare performance and resume follow-ups on CPU.** Collect comparable baseline inputs, separate stage profiling from end-to-end timing, and inventory which structural/failure cases already have receipts. Keep design work moving during GPU deferrals.
 
-### Medium term · roughly the next 2–6 weeks
+### Medium term · start each follow-up as its gate passes
 
 1. **Recover 4,000-step quality and earn the 6,000 launch decision.** Execute a matched control and evidence-selected intervention with prospective replication. Require a qualifying sealed post-prune endpoint. For TS-T310, verify the transfer into the nominal-6001 recipe and run the restored step-4,081 smoke, including the real refill. Then run matched 4,000/5,000/6,000 comparisons as resource forecasts and the smoke permit.
 2. **Qualify public opt-in inference on representative scenes.** Progress from fixture parity to a scalable primitive/order path and approved original-reference comparison. Test at least five development views at two resolutions plus a moving-camera sequence. Verify dispatch, fallback, rollback, p95 and memory stability in an independent clean checkout.
@@ -99,9 +99,20 @@ The existing comparable 4,000-step gate requires ≥5% detail MAE reduction, ≥
 ### Scheduling, isolation and closeout
 
 - **First eligible GPU work is TS-T311.** The public renderer worker can implement and test CPU fixtures in parallel. After TS-T311, schedule the bounded fixture smoke or the next registered training control by which result will decide the next engineering step. TS-T310 waits for its prerequisites.
-- **Use one shared GPU window at a time.** Keep four spaced samples where required and eight immediate consecutive readings below 30%. Watch Splat-Apple and other concurrent compute. TS-T311 has a 500-second readiness budget with 150 seconds reserved for rendering. Preserve aborted or deferred output in a fresh run directory and release the lease. Retime on a fresh window for performance claims.
+- **Use one shared GPU window at a time.** Keep four spaced samples where required and eight immediate consecutive readings below 30%. Watch Splat-Apple and other concurrent compute. The TS-T311 controller budgets 500 seconds for an attempt, including a 150-second evaluator reservation. Preserve aborted or deferred output in a fresh run directory and release the lease. Retime on a fresh window for performance claims.
 - **Use the permanent register for new work.** At the evidence baseline the next available entry is TS-T312. Recheck the live map, then reserve before writing code or opening an experiment branch. Use disjoint worktrees under `Testing/worktrees/` and fresh named run subfolders. Each worker reports a base SHA, owned paths, input digests, budget, acceptance and stop condition. [Operating protocol](03-MULTI-AGENT-OPERATING-PROTOCOL.md) · [Live version map](../TESTING_VERSION_MAP.json)
 - **Close each work package with reproducible evidence.** Record PASS, FAIL, INCOMPLETE or DEFERRED, exact commands, digests, quality/performance/resource findings, branch head, active jobs and next decision. Keep private datasets, checkpoints, images and full traces under the physical checkout. Publish audited source and compact evidence to the fork and verify readback.
+
+### Schedule from measured work
+
+| Work | Start | Timing basis |
+|---|---|---|
+| CPU preflight and public Metal fixture preparation | Same session, in parallel | Use existing TS-T311 preflight, TS-T308 fixture results, and the reviewed public Metal plan. |
+| TS-T311 attribution | First eligible GPU window | Four readiness samples 30 seconds apart, followed by the immediate GPU gate in the evaluator. The controller budgets 8 minutes 20 seconds per attempt, including up to 2 minutes 30 seconds for the evaluator. This is a controller budget. Actual render time is pending. |
+| Next 4,000-step experiment | Freeze the next design as soon as TS-T311 distinguishes the cause. Use the next eligible GPU window for the first ready arm. | TS-T309 ran 939 steps in about 160 seconds per arm. Use a pilot with the actual intervention to update training time, then budget checkpointing, evaluation and independent verification separately. |
+| TS-T310 and representative renderer qualification | Start each authorized test when its preceding gate passes | Forecast remaining training from the live smoke and measured checkpoint/evaluation costs. Use measured clean-build and fixture execution for comparable renderer scheduling. Track GPU queue time separately. |
+
+[TS-T311 controller](../../Testing/TS-T311_4k-prune-quality-attribution/run_diagnostic.py) · [TS-T309 measured runtimes](../../Testing/TS-T310_6k-continuation-protocol/overnight-decision.json)
 
 ### First runnable work package
 
