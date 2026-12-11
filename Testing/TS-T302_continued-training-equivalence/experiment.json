@@ -52,5 +52,14 @@
   "commands": [
     "python -B Testing/run.py Testing/TS-T302_continued-training-equivalence/continued.py --arm ARM --output RUN --stability CALM",
     "python -B Testing/run.py Testing/TS-T302_continued-training-equivalence/evaluate.py --output RUN --stability CALM"
-  ]
+  ],
+  "launcher_pilot": {
+    "status": "PASS",
+    "scope": "Single paired ten-step Metal launcher integration",
+    "qualification_status": "INCOMPLETE",
+    "source_commit": "d446417f9e6d3fabdf2f0ce35f4c027e2a8e05dd",
+    "date": "2026-12-10",
+    "evidence": "Testing/TS-T302_continued-training-equivalence/launcher-pilot-20261210.json",
+    "campaign_sha256": "9d1826e81f055b987874c307162e56740ea5d8ca600e65a24a698346d3bc4ee7"
+  }
 }

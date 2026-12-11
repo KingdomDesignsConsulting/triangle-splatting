@@ -8,6 +8,8 @@ The [host verification and receipt preflight](07-2026-12-09_HOST_VERIFICATION_AN
 
 The [campaign evaluation draft](08-2026-12-09_TS-T302_EVALUATION_DRAFT.md) and [launcher handoff](09-2026-12-09_TS-T302_LAUNCHER_HANDOFF.md) add the TS-T302 campaign launcher and evaluator drafts. The restored Mac shell ran 15 Python tests, the independent historical camera replay and the CPU Adam hook rehearsal. The real pilot still needs a synchronized writable checkout and GPU lease. No TS-T303 reservation was made.
 
+The [December 10 Metal launcher pilot](10-2026-12-10_TS-T302_LAUNCHER_PILOT.md) passed both arms and the receipt validator. It establishes launcher integration on two ten-step runs. PSNR evaluation, independent confirmation, and training qualification remain open.
+
 ## Source identities and repository state
 
 | Identity | Scope |
