@@ -1,0 +1,291 @@
+{
+  "status": "PASS",
+  "scope": "Live legacy checkpoint restore and structural boundary; one paired suffix",
+  "manifest_sha256": "50777da9ec42e222dfb1c3021ecd64f9bdb36677378b8abbedd93ee5e2138e9b",
+  "continuous": {
+    "role": "continuous",
+    "output": "continuous-attempt-01",
+    "manifest_sha256": "50777da9ec42e222dfb1c3021ecd64f9bdb36677378b8abbedd93ee5e2138e9b",
+    "source_sha256": "5ff6f69574559de278ae36b9de83b3f41220440175c0861e280835f757fcafd2",
+    "final_sha256": "f7d4a12fd6849cb7eeaf897daf2a3bfb55b1ec9494f8841251b092e83640ab83",
+    "trace_sha256": "0959916899fc08cec313ba8400ffd219d1945f06c9d005f8c98718268002e844",
+    "boundary_sha256": "23e38213aaa2f4a8269b9567c9979bce29e6b535f1293f61df9df7e28c7c6dbc",
+    "completed_iteration": 2000,
+    "next_iteration": 2001
+  },
+  "resumed": {
+    "role": "resumed",
+    "output": "resumed-attempt-01",
+    "manifest_sha256": "50777da9ec42e222dfb1c3021ecd64f9bdb36677378b8abbedd93ee5e2138e9b",
+    "source_sha256": "23e38213aaa2f4a8269b9567c9979bce29e6b535f1293f61df9df7e28c7c6dbc",
+    "final_sha256": "f7c330bc867d76296659a696ddd63a2b93ed9c32775cc0507210104d34f2fac0",
+    "trace_sha256": "a698001de57d9c526711fd586fd5765f47372c634d09248ff6e95f39ea673f54"
+  },
+  "structural": {
+    "before": 180268,
+    "after": 142207,
+    "moment_groups_exact": 6,
+    "reset_buffers": [
+      "triangle_area",
+      "image_size",
+      "importance_score"
+    ],
+    "before_counters": {
+      "f_dc": 1998,
+      "f_rest": 1998,
+      "opacity": 1998,
+      "triangles_points": 1998,
+      "sigma": 1998,
+      "mask": 1998
+    },
+    "keep_sha256": "68c9837bc8dfac480d5dadd1ac0de172a892903717beafda326e404b5e712f62",
+    "gradient_groups_at_adam_call": 0,
+    "counters_at_adam_call": {
+      "f_dc": 1998,
+      "f_rest": 1998,
+      "opacity": 1998,
+      "triangles_points": 1998,
+      "sigma": 1998,
+      "mask": 1998
+    },
+    "iteration": 2000,
+    "adam_calls": 1,
+    "counter_after": 1998,
+    "active_sh_degree_after": 2
+  },
+  "restored": {
+    "iteration": 2000,
+    "counters": {
+      "f_dc": 1998,
+      "f_rest": 1998,
+      "opacity": 1998,
+      "triangles_points": 1998,
+      "sigma": 1998,
+      "mask": 1998
+    },
+    "population": 142207,
+    "active_sh_degree": 2,
+    "queue_sha256": "1f453c93ee3e24a23547d60f2e3d98735dffdd94b0585d481975e5572d0ee268"
+  },
+  "sampler_rows_matched": 61,
+  "refill_iteration": 2041,
+  "exact_terminal_rng": true,
+  "max_suffix_loss_delta": 0.000050030648708343506,
+  "first_suffix_loss_delta": 0,
+  "terminal_model_tensors": {
+    "_triangles_points": {
+      "exact": false,
+      "max_abs": 0.04444253444671631,
+      "rms": 0.0005332482895432125
+    },
+    "_sigma": {
+      "exact": false,
+      "max_abs": 0.01279466599225998,
+      "rms": 0.00016797905865684887
+    },
+    "_features_dc": {
+      "exact": false,
+      "max_abs": 0.023599863052368164,
+      "rms": 0.00038763569564592834
+    },
+    "_features_rest": {
+      "exact": false,
+      "max_abs": 0.007213049058918841,
+      "rms": 0.0000490283315411567
+    },
+    "_opacity": {
+      "exact": false,
+      "max_abs": 0.1882035732269287,
+      "rms": 0.0029151254417212405
+    },
+    "max_radii2D": {
+      "exact": true,
+      "max_abs": 0,
+      "rms": 0
+    },
+    "max_density_factor": {
+      "exact": true,
+      "max_abs": 0,
+      "rms": 0
+    },
+    "denom": {
+      "exact": true,
+      "max_abs": 0,
+      "rms": 0
+    },
+    "_mask": {
+      "exact": true,
+      "max_abs": 0,
+      "rms": 0
+    },
+    "max_scaling": {
+      "exact": true,
+      "max_abs": 0,
+      "rms": 0
+    },
+    "_num_points_per_triangle": {
+      "exact": true
+    },
+    "_cumsum_of_points_per_triangle": {
+      "exact": true
+    },
+    "triangle_area": {
+      "exact": false,
+      "max_abs": 10,
+      "rms": 0.14878422068020475
+    },
+    "image_size": {
+      "exact": false,
+      "max_abs": 819,
+      "rms": 2.757677897688571
+    },
+    "importance_score": {
+      "exact": false,
+      "max_abs": 0.15985256433486938,
+      "rms": 0.0023839779437156085
+    }
+  },
+  "terminal_adam_moments": {
+    "f_dc": {
+      "exp_avg": {
+        "exact": false,
+        "max_abs": 0.0000010203564499988715,
+        "rms": 1.0374437344898832e-8
+      },
+      "exp_avg_sq": {
+        "exact": false,
+        "max_abs": 2.2009061240169103e-12,
+        "rms": 6.9333829719660955e-15
+      }
+    },
+    "f_rest": {
+      "exp_avg": {
+        "exact": false,
+        "max_abs": 0.0000017138859220722225,
+        "rms": 7.638313501585438e-9
+      },
+      "exp_avg_sq": {
+        "exact": false,
+        "max_abs": 6.299849530932988e-12,
+        "rms": 6.9218494490898284e-15
+      }
+    },
+    "opacity": {
+      "exp_avg": {
+        "exact": false,
+        "max_abs": 6.863370742848929e-7,
+        "rms": 1.2469885959722942e-8
+      },
+      "exp_avg_sq": {
+        "exact": false,
+        "max_abs": 1.8260948309034575e-12,
+        "rms": 7.387886483379154e-15
+      }
+    },
+    "triangles_points": {
+      "exp_avg": {
+        "exact": false,
+        "max_abs": 0.00019739630806725472,
+        "rms": 0.0000016810086454431155
+      },
+      "exp_avg_sq": {
+        "exact": false,
+        "max_abs": 3.407649273867719e-9,
+        "rms": 1.5581259022376873e-11
+      }
+    },
+    "sigma": {
+      "exp_avg": {
+        "exact": false,
+        "max_abs": 9.397243161402002e-7,
+        "rms": 1.9362992673497814e-8
+      },
+      "exp_avg_sq": {
+        "exact": false,
+        "max_abs": 1.1723955140041653e-12,
+        "rms": 7.21425933388933e-15
+      }
+    },
+    "mask": {
+      "exp_avg": {
+        "exact": false,
+        "max_abs": 2.4219701799665927e-7,
+        "rms": 4.81115000855039e-9
+      },
+      "exp_avg_sq": {
+        "exact": false,
+        "max_abs": 8.681944052568724e-14,
+        "rms": 4.433867191617459e-16
+      }
+    }
+  },
+  "independent_readback": {
+    "status": "PASS",
+    "scope": "A paired live legacy post-prune restore and deterministic 61-step continuation",
+    "pair_result_sha256": "b5a7ab4ae605a4ed4e91f8180c01288d42e28f2ee5656e329eca0bda233064ac",
+    "gate": {
+      "continuous": {
+        "slow": [
+          8,
+          10,
+          7,
+          9
+        ],
+        "fast": [
+          6,
+          11,
+          8,
+          10,
+          16,
+          0,
+          14,
+          14
+        ]
+      },
+      "resumed": {
+        "slow": [
+          7,
+          9,
+          11,
+          9
+        ],
+        "fast": [
+          6,
+          17,
+          12,
+          8,
+          18,
+          9,
+          10,
+          0
+        ]
+      }
+    },
+    "first_nonzero": {
+      "iteration": 2005,
+      "signed": -3.3527612686157227e-8
+    },
+    "max_loss": {
+      "iteration": 2059,
+      "signed": -0.000050030648708343506
+    },
+    "refill": {
+      "iteration": 2041,
+      "camera": "DSCF5611",
+      "pending": 254,
+      "refill": true,
+      "queue_sha256": "6a4260045ca2269e70df731591a528a7d6fe7c1cea5b8c0ef7803b4b5670ce1f",
+      "flags": {
+        "new_round": 1,
+        "removed_them": 0,
+        "has_densified": 1
+      },
+      "loss": 0.06903448700904846,
+      "counter": 2039,
+      "adam_calls": 1,
+      "population": 142207,
+      "active_sh_degree": 2
+    },
+    "final_queue": 234
+  }
+}

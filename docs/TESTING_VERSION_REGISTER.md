@@ -372,7 +372,7 @@ Of the 306 dated rows, 180 use run records or reports and 126 use file timestamp
 | `TS-T303` | 2026-12-10 | SIMD first-window training confirmation | — | `Testing/TS-T303_simd-training-confirmation` | `Testing/TS-T303_simd-training-confirmation` | Registered · INCOMPLETE | Experiment manifest |
 | `TS-T304` | 2026-12-10 | Atomic CPU checkpoint and resume prototype | — | `Testing/TS-T304_atomic-resume-cpu` | `Testing/TS-T304_atomic-resume-cpu` | Registered · INCOMPLETE | Experiment manifest |
 | `TS-T305` | 2026-12-10 | SIMD longer-window training confirmation | — | `Testing/TS-T305_longer-training-confirmation` | `Testing/TS-T305_longer-training-confirmation` | Registered · PASS (50-step development scope) | Experiment manifest |
-| `TS-T306` | 2026-12-11 | Live post-prune checkpoint and camera refill | — | `Testing/TS-T306_live-prune-resume` | `Testing/TS-T306_live-prune-resume` | Registered · INCOMPLETE | Experiment manifest |
+| `TS-T306` | 2026-12-11 | Live post-prune checkpoint and camera refill | — | `Testing/TS-T306_live-prune-resume` | `Testing/TS-T306_live-prune-resume` | Registered · PASS (legacy restore integrity scope) | Experiment manifest |
 
 ## Containers and shared resources
 

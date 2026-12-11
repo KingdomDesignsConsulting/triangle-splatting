@@ -3700,8 +3700,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Live legacy post-prune restore and exact-boundary original-renderer continuation through camera refill",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "Live prune and exact legacy restore integrity passed; numerical equivalence and atomic production publication remain open.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation"
     }

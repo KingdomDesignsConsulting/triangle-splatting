@@ -16,6 +16,8 @@ The [completed TS-T303 first-window result](16-2026-12-10_TS-T303_CONFIRMATION_R
 
 The [TS-T305 longer-window confirmation](18-2026-12-10_TS-T305_LONGER_WINDOW_RESULTS.md) passed all 16 blocks from the independently verified step-1500 state. All 48 arms exercised the camera refill with 50 actual updates. Together with TS-T303 this provides two bounded development-image qualification windows on Bonsai. Structural transitions, final-view evaluation, throughput, and source clearance remain open.
 
+The [TS-T306 live prune/resume result](20-2026-12-11_TS-T306_LIVE_RESUME_RESULTS.md) passed live structural integrity and legacy checkpoint restoration under the unchanged nominal 3000 horizon. A fresh process restored the exact emitted post-prune step-2000 state, and deterministic fields matched for 61 suffix steps through camera refill. Terminal parameter and moment drift remains descriptive from one pair. Atomic live publication and 4K trajectory qualification remain open.
+
 ## Source identities and repository state
 
 | Identity | Scope |

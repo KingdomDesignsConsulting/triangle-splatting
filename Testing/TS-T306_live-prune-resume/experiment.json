@@ -8,6 +8,12 @@
     "TS-T304",
     "TS-T305"
   ],
-  "status": "INCOMPLETE",
-  "scope": "Live legacy post-prune restore and exact-boundary original-renderer continuation through camera refill"
+  "status": "PASS",
+  "scope": "Live legacy post-prune restore and exact-boundary original-renderer continuation through camera refill",
+  "qualification_scope": "Live legacy checkpoint restore and structural boundary; one paired suffix",
+  "trajectory_equivalence": "INCOMPLETE",
+  "atomic_live_publication": "INCOMPLETE",
+  "report": "docs/multi-agent-engineering/20-2026-12-11_TS-T306_LIVE_RESUME_RESULTS.md",
+  "result": "Testing/TS-T306_live-prune-resume/pair-result-20261211.json",
+  "campaign_sha256": "50777da9ec42e222dfb1c3021ecd64f9bdb36677378b8abbedd93ee5e2138e9b"
 }
