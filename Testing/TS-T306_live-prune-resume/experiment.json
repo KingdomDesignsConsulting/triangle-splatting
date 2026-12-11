@@ -1,0 +1,13 @@
+{
+  "id": "TS-T306",
+  "directory": "Testing/TS-T306_live-prune-resume",
+  "branch": "experiment/ts-t301-backward-isolation",
+  "source_publication_base": "ee20ca9cc61104206a7a801928e248fc7f4e7360",
+  "parent_experiments": [
+    "TS-T250",
+    "TS-T304",
+    "TS-T305"
+  ],
+  "status": "INCOMPLETE",
+  "scope": "Live legacy post-prune restore and exact-boundary original-renderer continuation through camera refill"
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T306",
+  "next_id": "TS-T307",
   "entries": [
     {
       "id": "TS-T001",
@@ -3687,6 +3687,21 @@
       "assignment_status": "registered",
       "dependency_status": "50-step screen passed all 16 blocks and live sampler refill on all arms; broader qualification remains open.",
       "phase_status": "PASS",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation"
+    },
+    {
+      "id": "TS-T306",
+      "original_path": "Testing/TS-T306_live-prune-resume",
+      "new_path": "Testing/TS-T306_live-prune-resume",
+      "proposed_path": "Testing/TS-T306_live-prune-resume",
+      "experiment": "Live post-prune checkpoint and camera refill",
+      "date": "2026-12-11",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Live legacy post-prune restore and exact-boundary original-renderer continuation through camera refill",
+      "phase_status": "INCOMPLETE",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation"
     }

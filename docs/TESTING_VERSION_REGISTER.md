@@ -2,14 +2,14 @@
 
 **Architect-approved and assigned · December 7, 2026**
 
-This register covers 305 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
+This register covers 306 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
 
-- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T306`.
+- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T307`.
 - **Current revision** records an explicit `v1`, `v2`, or similar suffix already present in the folder name. A dash means the folder has no such suffix.
 - **Date** uses the run record when available, shown in America/Los_Angeles. Approximate dates come from named result files or matching logs. Undated rows require architect review. A folder's name can carry a campaign date while its recorded run occurred on another date.
 - **Experiment** comes from the run name and the linked research reports. Run numbers, native build tags, and variant suffixes retain their existing meanings.
 
-Of the 305 dated rows, 179 use run records or reports and 126 use file timestamps.
+Of the 306 dated rows, 180 use run records or reports and 126 use file timestamps.
 
 ## Review sources
 
@@ -372,6 +372,7 @@ Of the 305 dated rows, 179 use run records or reports and 126 use file timestamp
 | `TS-T303` | 2026-12-10 | SIMD first-window training confirmation | — | `Testing/TS-T303_simd-training-confirmation` | `Testing/TS-T303_simd-training-confirmation` | Registered · INCOMPLETE | Experiment manifest |
 | `TS-T304` | 2026-12-10 | Atomic CPU checkpoint and resume prototype | — | `Testing/TS-T304_atomic-resume-cpu` | `Testing/TS-T304_atomic-resume-cpu` | Registered · INCOMPLETE | Experiment manifest |
 | `TS-T305` | 2026-12-10 | SIMD longer-window training confirmation | — | `Testing/TS-T305_longer-training-confirmation` | `Testing/TS-T305_longer-training-confirmation` | Registered · PASS (50-step development scope) | Experiment manifest |
+| `TS-T306` | 2026-12-11 | Live post-prune checkpoint and camera refill | — | `Testing/TS-T306_live-prune-resume` | `Testing/TS-T306_live-prune-resume` | Registered · INCOMPLETE | Experiment manifest |
 
 ## Containers and shared resources
 
