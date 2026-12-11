@@ -377,7 +377,7 @@ Of the 310 dated rows, 184 use run records or reports and 126 use file timestamp
 | `TS-T308` | 2026-12-11 | Independent standalone CPU RGB/alpha renderer reference | — | `Testing/TS-T308_cpu-renderer-oracle` | `Testing/TS-T308_cpu-renderer-oracle` | Registered · PASS (20 CPU fixtures) | Experiment manifest |
 | `TS-T309` | 2026-12-11 | Nominal 4000 structural resume bridge and development comparison | — | `Testing/TS-T309_4k-structural-resume-bridge` | `Testing/TS-T309_4k-structural-resume-bridge` | Registered · INCOMPLETE | Experiment manifest |
 | `TS-T310` | 2026-12-11 | Nominal 6001 recipe and 6000-step continuation protocol | — | `Testing/TS-T310_6k-continuation-protocol` | `Testing/TS-T310_6k-continuation-protocol` | Registered · INCOMPLETE | Experiment manifest |
-| `TS-T311` | 2026-12-11 | Bonsai 4K pre/post-prune development quality attribution | — | `Testing/TS-T311_4k-prune-quality-attribution` | `Testing/TS-T311_4k-prune-quality-attribution` | Registered · INCOMPLETE | Experiment protocol |
+| `TS-T311` | 2026-12-11 | Bonsai 4K pre/post-prune development quality attribution | — | `Testing/TS-T311_4k-prune-quality-attribution` | `Testing/TS-T311_4k-prune-quality-attribution` | Registered · INCOMPLETE (Metal replay deferred) | Experiment protocol |
 
 ## Containers and shared resources
 

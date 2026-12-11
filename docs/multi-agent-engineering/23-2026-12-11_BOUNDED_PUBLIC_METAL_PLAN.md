@@ -10,6 +10,12 @@ Keep the first candidate within the oracle's caps of 262,144 pixels, 4,096 primi
 
 Use a clean checkout of the reviewed candidate. Build inputs consist of the newly authored host, shader, fixture adapter and build instructions, with pinned Apple SDK and system frameworks. Use the behavior contract and synthetic fixtures as specifications. Verify resolved compilation inputs and artifact paths. Historical wrappers, host code, embedded shaders, build scripts, derived kernels, binaries, generators, templates and caches remain quarantined. Preserve file-level provenance and license evidence for each candidate source and dependency. Record SDK/compiler versions and accepted noncontracting math options alongside the offline IR and metallib digests, following [Apple’s offline shader build documentation](https://developer.apple.com/documentation/metal/building-a-shader-library-by-precompiling-source-files).
 
+## Boundary cases from independent review
+
+Project using the oracle's double-precision summation behavior. A naive double affine sum can lose the residual in a cancellation case. The oracle culls exactly zero signed area and rounds centroid depth once to binary32. Introduce an explicit packing-range rejection when finite double geometry collapses or changes winding in binary32. A 512×128 viewport, identity view, clip x/y scales 2⁻²⁷ and clip translations 1/512 and 1/128 provide a useful fixture. With vertices (−1,−1,1), (1,−1,1), (0,1,1), the oracle alpha at (256,64) is 0.4736068249. All binary32 packed screen vertices collapse to that pixel.
+
+Qualify alpha cutoff at partial coverage as well as full coverage, including noninteger sigma. At half coverage, test opacity immediately below, equal to, and immediately above binary32(2/255). Preserve the separate binary32 rounding of the coverage, alpha product, transmittance update, each RGB product and each accumulator addition. Exercise both sides and equality for cutoff, early stop, near-plane and signed edge decisions. Use recorded branch/order canaries for the discrete checks and keep geometric overflow, packing-range rejection and RGB accumulation failures distinct.
+
 ## Acceptance matrix
 
 | Gate | Required evidence |

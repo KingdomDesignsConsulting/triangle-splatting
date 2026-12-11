@@ -1,0 +1,116 @@
+{
+  "experiment_id": "TS-T311",
+  "frozen_source_commit": "4c2671741f43ffd6c682e3fd3b9f7dcc103e0612",
+  "run_name": "diagnostic-attempt-01",
+  "cpu_input_preflight": {
+    "status": "INPUTS_VERIFIED",
+    "experiment_id": "TS-T311",
+    "evaluator_sha256": "84bb1051f6e40a97742350f3cff9c9988140a9fb7cd38f04033f94042a16c4fc",
+    "checkpoint_sha256": {
+      "post_3000": "c3e247650ac8dc84c7245a03c0d5e3d606c6196e3bc80d63fe356e21d7fbbc4f",
+      "continuous_pre_4000": "02567e51c31ffb1a3086a6a13d30d9f8843f353dc36ed5dcbf0d0b0224260c71",
+      "continuous_post_4000": "a108461f626cbaab48ed4d9cc91a74ddda50d424a4ae78c9fe7e066a04f50c8f",
+      "resumed_pre_4000": "6c7091bc5d61de5b35578aea3d469758ea4ed7aed7186eba99e6d4a15465c96f",
+      "resumed_post_4000": "27cb69e96cb9b2a34952a7a5224964eb472eabcd18ba2f4d5506b76c4fe5ba39"
+    },
+    "development_cameras": [
+      "DSCF5566.JPG",
+      "DSCF5592.JPG",
+      "DSCF5618.JPG",
+      "DSCF5644.JPG",
+      "DSCF5671.JPG",
+      "DSCF5697.JPG",
+      "DSCF5723.JPG",
+      "DSCF5750.JPG",
+      "DSCF5776.JPG",
+      "DSCF5802.JPG",
+      "DSCF5828.JPG",
+      "DSCF5856.JPG"
+    ],
+    "spatial_tile_test": "PASS"
+  },
+  "cpu_prune_witness": "PASS",
+  "gpu_attribution": "UNOBSERVED",
+  "controller": {
+    "status": "DEFERRED",
+    "reason": "No usable calm window remains before the campaign deadline"
+  },
+  "controller_sha256": "95ab3fd068322886b8342534cf2c4116d2f6d2fa28302c8f1a1469163ad8e742",
+  "render_process_launched": false,
+  "completed_renders": 0,
+  "readiness_observations": [
+    {
+      "receipt": "quality-window-001.json",
+      "sha256": "54c55df6f81126165e357df09c32192cc017f762f89fe65f4bde7981ae488061",
+      "samples": [
+        {
+          "utc": "2026-12-11T20:32:54.987586+00:00",
+          "percent": 19,
+          "splat_apple_activity": true
+        }
+      ],
+      "status": "DEFERRED"
+    },
+    {
+      "receipt": "quality-window-002.json",
+      "sha256": "c20b3b5bd181c0b1a40df75f5fec11bf64e1f5af7fcc24dd07c0f961d335449a",
+      "samples": [
+        {
+          "utc": "2026-12-11T20:33:40.043967+00:00",
+          "percent": 17,
+          "splat_apple_activity": true
+        }
+      ],
+      "status": "DEFERRED"
+    },
+    {
+      "receipt": "quality-window-003.json",
+      "sha256": "3c41a46291f69cd66cb6e650f568fb59fcccee5df059e9ec5094a266bc0ff6de",
+      "samples": [
+        {
+          "utc": "2026-12-11T20:34:25.110179+00:00",
+          "percent": 22,
+          "splat_apple_activity": true
+        }
+      ],
+      "status": "DEFERRED"
+    },
+    {
+      "receipt": "quality-window-004.json",
+      "sha256": "8db84caa9ce7a79a508dfee99ca5c9cc47b55bd0f290de0fdbf055d9fa2263f0",
+      "samples": [
+        {
+          "utc": "2026-12-11T20:35:10.178830+00:00",
+          "percent": 26,
+          "splat_apple_activity": true
+        }
+      ],
+      "status": "DEFERRED"
+    },
+    {
+      "receipt": "quality-window-005.json",
+      "sha256": "30d7c54a5d03476b299e2b8918345d85c3801d7a570ad91cb3cb4e51995475c0",
+      "samples": [
+        {
+          "utc": "2026-12-11T20:35:55.232725+00:00",
+          "percent": 11,
+          "splat_apple_activity": true
+        }
+      ],
+      "status": "DEFERRED"
+    },
+    {
+      "receipt": "quality-window-006.json",
+      "sha256": "46567e16e10ec120aa6137eb43169d93a5a9491a39e5774d649071763bf3d0fb",
+      "samples": [
+        {
+          "utc": "2026-12-11T20:36:40.286022+00:00",
+          "percent": 12,
+          "splat_apple_activity": true
+        }
+      ],
+      "status": "DEFERRED"
+    }
+  ],
+  "TS-T310_decision": "HOLD"
+}

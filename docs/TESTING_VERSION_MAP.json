@@ -3790,7 +3790,7 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Verify saved checkpoints and reproduce all twelve development views under the original Metal engine.",
+      "dependency_status": "Independent CPU prune witness passed both arms. Six readiness windows flagged Splat-Apple activity; no Metal render launched.",
       "phase_status": "INCOMPLETE",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",

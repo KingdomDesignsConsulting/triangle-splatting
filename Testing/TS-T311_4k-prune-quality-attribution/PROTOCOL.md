@@ -29,7 +29,10 @@ The diagnostic passes execution only after all five states, all 12 cameras, both
 Use the existing physical research runtime and the dedicated research worktree. From the physical project root with the verified `triangle_splatting` interpreter active:
 
 ```sh
-python -B Testing/run.py Testing/worktrees/overnight-4k-to-6k-20261211/Testing/TS-T311_4k-prune-quality-attribution/evaluate_prune_quality.py --preflight
+env KMP_SHM_DISABLE=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  python -B Testing/run.py Testing/worktrees/overnight-4k-to-6k-20261211/Testing/TS-T311_4k-prune-quality-attribution/verify_prune_witness.py
+env KMP_SHM_DISABLE=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  python -B Testing/run.py Testing/worktrees/overnight-4k-to-6k-20261211/Testing/TS-T311_4k-prune-quality-attribution/evaluate_prune_quality.py --preflight
 python -B Testing/run.py Testing/worktrees/overnight-4k-to-6k-20261211/Testing/TS-T311_4k-prune-quality-attribution/run_diagnostic.py --run diagnostic-attempt-01
 ```
 

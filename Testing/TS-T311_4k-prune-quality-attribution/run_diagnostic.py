@@ -1,6 +1,7 @@
 """Coordinate one render-only TS-T311 diagnostic using the shared GPU lease."""
 
 import argparse
+from contextlib import suppress
 import fcntl
 import hashlib
 import importlib.util
@@ -19,6 +20,10 @@ CONTROLLER_DIR = "TS-T307_resume-repeat-atomic"
 CONTROLLER_SHA256 = "13c9dd679658c910d5d34628174b9ea24c18584d67bff87753a10d217de7f4d3"
 READY_BUDGET = 500
 RENDER_BUDGET = 150
+
+
+def interrupt(_signal, _frame):
+    raise KeyboardInterrupt
 
 
 def read_controller(root):
@@ -60,11 +65,13 @@ def render(root, run, calm, watch, deadline):
                             raise TimeoutError("Render budget expired or Splat-Apple became active")
             finally:
                 if child.poll() is None:
-                    os.killpg(child.pid, signal.SIGTERM)
+                    with suppress(ProcessLookupError):
+                        os.killpg(child.pid, signal.SIGTERM)
                     try:
                         child.wait(timeout=20)
                     except subprocess.TimeoutExpired:
-                        os.killpg(child.pid, signal.SIGKILL)
+                        with suppress(ProcessLookupError):
+                            os.killpg(child.pid, signal.SIGKILL)
                         child.wait()
     if code != 0:
         receipt = output / "completion.json"
@@ -92,6 +99,7 @@ def main():
     run.mkdir()
     (run / "calm").mkdir()
     status = {"status": "INCOMPLETE"}
+    signal.signal(signal.SIGTERM, interrupt)
     try:
         with lock_path.open("rb") as lock:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
@@ -101,6 +109,9 @@ def main():
                    min(deadline, time.time() + RENDER_BUDGET))
         status = {"status": "COMPLETED"}
         return 0
+    except KeyboardInterrupt:
+        status = {"status": "DEFERRED", "reason": "Diagnostic controller interrupted"}
+        return 130
     except (BlockingIOError, TimeoutError) as error:
         status = {"status": "DEFERRED", "reason": str(error)}
         return 75

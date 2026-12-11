@@ -18,6 +18,10 @@ The [TS-T305 longer-window confirmation](18-2026-12-10_TS-T305_LONGER_WINDOW_RES
 
 The [TS-T306 live prune/resume result](20-2026-12-11_TS-T306_LIVE_RESUME_RESULTS.md) passed live structural integrity and legacy checkpoint restoration under the unchanged nominal 3000 horizon. A fresh process restored the exact emitted post-prune step-2000 state, and deterministic fields matched for 61 suffix steps through camera refill. Terminal parameter and moment drift remains descriptive from one pair. Atomic live publication and 4K trajectory qualification remain open.
 
+The [December 11 overnight closeout](22-2026-12-11_4K_TO_6K_OVERNIGHT_CLOSEOUT.md) adds TS-T307 atomic resume and TS-T308 CPU oracle PASS results. Both TS-T309 lineages reached step 4,000 and missed the frozen detail and worst-camera gates. The TS-T310 GPU study is on HOLD.
+
+The [TS-T311 prune attribution closeout](24-2026-12-11_TS-T311_PRUNE_ATTRIBUTION.md) independently verified both lineages' exact retained render state across the 4,000-step prune. Six Splat-Apple activity observations deferred the Metal replay. The [bounded public Metal plan](23-2026-12-11_BOUNDED_PUBLIC_METAL_PLAN.md) defines a clean standalone fixture implementation and separate representative qualification.
+
 ## Source identities and repository state
 
 | Identity | Scope |
