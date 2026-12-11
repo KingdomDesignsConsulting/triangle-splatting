@@ -1,0 +1,12 @@
+{
+  "id": "TS-T308",
+  "title": "Independent standalone CPU RGB/alpha renderer reference",
+  "date_pacific": "2026-12-11",
+  "research_branch": "experiment/ts-t301-backward-isolation",
+  "research_base": "90d6166692bef664f61be5614da9952193577fc3",
+  "parent_ids": [
+    "TS-T300"
+  ],
+  "registered_path": "Testing/TS-T308_cpu-renderer-oracle",
+  "status": "INCOMPLETE"
+}

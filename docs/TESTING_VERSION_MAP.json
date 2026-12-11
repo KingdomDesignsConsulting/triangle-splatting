@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T307",
+  "next_id": "TS-T311",
   "entries": [
     {
       "id": "TS-T001",
@@ -3704,6 +3704,81 @@
       "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation"
+    },
+    {
+      "id": "TS-T307",
+      "original_path": "Testing/TS-T307_resume-repeat-atomic",
+      "new_path": "Testing/TS-T307_resume-repeat-atomic",
+      "proposed_path": "Testing/TS-T307_resume-repeat-atomic",
+      "experiment": "Post-prune repeat controls and live atomic resume",
+      "date": "2026-12-11",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Depends on TS-T304, TS-T306.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T304",
+        "TS-T306"
+      ]
+    },
+    {
+      "id": "TS-T308",
+      "original_path": "Testing/TS-T308_cpu-renderer-oracle",
+      "new_path": "Testing/TS-T308_cpu-renderer-oracle",
+      "proposed_path": "Testing/TS-T308_cpu-renderer-oracle",
+      "experiment": "Independent standalone CPU RGB/alpha renderer reference",
+      "date": "2026-12-11",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Depends on TS-T300.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T300"
+      ]
+    },
+    {
+      "id": "TS-T309",
+      "original_path": "Testing/TS-T309_4k-structural-resume-bridge",
+      "new_path": "Testing/TS-T309_4k-structural-resume-bridge",
+      "proposed_path": "Testing/TS-T309_4k-structural-resume-bridge",
+      "experiment": "Nominal 4000 structural resume bridge and development comparison",
+      "date": "2026-12-11",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Depends on TS-T304, TS-T306, TS-T307.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T304",
+        "TS-T306",
+        "TS-T307"
+      ]
+    },
+    {
+      "id": "TS-T310",
+      "original_path": "Testing/TS-T310_6k-continuation-protocol",
+      "new_path": "Testing/TS-T310_6k-continuation-protocol",
+      "proposed_path": "Testing/TS-T310_6k-continuation-protocol",
+      "experiment": "Nominal 6001 recipe and 6000-step continuation protocol",
+      "date": "2026-12-11",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Depends on TS-T309.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T309"
+      ]
     }
   ]
 }
