@@ -1,0 +1,21 @@
+{
+  "campaign_sha256": "9d1826e81f055b987874c307162e56740ea5d8ca600e65a24a698346d3bc4ee7",
+  "evaluator_sha256": "74513b76a29b23a126ef3a0eb4bbe87481637bb364973c694e43e6f83e2f1139",
+  "validator_sha256": "d82ff5f2b04f2d999f48ffd9bcb72218df17fbad5ce1aaecb2a1c2851fbc5962",
+  "camera_manifest_sha256": "75433d51d52fce36ff871c7fb99d5f3fd463b4e67570f1910120879b8bc39d60",
+  "original_engine_sha256": "3e97595e39034e0cb69bbfa9c19ec0fbc89868f54a55d769695f3d7618720fc7",
+  "runs": [
+    {
+      "id": "run-original",
+      "arm": "original",
+      "checkpoint": "run-original/resume_2510.pt",
+      "sha256": "697564f3da97a82d1c91bd5a02b421c487643ce19d88cbd3838f15c74773b4ba"
+    },
+    {
+      "id": "run-simd",
+      "arm": "simd",
+      "checkpoint": "run-simd/resume_2510.pt",
+      "sha256": "06dbb1ed8f61a97d0770a5684f16402fd4213c1057463340d84af42c75fbb8ed"
+    }
+  ]
+}
