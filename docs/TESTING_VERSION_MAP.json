@@ -3655,8 +3655,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Balanced 16-block, 48-arm confirmation with original-renderer development PSNR.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "48-arm first-window development PSNR passed; longer-window training qualification remains open.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation"
     },
