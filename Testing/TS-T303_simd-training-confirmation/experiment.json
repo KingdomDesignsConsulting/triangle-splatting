@@ -6,6 +6,10 @@
   "parent_experiments": [
     "TS-T302"
   ],
-  "status": "INCOMPLETE",
-  "scope": "Balanced 16-block, 48-arm confirmation with original-renderer development PSNR."
+  "status": "DEFERRED",
+  "scope": "Balanced 16-block, 48-arm confirmation with original-renderer development PSNR.",
+  "completed_slots": 0,
+  "expected_slots": 48,
+  "campaign_sha256": "d0ddd2f419221a7bfe4aff2465d30c3e082b7d8342dd5c56ebc359e047a4559c",
+  "closeout": "docs/multi-agent-engineering/13-2026-12-10_OVERNIGHT_CLOSEOUT.md"
 }

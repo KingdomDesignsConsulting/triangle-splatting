@@ -10,6 +10,8 @@ The [campaign evaluation draft](08-2026-12-09_TS-T302_EVALUATION_DRAFT.md) and [
 
 The [December 10 Metal launcher pilot](10-2026-12-10_TS-T302_LAUNCHER_PILOT.md) passed both arms and the receipt validator. It establishes launcher integration on two ten-step runs. PSNR evaluation, independent confirmation, and training qualification remain open.
 
+The [December 10 overnight closeout](13-2026-12-10_OVERNIGHT_CLOSEOUT.md) adds a passing TS-T302 evaluator smoke, a passing TS-T304 synthetic checkpoint milestone, and the TS-T300 public renderer behavior and clearance package. TS-T303 is registered and its 48-arm manifest is frozen. The Mac launch approval ended before work began, leaving zero completed slots. Independent training qualification and renderer source clearance remain open.
+
 ## Source identities and repository state
 
 | Identity | Scope |

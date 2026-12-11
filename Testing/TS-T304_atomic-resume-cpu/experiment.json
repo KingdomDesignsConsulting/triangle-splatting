@@ -6,6 +6,8 @@
   "parent_experiments": [
     "TS-T251"
   ],
-  "status": "INCOMPLETE",
-  "scope": "Synthetic CPU checkpoint publication, corruption recovery and structural rebinding."
+  "status": "PASS",
+  "scope": "Synthetic CPU checkpoint publication, corruption recovery and structural rebinding.",
+  "qualification_scope": "Synthetic CPU only",
+  "closeout": "docs/multi-agent-engineering/13-2026-12-10_OVERNIGHT_CLOSEOUT.md"
 }
