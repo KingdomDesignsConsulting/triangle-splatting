@@ -1,0 +1,4 @@
+PASS exact round trip and normal Adam update
+PASS interrupted and corrupt staging preserve prior generation
+PASS structural rebinding, Adam continuation and camera refill
+PASS committed corruption fallback and fixture binding

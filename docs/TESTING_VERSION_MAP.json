@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T303",
+  "next_id": "TS-T305",
   "entries": [
     {
       "id": "TS-T001",
@@ -3641,6 +3641,36 @@
       "original_revision": null,
       "assignment_status": "registered",
       "dependency_status": "Four original and four SIMD ten-step runs completed. Eight median metrics triggered the prospective control-span screen.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation"
+    },
+    {
+      "id": "TS-T303",
+      "original_path": "Testing/TS-T303_simd-training-confirmation",
+      "new_path": "Testing/TS-T303_simd-training-confirmation",
+      "proposed_path": "Testing/TS-T303_simd-training-confirmation",
+      "experiment": "SIMD first-window training confirmation",
+      "date": "2026-12-10",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Balanced 16-block, 48-arm confirmation with original-renderer development PSNR.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation"
+    },
+    {
+      "id": "TS-T304",
+      "original_path": "Testing/TS-T304_atomic-resume-cpu",
+      "new_path": "Testing/TS-T304_atomic-resume-cpu",
+      "proposed_path": "Testing/TS-T304_atomic-resume-cpu",
+      "experiment": "Atomic CPU checkpoint and resume prototype",
+      "date": "2026-12-10",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Synthetic CPU checkpoint publication, corruption recovery and structural rebinding.",
       "phase_status": "INCOMPLETE",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation"

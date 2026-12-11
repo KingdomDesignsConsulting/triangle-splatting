@@ -1,0 +1,11 @@
+{
+  "id": "TS-T303",
+  "directory": "Testing/TS-T303_simd-training-confirmation",
+  "branch": "experiment/ts-t301-backward-isolation",
+  "source_publication_base": "65662e69decf018204d78f2ac292e9a4f7cebc3f",
+  "parent_experiments": [
+    "TS-T302"
+  ],
+  "status": "INCOMPLETE",
+  "scope": "Balanced 16-block, 48-arm confirmation with original-renderer development PSNR."
+}

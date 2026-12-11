@@ -1,0 +1,11 @@
+{
+  "id": "TS-T304",
+  "directory": "Testing/TS-T304_atomic-resume-cpu",
+  "branch": "experiment/ts-t301-backward-isolation",
+  "source_publication_base": "65662e69decf018204d78f2ac292e9a4f7cebc3f",
+  "parent_experiments": [
+    "TS-T251"
+  ],
+  "status": "INCOMPLETE",
+  "scope": "Synthetic CPU checkpoint publication, corruption recovery and structural rebinding."
+}

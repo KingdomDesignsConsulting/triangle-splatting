@@ -1,0 +1,36 @@
+# TS-T300 public renderer source and inference handoff
+
+December 10, 2026 · Source review complete for this handoff · Historical renderer clearance INCOMPLETE
+
+## Source disposition
+
+| Component | Evidence | Disposition |
+|---|---|---|
+| Historical Python wrapper | Exact archive copies and a matching standalone local tree. No recorded commit contains the tree. The typed settings interface resembles the attributed upstream wrapper. | Keep quarantined. Use an independently authored forward adapter or an attributable upstream implementation after review of applicable notices and release terms. |
+| Native host and embedded Metal kernels | Exact archive identity and measured embedded program match. The matching tree supplies no commit ancestry or authorship. | Keep host, embedded source, and derived kernels quarantined pending attribution or independent replacement. |
+| Historical build script and derived binaries | The build script occurs in the same standalone tree. The private host compile establishes reproducibility only for that local input. | Write a separate build target from SDK documentation. Exclude historical binaries, caches, generated shaders and build-script copies from the clean source allowlist. |
+| Isolated SIMD generator and kernel | Generator has identifiable local commits and consumes the unresolved historical host. Kernel and all template ancestry need individual review. | Exclude from the first independently authored baseline. Reconsider after standalone source and build inputs clear review. |
+| Pinned CUDA reference and dependency gitlinks | The public wrapper, build and forward sources are attributable at one pinned revision and carry distinct notices. The upstream Metal draft has placeholder forward/backward bodies. | Cite public sources as behavior evidence. Review license and attribution obligations for any retained code. Record the exact source, version, license and use of every included direct or transitive dependency. |
+
+[Historical scan](07-2026-12-09_HOST_VERIFICATION_AND_RECEIPT_PREFLIGHT.md) · [Original native build and generator report](../reports/2026-12-08_SIMD_BACKWARD_ISOLATION.md) · [Pinned public build and license](https://github.com/trianglesplatting/diff-triangle-rasterization/tree/6d61f4c0a571c635e37ffb740250706fa30a5541) · [Public Metal draft](https://github.com/mly-johndpope/diff-triangle-rasterization/blob/efec5f26eaef03c0208d789b14a591fb4394783d/metal_rasterizer/rasterizer_metal.mm#L73-L113)
+
+## Standalone forward behavior contract
+
+Register a fresh CPU oracle implementation. Assign an independent author this behavior contract, the pinned public reference, and synthetic fixtures. Keep quarantined implementation material outside the authoring inputs. First expose a bounded standalone RGB/alpha endpoint. Legacy `render.py` and the video path consume RGB. The existing wrapper also constructs auxiliaries, and mesh uses expected/median surface depth. Legacy integration therefore has its own acceptance matrix.
+
+- **Inputs.** Positive bounded image sizes, finite float32 vertices `[P,3,3]`, finite RGB `[P,3]`, opacity in `[0,1]`, positive finite sigma, finite RGB background and explicit view and world-to-clip matrices. Validate layout and allocation sizes before dispatch. Pin the camera matrix convention. Preserve primitive identity. Empty and all-culled scenes return background and zero alpha. Degenerate geometry contributes zero. Define near-crossing and invalid homogeneous projection as unsupported until qualified.
+- **Coverage and order.** Use camera-space centroid depth, then original input index as the exact tie-breaker at equal float32 depth. Project into pixel coordinates by `((ndc+1)*size-1)/2` and sample integer centers. Inside distance is the maximum of outward signed edge distances. Normalize by projected incenter distance, then raise the ratio to sigma. Edge and outside positions contribute zero. Cover winding, degenerate triangles, nonidentity cameras, four seams, non-square viewports and partial offscreen bounds. Legacy cutoff and projected-rectangle choices require separate boundary fixtures. Float32 edge-order rounding can affect the incenter normalization at thresholds.
+- **Compositing.** Start transmittance at one. Cap covered opacity at .99. Skip alpha strictly below 1/255. Stop before adding the layer when prospective transmittance is strictly below 1e-4. Accumulate alpha×current-transmittance RGB, then add terminal transmittance times background. Standalone returns RGB `[3,H,W]` and alpha `[1,H,W]`. Two half-alpha layers near red and far green over blue give RGB `(.5,.25,.25)` and alpha `.75`. Include exact and adjacent threshold values, same-depth reversal, one float32 ULP separation, and early-stop boundary fixtures.
+- **Legacy compatibility.** Test masks, SH degree and direction, auxiliary shapes and depth/normal semantics separately. The renderer wrapper's sigmoid-mask cutoff and native opacity prepass have different comparison boundaries. Legacy renderer integration needs seven map planes, per-primitive radii, scaling, density and max blending. An RGB-only endpoint cannot stand in for mesh or training. Verify output layout and actual caller paths before claiming compatibility.
+
+[Paper methodology](https://trianglesplatting.github.io/#methodology) · [Pinned public projection and prepass](https://github.com/trianglesplatting/diff-triangle-rasterization/blob/6d61f4c0a571c635e37ffb740250706fa30a5541/cuda_rasterizer/forward.cu#L130-L422) · [Pinned compositing behavior](https://github.com/trianglesplatting/diff-triangle-rasterization/blob/6d61f4c0a571c635e37ffb740250706fa30a5541/cuda_rasterizer/forward.cu#L451-L623)
+
+## Clean-checkout acceptance
+
+1. Freeze reviewed source, fixture/oracle manifests, SDK, toolchain and dependency revisions. Verify resolved paths and recursive gitlinks in a fresh checkout below the registered experiment. Audit direct, transitive and generated files in the actual build. Keep all controllable caches and outputs under the experiment.
+2. Record arm64 host and shader artifact digests, loaded paths, resolved device, pipeline creation, successful command-buffer completion, and actual native readback. Record host compilation and GPU execution as distinct results.
+3. Run hand-calculated scalar fixtures first. For supported comparable outputs, freeze numerical tolerance and exact mask/index checks before launch. Add at least five approved development views at two resolutions and a moving-camera sequence. Keep final views sealed.
+4. Force unavailable Metal and explicit fallback. Require clear backend selection and errors for unsupported flags and gradients. Exercise rollback and bounded fallback budgets before timing.
+5. Use a fresh lease for uninstrumented 100- and 300-render blocks. Publish synchronized median/p95, memory trend, thermal state, comparison scope and any excluded samples. Have a separate reviewer rebuild and reproduce key gates from the immutable SHA.
+
+The overnight review reproduced the quarantine findings and checked the compositing rule against the pinned public CUDA source. A CPU reference and a public Metal artifact remain separate implementation and qualification milestones.

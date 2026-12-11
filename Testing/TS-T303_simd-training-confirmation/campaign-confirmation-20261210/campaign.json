@@ -1,0 +1,485 @@
+{
+  "schema": 1,
+  "experiment_id": "TS-T303",
+  "campaign_id": "campaign-confirmation-20261210",
+  "frozen_utc": "2026-12-11T04:28:20.431057+00:00",
+  "inputs": {
+    "checkpoint": "2245b70246af13b83c56ad9d9da4aae2f191e083bee4d71dc24ac3f128333e00",
+    "split": "df8204647593dd5e6a6ea8ea31bb4c6f3fb6792121b03ba51464a5ad13a7bcd4",
+    "original_engine": "3e97595e39034e0cb69bbfa9c19ec0fbc89868f54a55d769695f3d7618720fc7",
+    "simd_candidate": "ccc73c92e721536b0362e1848adf05a0f3e36cf899f91a482f108590d1a0b88c",
+    "training_protocol": "a30b0f1b7306fe111ba0c2929261cb58f7e5f51948c0041589165abf6b7a7c85",
+    "runner": "d98a6da897598cbc14f056ca71f42ffbca289c437cd443a58ddb3bff1df97c00"
+  },
+  "steps": [
+    {
+      "iteration": 2501,
+      "camera": "DSCF5795",
+      "population": 142192,
+      "structural_events": []
+    },
+    {
+      "iteration": 2502,
+      "camera": "DSCF5748",
+      "population": 142192,
+      "structural_events": []
+    },
+    {
+      "iteration": 2503,
+      "camera": "DSCF5836",
+      "population": 142192,
+      "structural_events": []
+    },
+    {
+      "iteration": 2504,
+      "camera": "DSCF5831",
+      "population": 142192,
+      "structural_events": []
+    },
+    {
+      "iteration": 2505,
+      "camera": "DSCF5588",
+      "population": 142192,
+      "structural_events": []
+    },
+    {
+      "iteration": 2506,
+      "camera": "DSCF5740",
+      "population": 142192,
+      "structural_events": []
+    },
+    {
+      "iteration": 2507,
+      "camera": "DSCF5707",
+      "population": 142192,
+      "structural_events": []
+    },
+    {
+      "iteration": 2508,
+      "camera": "DSCF5692",
+      "population": 142192,
+      "structural_events": []
+    },
+    {
+      "iteration": 2509,
+      "camera": "DSCF5587",
+      "population": 142192,
+      "structural_events": []
+    },
+    {
+      "iteration": 2510,
+      "camera": "DSCF5600",
+      "population": 142192,
+      "structural_events": []
+    }
+  ],
+  "loss_components": [
+    "pixel",
+    "ssim",
+    "opacity",
+    "normal",
+    "distortion"
+  ],
+  "runs": [
+    {
+      "id": "run-b01-candidate",
+      "arm": "simd"
+    },
+    {
+      "id": "run-b01-variability",
+      "arm": "original"
+    },
+    {
+      "id": "run-b01-primary",
+      "arm": "original"
+    },
+    {
+      "id": "run-b02-variability",
+      "arm": "original"
+    },
+    {
+      "id": "run-b02-primary",
+      "arm": "original"
+    },
+    {
+      "id": "run-b02-candidate",
+      "arm": "simd"
+    },
+    {
+      "id": "run-b03-candidate",
+      "arm": "simd"
+    },
+    {
+      "id": "run-b03-variability",
+      "arm": "original"
+    },
+    {
+      "id": "run-b03-primary",
+      "arm": "original"
+    },
+    {
+      "id": "run-b04-primary",
+      "arm": "original"
+    },
+    {
+      "id": "run-b04-variability",
+      "arm": "original"
+    },
+    {
+      "id": "run-b04-candidate",
+      "arm": "simd"
+    },
+    {
+      "id": "run-b05-candidate",
+      "arm": "simd"
+    },
+    {
+      "id": "run-b05-primary",
+      "arm": "original"
+    },
+    {
+      "id": "run-b05-variability",
+      "arm": "original"
+    },
+    {
+      "id": "run-b06-primary",
+      "arm": "original"
+    },
+    {
+      "id": "run-b06-candidate",
+      "arm": "simd"
+    },
+    {
+      "id": "run-b06-variability",
+      "arm": "original"
+    },
+    {
+      "id": "run-b07-variability",
+      "arm": "original"
+    },
+    {
+      "id": "run-b07-primary",
+      "arm": "original"
+    },
+    {
+      "id": "run-b07-candidate",
+      "arm": "simd"
+    },
+    {
+      "id": "run-b08-variability",
+      "arm": "original"
+    },
+    {
+      "id": "run-b08-candidate",
+      "arm": "simd"
+    },
+    {
+      "id": "run-b08-primary",
+      "arm": "original"
+    },
+    {
+      "id": "run-b09-candidate",
+      "arm": "simd"
+    },
+    {
+      "id": "run-b09-variability",
+      "arm": "original"
+    },
+    {
+      "id": "run-b09-primary",
+      "arm": "original"
+    },
+    {
+      "id": "run-b10-variability",
+      "arm": "original"
+    },
+    {
+      "id": "run-b10-candidate",
+      "arm": "simd"
+    },
+    {
+      "id": "run-b10-primary",
+      "arm": "original"
+    },
+    {
+      "id": "run-b11-candidate",
+      "arm": "simd"
+    },
+    {
+      "id": "run-b11-primary",
+      "arm": "original"
+    },
+    {
+      "id": "run-b11-variability",
+      "arm": "original"
+    },
+    {
+      "id": "run-b12-primary",
+      "arm": "original"
+    },
+    {
+      "id": "run-b12-candidate",
+      "arm": "simd"
+    },
+    {
+      "id": "run-b12-variability",
+      "arm": "original"
+    },
+    {
+      "id": "run-b13-primary",
+      "arm": "original"
+    },
+    {
+      "id": "run-b13-variability",
+      "arm": "original"
+    },
+    {
+      "id": "run-b13-candidate",
+      "arm": "simd"
+    },
+    {
+      "id": "run-b14-variability",
+      "arm": "original"
+    },
+    {
+      "id": "run-b14-primary",
+      "arm": "original"
+    },
+    {
+      "id": "run-b14-candidate",
+      "arm": "simd"
+    },
+    {
+      "id": "run-b15-primary",
+      "arm": "original"
+    },
+    {
+      "id": "run-b15-candidate",
+      "arm": "simd"
+    },
+    {
+      "id": "run-b15-variability",
+      "arm": "original"
+    },
+    {
+      "id": "run-b16-variability",
+      "arm": "original"
+    },
+    {
+      "id": "run-b16-candidate",
+      "arm": "simd"
+    },
+    {
+      "id": "run-b16-primary",
+      "arm": "original"
+    }
+  ],
+  "launcher_runtime_sha256": {
+    "Testing/dec07-expanded-simd/expanded_parity.py": "c5176b533bb8775b85cc63225f323b299d72ba423bdc7407dc11025e9fc70d25",
+    "diagnostics/dec04_heldout/train_run.py": "167bc0280d7b6b0718abebe332a12817a1d6faf0344610b7aae40226ce77070c",
+    "diagnostics/metal_contributor_trace_v1/run_common.py": "e2c92e9eeeeeb237147bd46bd7263a454d9602700c728e89b279cb96c1b1f0fd",
+    "diagnostics/metal_native_child_sort_v1/monitor.py": "1c6726adcf9d8c4a461eb806c1d756efe0f56ac3b0232f75821cff2743612a59",
+    "diagnostics/metal_native_child_sort_v1/native.py": "e6930c5f920b287f5747cb17f3306220b67da270eb92fc78fce055b590b584c1"
+  },
+  "evaluation": {
+    "development_cameras": [
+      "DSCF5592",
+      "DSCF5750",
+      "DSCF5828"
+    ],
+    "evaluator_sha256": "1eb47b981e96b624e07fa8191ed501768386d0523b1d22f00ee4ae3a5e2594c5",
+    "camera_manifest_sha256": "75433d51d52fce36ff871c7fb99d5f3fd463b4e67570f1910120879b8bc39d60",
+    "blocks": [
+      {
+        "primary": "run-b01-primary",
+        "variability": "run-b01-variability",
+        "candidate": "run-b01-candidate",
+        "run_order": [
+          "run-b01-candidate",
+          "run-b01-variability",
+          "run-b01-primary"
+        ]
+      },
+      {
+        "primary": "run-b02-primary",
+        "variability": "run-b02-variability",
+        "candidate": "run-b02-candidate",
+        "run_order": [
+          "run-b02-variability",
+          "run-b02-primary",
+          "run-b02-candidate"
+        ]
+      },
+      {
+        "primary": "run-b03-primary",
+        "variability": "run-b03-variability",
+        "candidate": "run-b03-candidate",
+        "run_order": [
+          "run-b03-candidate",
+          "run-b03-variability",
+          "run-b03-primary"
+        ]
+      },
+      {
+        "primary": "run-b04-primary",
+        "variability": "run-b04-variability",
+        "candidate": "run-b04-candidate",
+        "run_order": [
+          "run-b04-primary",
+          "run-b04-variability",
+          "run-b04-candidate"
+        ]
+      },
+      {
+        "primary": "run-b05-primary",
+        "variability": "run-b05-variability",
+        "candidate": "run-b05-candidate",
+        "run_order": [
+          "run-b05-candidate",
+          "run-b05-primary",
+          "run-b05-variability"
+        ]
+      },
+      {
+        "primary": "run-b06-primary",
+        "variability": "run-b06-variability",
+        "candidate": "run-b06-candidate",
+        "run_order": [
+          "run-b06-primary",
+          "run-b06-candidate",
+          "run-b06-variability"
+        ]
+      },
+      {
+        "primary": "run-b07-primary",
+        "variability": "run-b07-variability",
+        "candidate": "run-b07-candidate",
+        "run_order": [
+          "run-b07-variability",
+          "run-b07-primary",
+          "run-b07-candidate"
+        ]
+      },
+      {
+        "primary": "run-b08-primary",
+        "variability": "run-b08-variability",
+        "candidate": "run-b08-candidate",
+        "run_order": [
+          "run-b08-variability",
+          "run-b08-candidate",
+          "run-b08-primary"
+        ]
+      },
+      {
+        "primary": "run-b09-primary",
+        "variability": "run-b09-variability",
+        "candidate": "run-b09-candidate",
+        "run_order": [
+          "run-b09-candidate",
+          "run-b09-variability",
+          "run-b09-primary"
+        ]
+      },
+      {
+        "primary": "run-b10-primary",
+        "variability": "run-b10-variability",
+        "candidate": "run-b10-candidate",
+        "run_order": [
+          "run-b10-variability",
+          "run-b10-candidate",
+          "run-b10-primary"
+        ]
+      },
+      {
+        "primary": "run-b11-primary",
+        "variability": "run-b11-variability",
+        "candidate": "run-b11-candidate",
+        "run_order": [
+          "run-b11-candidate",
+          "run-b11-primary",
+          "run-b11-variability"
+        ]
+      },
+      {
+        "primary": "run-b12-primary",
+        "variability": "run-b12-variability",
+        "candidate": "run-b12-candidate",
+        "run_order": [
+          "run-b12-primary",
+          "run-b12-candidate",
+          "run-b12-variability"
+        ]
+      },
+      {
+        "primary": "run-b13-primary",
+        "variability": "run-b13-variability",
+        "candidate": "run-b13-candidate",
+        "run_order": [
+          "run-b13-primary",
+          "run-b13-variability",
+          "run-b13-candidate"
+        ]
+      },
+      {
+        "primary": "run-b14-primary",
+        "variability": "run-b14-variability",
+        "candidate": "run-b14-candidate",
+        "run_order": [
+          "run-b14-variability",
+          "run-b14-primary",
+          "run-b14-candidate"
+        ]
+      },
+      {
+        "primary": "run-b15-primary",
+        "variability": "run-b15-variability",
+        "candidate": "run-b15-candidate",
+        "run_order": [
+          "run-b15-primary",
+          "run-b15-candidate",
+          "run-b15-variability"
+        ]
+      },
+      {
+        "primary": "run-b16-primary",
+        "variability": "run-b16-variability",
+        "candidate": "run-b16-candidate",
+        "run_order": [
+          "run-b16-variability",
+          "run-b16-candidate",
+          "run-b16-primary"
+        ]
+      }
+    ],
+    "runtime_sha256": {
+      "Testing/dec07-expanded-simd/expanded_parity.py": "c5176b533bb8775b85cc63225f323b299d72ba423bdc7407dc11025e9fc70d25",
+      "diagnostics/metal_native_child_sort_v1/monitor.py": "1c6726adcf9d8c4a461eb806c1d756efe0f56ac3b0232f75821cff2743612a59",
+      "diagnostics/metal_native_child_sort_v1/native.py": "e6930c5f920b287f5747cb17f3306220b67da270eb92fc78fce055b590b584c1",
+      "diagnostics/metal_contributor_trace_v1/run_common.py": "e2c92e9eeeeeb237147bd46bd7263a454d9602700c728e89b279cb96c1b1f0fd",
+      "Production/diff_triangle_rasterization/__init__.py": "aab75b61ca819f5a76c0ad72e4a2e186b4742f0d9233efe2f29eac057a744125",
+      "Production/scene/cameras.py": "b84cde76a22a43c197a9a90230bfd3121e5ffd1af51e7972cacf3e7f2cf36e03",
+      "Production/scene/colmap_loader.py": "afc907a95905b4a2b0be2e41fa27fd2def747db4c229ddc31bfb43265c6a898f",
+      "Production/triangle_renderer/__init__.py": "9d036ffcd7f5e03160d126bef1af4064f2a42c403d4026fde409a2778e171899",
+      "Production/utils/general_utils.py": "e83bf298594aac5062f6281cd26ea13d0a14e372473f752f32d52140c45baf2c",
+      "Production/utils/graphics_utils.py": "231a679d1506bbd42da3d0b6d540673926c28211e29a4cba5a3a61e895e98ac9"
+    }
+  },
+  "confirmation": {
+    "seed": 30320261210,
+    "denominators": [
+      16,
+      48
+    ],
+    "source_hashes": {
+      "launch_campaign.py": "d98a6da897598cbc14f056ca71f42ffbca289c437cd443a58ddb3bff1df97c00",
+      "validate_campaign.py": "006a1fc638b2264b5de48d23bbe7dde1990a91030b882580eed3c8586c87d8af",
+      "evaluate_campaign.py": "1eb47b981e96b624e07fa8191ed501768386d0523b1d22f00ee4ae3a5e2594c5",
+      "score_campaign.py": "ac47596a92cc5c574bded39a1b288827256359c9716a4d1a16dcd1c27554f24c",
+      "confirmation.py": "44e7df60360c0d71259c216525ce4f0502383ad21fb7b3a174ce6163445cd4f6"
+    },
+    "mean_margin_db": -0.01,
+    "camera_floor_db": -0.05,
+    "required_wins": 12,
+    "retry": "once after documented pre-GPU deferral in the same slot"
+  }
+}

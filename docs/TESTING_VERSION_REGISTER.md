@@ -2,14 +2,14 @@
 
 **Architect-approved and assigned · December 7, 2026**
 
-This register covers 302 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
+This register covers 304 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
 
-- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T303`.
+- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T305`.
 - **Current revision** records an explicit `v1`, `v2`, or similar suffix already present in the folder name. A dash means the folder has no such suffix.
 - **Date** uses the run record when available, shown in America/Los_Angeles. Approximate dates come from named result files or matching logs. Undated rows require architect review. A folder's name can carry a campaign date while its recorded run occurred on another date.
 - **Experiment** comes from the run name and the linked research reports. Run numbers, native build tags, and variant suffixes retain their existing meanings.
 
-Of the 302 dated rows, 176 use run records or reports and 126 use file timestamps.
+Of the 304 dated rows, 178 use run records or reports and 126 use file timestamps.
 
 ## Review sources
 
@@ -369,6 +369,8 @@ Of the 302 dated rows, 176 use run records or reports and 126 use file timestamp
 | `TS-T300` | 2026-12-07 | Apple Silicon renderer public-source audit | — | `Testing/TS-T300_metal-public-source-audit` | `Testing/TS-T300_metal-public-source-audit` | Registered · INCOMPLETE | Experiment manifest |
 | `TS-T301` | 2026-12-08 | Native backward accumulation isolation | — | `Testing/TS-T301_backward-accumulation-isolation` | `Testing/TS-T301_backward-accumulation-isolation` | Registered · PASS | Experiment manifest |
 | `TS-T302` | 2026-12-08 | Controlled ten-step training continuation | — | `Testing/TS-T302_continued-training-equivalence` | `Testing/TS-T302_continued-training-equivalence` | Registered · INCOMPLETE | Experiment manifest |
+| `TS-T303` | 2026-12-10 | SIMD first-window training confirmation | — | `Testing/TS-T303_simd-training-confirmation` | `Testing/TS-T303_simd-training-confirmation` | Registered · INCOMPLETE | Experiment manifest |
+| `TS-T304` | 2026-12-10 | Atomic CPU checkpoint and resume prototype | — | `Testing/TS-T304_atomic-resume-cpu` | `Testing/TS-T304_atomic-resume-cpu` | Registered · INCOMPLETE | Experiment manifest |
 
 ## Containers and shared resources
 
