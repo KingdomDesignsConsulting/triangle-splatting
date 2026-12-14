@@ -392,8 +392,8 @@ Of the 327 dated rows, 201 use run records or reports and 126 use file timestamp
 | `TS-T323` | 2026-12-14 | Compensated powered coverage | — | `Testing/TS-T323_compensated-coverage` | `Testing/TS-T323_compensated-coverage` | Registered · PASS (bounded Metal fixtures) | Experiment protocol |
 | `TS-T324` | 2026-12-14 | Prepared immutable inference scene | — | `Testing/TS-T324_prepared-inference-scene` | `Testing/TS-T324_prepared-inference-scene` | Registered · PASS | Experiment protocol |
 | `TS-T325` | 2026-12-14 | Isolated offline rebuild and boundary controls | — | `Testing/TS-T325_clean-metal-fixture` | `Testing/TS-T325_clean-metal-fixture` | Registered · PASS | Experiment protocol |
-| `TS-T326` | 2026-12-14 | Standalone Metal error handling and explicit rollback | — | `Testing/TS-T326_metal-failure-rollback` | `Testing/TS-T326_metal-failure-rollback` | Registered · INCOMPLETE | Experiment protocol |
-| `TS-T327` | 2026-12-14 | Conservative ordered tile screen | — | `Testing/TS-T327_ordered-tile-screen` | `Testing/TS-T327_ordered-tile-screen` | Registered · INCOMPLETE | Experiment protocol |
+| `TS-T326` | 2026-12-14 | Standalone Metal error handling and explicit rollback | — | `Testing/TS-T326_metal-failure-rollback` | `Testing/TS-T326_metal-failure-rollback` | Registered · PASS | Experiment protocol |
+| `TS-T327` | 2026-12-14 | Conservative ordered tile screen | — | `Testing/TS-T327_ordered-tile-screen` | `Testing/TS-T327_ordered-tile-screen` | Registered · PASS | Experiment protocol |
 
 ## Containers and shared resources
 

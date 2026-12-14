@@ -1,0 +1,200 @@
+{
+  "id": "TS-T327",
+  "base": "fa930be6a90b15f3683d9627c68003e754ba7aa8",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "flags": [
+    "-std=c++20",
+    "-O2",
+    "-fno-fast-math",
+    "-fno-associative-math",
+    "-ffp-contract=off",
+    "-frounding-math",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "numpy": "2.4.6",
+  "seed": 7327,
+  "files": {
+    "PROTOCOL.md": "7bebd2972b1ab0b79f7967f7ba3f1421f2fcfc5c25c96b2a9d00434e500e71fb",
+    "ordered.cpp": "dc7a9600b0ae43aceb4def78fb239b4578615ac162eb7b188f731daa9f5eb5ce",
+    "screen.py": "2ac4146726397cbb4073905f04f9802d37a93c383277784dcee17ec09bc20e39",
+    "run.py": "782eb15c154b9e1da302fbd87a134e2360ffdf43e2f87a22eaf0a1f28ae7da78"
+  },
+  "binary": "f3d48374956f5698146b4d658446dcd93f44d7a178803e7417a9e39e1eaad02a",
+  "cases": [
+    {
+      "name": "seams",
+      "mode": "dense",
+      "width": 35,
+      "height": 33,
+      "n": 44,
+      "sha256": "80178462e0df7e41cac7678f0547cdc1803531a3c9f18a707bed4d031d2d6053"
+    },
+    {
+      "name": "empty",
+      "mode": "dense",
+      "width": 19,
+      "height": 5,
+      "n": 0,
+      "sha256": "08fcd90311c6b8d69f5ae8a5969a2900f2eef08ad08f85bbc285330d0b1e6dd0"
+    },
+    {
+      "name": "offscreen",
+      "mode": "dense",
+      "width": 17,
+      "height": 17,
+      "n": 2,
+      "sha256": "7147bd30127f1ebc9969da424812073b2ab5e5d55a14c113dd3030199d79d974"
+    },
+    {
+      "name": "random0",
+      "mode": "dense",
+      "width": 1,
+      "height": 1,
+      "n": 5,
+      "sha256": "c4505e58c08ba28f62ae5b5f7bfe6273844db98fd8e28f29fb8470eced633a65"
+    },
+    {
+      "name": "random1",
+      "mode": "dense",
+      "width": 16,
+      "height": 16,
+      "n": 100,
+      "sha256": "c4de548cd29e1016a92ea2edaaeaf925000d2ff99ecabdc1b5fb11d6c478e08a"
+    },
+    {
+      "name": "random2",
+      "mode": "dense",
+      "width": 17,
+      "height": 31,
+      "n": 137,
+      "sha256": "2336819d7fe9b73df66cb469f9b421503d94c9cf9e6d824c6be429c325933077"
+    },
+    {
+      "name": "random3",
+      "mode": "dense",
+      "width": 32,
+      "height": 33,
+      "n": 257,
+      "sha256": "f9e7fab20dfd7f2852e91fc595055ed6741cc45a47d3c1fb9d30f9b86e0139cb"
+    },
+    {
+      "name": "random4",
+      "mode": "dense",
+      "width": 53,
+      "height": 40,
+      "n": 193,
+      "sha256": "670c01e8929b145c7b906f16c830bb6a1b0a1349145b12523f479ba4e4f9b8ee"
+    },
+    {
+      "name": "random5",
+      "mode": "dense",
+      "width": 67,
+      "height": 49,
+      "n": 211,
+      "sha256": "8a9ad7f9acb8c01eb11abcf7e0092797712984e0890fdf64f0d2bcb146240008"
+    },
+    {
+      "name": "crowded",
+      "mode": "dense",
+      "width": 16,
+      "height": 16,
+      "n": 4097,
+      "sha256": "31a5dce0fecb2a290cae0078355a3217aaf2a496d08305a74014f9a13dd2dc3f"
+    },
+    {
+      "name": "scale",
+      "mode": "sparse",
+      "width": 780,
+      "height": 520,
+      "n": 276454,
+      "sha256": "c5885217b47696334a35ffc321452c8ed94154b07143ac2ab1765b9462774339"
+    },
+    {
+      "name": "dense_limit",
+      "mode": "over",
+      "width": 780,
+      "height": 520,
+      "n": 5188,
+      "sha256": "1677e1266135858af614fab903b4b87d6fe560070772f77aca44c1701a325d56"
+    },
+    {
+      "name": "nan_depth",
+      "mode": "invalid",
+      "width": 4,
+      "height": 4,
+      "n": 1,
+      "sha256": "032276cf3b252d1a03c92b51bdb96d14124461e048a614be6eacfc664692a574"
+    },
+    {
+      "name": "infinite_depth",
+      "mode": "invalid",
+      "width": 4,
+      "height": 4,
+      "n": 1,
+      "sha256": "47046cadce5e6c1b61a40e0354f4354b34f2ef4692886c40196f2b932c0e1b29"
+    },
+    {
+      "name": "unsafe_xy",
+      "mode": "invalid",
+      "width": 4,
+      "height": 4,
+      "n": 1,
+      "sha256": "077f5bd8d27dab838c59cd8ed44aa29ab332af89520263e6e51e8654c8e80daa"
+    },
+    {
+      "name": "nan_xy",
+      "mode": "invalid",
+      "width": 4,
+      "height": 4,
+      "n": 1,
+      "sha256": "3c01c808ee07bba47a5863b276d6e76cc388549143692e26d6a3aebb30a59c87"
+    },
+    {
+      "name": "flat",
+      "mode": "invalid",
+      "width": 2,
+      "height": 2,
+      "n": 1,
+      "sha256": "a8ccd1a08d72ac424adb4f668bd852c6613601ff99352b341ca1cf2a177961e7"
+    },
+    {
+      "name": "zero_width",
+      "mode": "invalid",
+      "width": 0,
+      "height": 10,
+      "n": 1,
+      "sha256": "bfe4e4269743401defb534a1dc88336848eabe2dc54a830ca457ccf8a95daefb"
+    },
+    {
+      "name": "zero_height",
+      "mode": "invalid",
+      "width": 1,
+      "height": 0,
+      "n": 1,
+      "sha256": "05ce83f34555d36965ef66e5d69b012145e6dee91b583090949a6e8903ab2dc6"
+    },
+    {
+      "name": "oversize",
+      "mode": "invalid",
+      "width": 781,
+      "height": 520,
+      "n": 1,
+      "sha256": "4f1c97a97a228fab819faf1b5127b3a9b78ee3b8284f7c8dee74598792f92f0f"
+    },
+    {
+      "name": "overflow",
+      "mode": "invalid",
+      "width": 4294967295,
+      "height": 4294967295,
+      "n": 1,
+      "sha256": "30107facb642bcd8b95f3045d1938ca38a7f4249cd56414028a092504223d65c"
+    }
+  ],
+  "usage": {
+    "total_bytes": 8532952,
+    "combined_peak_rss_bound": 230686720,
+    "seconds": 0.773271374986507
+  }
+}

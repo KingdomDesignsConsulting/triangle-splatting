@@ -1,0 +1,263 @@
+{
+  "audit_sha256": "7d43693b648274ad088b29580fa7c4e12e24a37e567aadb69513a8b424c3d67d",
+  "base": "4ae590ebfef36e5f3e67cc32c2fff0c8160f3ce0",
+  "bounded": {
+    "build_s": 150,
+    "evidence_bytes": 536870912,
+    "readiness_s": 500,
+    "worker_s": 240
+  },
+  "build": {
+    "dependencies": 1687,
+    "dependencies_sha256": "68f5361af28b367656a05a325bc8b4c84d51113eb076a24f445b5f28e025f5ee",
+    "elapsed_s": 1.6106415420072153,
+    "flags": [
+      "-arch",
+      "arm64",
+      "-std=c++20",
+      "-O2",
+      "-fobjc-arc",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ],
+    "linked": [
+      "CoreFoundation",
+      "Foundation",
+      "Metal",
+      "libSystem.B.dylib",
+      "libc++.1.dylib",
+      "libobjc.A.dylib"
+    ],
+    "manifest_sha256": "8a6027004362d515c22d2b37f2658f77ee752ae002ec2560f2e120502706cd7d",
+    "offline_library_sha256": "2b69f7c89913072e37eee6f75559fac365e1fc4a535cb23bdb90a20c9cb8230f",
+    "original_host_sha256": "d9919d3d2672e1ac17e820817538cacfc6d1a5c92b1f972573547d331dfc5631",
+    "patch_sha256": "49f6301946ef41c0f854cb91c3bfd3bcefc8b30c9cc6336ddb8cd34cf90e28fe",
+    "probe_sha256": "642c28342dff0d36b74312cbd2e5b6be4f39a94ee4540be49e36d3d06ba891a5",
+    "probe_source_sha256": "6d07b0a5ed432ea4e074da802818f2d21fa2983e3a30d70835483fce3628b385",
+    "replacement_sites": {
+      "command": 343,
+      "encoder": 344,
+      "geometry": 336,
+      "output": 340,
+      "queue": 342,
+      "readback": 359,
+      "selector": 322,
+      "status": 356
+    },
+    "stage_source_sha256": "81d3eee35b025314cccedc48c96672cf1701b4e76e8b76dce839fcf46fe520d9",
+    "toolchain": {
+      "SDKSettings.json": "82165b15ee21419d4cffaba8895797391b908ac9499ba70f561f3e1bd16758d6",
+      "clang++": "fc5e3cbba6ad54059295cad716aacb05ace8235f5f7a6031f1d8c15d24bd6d66",
+      "ld": "7f7041b1bb30e5e6a815a55edf374065d5c82e1ab93f84d5b6ed5656ded24bcf",
+      "otool": "bb522e392b7834c29ff579ba8c9259293229163e0fd28b7c64d323d7a858f9d4"
+    },
+    "unchanged_blend_sha256": "88050df6541d32a2a0651685d10cc9655076df693cce48e62d1f44a7db7fd460"
+  },
+  "execution": {
+    "all_oracle_checks": true,
+    "controller_sha256": "d344491daca0a627612854b0557a8d5a56acd1c77f2d764ae0923fb550705474",
+    "controls": {
+      "cpu": {
+        "backend_id": 0,
+        "rgba_words": [
+          "3eb504f3",
+          "00000000",
+          "00000000",
+          "3eb504f4"
+        ],
+        "stdout_bytes": 36,
+        "stdout_sha256": "2d852a59cec22d03dd9d282c4583b4c2bb5d75e67cd103c698020c4112022dcb",
+        "trace": "070c6045"
+      },
+      "offline": {
+        "backend_id": 1,
+        "rgba_words": [
+          "3eb504f3",
+          "00000000",
+          "00000000",
+          "3eb504f4"
+        ],
+        "stdout_bytes": 36,
+        "stdout_sha256": "a1a1ff784109e23a20e78ecd3226ec2b154eb99fbbf3a5e2e4e53fb659a7199a",
+        "trace": "070c6045"
+      }
+    },
+    "elapsed_s": 98.85619108309038,
+    "failures": [
+      {
+        "condition": "unavailable",
+        "cpu_byte_exact": true,
+        "diagnostic": "Metal unavailable (forced)",
+        "exit_code": 1,
+        "host": "original",
+        "offline_byte_exact": true,
+        "sequence": 5,
+        "stdout_bytes": 0
+      },
+      {
+        "condition": "unavailable",
+        "cpu_byte_exact": true,
+        "diagnostic": "Metal unavailable (forced)",
+        "exit_code": 1,
+        "host": "probe",
+        "offline_byte_exact": true,
+        "sequence": 8,
+        "stdout_bytes": 0
+      },
+      {
+        "condition": "geometry",
+        "cpu_byte_exact": true,
+        "diagnostic": "Metal buffer allocation failed",
+        "exit_code": 1,
+        "host": "probe",
+        "offline_byte_exact": true,
+        "sequence": 11,
+        "stdout_bytes": 0
+      },
+      {
+        "condition": "output",
+        "cpu_byte_exact": true,
+        "diagnostic": "Metal buffer allocation failed",
+        "exit_code": 1,
+        "host": "probe",
+        "offline_byte_exact": true,
+        "sequence": 14,
+        "stdout_bytes": 0
+      },
+      {
+        "condition": "queue",
+        "cpu_byte_exact": true,
+        "diagnostic": "Metal command creation failed",
+        "exit_code": 1,
+        "host": "probe",
+        "offline_byte_exact": true,
+        "sequence": 17,
+        "stdout_bytes": 0
+      },
+      {
+        "condition": "command",
+        "cpu_byte_exact": true,
+        "diagnostic": "Metal command creation failed",
+        "exit_code": 1,
+        "host": "probe",
+        "offline_byte_exact": true,
+        "sequence": 20,
+        "stdout_bytes": 0
+      },
+      {
+        "condition": "encoder",
+        "cpu_byte_exact": true,
+        "diagnostic": "Metal command creation failed",
+        "exit_code": 1,
+        "host": "probe",
+        "offline_byte_exact": true,
+        "sequence": 23,
+        "stdout_bytes": 0
+      },
+      {
+        "condition": "status",
+        "cpu_byte_exact": true,
+        "diagnostic": "Metal command: no diagnostic",
+        "exit_code": 1,
+        "host": "probe",
+        "offline_byte_exact": true,
+        "sequence": 26,
+        "stdout_bytes": 0
+      },
+      {
+        "condition": "readback",
+        "cpu_byte_exact": true,
+        "diagnostic": "Metal readback unavailable",
+        "exit_code": 1,
+        "host": "probe",
+        "offline_byte_exact": true,
+        "sequence": 29,
+        "stdout_bytes": 0
+      }
+    ],
+    "gates": {
+      "gpu_gate.json": "fd79fda96bcc237ed4b49b7825548b511f55457face0bfad5a5b7843f4384724",
+      "gpu_slow_gate.json": "d0a1632f947d4adc449b4899d56cb82236df62e43378a4ddeccbb4062bdb7d80"
+    },
+    "immediate_percent": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "inputs_sha256": "faa427bf51c0216587f01b5a261f2f22bcf5ea5d066a076fedac488c25e7324e",
+    "local_bytes": 718183,
+    "matched_controls": 8,
+    "paired_recoveries": 9,
+    "prior": {
+      "controller_sha256": "17669adad67dc7d4c4b42cfd3fb44252e3152f29bee32843b4c2f2535ddb523b",
+      "run": "offline-01",
+      "summary_sha256": "05e29a3641c441a6229b826101f2493b9ea930fd001347d36c010312c3b76fe7"
+    },
+    "requests": 35,
+    "run": "offline-01",
+    "status": "PASS",
+    "summary_sha256": "5f13b4ab26e86cad824b5d8dd844ed4a2f1feafcf6df496d15c199b59eba418e",
+    "unchanged_after": true,
+    "windows": [
+      {
+        "percent": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sha256": "d0a1632f947d4adc449b4899d56cb82236df62e43378a4ddeccbb4062bdb7d80",
+        "status": "CALM"
+      }
+    ],
+    "worker_s": 1.350013667019084
+  },
+  "experiment_id": "TS-T326",
+  "policy": "gpu-utilization-only-lt35-20261214",
+  "preflight_sha256": "e1ffd576eaeaae501cfb5d94c8e13901abc65049ec98d57921d0d81644aafff8",
+  "protocol_sha256": "7862eb0a130943824416756a04e7516c1eaead0d8ebb5871e04b0175698b7d00",
+  "revision": "1ff515df100e2e8abf8985d680143e55edbbcd7c",
+  "runner_sha256": "316e9de7885cc068ecd88d3a6f9752fe44731acd3ec80b0a8861b33de13e58df",
+  "scope": "One visible 1x1 triangle. Explicit recovery in separate CLI invocations only.",
+  "scripts": {
+    "build326.py": "96ce636e15de6ff59e3dad018da3340588de04534439cf063210a21f943ea2e1",
+    "common326.py": "9915b413718fe73f0d511c571c5bb2b18f138a6aac61278d3e5301c269e7a503",
+    "exercise326.py": "7f313f142bcdfc3186249c98fd4701c081df4cf73b345af071fdf4939743312b",
+    "tests326.py": "19a5e7d73c41a90dcd164779776bbc3d638793fe610bc590d9b12ca2cfd96e30"
+  },
+  "setup": {
+    "cpu_requests": 4,
+    "cpu_sha256": "80d346520ea1b5192d22059ff3543695da2350f40b36ad7ca8eb006d9032a9ab",
+    "expected_trace": "070c6045",
+    "mocked": {
+      "mocked_valid_requests": 35,
+      "rejected": [
+        "stdout",
+        "stderr",
+        "exit",
+        "signal",
+        "backend",
+        "trace",
+        "truncated",
+        "drift",
+        "red",
+        "green",
+        "alpha"
+      ],
+      "status": "PASS",
+      "test_sha256": "19a5e7d73c41a90dcd164779776bbc3d638793fe610bc590d9b12ca2cfd96e30"
+    },
+    "packet_bytes": 216,
+    "packet_sha256": "2e80b00bc12063386c8aaf1ee81c1635c04bece0036c7b932c15fb858fce2c66",
+    "tests_sha256": "a3bbdb20354d3d9cea72d61f7546df98527a5c79a3206d3277f6dbd962bf2d93"
+  },
+  "simulated": "Seven test-only substitutions and forced unavailability. No device faults or resource pressure."
+}

@@ -4070,8 +4070,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Pending TS-T325 offline pass. Private fault injection and explicit CPU recovery.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "Nine controlled failures passed with separate CLI recovery and redraw.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
@@ -4088,8 +4088,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Private CPU-only candidate selection and synthetic sparse capacity.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "Synthetic CPU tile selection PASS. Separate GPU and scene checks outstanding.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
