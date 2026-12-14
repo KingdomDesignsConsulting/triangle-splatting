@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T339",
+  "next_id": "TS-T340",
   "entries": [
     {
       "id": "TS-T001",
@@ -4304,6 +4304,27 @@
       "parent_ids": [
         "TS-T315",
         "TS-T310"
+      ]
+    },
+    {
+      "id": "TS-T339",
+      "original_path": "Testing/TS-T339_training-stage-profile",
+      "new_path": "Testing/TS-T339_training-stage-profile",
+      "proposed_path": "Testing/TS-T339_training-stage-profile",
+      "experiment": "Stock training stage profile",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Stock timing pending.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T338",
+        "TS-T315",
+        "TS-T305",
+        "TS-T301"
       ]
     }
   ]
