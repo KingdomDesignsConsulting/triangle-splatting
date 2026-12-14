@@ -1,0 +1,126 @@
+{
+  "experiment_id": "TS-T338",
+  "status": "PASS",
+  "role": "continuous",
+  "training_run": "continuous-train-01",
+  "training_receipt_sha256": "c8e209d1a881ca565dabb67e4d1a51267593114ce9dd7ecd2f5d35a614030fe7",
+  "training_gate_percent": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "states": {
+    "3098": "4e38dd38b7cd9fef0f990fc845985a0e1ea3b99773ae5d2fe63c6168b8d9906d",
+    "3099": "7dcb7c3802b82c8d442eaa3a0ad0ed74e83f33fd093cba86e919091d3015f2da",
+    "3100": "7e84770d98293d007e83d27bc9a479872ed0264b66995871bcc6f4a4d9605ba4",
+    "3207": "845edfe7bb3d8cc890daeed7286de1f1082b70004aabc4ceba375a713f0acb4d",
+    "3315": "7077d194f7f89a55cf228317ea7f0aa51d902e41ab30a512990e9793b275944b",
+    "3415": "90e05f4d681f28c30b49497bf7b4a7dd52c65d5327a2d109efe5a51e76a4ddf4",
+    "3416": "608a3692a859b92f773ae4e78cf495f12db098aa4f9a6e3af789e1199d088a1b",
+    "3417": "77c2d48ecb7371c6857d6fa370f296b617c78244e7cd8c0970a590bd20188517",
+    "3475": "2d2b62b7a6242923c2da93baade64177fe2917f88740a19d91087f6dde80f51d",
+    "3570": "4a8cfde2985ea258abe5d52d136fcecdd17071d4b14063ec8f805632614cc879",
+    "post_4000": "a09dd7a2c27e0b46569b0189ed96ea75d6cff530b5cf119f00de9b66e08af8f5",
+    "pre_4000": "7c0454e51cbf9eed70bd505bfaa89838d3c8fa21ddd8a28686099251d3593ff8"
+  },
+  "samples": {
+    "3098": {
+      "camera": "DSCF5580",
+      "pending": 217,
+      "adam": 3095
+    },
+    "3099": {
+      "camera": "DSCF5566",
+      "pending": 216,
+      "adam": 3096
+    },
+    "3100": {
+      "camera": "DSCF5798",
+      "pending": 215,
+      "adam": 3097
+    },
+    "3207": {
+      "camera": "DSCF5572",
+      "pending": 108,
+      "adam": 3204
+    },
+    "3315": {
+      "camera": "DSCF5678",
+      "pending": 0,
+      "adam": 3312
+    },
+    "3415": {
+      "camera": "DSCF5718",
+      "pending": 155,
+      "adam": 3412
+    },
+    "3416": {
+      "camera": "DSCF5566",
+      "pending": 154,
+      "adam": 3413
+    },
+    "3417": {
+      "camera": "DSCF5846",
+      "pending": 153,
+      "adam": 3414
+    },
+    "3475": {
+      "camera": "DSCF5611",
+      "pending": 95,
+      "adam": 3472
+    },
+    "3570": {
+      "camera": "DSCF5604",
+      "pending": 0,
+      "adam": 3567
+    },
+    "4000": {
+      "camera": "DSCF5834",
+      "pending": 80,
+      "adam": 3996
+    }
+  },
+  "views": [
+    "DSCF5566.JPG",
+    "DSCF5592.JPG",
+    "DSCF5618.JPG",
+    "DSCF5644.JPG",
+    "DSCF5671.JPG",
+    "DSCF5697.JPG",
+    "DSCF5723.JPG",
+    "DSCF5750.JPG",
+    "DSCF5776.JPG",
+    "DSCF5802.JPG",
+    "DSCF5828.JPG",
+    "DSCF5856.JPG"
+  ],
+  "adam_updates": 938,
+  "terminal_skip": true,
+  "restore_tensors": 35,
+  "verified_steps": 939,
+  "ordered_survivors": 123683,
+  "stock_loss_max_abs": 0.0004143565893173218,
+  "stock_loss_first_difference": 3064,
+  "stock_sha256": "b64c181b7ca42bc7baa1ba0513f88df125b659d476c0e422e2735ad7c9560d45",
+  "resources": {
+    "wall_seconds": 207.71806325006764,
+    "rss_peak_bytes": 1110917120,
+    "sampled_max": {
+      "mps_tensor_bytes": 1472021504,
+      "mps_driver_bytes": 2613460992
+    }
+  }
+}

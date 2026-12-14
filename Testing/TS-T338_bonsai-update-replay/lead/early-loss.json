@@ -1,0 +1,70 @@
+{
+  "first_mismatch": 3064,
+  "camera": "DSCF5736",
+  "scope": "logged training loss",
+  "rows": [
+    {
+      "iteration": 3062,
+      "camera": "DSCF5771",
+      "historical": 0.05498240143060684,
+      "replay": 0.05498240143060684,
+      "difference": 0.0
+    },
+    {
+      "iteration": 3063,
+      "camera": "DSCF5826",
+      "historical": 0.04552062600851059,
+      "replay": 0.04552062600851059,
+      "difference": 0.0
+    },
+    {
+      "iteration": 3064,
+      "camera": "DSCF5736",
+      "historical": 0.051832422614097595,
+      "replay": 0.051832426339387894,
+      "difference": 3.725290298461914e-09
+    },
+    {
+      "iteration": 3065,
+      "camera": "DSCF5835",
+      "historical": 0.07160620391368866,
+      "replay": 0.07160620391368866,
+      "difference": 0.0
+    },
+    {
+      "iteration": 3066,
+      "camera": "DSCF5735",
+      "historical": 0.04954696446657181,
+      "replay": 0.04954696446657181,
+      "difference": 0.0
+    },
+    {
+      "iteration": 3067,
+      "camera": "DSCF5743",
+      "historical": 0.05486283451318741,
+      "replay": 0.0548628568649292,
+      "difference": 2.2351741790771484e-08
+    },
+    {
+      "iteration": 3068,
+      "camera": "DSCF5854",
+      "historical": 0.05593110993504524,
+      "replay": 0.05593110993504524,
+      "difference": 0.0
+    },
+    {
+      "iteration": 3069,
+      "camera": "DSCF5831",
+      "historical": 0.049264464527368546,
+      "replay": 0.049264464527368546,
+      "difference": 0.0
+    }
+  ],
+  "max_absolute_difference": 0.0004143565893173218,
+  "proposed_checkpoints": [
+    3062,
+    3063,
+    3064,
+    3065
+  ]
+}
