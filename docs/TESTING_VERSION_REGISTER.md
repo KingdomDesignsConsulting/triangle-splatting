@@ -400,7 +400,7 @@ Of the 334 dated rows, 208 use run records or reports and 126 use file timestamp
 | `TS-T331` | 2026-12-14 | Native mixed density screen | — | `Testing/TS-T331_native-density-screen` | `Testing/TS-T331_native-density-screen` | Registered · FAIL | Experiment protocol |
 | `TS-T332` | 2026-12-14 | Adaptive native renderer selection | — | `Testing/TS-T332_adaptive-native-renderer` | `Testing/TS-T332_adaptive-native-renderer` | Registered · FAIL | Experiment protocol |
 | `TS-T333` | 2026-12-14 | Selector cost attribution | — | `Testing/TS-T333_selector-attribution` | `Testing/TS-T333_selector-attribution` | Registered · PASS | Experiment protocol |
-| `TS-T334` | 2026-12-14 | Interleaved selector controls | — | `Testing/TS-T334_interleaved-selector` | `Testing/TS-T334_interleaved-selector` | Registered · INCOMPLETE | Experiment protocol |
+| `TS-T334` | 2026-12-14 | Interleaved selector controls | — | `Testing/TS-T334_interleaved-selector` | `Testing/TS-T334_interleaved-selector` | Registered · PASS | Experiment protocol |
 
 ## Containers and shared resources
 

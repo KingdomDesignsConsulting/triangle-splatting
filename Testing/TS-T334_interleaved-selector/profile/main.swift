@@ -1,0 +1,388 @@
+import Foundation
+import Darwin
+import Metal
+import CryptoKit
+import TriangleKit
+import TriangleMetal
+
+typealias JSON = [String: Any]
+struct Failure: Error { let reason: String }
+func require(_ condition: Bool, _ message: String) throws {
+    if !condition { throw Failure(reason: message) }
+}
+func now() -> UInt64 { DispatchTime.now().uptimeNanoseconds }
+let started = now()
+func checkDeadline() throws {
+    try require(now() - started < 222_000_000_000, "worker budget")
+}
+func hash<T>(_ data: [T]) -> String {
+    let digest = data.withUnsafeBytes { SHA256.hash(data: $0) }
+    let digits = Array("0123456789abcdef".utf8)
+    var bytes = [UInt8]()
+    for byte in digest {
+        bytes.append(digits[Int(byte >> 4)])
+        bytes.append(digits[Int(byte & 15)])
+    }
+    return String(decoding: bytes, as: UTF8.self)
+}
+func identity<T: Encodable>(_ value: T) throws -> String {
+    let encoder = JSONEncoder()
+    encoder.outputFormatting = [.sortedKeys, .withoutEscapingSlashes]
+    return hash(Array(try encoder.encode(value)))
+}
+
+let seed: UInt32 = 334_202_612
+let poses = [
+    Camera(yaw: 0.11, pitch: -0.17, zoom: 0.74, target: [-0.08,0.09,-0.02]),
+    Camera(yaw: -0.24, pitch: 0.12, zoom: 1.63, target: [0.06,-0.01,0.07]),
+    Camera(yaw: 0.32, pitch: -0.09, zoom: 0.89, target: [-0.11,0.02,-0.05]),
+    Camera(yaw: -0.16, pitch: -0.11, zoom: 1.01, target: [0.02,-0.04,0.09]),
+    Camera(yaw: 0.19, pitch: 0.17, zoom: 1.51, target: [-0.05,0.07,-0.04]),
+    Camera(yaw: -0.27, pitch: 0.21, zoom: 0.97, target: [0.09,0.03,0.01])
+]
+func cloud(_ n: Int, _ state0: UInt32, _ extent: Float, _ radius: Float) -> [Triangle] {
+    var state = state0
+    func unit() -> Float {
+        state = state &* 1_664_525 &+ 1_013_904_223
+        return Float(state >> 8) / 16_777_216
+    }
+    var triangles = [Triangle]()
+    for _ in 0..<n {
+        let x = extent * (3.2 * unit() - 1.6), y = extent * (2 * unit() - 1), z = unit() - 0.5
+        let r = radius * (0.9 + 0.2 * unit())
+        let a = SIMD3(x - r, y - r, z), b = SIMD3(x + r, y - 0.6 * r, z)
+        let c = SIMD3(x + (unit() - 0.5) * r, y + r, z)
+        let color = SIMD3(unit(), unit(), unit())
+        let opacity = 0.25 + 0.75 * unit(), sigma = 0.5 + unit()
+        triangles.append(Triangle(a: a, b: b, c: c, color: color, opacity: opacity, sigma: sigma))
+    }
+    return triangles
+}
+
+struct Fixture {
+    let scene: Scene
+    let width, height, pose: Int
+    let key: String
+    init(_ base: Scene, _ width: Int, _ height: Int, _ pose: Int = 0, camera: Camera? = nil) {
+        self.width = width
+        self.height = height
+        self.pose = pose
+        var value = base
+        value.camera = camera ?? poses[pose]
+        scene = value
+        key = "\(base.name)-\(width)x\(height)-\(pose)"
+    }
+}
+
+let workloads = ["changing"]
+func fixtures() -> [Fixture] {
+    let scene = Scene(name:"changing",background:[0.04,0.08,0.12],triangles:cloud(128,seed,0.28,0.49))
+    return poses.indices.map { Fixture(scene,640,400,$0) }
+}
+
+// Tile-first oracle. Compare each rectangle to the inclusive first and last
+// pixel centers of this clipped tile. Never convert a vertex into a tile ID.
+struct Oracle {
+    let projected: Int
+    let offsets, ids: [UInt32]
+    var overflow: Bool { ids.count > 65_536 }
+    init(_ f: Fixture) throws {
+        let faces = try f.scene.projected(width: f.width, height: f.height)
+        projected = faces.count
+        var result = [UInt32](), starts = [UInt32(0)]
+        for y in stride(from: 0, to: f.height, by: 16) {
+            for x in stride(from: 0, to: f.width, by: 16) {
+                let right = min(f.width-1, x+15), bottom = min(f.height-1, y+15)
+                for (i, t) in faces.enumerated() {
+                    if floorf(min(t.a.x,t.b.x,t.c.x)) > Float(right) { continue }
+                    if ceilf(max(t.a.x,t.b.x,t.c.x)) < Float(x) { continue }
+                    if floorf(min(t.a.y,t.b.y,t.c.y)) > Float(bottom) { continue }
+                    if ceilf(max(t.a.y,t.b.y,t.c.y)) < Float(y) { continue }
+                    result.append(UInt32(i))
+                }
+                starts.append(UInt32(result.count))
+            }
+        }
+        offsets = starts
+        ids = result
+    }
+    var useTiles: Bool {
+        projected >= 64 && !overflow && ids.count * 4 <= (offsets.count - 1) * projected
+    }
+    func matches(_ renderer: TiledRenderer) -> Bool {
+        if overflow { return renderer.fallback && renderer.offsets.isEmpty && renderer.ids.isEmpty }
+        return !renderer.fallback && renderer.offsets == offsets && renderer.ids == ids
+    }
+}
+
+// The direct small-scene branch still goes through the original renderer,
+// whose projection validates the scene and dimensions before allocation.
+func selectTiles(_ scene: Scene, _ width: Int, _ height: Int) throws -> Bool {
+    guard scene.triangles.count >= 64 else { return false }
+    let records = try scene.projected(width:width,height:height)
+    guard records.count >= 64 else { return false }
+    var references = 0
+    for t in records {
+        let x0 = max(0,Int(floorf(min(t.a.x,t.b.x,t.c.x))))
+        let x1 = min(width-1,Int(ceilf(max(t.a.x,t.b.x,t.c.x))))
+        let y0 = max(0,Int(floorf(min(t.a.y,t.b.y,t.c.y))))
+        let y1 = min(height-1,Int(ceilf(max(t.a.y,t.b.y,t.c.y))))
+        if x0 <= x1 && y0 <= y1 {
+            references += (x1/16 - x0/16 + 1) * (y1/16 - y0/16 + 1)
+        }
+    }
+    let tiles = ((width + 15)/16) * ((height + 15)/16)
+    return references <= 65_536 && references <= (tiles * records.count)/4
+}
+
+func route(_ tiled: Bool) -> String { tiled ? "tiled" : "dense" }
+
+var boundaryTests = [JSON]()
+func testBoundaries() throws {
+    // Real projection and clipping with a margin inside the intended tiles.
+    for group in ["count","projected","quarter","cap"] {
+        for delta in -1...1 {
+            let width = group == "cap" ? 672 : 640, height = 400
+            func box(_ nx: Int, _ ny: Int) -> Triangle {
+                func v(_ x: Int, _ y: Int) -> SIMD3<Float> {
+                    SIMD3(Float(2*x-width+1)/Float(height),Float(height-1-2*y)/Float(height),0)
+                }
+                return Triangle(a:v(2,2),b:v(16*nx-3,2),c:v(2,16*ny-3),color:[1,0,0])
+            }
+            let faces: [Triangle], target: Int, expected: Bool
+            switch group {
+            case "quarter":
+                faces = Array(repeating:box(10,25),count:62) + [box(20,24),box(20+delta,1)]
+                target = 16000 + delta
+                expected = delta <= 0
+            case "cap":
+                faces = Array(repeating:box(16,16),count:254) + [box(25,20),box(12+delta,1)]
+                target = 65536 + delta
+                expected = delta <= 0
+            default:
+                target = 64 + delta
+                expected = delta >= 0
+                let point = Triangle(a:.zero,b:.zero,c:.zero,color:.zero)
+                faces = Array(repeating:box(1,1),count:target) +
+                        Array(repeating:point,count:group == "projected" ? 65-target : 0)
+            }
+            let scene = Scene(name:group,background:.zero,triangles:faces)
+            let oracle = try Oracle(Fixture(scene,width,height,camera:Camera()))
+            let tiled = try selectTiles(scene,width,height)
+            boundaryTests.append(["case":group,"count":faces.count,"projected":oracle.projected,
+                                  "references":oracle.ids.count,"tiles":oracle.offsets.count-1,
+                                  "route":route(tiled),"expected":route(expected)])
+            try require(oracle.ids.count == target && oracle.useTiles == expected && tiled == expected,
+                        "boundary " + group)
+        }
+    }
+}
+
+struct Memory {
+    let rss, driver: Int
+    init(_ device: MTLDevice) throws {
+        var info = mach_task_basic_info()
+        var count = mach_msg_type_number_t(MemoryLayout<mach_task_basic_info>.size / MemoryLayout<integer_t>.size)
+        let status = withUnsafeMutablePointer(to: &info) { ptr in
+            ptr.withMemoryRebound(to: integer_t.self, capacity: Int(count)) { memory in
+                task_info(mach_task_self_, task_flavor_t(MACH_TASK_BASIC_INFO), memory, &count)
+            }
+        }
+        try require(status == KERN_SUCCESS, "RSS unavailable")
+        rss = Int(info.resident_size)
+        driver = device.currentAllocatedSize
+    }
+}
+
+struct GPU {
+    let device: MTLDevice
+    let dense: MetalRenderer
+    let tiled: TiledRenderer
+    init() throws {
+        guard let d = MTLCreateSystemDefaultDevice() else { throw Failure(reason: "device unavailable") }
+        device = d
+        dense = try MetalRenderer(device: d)
+        tiled = try TiledRenderer(device: d)
+    }
+}
+
+struct Expected {
+    let fixture: Fixture
+    let oracle: Oracle
+    let digest: String
+}
+
+func maxDifference(_ a: [UInt8], _ b: [UInt8]) -> Int {
+    guard a.count == b.count else { return 256 }
+    var result = 0
+    for i in a.indices { result = max(result, abs(Int(a[i])-Int(b[i]))) }
+    return result
+}
+
+var rows = [JSON]()
+var cycles = [String:[Expected]]()
+func evaluate(_ f: Fixture, _ gpu: GPU?) throws {
+    try checkDeadline()
+    let workload = f.scene.name
+    let layers = 0
+    let oracle = try Oracle(f)
+    let cpu = try CPU.render(f.scene,width:f.width,height:f.height)
+    let selected = try selectTiles(f.scene,f.width,f.height)
+    var row: JSON = ["route":route(selected),"workload":workload, "broad_layers":layers, "key":f.key, "fixture":f.scene.name, "pose":f.pose,
+                     "width":f.width,"height":f.height, "scene_sha256":try identity(f.scene),
+                     "camera_sha256":try identity(f.scene.camera), "cpu_sha256":hash(cpu),
+                     "projected":oracle.projected, "references":oracle.ids.count,
+                     "offsets_sha256":hash(oracle.offsets), "ids_sha256":hash(oracle.ids),
+                     "overflow":oracle.overflow]
+    defer { rows.append(row) }
+    try require(cpu.count == 4*f.width*f.height && selected == oracle.useTiles, f.key)
+    guard let gpu else { return }
+    let dense = try gpu.dense.render(f.scene,width:f.width,height:f.height)
+    let adaptive = selected ? try gpu.tiled.render(f.scene,width:f.width,height:f.height)
+                            : try gpu.dense.render(f.scene,width:f.width,height:f.height)
+    let digest = hash(dense)
+    let denseDelta = maxDifference(cpu, dense), adaptiveDelta = maxDifference(cpu, adaptive)
+    let match = !selected || oracle.matches(gpu.tiled)
+    row["dense_sha256"] = digest
+    row["adaptive_sha256"] = hash(adaptive)
+    row["actual_offsets_sha256"] = hash(selected ? gpu.tiled.offsets : [])
+    row["actual_ids_sha256"] = hash(selected ? gpu.tiled.ids : [])
+    row["fallback"] = selected && gpu.tiled.fallback
+    row["lists_exact"] = match
+    row["cpu_dense_max"] = denseDelta
+    row["cpu_adaptive_max"] = adaptiveDelta
+    row["exact"] = dense == adaptive
+    try require(match && dense == adaptive && denseDelta <= 1 && adaptiveDelta <= 1, f.key + " parity")
+    cycles[workload, default: []].append(Expected(fixture:f,oracle:oracle,digest:digest))
+}
+
+enum Mode: String {
+    case dense, project, select, adaptive
+}
+
+struct Arm {
+    let workload, name: String
+    let initial: Memory
+    var routes = [String](), decisions = [String](), counts = [Int]()
+    var pose = [Int](), ms = [Double](), rss = [Int](), driver = [Int](), hashes = [String]()
+    var json: JSON {
+        ["workload":workload,"arm":name,"initial_rss":initial.rss,"initial_driver":initial.driver,"pose":pose,
+         "route":routes,"decision":decisions,"count":counts,"ms":ms,"rss":rss,"driver":driver,"sha256":hashes,"warmups":6]
+    }
+    mutating func draw(_ index: Int, _ gpu: GPU, mode: Mode) throws {
+        try checkDeadline()
+        let expected = cycles[workload]![index % 6], f = expected.fixture
+        let selecting = mode == .select || mode == .adaptive
+        let begin = now()
+        // The projection is an external TriangleKit call. Consume its returned
+        // count after timing to keep the work live without enumerating tiles.
+        let count = mode == .project ? try f.scene.projected(width:f.width,height:f.height).count : -1
+        let decision = selecting ? try selectTiles(f.scene,f.width,f.height) : false
+        let tiled = mode == .adaptive && decision
+        let pixels: [UInt8]
+        if tiled {
+            pixels = try gpu.tiled.render(f.scene,width:f.width,height:f.height)
+        } else {
+            pixels = try gpu.dense.render(f.scene,width:f.width,height:f.height)
+        }
+        let end = now()
+        let memory = try Memory(gpu.device)
+        let digest = hash(pixels)
+        routes.append(route(tiled))
+        counts.append(count)
+        decisions.append(selecting ? route(decision) : "none")
+        pose.append(f.pose)
+        ms.append(Double(end - begin) / 1e6)
+        rss.append(memory.rss)
+        driver.append(memory.driver)
+        hashes.append(digest)
+        try require(end > begin && f.pose == index % 6 && count == (mode == .project ? expected.oracle.projected : -1) &&
+                    decision == (selecting && expected.oracle.useTiles) &&
+                    tiled == (mode == .adaptive && expected.oracle.useTiles) &&
+                    digest == expected.digest && (!tiled || expected.oracle.matches(gpu.tiled)),
+                    "\(name) frame \(index) output or route")
+    }
+}
+
+let armNames = ["dense1","project1","select1","adaptive1","adaptive2","select2","project2","dense2"]
+let schedule: [String] = (0..<12).flatMap { round -> [String] in
+    let modes = ["dense","project","select","adaptive"]
+    let rotation = modes.dropFirst(round % 4) + modes.prefix(round % 4)
+    return rotation.map { $0 + "1" } + rotation.reversed().map { $0 + "2" }
+}
+func verifySchedule() throws {
+    try require(schedule.count == 96, "schedule length")
+    for (index,name) in schedule.enumerated() {
+        let round = index / 8, slot = index % 8
+        let position = (round + min(slot,7-slot)) % 4
+        try require(name == armNames[slot < 4 ? position : 7-position], "schedule order")
+    }
+}
+var arms = [Arm]()
+var executed = [String]()
+func measure(_ gpu: GPU, workload: String) throws {
+    for name in schedule {
+        guard let mode = Mode(rawValue:String(name.dropLast())), let id = armNames.firstIndex(of:name)
+        else { throw Failure(reason:"arm mode") }
+        if id == arms.count {
+            arms.append(Arm(workload:workload,name:name,initial:try Memory(gpu.device)))
+        }
+        let start = 30 * (executed.count / 8)
+        try require(id < arms.count && arms[id].name == name && arms[id].ms.count == start, "block order")
+        executed.append(name)
+        // One complete warmup cycle then four measured cycles per visit.
+        for i in start..<(start+30) {
+            try autoreleasepool { try arms[id].draw(i,gpu,mode:mode) }
+        }
+    }
+    try require(executed == schedule && arms.map { $0.name } == armNames &&
+                arms.allSatisfy { $0.ms.count == 360 }, "complete schedule")
+}
+
+let phase = CommandLine.arguments.last ?? ""
+var report: JSON = ["phase":phase, "seed":seed, "thresholds_ms":[50.0,33.33,16.67]]
+var code: Int32 = 0
+do {
+    try require(CommandLine.arguments.count == 3 && CommandLine.arguments[1] == "--phase" &&
+                ["cpu","parity"].contains(phase), "usage: --phase cpu|parity")
+    try verifySchedule()
+    try testBoundaries()
+    let gpu: GPU? = phase == "parity" ? try GPU() : nil
+    for f in fixtures() { try autoreleasepool { try evaluate(f,gpu) } }
+    try require(rows.count == 6, "fixture count")
+    for workload in workloads {
+        let subset = rows.filter { ($0["workload"] as? String) == workload }
+        try require(subset.compactMap { $0["pose"] as? Int } == Array(0..<6), "cycle order")
+        try require(subset.compactMap { $0["route"] as? String } ==
+                    ["tiled","dense","tiled","tiled","dense","tiled"], "changing routes")
+        try require(subset.allSatisfy { $0["projected"] as? Int == 128 }, "projected population")
+        for field in ["cpu_sha256","camera_sha256","scene_sha256"] {
+            try require(Set(subset.compactMap { $0[field] as? String }).count == 6, workload + " " + field)
+        }
+        if gpu != nil {
+            guard let cycle = cycles[workload] else { throw Failure(reason:"missing cycle") }
+            try require(cycle.map { $0.fixture.pose } == Array(0..<6) &&
+                        Set(cycle.map { $0.digest }).count == 6, workload + " frames")
+        }
+    }
+    if let gpu {
+        for workload in workloads {
+            try measure(gpu,workload:workload)
+        }
+    }
+    report["status"] = "PASS"
+    try checkDeadline()
+} catch {
+    report["status"] = "FAIL"
+    report["reason"] = (error as? Failure)?.reason ?? error.localizedDescription
+    code = 1
+}
+report["boundary_tests"] = boundaryTests
+report["rows"] = rows
+report["block_order"] = phase == "cpu" ? schedule : executed
+report["arms"] = arms.map { $0.json }
+report["duration_ms"] = Double(now()-started) / 1e6
+let output = try JSONSerialization.data(withJSONObject:report,options:[.sortedKeys,.withoutEscapingSlashes])
+print(String(decoding:output,as:UTF8.self))
+exit(code)
+

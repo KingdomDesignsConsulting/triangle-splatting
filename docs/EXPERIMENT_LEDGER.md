@@ -2,7 +2,7 @@
 
 | Date | Experiment | Result |
 |---|---|---|
-| 2026-12-14 | [TS-T334, Interleaved selector controls](../Testing/TS-T334_interleaved-selector/PROTOCOL.md) | Interleaved controls pending. |
+| 2026-12-14 | [TS-T334, Interleaved selector controls](../Testing/TS-T334_interleaved-selector/PROTOCOL.md) | [Result](../Testing/TS-T334_interleaved-selector/RESULT.md) Diagnostic execution passed. Adaptive median time fell 23.49% and 22.27% on the new mixed scene. Neither extra projection, selection nor previous route had a consistent measurable median cost on the two dense poses. |
 | 2026-12-14 | [TS-T333, Selector cost attribution](../Testing/TS-T333_selector-attribution/PROTOCOL.md) | [Result](../Testing/TS-T333_selector-attribution/RESULT.md) Diagnostic execution passed. Dense control drift blocked aggregate attribution. Neither dense pose showed a consistent median effect. |
 | 2026-12-14 | [TS-T332, Adaptive native renderer selection](../Testing/TS-T332_adaptive-native-renderer/PROTOCOL.md) | [Result](../Testing/TS-T332_adaptive-native-renderer/RESULT.md) All 24 images matched. Adaptive routing passed 11 of 16 comparisons. Changing views missed all four p95 gates and broad overlap missed one median gate. |
 | 2026-12-14 | [TS-T331, Native mixed density screen](../Testing/TS-T331_native-density-screen/PROTOCOL.md) | [Result](../Testing/TS-T331_native-density-screen/RESULT.md) 24 exact Metal images. Only 9 of 16 performance comparisons passed. Reject an unconditional switch. |

@@ -4220,8 +4220,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Interleaved controls pending.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "Diagnostic execution passed. Adaptive median time fell 23.49% and 22.27% on the new mixed scene. Neither extra projection, selection nor previous route had a consistent measurable median cost on the two dense poses.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
