@@ -1,0 +1,7 @@
+{
+  "status": "VERIFIED",
+  "verdict": "MISS",
+  "producer_sha256": "a06a81e80d7316dfb9aab03654f5b1f05a6531d9d7d663e10751108a44937a9a",
+  "independent_sha256": "2647693d69a81fb4887cf07fda3dd416e221bcfc135c144667ca39eae15b11bc",
+  "experiment_id": "TS-T341"
+}

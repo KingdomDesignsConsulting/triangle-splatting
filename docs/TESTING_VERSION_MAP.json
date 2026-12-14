@@ -4356,8 +4356,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Paired full-step trial pending.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "Custom SSIM reduced median full-step time by 5.66% and 3.12%. The second pair missed the 5% gate. Loss, p95 and memory checks passed.",
+      "phase_status": "FAIL",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [

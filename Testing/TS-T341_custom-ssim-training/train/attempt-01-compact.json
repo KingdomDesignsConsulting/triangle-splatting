@@ -1,0 +1,1821 @@
+{
+  "experiment_id": "TS-T341",
+  "run": "attempt-01",
+  "controller_sha256": "ce2e51c517e25d44e8f9f2289e8adaf14a724c6e4a5c01550d8f1056f894442d",
+  "protocol_sha256": "656d7359910318261ec5c73fd247b8b4c0978bf1a406ea9a5f9e599c1a3babd4",
+  "loss_sha256": "22fe01b659e7f7515ac08014b776a11018c4e9392c920521b7ebb6bfe96f7848",
+  "point_sha256": "94c856d5f1c5e5c980e1fc443294ff9315f08b26a0fc137e0a5521400f0cf5ad",
+  "report_script_sha256": "5d2ae9691ea49dba1bfd93c12b1561beaef1500aa535baf107f596dbff910dfc",
+  "roles": {
+    "A1": {
+      "result": {
+        "status": "COMPLETED",
+        "experiment_id": "TS-T341",
+        "role": "A1",
+        "run": "attempt-01",
+        "worker_seconds": 31.61569354101084,
+        "receipt_sha256": "2f3536e520e1f94c3d7336816e534c4b88eafb93d193c7ea96972d3d737a1151",
+        "elapsed_seconds": 121.8928908330854,
+        "charged_bytes": 102432746
+      },
+      "checkpoint_sha256": "96d6f971c22d1a75b00ad3adc65f46c3b623dec86892fb04c5042b4dba748d62",
+      "switch_sha256": "d3f905c1daf43096a520c4bd6d3069e89ef1a681013ccdef070c0dd599675845",
+      "options": {
+        "TRIANGLE_SSIM_CUSTOM_AUTOGRAD": "0",
+        "TRIANGLE_SSIM_FUSED": "0",
+        "TRIANGLE_NORMAL_CUSTOM_AUTOGRAD": "0",
+        "TRIANGLE_NORMAL_METAL_BACKWARD": "0"
+      },
+      "grad_fn": "MeanBackward0",
+      "first_elapsed_including_setup_s": 5.545927583007142,
+      "steady": {
+        "n": 40,
+        "median_ms": 161.18993744021282,
+        "p95_ms": 172.5800420041196,
+        "mean_ms": 163.0437927262392,
+        "updates_per_second": 6.133321503867756
+      },
+      "wall_seconds": 13.328276792075485,
+      "rss_peak_bytes": 2526216192,
+      "peak_sampled_mps_driver_bytes": 2611363840,
+      "peak_sampled_mps_tensor_bytes": 1436843264,
+      "windows": [
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "immediate": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "samples": [
+        {
+          "step": 3062,
+          "camera": "DSCF5771",
+          "loss": 0.05498240143060684,
+          "elapsed_ms": null,
+          "tensor_bytes": 1436843264,
+          "driver_bytes": 2602975232
+        },
+        {
+          "step": 3063,
+          "camera": "DSCF5826",
+          "loss": 0.04552062600851059,
+          "elapsed_ms": 157.67462505027652,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3064,
+          "camera": "DSCF5736",
+          "loss": 0.051832426339387894,
+          "elapsed_ms": 161.02987504564226,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3065,
+          "camera": "DSCF5835",
+          "loss": 0.07160620391368866,
+          "elapsed_ms": 168.96904190070927,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3066,
+          "camera": "DSCF5735",
+          "loss": 0.04954696446657181,
+          "elapsed_ms": 167.9219170473516,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3067,
+          "camera": "DSCF5743",
+          "loss": 0.0548628605902195,
+          "elapsed_ms": 161.23108298052102,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3068,
+          "camera": "DSCF5854",
+          "loss": 0.05593110993504524,
+          "elapsed_ms": 161.40637500211596,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3069,
+          "camera": "DSCF5831",
+          "loss": 0.049264468252658844,
+          "elapsed_ms": 166.51108302176,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3070,
+          "camera": "DSCF5761",
+          "loss": 0.05209977552294731,
+          "elapsed_ms": 164.15141697507352,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3071,
+          "camera": "DSCF5603",
+          "loss": 0.0442417748272419,
+          "elapsed_ms": 171.61587497685105,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3072,
+          "camera": "DSCF5807",
+          "loss": 0.04212384298443794,
+          "elapsed_ms": 166.23850003816187,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3073,
+          "camera": "DSCF5695",
+          "loss": 0.05549003556370735,
+          "elapsed_ms": 173.75091696158051,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3074,
+          "camera": "DSCF5815",
+          "loss": 0.04865427687764168,
+          "elapsed_ms": 166.98270803317428,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3075,
+          "camera": "DSCF5618",
+          "loss": 0.0422198623418808,
+          "elapsed_ms": 172.5184170063585,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3076,
+          "camera": "DSCF5726",
+          "loss": 0.05052664130926132,
+          "elapsed_ms": 171.20479105506092,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3077,
+          "camera": "DSCF5788",
+          "loss": 0.05692070722579956,
+          "elapsed_ms": 164.23791693523526,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3078,
+          "camera": "DSCF5595",
+          "loss": 0.04798545315861702,
+          "elapsed_ms": 165.3269169619307,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3079,
+          "camera": "DSCF5803",
+          "loss": 0.03905157372355461,
+          "elapsed_ms": 163.65520807448775,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3080,
+          "camera": "DSCF5793",
+          "loss": 0.04203341528773308,
+          "elapsed_ms": 155.4722919827327,
+          "tensor_bytes": 1433519616,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3081,
+          "camera": "DSCF5574",
+          "loss": 0.08146040141582489,
+          "elapsed_ms": 160.6638750527054,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3082,
+          "camera": "DSCF5585",
+          "loss": 0.06707693636417389,
+          "elapsed_ms": 158.25849992688745,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3083,
+          "camera": "DSCF5730",
+          "loss": 0.04647554084658623,
+          "elapsed_ms": 160.07391596212983,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3084,
+          "camera": "DSCF5852",
+          "loss": 0.045496825128793716,
+          "elapsed_ms": 162.55179210565984,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3085,
+          "camera": "DSCF5628",
+          "loss": 0.047137849032878876,
+          "elapsed_ms": 161.65699996054173,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3086,
+          "camera": "DSCF5707",
+          "loss": 0.05551214516162872,
+          "elapsed_ms": 163.63308299332857,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3087,
+          "camera": "DSCF5598",
+          "loss": 0.04839256405830383,
+          "elapsed_ms": 159.85029202420264,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3088,
+          "camera": "DSCF5657",
+          "loss": 0.07352998852729797,
+          "elapsed_ms": 165.06066697183996,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3089,
+          "camera": "DSCF5727",
+          "loss": 0.04190541058778763,
+          "elapsed_ms": 160.30600003432482,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3090,
+          "camera": "DSCF5681",
+          "loss": 0.06154392287135124,
+          "elapsed_ms": 166.0724999383092,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3091,
+          "camera": "DSCF5796",
+          "loss": 0.0385686419904232,
+          "elapsed_ms": 158.5452500730753,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3092,
+          "camera": "DSCF5823",
+          "loss": 0.045352596789598465,
+          "elapsed_ms": 160.11012496892363,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3093,
+          "camera": "DSCF5721",
+          "loss": 0.05900425836443901,
+          "elapsed_ms": 162.68829093314707,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3094,
+          "camera": "DSCF5625",
+          "loss": 0.043318361043930054,
+          "elapsed_ms": 162.87041699979454,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3095,
+          "camera": "DSCF5744",
+          "loss": 0.05481931194663048,
+          "elapsed_ms": 158.50458305794746,
+          "tensor_bytes": 1435683840,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3096,
+          "camera": "DSCF5811",
+          "loss": 0.05341368168592453,
+          "elapsed_ms": 155.23204195778817,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3097,
+          "camera": "DSCF5792",
+          "loss": 0.04242606461048126,
+          "elapsed_ms": 154.82020808849484,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3098,
+          "camera": "DSCF5580",
+          "loss": 0.07064728438854218,
+          "elapsed_ms": 158.6316250031814,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3099,
+          "camera": "DSCF5566",
+          "loss": 0.11541688442230225,
+          "elapsed_ms": 156.24716691672802,
+          "tensor_bytes": 1435683840,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3100,
+          "camera": "DSCF5798",
+          "loss": 0.03919505700469017,
+          "elapsed_ms": 203.361792024225,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3101,
+          "camera": "DSCF5674",
+          "loss": 0.05540945380926132,
+          "elapsed_ms": 165.54037504829466,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3102,
+          "camera": "DSCF5731",
+          "loss": 0.04471000283956528,
+          "elapsed_ms": 158.32808299455792,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3103,
+          "camera": "DSCF5833",
+          "loss": 0.06350154429674149,
+          "elapsed_ms": 160.7228749198839,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3104,
+          "camera": "DSCF5855",
+          "loss": 0.057936057448387146,
+          "elapsed_ms": 157.97575004398823,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3105,
+          "camera": "DSCF5713",
+          "loss": 0.06330207735300064,
+          "elapsed_ms": 157.75816701352596,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3106,
+          "camera": "DSCF5658",
+          "loss": 0.06989967823028564,
+          "elapsed_ms": 163.49412500858307,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3107,
+          "camera": "DSCF5612",
+          "loss": 0.06365713477134705,
+          "elapsed_ms": 157.90833299979568,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3108,
+          "camera": "DSCF5587",
+          "loss": 0.07208371162414551,
+          "elapsed_ms": 156.48416697513312,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3109,
+          "camera": "DSCF5591",
+          "loss": 0.05405783653259277,
+          "elapsed_ms": 159.2457500519231,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        }
+      ]
+    },
+    "C1": {
+      "result": {
+        "status": "COMPLETED",
+        "experiment_id": "TS-T341",
+        "role": "C1",
+        "run": "attempt-01",
+        "worker_seconds": 31.260789917083457,
+        "receipt_sha256": "7ca0389a7afd2f41b3757be8733d5bd1ffef7c952325402a3efba185792d4176",
+        "elapsed_seconds": 121.55867420800496,
+        "charged_bytes": 204469635
+      },
+      "checkpoint_sha256": "a7cf8ee2afa5a9e9db712a9d2c24e7c63bed7ed41d24d36a06daab0db4521161",
+      "switch_sha256": "1593a1262bb59d9ed64086f940c654dc87a6194f2c4f6fc8c73b3c5cb0296e1f",
+      "options": {
+        "TRIANGLE_SSIM_CUSTOM_AUTOGRAD": "1",
+        "TRIANGLE_SSIM_FUSED": "0",
+        "TRIANGLE_NORMAL_CUSTOM_AUTOGRAD": "0",
+        "TRIANGLE_NORMAL_METAL_BACKWARD": "0"
+      },
+      "grad_fn": "_SSIMCustomAutogradBackward",
+      "first_elapsed_including_setup_s": 5.574182709096931,
+      "steady": {
+        "n": 40,
+        "median_ms": 152.07206248305738,
+        "p95_ms": 157.96864824951626,
+        "mean_ms": 153.33928644831758,
+        "updates_per_second": 6.521485935941447
+      },
+      "wall_seconds": 12.886371500091627,
+      "rss_peak_bytes": 2494513152,
+      "peak_sampled_mps_driver_bytes": 2611396608,
+      "peak_sampled_mps_tensor_bytes": 1438928640,
+      "windows": [
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "immediate": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "samples": [
+        {
+          "step": 3062,
+          "camera": "DSCF5771",
+          "loss": 0.05498379468917847,
+          "elapsed_ms": null,
+          "tensor_bytes": 1436843264,
+          "driver_bytes": 2603008000
+        },
+        {
+          "step": 3063,
+          "camera": "DSCF5826",
+          "loss": 0.045521803200244904,
+          "elapsed_ms": 150.07779095321894,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3064,
+          "camera": "DSCF5736",
+          "loss": 0.05183311551809311,
+          "elapsed_ms": 152.55370899103582,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3065,
+          "camera": "DSCF5835",
+          "loss": 0.07160664349794388,
+          "elapsed_ms": 158.83291605859995,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3066,
+          "camera": "DSCF5735",
+          "loss": 0.04954764246940613,
+          "elapsed_ms": 149.7312089195475,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3067,
+          "camera": "DSCF5743",
+          "loss": 0.05486370250582695,
+          "elapsed_ms": 150.1812080387026,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3068,
+          "camera": "DSCF5854",
+          "loss": 0.05593246966600418,
+          "elapsed_ms": 151.25533298123628,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3069,
+          "camera": "DSCF5831",
+          "loss": 0.049265600740909576,
+          "elapsed_ms": 151.63008403033018,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3070,
+          "camera": "DSCF5761",
+          "loss": 0.05210115388035774,
+          "elapsed_ms": 147.75054098572582,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3071,
+          "camera": "DSCF5603",
+          "loss": 0.044242098927497864,
+          "elapsed_ms": 152.7592500206083,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3072,
+          "camera": "DSCF5807",
+          "loss": 0.042125403881073,
+          "elapsed_ms": 151.67670894879848,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3073,
+          "camera": "DSCF5695",
+          "loss": 0.05549030378460884,
+          "elapsed_ms": 156.71183308586478,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3074,
+          "camera": "DSCF5815",
+          "loss": 0.048656437546014786,
+          "elapsed_ms": 150.43912490364164,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3075,
+          "camera": "DSCF5618",
+          "loss": 0.04222026467323303,
+          "elapsed_ms": 154.65250005945563,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3076,
+          "camera": "DSCF5726",
+          "loss": 0.05052706599235535,
+          "elapsed_ms": 152.8422919800505,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3077,
+          "camera": "DSCF5788",
+          "loss": 0.0569230355322361,
+          "elapsed_ms": 146.55204105656594,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3078,
+          "camera": "DSCF5595",
+          "loss": 0.047985438257455826,
+          "elapsed_ms": 153.23249995708466,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3079,
+          "camera": "DSCF5803",
+          "loss": 0.03905358165502548,
+          "elapsed_ms": 150.75837494805455,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3080,
+          "camera": "DSCF5793",
+          "loss": 0.0420343242585659,
+          "elapsed_ms": 147.20541704446077,
+          "tensor_bytes": 1433519872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3081,
+          "camera": "DSCF5574",
+          "loss": 0.08146169036626816,
+          "elapsed_ms": 152.07529196050018,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3082,
+          "camera": "DSCF5585",
+          "loss": 0.06707816570997238,
+          "elapsed_ms": 151.4545000391081,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3083,
+          "camera": "DSCF5730",
+          "loss": 0.04647548496723175,
+          "elapsed_ms": 151.3649580301717,
+          "tensor_bytes": 1438928640,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3084,
+          "camera": "DSCF5852",
+          "loss": 0.04549771174788475,
+          "elapsed_ms": 150.93687491025776,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3085,
+          "camera": "DSCF5628",
+          "loss": 0.047137849032878876,
+          "elapsed_ms": 153.58304209075868,
+          "tensor_bytes": 1438928640,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3086,
+          "camera": "DSCF5707",
+          "loss": 0.055512480437755585,
+          "elapsed_ms": 154.28904094733298,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3087,
+          "camera": "DSCF5598",
+          "loss": 0.04839199408888817,
+          "elapsed_ms": 152.40320900920779,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3088,
+          "camera": "DSCF5657",
+          "loss": 0.07352759689092636,
+          "elapsed_ms": 156.67175000999123,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3089,
+          "camera": "DSCF5727",
+          "loss": 0.041903529316186905,
+          "elapsed_ms": 152.77870802674443,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3090,
+          "camera": "DSCF5681",
+          "loss": 0.06154091656208038,
+          "elapsed_ms": 157.94304199516773,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3091,
+          "camera": "DSCF5796",
+          "loss": 0.03857032582163811,
+          "elapsed_ms": 149.30595795158297,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3092,
+          "camera": "DSCF5823",
+          "loss": 0.04535738378763199,
+          "elapsed_ms": 152.78066706378013,
+          "tensor_bytes": 1433519872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3093,
+          "camera": "DSCF5721",
+          "loss": 0.059007853269577026,
+          "elapsed_ms": 153.84420799091458,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3094,
+          "camera": "DSCF5625",
+          "loss": 0.0433194600045681,
+          "elapsed_ms": 155.418207985349,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3095,
+          "camera": "DSCF5744",
+          "loss": 0.0548284649848938,
+          "elapsed_ms": 150.69495898205787,
+          "tensor_bytes": 1438928640,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3096,
+          "camera": "DSCF5811",
+          "loss": 0.05341131240129471,
+          "elapsed_ms": 149.04895797371864,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3097,
+          "camera": "DSCF5792",
+          "loss": 0.04242156073451042,
+          "elapsed_ms": 148.17000005859882,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3098,
+          "camera": "DSCF5580",
+          "loss": 0.07064682990312576,
+          "elapsed_ms": 152.00191701296717,
+          "tensor_bytes": 1433519872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3099,
+          "camera": "DSCF5566",
+          "loss": 0.11541738361120224,
+          "elapsed_ms": 150.2507079858333,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3100,
+          "camera": "DSCF5798",
+          "loss": 0.03919576480984688,
+          "elapsed_ms": 199.79362492449582,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3101,
+          "camera": "DSCF5674",
+          "loss": 0.05541279911994934,
+          "elapsed_ms": 158.45516708213836,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3102,
+          "camera": "DSCF5731",
+          "loss": 0.044717900454998016,
+          "elapsed_ms": 150.87358292657882,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3103,
+          "camera": "DSCF5833",
+          "loss": 0.06350164115428925,
+          "elapsed_ms": 153.31299998797476,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3104,
+          "camera": "DSCF5855",
+          "loss": 0.057934947311878204,
+          "elapsed_ms": 152.06883300561458,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3105,
+          "camera": "DSCF5713",
+          "loss": 0.06328659504652023,
+          "elapsed_ms": 151.65508398786187,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3106,
+          "camera": "DSCF5658",
+          "loss": 0.0698985606431961,
+          "elapsed_ms": 155.50283307675272,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3107,
+          "camera": "DSCF5612",
+          "loss": 0.06364995241165161,
+          "elapsed_ms": 151.04420797433704,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3108,
+          "camera": "DSCF5587",
+          "loss": 0.07209493219852448,
+          "elapsed_ms": 148.2936249813065,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3109,
+          "camera": "DSCF5591",
+          "loss": 0.05405358597636223,
+          "elapsed_ms": 152.97491697128862,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        }
+      ]
+    },
+    "C2": {
+      "result": {
+        "status": "COMPLETED",
+        "experiment_id": "TS-T341",
+        "role": "C2",
+        "run": "attempt-01",
+        "worker_seconds": 31.36720991600305,
+        "receipt_sha256": "cba17cc2f19e3c67d52eeba887b43e2afceddf940434409bc13f2fed93770fe3",
+        "elapsed_seconds": 166.70674233301543,
+        "charged_bytes": 306504888
+      },
+      "checkpoint_sha256": "0e2f53bca52db4842334382e2736a26fe4b55cc3285c59e1d3fb730cfdb88cf6",
+      "switch_sha256": "3f3ac061ee066cb22f319a6b23f26b70dc46b60e98b4cc9eb4fd19f399183d19",
+      "options": {
+        "TRIANGLE_SSIM_CUSTOM_AUTOGRAD": "1",
+        "TRIANGLE_SSIM_FUSED": "0",
+        "TRIANGLE_NORMAL_CUSTOM_AUTOGRAD": "0",
+        "TRIANGLE_NORMAL_METAL_BACKWARD": "0"
+      },
+      "grad_fn": "_SSIMCustomAutogradBackward",
+      "first_elapsed_including_setup_s": 5.514285083045252,
+      "steady": {
+        "n": 40,
+        "median_ms": 155.60897899558768,
+        "p95_ms": 163.94562986679375,
+        "mean_ms": 156.6674364497885,
+        "updates_per_second": 6.3829473607331115
+      },
+      "wall_seconds": 12.987958832993172,
+      "rss_peak_bytes": 2520449024,
+      "peak_sampled_mps_driver_bytes": 2611396608,
+      "peak_sampled_mps_tensor_bytes": 1438928640,
+      "windows": [
+        [
+          95
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "immediate": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "samples": [
+        {
+          "step": 3062,
+          "camera": "DSCF5771",
+          "loss": 0.05498379468917847,
+          "elapsed_ms": null,
+          "tensor_bytes": 1436843264,
+          "driver_bytes": 2603008000
+        },
+        {
+          "step": 3063,
+          "camera": "DSCF5826",
+          "loss": 0.045521803200244904,
+          "elapsed_ms": 149.3549169972539,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3064,
+          "camera": "DSCF5736",
+          "loss": 0.05183311551809311,
+          "elapsed_ms": 153.16529106348753,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3065,
+          "camera": "DSCF5835",
+          "loss": 0.07160663604736328,
+          "elapsed_ms": 161.0441249795258,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3066,
+          "camera": "DSCF5735",
+          "loss": 0.04954765737056732,
+          "elapsed_ms": 157.51779195852578,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3067,
+          "camera": "DSCF5743",
+          "loss": 0.05486365780234337,
+          "elapsed_ms": 156.99770802166313,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3068,
+          "camera": "DSCF5854",
+          "loss": 0.05593246966600418,
+          "elapsed_ms": 156.1413339804858,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3069,
+          "camera": "DSCF5831",
+          "loss": 0.049265600740909576,
+          "elapsed_ms": 159.1457499889657,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3070,
+          "camera": "DSCF5761",
+          "loss": 0.05210113897919655,
+          "elapsed_ms": 155.6099159643054,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3071,
+          "camera": "DSCF5603",
+          "loss": 0.0442420095205307,
+          "elapsed_ms": 163.86995906941593,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3072,
+          "camera": "DSCF5807",
+          "loss": 0.042125456035137177,
+          "elapsed_ms": 158.6445829598233,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3073,
+          "camera": "DSCF5695",
+          "loss": 0.05549017712473869,
+          "elapsed_ms": 165.38337501697242,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3074,
+          "camera": "DSCF5815",
+          "loss": 0.0486564040184021,
+          "elapsed_ms": 155.82216705661267,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3075,
+          "camera": "DSCF5618",
+          "loss": 0.04222028702497482,
+          "elapsed_ms": 160.03824991639704,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3076,
+          "camera": "DSCF5726",
+          "loss": 0.05052708089351654,
+          "elapsed_ms": 160.7820000499487,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3077,
+          "camera": "DSCF5788",
+          "loss": 0.05692310631275177,
+          "elapsed_ms": 156.01295803207904,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3078,
+          "camera": "DSCF5595",
+          "loss": 0.04798544943332672,
+          "elapsed_ms": 160.9266248997301,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3079,
+          "camera": "DSCF5803",
+          "loss": 0.039053287357091904,
+          "elapsed_ms": 160.39329208433628,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3080,
+          "camera": "DSCF5793",
+          "loss": 0.04203407093882561,
+          "elapsed_ms": 154.78199999779463,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3081,
+          "camera": "DSCF5574",
+          "loss": 0.08146162331104279,
+          "elapsed_ms": 159.5005829585716,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3082,
+          "camera": "DSCF5585",
+          "loss": 0.0670783594250679,
+          "elapsed_ms": 157.48812502715737,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3083,
+          "camera": "DSCF5730",
+          "loss": 0.046475596725940704,
+          "elapsed_ms": 155.60804202686995,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3084,
+          "camera": "DSCF5852",
+          "loss": 0.045498527586460114,
+          "elapsed_ms": 157.3543749982491,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3085,
+          "camera": "DSCF5628",
+          "loss": 0.04713789373636246,
+          "elapsed_ms": 158.1976249581203,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3086,
+          "camera": "DSCF5707",
+          "loss": 0.05551318824291229,
+          "elapsed_ms": 154.24108295701444,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3087,
+          "camera": "DSCF5598",
+          "loss": 0.04839419946074486,
+          "elapsed_ms": 151.55808301642537,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3088,
+          "camera": "DSCF5657",
+          "loss": 0.07352852821350098,
+          "elapsed_ms": 157.77041704859585,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3089,
+          "camera": "DSCF5727",
+          "loss": 0.041903868317604065,
+          "elapsed_ms": 153.7140419241041,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3090,
+          "camera": "DSCF5681",
+          "loss": 0.06154068559408188,
+          "elapsed_ms": 157.57970802951604,
+          "tensor_bytes": 1433519872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3091,
+          "camera": "DSCF5796",
+          "loss": 0.03857199847698212,
+          "elapsed_ms": 150.7862500147894,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3092,
+          "camera": "DSCF5823",
+          "loss": 0.04535911604762077,
+          "elapsed_ms": 153.84133299812675,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3093,
+          "camera": "DSCF5721",
+          "loss": 0.05900057032704353,
+          "elapsed_ms": 154.7900839941576,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3094,
+          "camera": "DSCF5625",
+          "loss": 0.04331812635064125,
+          "elapsed_ms": 156.97437501512468,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3095,
+          "camera": "DSCF5744",
+          "loss": 0.05482488125562668,
+          "elapsed_ms": 151.2200830038637,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3096,
+          "camera": "DSCF5811",
+          "loss": 0.053412675857543945,
+          "elapsed_ms": 150.0101670389995,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3097,
+          "camera": "DSCF5792",
+          "loss": 0.04242028295993805,
+          "elapsed_ms": 148.41158292256296,
+          "tensor_bytes": 1438928640,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3098,
+          "camera": "DSCF5580",
+          "loss": 0.07064807415008545,
+          "elapsed_ms": 152.47475006617606,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3099,
+          "camera": "DSCF5566",
+          "loss": 0.11541614681482315,
+          "elapsed_ms": 150.41587501764297,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3100,
+          "camera": "DSCF5798",
+          "loss": 0.03920116275548935,
+          "elapsed_ms": 198.7563750008121,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3101,
+          "camera": "DSCF5674",
+          "loss": 0.055411018431186676,
+          "elapsed_ms": 160.23541695903987,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3102,
+          "camera": "DSCF5731",
+          "loss": 0.04472257196903229,
+          "elapsed_ms": 152.15754101518542,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3103,
+          "camera": "DSCF5833",
+          "loss": 0.06351106613874435,
+          "elapsed_ms": 155.27929202653468,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3104,
+          "camera": "DSCF5855",
+          "loss": 0.05793490633368492,
+          "elapsed_ms": 152.86599996034056,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3105,
+          "camera": "DSCF5713",
+          "loss": 0.06330537796020508,
+          "elapsed_ms": 152.44470804464072,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3106,
+          "camera": "DSCF5658",
+          "loss": 0.06989540904760361,
+          "elapsed_ms": 156.2265419634059,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3107,
+          "camera": "DSCF5612",
+          "loss": 0.06365411728620529,
+          "elapsed_ms": 152.25266700144857,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3108,
+          "camera": "DSCF5587",
+          "loss": 0.07209715992212296,
+          "elapsed_ms": 149.6725829783827,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611396608
+        },
+        {
+          "step": 3109,
+          "camera": "DSCF5591",
+          "loss": 0.05405876785516739,
+          "elapsed_ms": 152.60462497826666,
+          "tensor_bytes": 1438927872,
+          "driver_bytes": 2611396608
+        }
+      ]
+    },
+    "A2": {
+      "result": {
+        "status": "COMPLETED",
+        "experiment_id": "TS-T341",
+        "role": "A2",
+        "run": "attempt-01",
+        "worker_seconds": 31.501072708982974,
+        "receipt_sha256": "c648f4a401f808f7ceb0f40b00b5b40c18f0034efa1566458e74ec87a60d0bea",
+        "elapsed_seconds": 121.80975362507161,
+        "charged_bytes": 408539304
+      },
+      "checkpoint_sha256": "43c7f73af35c2cf86ecc480ba1f279268a74542accd9d653e6057d38c1431912",
+      "switch_sha256": "84bfb7623fc15f0e5ba8df3b7c951b658008227f7acdc197f786c0b3cb16683e",
+      "options": {
+        "TRIANGLE_SSIM_CUSTOM_AUTOGRAD": "0",
+        "TRIANGLE_SSIM_FUSED": "0",
+        "TRIANGLE_NORMAL_CUSTOM_AUTOGRAD": "0",
+        "TRIANGLE_NORMAL_METAL_BACKWARD": "0"
+      },
+      "grad_fn": "MeanBackward0",
+      "first_elapsed_including_setup_s": 5.537545749917626,
+      "steady": {
+        "n": 40,
+        "median_ms": 160.6232500053011,
+        "p95_ms": 166.1431351385545,
+        "mean_ms": 161.74515415041242,
+        "updates_per_second": 6.182565439147966
+      },
+      "wall_seconds": 13.24343366699759,
+      "rss_peak_bytes": 2512896000,
+      "peak_sampled_mps_driver_bytes": 2611363840,
+      "peak_sampled_mps_tensor_bytes": 1436843264,
+      "windows": [
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "immediate": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "samples": [
+        {
+          "step": 3062,
+          "camera": "DSCF5771",
+          "loss": 0.05498240143060684,
+          "elapsed_ms": null,
+          "tensor_bytes": 1436843264,
+          "driver_bytes": 2602975232
+        },
+        {
+          "step": 3063,
+          "camera": "DSCF5826",
+          "loss": 0.04552062600851059,
+          "elapsed_ms": 157.1875000372529,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3064,
+          "camera": "DSCF5736",
+          "loss": 0.051832422614097595,
+          "elapsed_ms": 160.81849997863173,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3065,
+          "camera": "DSCF5835",
+          "loss": 0.07160620391368866,
+          "elapsed_ms": 167.99708304461092,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3066,
+          "camera": "DSCF5735",
+          "loss": 0.04954696446657181,
+          "elapsed_ms": 159.8733749706298,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3067,
+          "camera": "DSCF5743",
+          "loss": 0.054862845689058304,
+          "elapsed_ms": 158.38879195507616,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3068,
+          "camera": "DSCF5854",
+          "loss": 0.05593110993504524,
+          "elapsed_ms": 158.98070810362697,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3069,
+          "camera": "DSCF5831",
+          "loss": 0.049264464527368546,
+          "elapsed_ms": 158.7628339184448,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3070,
+          "camera": "DSCF5761",
+          "loss": 0.05209978297352791,
+          "elapsed_ms": 154.37750006094575,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3071,
+          "camera": "DSCF5603",
+          "loss": 0.0442417711019516,
+          "elapsed_ms": 160.93533299863338,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3072,
+          "camera": "DSCF5807",
+          "loss": 0.04212387651205063,
+          "elapsed_ms": 157.84541692119092,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3073,
+          "camera": "DSCF5695",
+          "loss": 0.055490005761384964,
+          "elapsed_ms": 164.82887510210276,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3074,
+          "camera": "DSCF5815",
+          "loss": 0.048654232174158096,
+          "elapsed_ms": 160.69229098502547,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3075,
+          "camera": "DSCF5618",
+          "loss": 0.042219873517751694,
+          "elapsed_ms": 162.8137920051813,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3076,
+          "camera": "DSCF5726",
+          "loss": 0.050526365637779236,
+          "elapsed_ms": 160.07616696879268,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3077,
+          "camera": "DSCF5788",
+          "loss": 0.05692068859934807,
+          "elapsed_ms": 156.02491598110646,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3078,
+          "camera": "DSCF5595",
+          "loss": 0.047985244542360306,
+          "elapsed_ms": 161.39887494500726,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3079,
+          "camera": "DSCF5803",
+          "loss": 0.039051856845617294,
+          "elapsed_ms": 159.32845906354487,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3080,
+          "camera": "DSCF5793",
+          "loss": 0.042033154517412186,
+          "elapsed_ms": 156.72562504187226,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3081,
+          "camera": "DSCF5574",
+          "loss": 0.08146020025014877,
+          "elapsed_ms": 161.8099579354748,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3082,
+          "camera": "DSCF5585",
+          "loss": 0.06707661598920822,
+          "elapsed_ms": 159.020374994725,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3083,
+          "camera": "DSCF5730",
+          "loss": 0.04647556692361832,
+          "elapsed_ms": 160.0059170741588,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3084,
+          "camera": "DSCF5852",
+          "loss": 0.045496705919504166,
+          "elapsed_ms": 159.25245790276676,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3085,
+          "camera": "DSCF5628",
+          "loss": 0.047137726098299026,
+          "elapsed_ms": 163.83462504018098,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3086,
+          "camera": "DSCF5707",
+          "loss": 0.055511750280857086,
+          "elapsed_ms": 163.10854197945446,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3087,
+          "camera": "DSCF5598",
+          "loss": 0.048391375690698624,
+          "elapsed_ms": 161.53137502260506,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3088,
+          "camera": "DSCF5657",
+          "loss": 0.07352995127439499,
+          "elapsed_ms": 164.6020410116762,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3089,
+          "camera": "DSCF5727",
+          "loss": 0.04190578684210777,
+          "elapsed_ms": 160.57462501339614,
+          "tensor_bytes": 1435683840,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3090,
+          "camera": "DSCF5681",
+          "loss": 0.061542022973299026,
+          "elapsed_ms": 166.58349998760968,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3091,
+          "camera": "DSCF5796",
+          "loss": 0.03856874629855156,
+          "elapsed_ms": 157.5640420196578,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3092,
+          "camera": "DSCF5823",
+          "loss": 0.04535255208611488,
+          "elapsed_ms": 160.88512493297458,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3093,
+          "camera": "DSCF5721",
+          "loss": 0.05900594964623451,
+          "elapsed_ms": 163.17354200873524,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3094,
+          "camera": "DSCF5625",
+          "loss": 0.043318551033735275,
+          "elapsed_ms": 164.71229097805917,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3095,
+          "camera": "DSCF5744",
+          "loss": 0.05482398718595505,
+          "elapsed_ms": 159.46850006002933,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3096,
+          "camera": "DSCF5811",
+          "loss": 0.05341655761003494,
+          "elapsed_ms": 155.64087498933077,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3097,
+          "camera": "DSCF5792",
+          "loss": 0.04243060573935509,
+          "elapsed_ms": 155.4896249435842,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3098,
+          "camera": "DSCF5580",
+          "loss": 0.07064872235059738,
+          "elapsed_ms": 159.27516703959554,
+          "tensor_bytes": 1433519872,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3099,
+          "camera": "DSCF5566",
+          "loss": 0.11542012542486191,
+          "elapsed_ms": 158.50825002416968,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3100,
+          "camera": "DSCF5798",
+          "loss": 0.03919122740626335,
+          "elapsed_ms": 209.47166695259511,
+          "tensor_bytes": 1433519872,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3101,
+          "camera": "DSCF5674",
+          "loss": 0.05541218817234039,
+          "elapsed_ms": 166.1199580412358,
+          "tensor_bytes": 1435683840,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3102,
+          "camera": "DSCF5731",
+          "loss": 0.044711023569107056,
+          "elapsed_ms": 160.25954205542803,
+          "tensor_bytes": 1433519872,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3103,
+          "camera": "DSCF5833",
+          "loss": 0.06350244581699371,
+          "elapsed_ms": 161.41545795835555,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3104,
+          "camera": "DSCF5855",
+          "loss": 0.05794106423854828,
+          "elapsed_ms": 160.16008297447115,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3105,
+          "camera": "DSCF5713",
+          "loss": 0.06329330056905746,
+          "elapsed_ms": 159.98333401512355,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3106,
+          "camera": "DSCF5658",
+          "loss": 0.06991130113601685,
+          "elapsed_ms": 164.25929102115333,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3107,
+          "camera": "DSCF5612",
+          "loss": 0.06365911662578583,
+          "elapsed_ms": 160.98641697317362,
+          "tensor_bytes": 1435683584,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3108,
+          "camera": "DSCF5587",
+          "loss": 0.07208416610956192,
+          "elapsed_ms": 156.39045799616724,
+          "tensor_bytes": 1433519104,
+          "driver_bytes": 2611363840
+        },
+        {
+          "step": 3109,
+          "camera": "DSCF5591",
+          "loss": 0.05406036972999573,
+          "elapsed_ms": 160.67187499720603,
+          "tensor_bytes": 1435683072,
+          "driver_bytes": 2611363840
+        }
+      ]
+    }
+  },
+  "diagnostic_only": true,
+  "comparisons": {
+    "C1": {
+      "control": "A1",
+      "median_gain_percent": 5.656603074579243,
+      "p95_gain_percent": 8.466444662387184,
+      "first_abs_loss_difference": 1.3932585716247559e-06,
+      "max_abs_loss_difference": 1.5482306480407715e-05,
+      "worst_iteration": 3105,
+      "max_byte_growth": {
+        "rss_peak_bytes": -18382848,
+        "peak_sampled_mps_driver_bytes": 32768
+      },
+      "checks": {
+        "first_loss": true,
+        "trajectory": true,
+        "median": true,
+        "spread": true,
+        "tail": true,
+        "memory": true
+      }
+    },
+    "C2": {
+      "control": "A2",
+      "median_gain_percent": 3.121759153514777,
+      "p95_gain_percent": 1.3226578816681989,
+      "first_abs_loss_difference": 1.3932585716247559e-06,
+      "max_abs_loss_difference": 1.5892088413238525e-05,
+      "worst_iteration": 3106,
+      "max_byte_growth": {
+        "rss_peak_bytes": 7553024,
+        "peak_sampled_mps_driver_bytes": 32768
+      },
+      "checks": {
+        "first_loss": true,
+        "trajectory": true,
+        "median": false,
+        "spread": true,
+        "tail": true,
+        "memory": true
+      }
+    }
+  },
+  "order": [
+    "A1",
+    "C1",
+    "C2",
+    "A2"
+  ],
+  "source_sha256": "21a87dd375ef97371f9c44e6b410fac19de9904f206ae0d09b7caff2a4f33014",
+  "memory_scope": "Driver and tensor snapshots after Adam before zero_grad, plus stock callback samples. Unsampled transient peaks unknown.",
+  "stock_max_abs_loss_difference": 1.1622905731201172e-05,
+  "trajectory_limit": 5e-05,
+  "stock_spreads": {
+    "median_ms": 0.5666874349117279,
+    "p95_ms": 6.436906865565106
+  },
+  "controls_stable": true,
+  "status": "MISS"
+}

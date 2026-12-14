@@ -407,7 +407,7 @@ Of the 341 dated rows, 215 use run records or reports and 126 use file timestamp
 | `TS-T338` | 2026-12-14 | Bonsai stock update replay | — | `Testing/TS-T338_bonsai-update-replay` | `Testing/TS-T338_bonsai-update-replay` | Registered · FAIL | Experiment protocol |
 | `TS-T339` | 2026-12-14 | Stock training stage profile | — | `Testing/TS-T339_training-stage-profile` | `Testing/TS-T339_training-stage-profile` | Registered · PASS | Experiment protocol |
 | `TS-T340` | 2026-12-14 | Stock image loss acceleration screen | — | `Testing/TS-T340_image-loss-acceleration` | `Testing/TS-T340_image-loss-acceleration` | Registered · PASS | Experiment protocol |
-| `TS-T341` | 2026-12-14 | Custom SSIM full-step training screen | — | `Testing/TS-T341_custom-ssim-training` | `Testing/TS-T341_custom-ssim-training` | Registered · INCOMPLETE | Experiment protocol |
+| `TS-T341` | 2026-12-14 | Custom SSIM full-step training screen | — | `Testing/TS-T341_custom-ssim-training` | `Testing/TS-T341_custom-ssim-training` | Registered · FAIL | Experiment protocol |
 
 ## Containers and shared resources
 
