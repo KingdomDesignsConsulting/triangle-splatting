@@ -1,0 +1,844 @@
+{
+  "controller": "COMPLETED",
+  "controller_sha256": "424e35413a6b71bc4152d10d23952edc0729dc663ebe749e5066f8d25199b0af",
+  "experiment_id": "TS-T332",
+  "frames": 4992,
+  "groups": {
+    "broad": {
+      "cpu_exact": 6,
+      "frames": 1248,
+      "parity": 6,
+      "status": "MISS",
+      "windows": {
+        "100": {
+          "arms": [
+            {
+              "max_driver": 1507328,
+              "max_rss": 35586048,
+              "median": 1.5281045,
+              "n": 100,
+              "p95": 1.6221952,
+              "within_ms": {
+                "16.67": 100,
+                "33.33": 100,
+                "50": 100
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35635200,
+              "median": 1.5565625,
+              "n": 100,
+              "p95": 1.6863877999999999,
+              "within_ms": {
+                "16.67": 100,
+                "33.33": 100,
+                "50": 100
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35684352,
+              "median": 1.538771,
+              "n": 100,
+              "p95": 1.6527202,
+              "within_ms": {
+                "16.67": 100,
+                "33.33": 100,
+                "50": 100
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35733504,
+              "median": 1.5961455,
+              "n": 100,
+              "p95": 1.7677097499999999,
+              "within_ms": {
+                "16.67": 100,
+                "33.33": 100,
+                "50": 100
+              }
+            }
+          ],
+          "dense_spread_ms": 0.06804100000000002,
+          "pairs": [
+            {
+              "checks": {
+                "control": true,
+                "max_driver_dense1": true,
+                "max_driver_paired": true,
+                "max_rss_dense1": true,
+                "max_rss_paired": true,
+                "p95": true
+              },
+              "gain_ms": -0.028458000000000094,
+              "gain_pct": -1.8623071916874856,
+              "growth": {
+                "max_driver_dense1": 0,
+                "max_driver_paired": 0,
+                "max_rss_dense1": 49152,
+                "max_rss_paired": 49152
+              },
+              "p95_ratio": 1.0395714399845346,
+              "passed": true
+            },
+            {
+              "checks": {
+                "control": true,
+                "max_driver_dense1": true,
+                "max_driver_paired": true,
+                "max_rss_dense1": true,
+                "max_rss_paired": true,
+                "p95": true
+              },
+              "gain_ms": 0.057374499999999884,
+              "gain_pct": 3.5945657836331266,
+              "growth": {
+                "max_driver_dense1": 0,
+                "max_driver_paired": 0,
+                "max_rss_dense1": 98304,
+                "max_rss_paired": -49152
+              },
+              "p95_ratio": 0.9349499825975391,
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        "300": {
+          "arms": [
+            {
+              "max_driver": 1507328,
+              "max_rss": 35618816,
+              "median": 1.5305,
+              "n": 300,
+              "p95": 1.64217705,
+              "within_ms": {
+                "16.67": 300,
+                "33.33": 300,
+                "50": 300
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35667968,
+              "median": 1.5358545000000001,
+              "n": 300,
+              "p95": 1.6583499999999998,
+              "within_ms": {
+                "16.67": 300,
+                "33.33": 300,
+                "50": 300
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35717120,
+              "median": 1.537792,
+              "n": 300,
+              "p95": 1.64232055,
+              "within_ms": {
+                "16.67": 300,
+                "33.33": 300,
+                "50": 300
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35799040,
+              "median": 1.38025,
+              "n": 300,
+              "p95": 1.7712827000000002,
+              "within_ms": {
+                "16.67": 300,
+                "33.33": 300,
+                "50": 300
+              }
+            }
+          ],
+          "dense_spread_ms": 0.15025,
+          "pairs": [
+            {
+              "checks": {
+                "control": true,
+                "max_driver_dense1": true,
+                "max_driver_paired": true,
+                "max_rss_dense1": true,
+                "max_rss_paired": true,
+                "p95": true
+              },
+              "gain_ms": -0.005354500000000151,
+              "gain_pct": -0.34985298921921926,
+              "growth": {
+                "max_driver_dense1": 0,
+                "max_driver_paired": 0,
+                "max_rss_dense1": 49152,
+                "max_rss_paired": 49152
+              },
+              "p95_ratio": 1.0098484813193558,
+              "passed": true
+            },
+            {
+              "checks": {
+                "control": false,
+                "max_driver_dense1": true,
+                "max_driver_paired": true,
+                "max_rss_dense1": true,
+                "max_rss_paired": true,
+                "p95": true
+              },
+              "gain_ms": -0.15754200000000007,
+              "gain_pct": -11.4140191994204,
+              "growth": {
+                "max_driver_dense1": 0,
+                "max_driver_paired": 0,
+                "max_rss_dense1": 98304,
+                "max_rss_paired": -81920
+              },
+              "p95_ratio": 0.9271927908515111,
+              "passed": false
+            }
+          ],
+          "passed": false
+        }
+      }
+    },
+    "changing": {
+      "cpu_exact": 1,
+      "frames": 1248,
+      "parity": 6,
+      "status": "MISS",
+      "windows": {
+        "100": {
+          "arms": [
+            {
+              "max_driver": 1507328,
+              "max_rss": 35831808,
+              "median": 1.0857290000000002,
+              "n": 100,
+              "p95": 1.46657465,
+              "within_ms": {
+                "16.67": 100,
+                "33.33": 100,
+                "50": 100
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35979264,
+              "median": 0.9458335,
+              "n": 100,
+              "p95": 1.58222915,
+              "within_ms": {
+                "16.67": 100,
+                "33.33": 100,
+                "50": 100
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 36044800,
+              "median": 0.9335415,
+              "n": 100,
+              "p95": 1.57984105,
+              "within_ms": {
+                "16.67": 100,
+                "33.33": 100,
+                "50": 100
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 36061184,
+              "median": 1.0722915,
+              "n": 100,
+              "p95": 1.4840916499999997,
+              "within_ms": {
+                "16.67": 100,
+                "33.33": 100,
+                "50": 100
+              }
+            }
+          ],
+          "dense_spread_ms": 0.013437500000000213,
+          "pairs": [
+            {
+              "checks": {
+                "beyond_spread": true,
+                "max_driver_dense1": true,
+                "max_driver_paired": true,
+                "max_rss_dense1": true,
+                "max_rss_paired": true,
+                "median_gain": true,
+                "p95": false
+              },
+              "gain_ms": 0.13989550000000017,
+              "gain_pct": 12.884937217298253,
+              "growth": {
+                "max_driver_dense1": 0,
+                "max_driver_paired": 0,
+                "max_rss_dense1": 147456,
+                "max_rss_paired": 147456
+              },
+              "p95_ratio": 1.0788602884960543,
+              "passed": false
+            },
+            {
+              "checks": {
+                "beyond_spread": true,
+                "max_driver_dense1": true,
+                "max_driver_paired": true,
+                "max_rss_dense1": true,
+                "max_rss_paired": true,
+                "median_gain": true,
+                "p95": false
+              },
+              "gain_ms": 0.13874999999999993,
+              "gain_pct": 12.939578463505486,
+              "growth": {
+                "max_driver_dense1": 0,
+                "max_driver_paired": 0,
+                "max_rss_dense1": 212992,
+                "max_rss_paired": -16384
+              },
+              "p95_ratio": 1.0645171745289452,
+              "passed": false
+            }
+          ],
+          "passed": false
+        },
+        "300": {
+          "arms": [
+            {
+              "max_driver": 1507328,
+              "max_rss": 35864576,
+              "median": 1.0873335,
+              "n": 300,
+              "p95": 1.4788145499999998,
+              "within_ms": {
+                "16.67": 300,
+                "33.33": 300,
+                "50": 300
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 36028416,
+              "median": 0.9283334999999999,
+              "n": 300,
+              "p95": 1.5667981999999998,
+              "within_ms": {
+                "16.67": 300,
+                "33.33": 300,
+                "50": 300
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 36077568,
+              "median": 0.9287704999999999,
+              "n": 300,
+              "p95": 1.5711788500000003,
+              "within_ms": {
+                "16.67": 300,
+                "33.33": 300,
+                "50": 300
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 36061184,
+              "median": 1.1014165,
+              "n": 300,
+              "p95": 1.48224615,
+              "within_ms": {
+                "16.67": 300,
+                "33.33": 300,
+                "50": 300
+              }
+            }
+          ],
+          "dense_spread_ms": 0.014083000000000068,
+          "pairs": [
+            {
+              "checks": {
+                "beyond_spread": true,
+                "max_driver_dense1": true,
+                "max_driver_paired": true,
+                "max_rss_dense1": true,
+                "max_rss_paired": true,
+                "median_gain": true,
+                "p95": false
+              },
+              "gain_ms": 0.15900000000000003,
+              "gain_pct": 14.622928475945976,
+              "growth": {
+                "max_driver_dense1": 0,
+                "max_driver_paired": 0,
+                "max_rss_dense1": 163840,
+                "max_rss_paired": 163840
+              },
+              "p95_ratio": 1.059496067306073,
+              "passed": false
+            },
+            {
+              "checks": {
+                "beyond_spread": true,
+                "max_driver_dense1": true,
+                "max_driver_paired": true,
+                "max_rss_dense1": true,
+                "max_rss_paired": true,
+                "median_gain": true,
+                "p95": false
+              },
+              "gain_ms": 0.17264600000000008,
+              "gain_pct": 15.674905905259278,
+              "growth": {
+                "max_driver_dense1": 0,
+                "max_driver_paired": 0,
+                "max_rss_dense1": 212992,
+                "max_rss_paired": 16384
+              },
+              "p95_ratio": 1.0599986041454723,
+              "passed": false
+            }
+          ],
+          "passed": false
+        }
+      }
+    },
+    "small": {
+      "cpu_exact": 4,
+      "frames": 1248,
+      "parity": 6,
+      "status": "PASS",
+      "windows": {
+        "100": {
+          "arms": [
+            {
+              "max_driver": 1507328,
+              "max_rss": 36126720,
+              "median": 0.5160834999999999,
+              "n": 100,
+              "p95": 0.73218185,
+              "within_ms": {
+                "16.67": 100,
+                "33.33": 100,
+                "50": 100
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35127296,
+              "median": 0.5257085,
+              "n": 100,
+              "p95": 0.610341,
+              "within_ms": {
+                "16.67": 100,
+                "33.33": 100,
+                "50": 100
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35176448,
+              "median": 0.518375,
+              "n": 100,
+              "p95": 0.5797378,
+              "within_ms": {
+                "16.67": 100,
+                "33.33": 100,
+                "50": 100
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35225600,
+              "median": 0.5213125,
+              "n": 100,
+              "p95": 0.6082625,
+              "within_ms": {
+                "16.67": 100,
+                "33.33": 100,
+                "50": 100
+              }
+            }
+          ],
+          "dense_spread_ms": 0.005229000000000039,
+          "pairs": [
+            {
+              "checks": {
+                "control": true,
+                "max_driver_dense1": true,
+                "max_driver_paired": true,
+                "max_rss_dense1": true,
+                "max_rss_paired": true,
+                "p95": true
+              },
+              "gain_ms": -0.009625000000000106,
+              "gain_pct": -1.8650082786991071,
+              "growth": {
+                "max_driver_dense1": 0,
+                "max_driver_paired": 0,
+                "max_rss_dense1": -999424,
+                "max_rss_paired": -999424
+              },
+              "p95_ratio": 0.8335920919099538,
+              "passed": true
+            },
+            {
+              "checks": {
+                "control": true,
+                "max_driver_dense1": true,
+                "max_driver_paired": true,
+                "max_rss_dense1": true,
+                "max_rss_paired": true,
+                "p95": true
+              },
+              "gain_ms": 0.0029374999999999263,
+              "gain_pct": 0.5634815969308096,
+              "growth": {
+                "max_driver_dense1": 0,
+                "max_driver_paired": 0,
+                "max_rss_dense1": -950272,
+                "max_rss_paired": -49152
+              },
+              "p95_ratio": 0.9531046217710281,
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        "300": {
+          "arms": [
+            {
+              "max_driver": 1507328,
+              "max_rss": 36126720,
+              "median": 0.5121045,
+              "n": 300,
+              "p95": 0.5963639500000001,
+              "within_ms": {
+                "16.67": 300,
+                "33.33": 300,
+                "50": 300
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35160064,
+              "median": 0.5161665,
+              "n": 300,
+              "p95": 0.58490595,
+              "within_ms": {
+                "16.67": 300,
+                "33.33": 300,
+                "50": 300
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35209216,
+              "median": 0.512042,
+              "n": 300,
+              "p95": 0.5578809499999999,
+              "within_ms": {
+                "16.67": 300,
+                "33.33": 300,
+                "50": 300
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35307520,
+              "median": 0.5135419999999999,
+              "n": 300,
+              "p95": 0.58801845,
+              "within_ms": {
+                "16.67": 300,
+                "33.33": 300,
+                "50": 300
+              }
+            }
+          ],
+          "dense_spread_ms": 0.0014374999999999805,
+          "pairs": [
+            {
+              "checks": {
+                "control": true,
+                "max_driver_dense1": true,
+                "max_driver_paired": true,
+                "max_rss_dense1": true,
+                "max_rss_paired": true,
+                "p95": true
+              },
+              "gain_ms": -0.00406200000000001,
+              "gain_pct": -0.7931974821545232,
+              "growth": {
+                "max_driver_dense1": 0,
+                "max_driver_paired": 0,
+                "max_rss_dense1": -966656,
+                "max_rss_paired": -966656
+              },
+              "p95_ratio": 0.9807869003483526,
+              "passed": true
+            },
+            {
+              "checks": {
+                "control": true,
+                "max_driver_dense1": true,
+                "max_driver_paired": true,
+                "max_rss_dense1": true,
+                "max_rss_paired": true,
+                "p95": true
+              },
+              "gain_ms": 0.0014999999999999458,
+              "gain_pct": 0.2920890599016139,
+              "growth": {
+                "max_driver_dense1": 0,
+                "max_driver_paired": 0,
+                "max_rss_dense1": -917504,
+                "max_rss_paired": -98304
+              },
+              "p95_ratio": 0.9487473564817566,
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      }
+    },
+    "sparse": {
+      "cpu_exact": 6,
+      "frames": 1248,
+      "parity": 6,
+      "status": "PASS",
+      "windows": {
+        "100": {
+          "arms": [
+            {
+              "max_driver": 1507328,
+              "max_rss": 35340288,
+              "median": 1.721084,
+              "n": 100,
+              "p95": 1.7978958,
+              "within_ms": {
+                "16.67": 100,
+                "33.33": 100,
+                "50": 100
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35373056,
+              "median": 0.40024950000000004,
+              "n": 100,
+              "p95": 0.42097319999999994,
+              "within_ms": {
+                "16.67": 100,
+                "33.33": 100,
+                "50": 100
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35454976,
+              "median": 0.3849995,
+              "n": 100,
+              "p95": 0.43967500000000004,
+              "within_ms": {
+                "16.67": 100,
+                "33.33": 100,
+                "50": 100
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35504128,
+              "median": 1.7236669999999998,
+              "n": 100,
+              "p95": 1.8288413500000003,
+              "within_ms": {
+                "16.67": 100,
+                "33.33": 100,
+                "50": 100
+              }
+            }
+          ],
+          "dense_spread_ms": 0.00258299999999978,
+          "pairs": [
+            {
+              "checks": {
+                "beyond_spread": true,
+                "max_driver_dense1": true,
+                "max_driver_paired": true,
+                "max_rss_dense1": true,
+                "max_rss_paired": true,
+                "median_gain": true,
+                "p95": true
+              },
+              "gain_ms": 1.3208345000000001,
+              "gain_pct": 76.74433670872544,
+              "growth": {
+                "max_driver_dense1": 0,
+                "max_driver_paired": 0,
+                "max_rss_dense1": 32768,
+                "max_rss_paired": 32768
+              },
+              "p95_ratio": 0.23414771868314055,
+              "passed": true
+            },
+            {
+              "checks": {
+                "beyond_spread": true,
+                "max_driver_dense1": true,
+                "max_driver_paired": true,
+                "max_rss_dense1": true,
+                "max_rss_paired": true,
+                "median_gain": true,
+                "p95": true
+              },
+              "gain_ms": 1.3386675,
+              "gain_pct": 77.66392812532816,
+              "growth": {
+                "max_driver_dense1": 0,
+                "max_driver_paired": 0,
+                "max_rss_dense1": 114688,
+                "max_rss_paired": -49152
+              },
+              "p95_ratio": 0.24041177765364938,
+              "passed": true
+            }
+          ],
+          "passed": true
+        },
+        "300": {
+          "arms": [
+            {
+              "max_driver": 1507328,
+              "max_rss": 35373056,
+              "median": 1.7225415,
+              "n": 300,
+              "p95": 1.8014958,
+              "within_ms": {
+                "16.67": 300,
+                "33.33": 300,
+                "50": 300
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35438592,
+              "median": 0.38645850000000004,
+              "n": 300,
+              "p95": 0.4197941,
+              "within_ms": {
+                "16.67": 300,
+                "33.33": 300,
+                "50": 300
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35487744,
+              "median": 0.383187,
+              "n": 300,
+              "p95": 0.43145385,
+              "within_ms": {
+                "16.67": 300,
+                "33.33": 300,
+                "50": 300
+              }
+            },
+            {
+              "max_driver": 1507328,
+              "max_rss": 35553280,
+              "median": 1.731833,
+              "n": 300,
+              "p95": 1.8239124999999998,
+              "within_ms": {
+                "16.67": 300,
+                "33.33": 300,
+                "50": 300
+              }
+            }
+          ],
+          "dense_spread_ms": 0.009291500000000008,
+          "pairs": [
+            {
+              "checks": {
+                "beyond_spread": true,
+                "max_driver_dense1": true,
+                "max_driver_paired": true,
+                "max_rss_dense1": true,
+                "max_rss_paired": true,
+                "median_gain": true,
+                "p95": true
+              },
+              "gain_ms": 1.336083,
+              "gain_pct": 77.56463342102352,
+              "growth": {
+                "max_driver_dense1": 0,
+                "max_driver_paired": 0,
+                "max_rss_dense1": 65536,
+                "max_rss_paired": 65536
+              },
+              "p95_ratio": 0.23302530041979558,
+              "passed": true
+            },
+            {
+              "checks": {
+                "beyond_spread": true,
+                "max_driver_dense1": true,
+                "max_driver_paired": true,
+                "max_rss_dense1": true,
+                "max_rss_paired": true,
+                "median_gain": true,
+                "p95": true
+              },
+              "gain_ms": 1.348646,
+              "gain_pct": 77.87390585581866,
+              "growth": {
+                "max_driver_dense1": 0,
+                "max_driver_paired": 0,
+                "max_rss_dense1": 114688,
+                "max_rss_paired": -65536
+              },
+              "p95_ratio": 0.2365540287705688,
+              "passed": true
+            }
+          ],
+          "passed": true
+        }
+      }
+    }
+  },
+  "immediate": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "inputs_sha256": "813ff0e0e48c3456d7f9dd432bb9144ad07ba5d8836eb4914185d0748245e5e7",
+  "parity": 24,
+  "preparation_sha256": "3ceee412b85c0a560d3b0802855d235a4e9636ad7d6a006b922adf3076e3c10d",
+  "raw_sha256": "ea5a2e8d925feb1bc1c14b69abdc771eb3a803946db68d389a7678b90b44414f",
+  "review_scripts": {
+    "freeze.py": "0d9f166d758bab15d56aadc6db21fc065d7be347696cc9365dab9737232df302",
+    "review.py": "3a69e588ea2cc166830b18132213ff029ea191f3369b0473dbe9b924f42b32c1",
+    "stats.py": "a575dc2850b8e3ab48a2da37aded0f3e1c148ba1033fe6978ee4719444a9eba1",
+    "verify.py": "3590a71d439b101eb01d45174c5e36c07da5cdc708c5a73ab8b197fbe4829813"
+  },
+  "run": "parity-01",
+  "slow": [
+    0,
+    6,
+    0,
+    0
+  ],
+  "status": "MISS"
+}

@@ -4181,8 +4181,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Frozen per-frame tile density policy on independent scenes.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "All 24 images matched. Adaptive routing passed 11 of 16 comparisons. Changing views missed all four p95 gates and broad overlap missed one median gate.",
+      "phase_status": "FAIL",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [

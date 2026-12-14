@@ -398,7 +398,7 @@ Of the 332 dated rows, 206 use run records or reports and 126 use file timestamp
 | `TS-T329` | 2026-12-14 | Native progress and completed snapshots | — | `Testing/TS-T329_native-monitor` | `Testing/TS-T329_native-monitor` | Registered · PASS | Experiment protocol |
 | `TS-T330` | 2026-12-14 | Native Metal ordered tile experiment | — | `Testing/TS-T330_native-ordered-tiles` | `Testing/TS-T330_native-ordered-tiles` | Registered · PASS | Experiment protocol |
 | `TS-T331` | 2026-12-14 | Native mixed density screen | — | `Testing/TS-T331_native-density-screen` | `Testing/TS-T331_native-density-screen` | Registered · FAIL | Experiment protocol |
-| `TS-T332` | 2026-12-14 | Adaptive native renderer selection | — | `Testing/TS-T332_adaptive-native-renderer` | `Testing/TS-T332_adaptive-native-renderer` | Registered · INCOMPLETE | Experiment protocol |
+| `TS-T332` | 2026-12-14 | Adaptive native renderer selection | — | `Testing/TS-T332_adaptive-native-renderer` | `Testing/TS-T332_adaptive-native-renderer` | Registered · FAIL | Experiment protocol |
 
 ## Containers and shared resources
 

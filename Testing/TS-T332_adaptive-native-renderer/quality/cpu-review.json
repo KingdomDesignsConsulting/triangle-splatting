@@ -1,0 +1,185 @@
+{
+  "binary": "0152ae6d429f3202bd0b0870ac376d50b2299b8928ba8bb3a5be54ff8382b0ad",
+  "boundaries": [
+    {
+      "case": "count",
+      "count": 63,
+      "expected": "dense",
+      "projected": 63,
+      "references": 63,
+      "route": "dense",
+      "tiles": 1000
+    },
+    {
+      "case": "count",
+      "count": 64,
+      "expected": "tiled",
+      "projected": 64,
+      "references": 64,
+      "route": "tiled",
+      "tiles": 1000
+    },
+    {
+      "case": "count",
+      "count": 65,
+      "expected": "tiled",
+      "projected": 65,
+      "references": 65,
+      "route": "tiled",
+      "tiles": 1000
+    },
+    {
+      "case": "projected",
+      "count": 65,
+      "expected": "dense",
+      "projected": 63,
+      "references": 63,
+      "route": "dense",
+      "tiles": 1000
+    },
+    {
+      "case": "projected",
+      "count": 65,
+      "expected": "tiled",
+      "projected": 64,
+      "references": 64,
+      "route": "tiled",
+      "tiles": 1000
+    },
+    {
+      "case": "projected",
+      "count": 65,
+      "expected": "tiled",
+      "projected": 65,
+      "references": 65,
+      "route": "tiled",
+      "tiles": 1000
+    },
+    {
+      "case": "quarter",
+      "count": 64,
+      "expected": "tiled",
+      "projected": 64,
+      "references": 15999,
+      "route": "tiled",
+      "tiles": 1000
+    },
+    {
+      "case": "quarter",
+      "count": 64,
+      "expected": "tiled",
+      "projected": 64,
+      "references": 16000,
+      "route": "tiled",
+      "tiles": 1000
+    },
+    {
+      "case": "quarter",
+      "count": 64,
+      "expected": "dense",
+      "projected": 64,
+      "references": 16001,
+      "route": "dense",
+      "tiles": 1000
+    },
+    {
+      "case": "cap",
+      "count": 256,
+      "expected": "tiled",
+      "projected": 256,
+      "references": 65535,
+      "route": "tiled",
+      "tiles": 1050
+    },
+    {
+      "case": "cap",
+      "count": 256,
+      "expected": "tiled",
+      "projected": 256,
+      "references": 65536,
+      "route": "tiled",
+      "tiles": 1050
+    },
+    {
+      "case": "cap",
+      "count": 256,
+      "expected": "dense",
+      "projected": 256,
+      "references": 65537,
+      "route": "dense",
+      "tiles": 1050
+    }
+  ],
+  "cpu_sha256": "18d1c7aa908f395a4d7d11ce27267c4c7d4421243ed5b35744a8d17c3cfe384a",
+  "manifest": "c0eb6947f6fe8ba3643451c406f8928d11d1dcc8e83f7e20eab692825dd8b11c",
+  "references": {
+    "broad": [
+      120000,
+      120000,
+      120000,
+      120000,
+      120000,
+      120000
+    ],
+    "changing": [
+      12742,
+      56206,
+      15468,
+      23372,
+      50237,
+      18475
+    ],
+    "small": [
+      426,
+      1282,
+      536,
+      777,
+      1241,
+      610
+    ],
+    "sparse": [
+      698,
+      728,
+      780,
+      883,
+      672,
+      859
+    ]
+  },
+  "routes": {
+    "broad": [
+      "dense",
+      "dense",
+      "dense",
+      "dense",
+      "dense",
+      "dense"
+    ],
+    "changing": [
+      "tiled",
+      "dense",
+      "tiled",
+      "tiled",
+      "dense",
+      "tiled"
+    ],
+    "small": [
+      "dense",
+      "dense",
+      "dense",
+      "dense",
+      "dense",
+      "dense"
+    ],
+    "sparse": [
+      "tiled",
+      "tiled",
+      "tiled",
+      "tiled",
+      "tiled",
+      "tiled"
+    ]
+  },
+  "rows": 24,
+  "status": "PASS"
+}
