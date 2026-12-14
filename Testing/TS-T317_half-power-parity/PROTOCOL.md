@@ -1,0 +1,20 @@
+# TS-T317 · Bounded half-power coverage parity
+
+Frozen December 14, 2026 Pacific before candidate testing. Parent TS-T312 failed an exact zero requirement on the runtime Metal path. Its private three-neighbor readback reproduced the failure on Apple M4 at opacity word 3bb5baae, normalized distance and sigma both 3f000000. Powered coverage was 3f3504f3 on CPU and 3f3504f4 on GPU. The second product consequently reached the inclusive binary32 cutoff 3b808081. The unchanged and instrumented endpoints agreed. CPU and runtime receipts have SHA-256 52222d59f05ccd3976fcc25d694bc4d8e9d1ff9149f9b4c9ae09df52de39f941 and 1a8110dd57abee886e00766ad815a4873cb37ee104a50369f0dbe004d7386cf6.
+
+## Candidate and hypothesis
+
+Use square root only when the binary32 exponent is exactly 0.5. Keep the existing power path otherwise. Preserve packed geometry, projection, CPU admission, rounding boundaries, threshold comparisons, ordering, host, runtime precision options and all fixture checks. Hypothesis is that square root restores the required skip, skip, blend sequence at the three opacity words 3bb5baad through 3bb5baaf and preserves the broader bounded suite. Stop promotion on any contrary observation. Do not generalize to arbitrary powers.
+
+Build an isolated private fixture tree beneath physical Testing/TS-T317_half-power-parity. Preserve the TS-T312 layout there to execute the unmodified build and fixture driver. Original SHA-256 inputs are Blend.h 68dba8a7919fa422ebcfa45def14cc6b49a31a6ef315fe17586f88539615e882, Forward.mm 81d3eee35b025314cccedc48c96672cf1701b4e76e8b76dce839fcf46fe520d9, Forward.metal 7f757488db38400715c24bae6eff8d41409f9fece84b7270e1c9a3b81832d8bd, build.py c67785fdabb80c240d3b46892ebdd09c3f8c22d217659dafa915b39c43656468 and test_forward.py 103afb2ffe09016f814b81fe8aa9cf3bb70f1abcd53aac73214721bab3b944fe. Use the two TS-T308 modules pinned by the fixture driver. Freeze the candidate, controller, extra controls and CPU result by digest before the GPU run.
+
+## Acceptance
+
+1. Run the original 20 tests across 45 oracle invocations, 25 additional canaries and forced Metal unavailability. Require the existing exact zero and branch checks, all planes, 2e-6 absolute or 2e-5 relative bounds and backend identity. CPU must pass first.
+2. Add one-pixel 3-4-5 right triangles with vertices (−d,−1), (4−d,−1), (−d,2). Test half-power at d = 1/8, 1/4, 3/8, 1/2, 5/8, 3/4, 7/8 and 1. For each, round the mathematical power to binary32, divide binary32(1/255) by that rounded power and round to binary32. Test this opacity and both immediate binary32 neighbors. Include the exact three original failure-control words at d = 1/2 separately.
+3. At d = 1/2 apply the same generated opacity triplet to sigma one binary32 step below and above 0.5 and to sigma 0.25 and 0.75. Report these 12 non-half cases separately. All 39 added cases require the TS-T308 oracle, exact branch fingerprints, exact reference zeros and the unchanged plane tolerances. Retain individual outcomes even if the additional suite fails. A half-power success alone cannot qualify general parity.
+4. Compare the actual renderer, device, output and shader hashes. A launch or capture failure makes the result incomplete. A numerical miss fails its scope. Preserve the negative history. No tolerance changes or retrospective case exclusions.
+
+## Execution and limits
+
+Use the existing triangle_splatting interpreter through Testing/run.py, the pinned TS-T307 shared lease, four spaced and eight consecutive immediate readings below 30%, separate workload review and one fresh attempt. Allow 600 seconds total including readiness and 240 seconds for the verifier. Defer on contention. Keep private implementation, isolated builds, caches and raw data in the registered physical directory. No training, real images, production changes or release. This is a synthetic runtime-source study. Offline artifacts, independent clean rebuild and readback, representative parity, rollback and source clearance remain separate gates.

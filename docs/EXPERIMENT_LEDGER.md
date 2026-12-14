@@ -2,6 +2,8 @@
 
 | Date | Experiment | Result |
 |---|---|---|
+| 2026-12-14 | [TS-T317, half-power parity](../Testing/TS-T317_half-power-parity/PROTOCOL.md) | Preserve the cutoff branch and all existing tests. |
+| 2026-12-14 | [TS-T316, conservative emission](../Testing/TS-T316_conservative-rectangle-emission/PROTOCOL.md) | Verify exact list and output order before timing. |
 | 2026-12-13 | [TS-T315, stock round attribution](../Testing/TS-T315_stock-round-attribution/PROTOCOL.md) | CPU plan passed for 3315, 3570, 3825 and 4000. GPU replay pending. TS-T310 remains held. |
 | 2026-12-11 | [TS-T311, Bonsai 4K prune attribution](multi-agent-engineering/24-2026-12-11_TS-T311_PRUNE_ATTRIBUTION.md) | Attempt 03 completed the Metal replay and independent verification. Both quality misses precede stock pruning. TS-T310 remains on HOLD. |
 | 2026-12-11 | [TS-T312, standalone Metal fixture endpoint](../Testing/TS-T312_public-metal-forward/REVIEW.md) | CPU reproduced. Runtime-source canary failed at the fractional alpha cutoff. Offline shader build blocked. |

@@ -1,0 +1,23 @@
+# TS-T316 · Conservative rectangle emission
+
+Frozen December 14, 2026 Pacific on the existing experiment/ts-t301-backward-isolation branch. Private research only. No historical renderer material, generated derivatives or binaries are cleared for distribution. Reuse the TS-T313 inputs and controlling GPU safeguards. Preserve production, both baseline binaries and the isolated SIMD worktree.
+
+## Hypothesis
+
+Across the two TS-T313 training cameras the median SIMD GPU projection plus count spans were 5.25 and 7.35 ms. Fill took 6.84 and 9.83 ms. Most host count readback overlapped device work and prefix statistics took about 0.03 ms. Test whether processing only the conservative rectangles and restoring ordered ranks beats the existing SIMD scan after including synchronization, sorting and allocation costs. Extra atomics, synchronization and dense tiles can falsify this hypothesis.
+
+Pin the reference workspace revision c6c7fae1654805ec809978fcfe034483338683bd and CPU tilelist_reference.py SHA-256 e7f2dac5537e4064675cb983ef59f4f2eb408402ee29927bec9b4553938e7d65. The local native source digest is 8fb7a924377d2760dc19efa3b453b3742b8c4f72cee49b2ff102f63d11f4fd6b. The reference SIMD binary is ccc73c92e721536b0362e1848adf05a0f3e36cf899f91a482f108590d1a0b88c and the original engine is 3e97595e39034e0cb69bbfa9c19ec0fbc89868f54a55d769695f3d7618720fc7. Require the TS-T313 preflight pins, 276,454-triangle refined state and immutable camera transforms before live comparison.
+
+## Candidate and limits
+
+Preserve the original conservative projection, one-pixel expansion and degenerate fallback. For each depth rank, locate the first inclusive tile upper edge that the low coordinate does not exceed and the first tile lower edge strictly above the high coordinate. Match the original float comparisons including fractional seams, partial last tiles and unordered values. Count by atomic increments over that rectangle. Keep host readback, checked prefix and compact allocation. Emit depth ranks into the assigned ranges using per-tile cursors with bounded writes. After a dispatch boundary, sort the ranks per tile with a power-of-two padded bitonic network and gather the ordered primitive IDs. Verify final cursors before accepting output. Atomics cannot determine final ordering.
+
+Bound to 276,454 ranks, 1,617 tiles, 1,048,576 associations, 4,096 ranks per tile, positive dimensions up to 780×520, and 16 MiB incremental device scratch. Require 16 KiB threadgroup storage and supported group size. Reject over-cap workloads before unsafe writes or allocation. Preserve the unchanged renderer as the fallback outside the opt-in experiment. Private build under the physical TS-T316 directory only. Record all relevant input and output hashes before launch.
+
+## Falsification gates
+
+1. Recheck the existing 104 CPU cases and three budget checks. Require exact int32 range and ordered ID parity for the new CPU model, including randomized unordered scatter, ties, reversed inputs, dense, degenerate, nonfinite, partial, empty and SIMD-tail cases. Exercise exact and excess capacity independently for each bound.
+2. After a separate lease, check native candidate synthetic fixtures and compare original, SIMD and candidate on DSCF5811 and DSCF5634 at 780×520. Require exact ordered IDs and tile ranges, 615,743 and 761,172 associations respectively, exact full RGB and sampled contribution traces. No training or final views. Fail closed on mismatches, missing completion or invalid timing. No speed claim until correctness passes.
+3. Under a fresh gate run the TS-T313 plain timing design with SIMD as comparator. For each camera use SIMD then candidate followed by candidate then SIMD. Five warmups and 20 synchronized draws per arm per block with deep profiling off. Record all samples, thermal state, RSS, tensor and driver bytes. Each paired full-forward median must improve at least 5% and exceed the absolute spread between that camera's two SIMD medians. Per-block p95 (linear interpolation) may increase at most 5%. Each paired block's maximum sampled driver and RSS growth must be at most 64 MiB each. Report stage timings separately. Small diagnostic scope only, with representative clean replication and separate release gates outstanding.
+
+Use the TS-T307 exclusive lock with process checks, four spaced samples and eight immediate consecutive readings under 30% per GPU phase. Bound readiness to 500 seconds, each worker to 150 seconds and total local evidence to 1 GiB. Preserve every deferral. No GPU launch without lead clearance and frozen worker identity. No production changes or training inference from this comparison.
