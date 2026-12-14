@@ -25,18 +25,10 @@ Verify Metal with one small MLX calculation in the existing `personaplex-mlx` en
 
 ## First work packages
 
-The next quality task is TS-T315. Freeze the controller and scorer against the [current checkpoint](checkpoints/27-2026-12-13_ARCHITECT_CAMPAIGN.md) and its linked protocol. Start with the CPU plan below. The first saved-state diagnostic and two-camera stage profile are complete. Preserve their attempt-01 directories. Keep TS-T310 on HOLD and the final 37 views sealed.
+Read the [December 14 campaign checkpoint](checkpoints/28-2026-12-14_STOCK_REPLAY_AND_METAL.md) and verify the [research head](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/d2063c3e6661a01def82b2247f1cb5707ddaaf1c/docs/EXPERIMENT_LEDGER.md). Check reservations through TS-T317 and reconcile newer work before assigning a fresh ID. Preserve both deferrals and completed runs. Keep TS-T310 on HOLD and all 37 final views sealed.
 
-```sh
-conda activate triangle_splatting
-base=Testing/TS-T309_4k-structural-resume-bridge
-python -B Testing/run.py "$base/horizon.py" plan --nominal-iterations 4000 --until 4000 \
-  --checkpoint-step 3315 3570 3825 --resume "$base/campaign-4000-20261211/continuous-attempt-01/resume_3061.pt"
-```
-
-1. Verify the published register, host reservations through TS-T315 and current branch heads. Use fresh confined caches and the existing execution approval mechanism. Never run the TS-T309 training command for a TS-T315 attempt. The old launcher confines writes to its own ID.
-2. Test the new TS-T315 controller and scoring adapter on CPU, including rejection paths. Pin all inputs and obtain independent review before scheduling. Preserve separate readiness and execution budgets and qualifying samples for each GPU phase. Compare all sampled intervals to the sealed 3,000 state. Require a reproduced miss and agreement between lineages for a common interval.
-3. Use the TS-T313 evidence to scope a conservative rectangle emission test. Check current reservations and allocate a fresh ID before implementing. Keep the private path isolated.
-4. Isolate the fractional cutoff mismatch on TS-T312 before changing math. Review TS-T312 against the latest diagnostic result and the [bounded plan](checkpoints/23-2026-12-11_BOUNDED_PUBLIC_METAL_PLAN.md). Resolve file-level provenance and the offline toolchain before clean qualification. Runtime-source evidence alone cannot qualify the build.
+1. Run the read-only step check in the checkpoint. Freeze paired original-engine observations around 3,099 and 3,416 before testing any change. Retain the existing round anchors and quality gates.
+2. Have an independent worker rebuild and replicate the private rectangle result with fresh gates and broader workloads before any promotion.
+3. Compare the two TS-T317 failures and adjacent controls against the unchanged TS-T312 shader. Keep the exact zero tests. Resolve toolchain and file-level source clearance before qualification.
 
 Publish only audited source and compact allowed evidence to the fork. Verify remote readback and update affected handoff documents on main.
