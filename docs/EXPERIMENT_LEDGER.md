@@ -2,7 +2,7 @@
 
 | Date | Experiment | Result |
 |---|---|---|
-| 2026-12-14 | [TS-T337, Projection reuse across densities](../Testing/TS-T337_reuse-density/PROTOCOL.md) | Density validation pending. |
+| 2026-12-14 | [TS-T337, Projection reuse across densities](../Testing/TS-T337_reuse-density/PROTOCOL.md) | [Result](../Testing/TS-T337_reuse-density/RESULT.md) Correctness passed. Reuse missed the wider timing gates. Sparse median time fell 3.09% and 4.27% versus adaptive. Broad p95 rose 10.64% in one matched adaptive comparison. |
 | 2026-12-14 | [TS-T336, Single projection adaptive rendering](../Testing/TS-T336_projection-reuse/PROTOCOL.md) | [Result](../Testing/TS-T336_projection-reuse/RESULT.md) Correctness passed. Reuse reduced p95 by 0.50% and 0.72% versus the original adaptive path. Median changes were inconclusive. |
 | 2026-12-14 | [TS-T335, Conditioned selector controls](../Testing/TS-T335_conditioned-selector/PROTOCOL.md) | [Result](../Testing/TS-T335_conditioned-selector/RESULT.md) Diagnostic execution passed. Extra projection increased aggregate p95 in both pairs. Neither dense pose showed a consistent additional cost from the prior route. |
 | 2026-12-14 | [TS-T334, Interleaved selector controls](../Testing/TS-T334_interleaved-selector/PROTOCOL.md) | [Result](../Testing/TS-T334_interleaved-selector/RESULT.md) Diagnostic execution passed. Adaptive median time fell 23.49% and 22.27% on the new mixed scene. Neither extra projection, selection nor previous route had a consistent measurable median cost on the two dense poses. |

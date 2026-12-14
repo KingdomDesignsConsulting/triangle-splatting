@@ -1,0 +1,46 @@
+{
+  "benchmark": "6ab30a44ff3c1707c49db71541b159ac150f03ffa2902608a252b4648a255cca",
+  "build_s": 3.486430917051621,
+  "build_script": "60d246596e15a8f96cde1a04e9636504942dc07f8c0af09d7b946318e04db1e8",
+  "command": [
+    "$DEVELOPER/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+    "-swift-version",
+    "5",
+    "-target",
+    "arm64-apple-macosx14",
+    "-sdk",
+    "$DEVELOPER/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
+    "-module-cache-path",
+    "$ROOT/Testing/TS-T337_reuse-density/renderer/benchmark-01/cache",
+    "-O",
+    "-whole-module-optimization",
+    "-I",
+    "$ROOT/Testing/TS-T330_native-ordered-tiles/renderer/modules-01",
+    "$ROOT/Testing/TS-T337_reuse-density/profile/main.swift",
+    "$ROOT/Testing/TS-T336_projection-reuse/profile/Reuse.swift",
+    "$ROOT/Testing/TS-T330_native-ordered-tiles/renderer/modules-01/TriangleKit.o",
+    "$ROOT/Testing/TS-T330_native-ordered-tiles/renderer/modules-01/TriangleMetal.o",
+    "-o",
+    "$ROOT/Testing/TS-T337_reuse-density/renderer/benchmark-01/render337"
+  ],
+  "elapsed_s": 4.273007209063508,
+  "experiment_id": "TS-T337",
+  "files": {
+    "compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "compile.log.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cpu.json": "b5db101a045872bc029bc45c625b40474aa6df6940c35557c2f13e325de6a453",
+    "cpu.json.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "render337": "219010db74275e03c6cd3d8feab0adbd29ffa5ec455b0839b8bf9ef554791205"
+  },
+  "inputs": "3f2d72fa68a60786ce2bbb115f2443d429f6b5758c4a4e9332b89d0512926563",
+  "prior_preflight": "c55121cb917bb80c5cc35f246a1cdc12cda49fa86098ba90776fa91e8d68da74",
+  "protocol": "eb153c4609c9eb04394dcf0204f0c7fa6a926e1baf89689973aa744c18ab1b75",
+  "reuse": "b7090aacdf5a8dd14a4cdc3003f01159e17af13ec3426451d4db406321040f83",
+  "toolchain": {
+    "SDKSettings.json": "82165b15ee21419d4cffaba8895797391b908ac9499ba70f561f3e1bd16758d6",
+    "ld": "7f7041b1bb30e5e6a815a55edf374065d5c82e1ab93f84d5b6ed5656ded24bcf",
+    "metal": "b5a27d6aa4f412e7e1a15ee8a6da1f0c02f5fad66203398ac0368cc580c4cc0a",
+    "swift-frontend": "448457da9a8a56741f2c8c4b8931e85b7377fc009c16918cd8ac1a8a3210ea1f",
+    "swiftc": "448457da9a8a56741f2c8c4b8931e85b7377fc009c16918cd8ac1a8a3210ea1f"
+  }
+}

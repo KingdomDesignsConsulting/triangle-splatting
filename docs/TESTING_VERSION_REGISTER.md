@@ -403,7 +403,7 @@ Of the 337 dated rows, 211 use run records or reports and 126 use file timestamp
 | `TS-T334` | 2026-12-14 | Interleaved selector controls | — | `Testing/TS-T334_interleaved-selector` | `Testing/TS-T334_interleaved-selector` | Registered · PASS | Experiment protocol |
 | `TS-T335` | 2026-12-14 | Conditioned selector controls | — | `Testing/TS-T335_conditioned-selector` | `Testing/TS-T335_conditioned-selector` | Registered · PASS | Experiment protocol |
 | `TS-T336` | 2026-12-14 | Single projection adaptive rendering | — | `Testing/TS-T336_projection-reuse` | `Testing/TS-T336_projection-reuse` | Registered · PASS | Experiment protocol |
-| `TS-T337` | 2026-12-14 | Projection reuse across densities | — | `Testing/TS-T337_reuse-density` | `Testing/TS-T337_reuse-density` | Registered · INCOMPLETE | Experiment protocol |
+| `TS-T337` | 2026-12-14 | Projection reuse across densities | — | `Testing/TS-T337_reuse-density` | `Testing/TS-T337_reuse-density` | Registered · FAIL | Experiment protocol |
 
 ## Containers and shared resources
 
