@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T340",
+  "next_id": "TS-T341",
   "entries": [
     {
       "id": "TS-T001",
@@ -4325,6 +4325,25 @@
         "TS-T315",
         "TS-T305",
         "TS-T301"
+      ]
+    },
+    {
+      "id": "TS-T340",
+      "original_path": "Testing/TS-T340_image-loss-acceleration",
+      "new_path": "Testing/TS-T340_image-loss-acceleration",
+      "proposed_path": "Testing/TS-T340_image-loss-acceleration",
+      "experiment": "Stock image loss acceleration screen",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Conditional on TS-T339 training profile.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T339",
+        "TS-T338"
       ]
     }
   ]

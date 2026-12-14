@@ -1,0 +1,9 @@
+# TS-T340 · Stock image loss acceleration screen
+
+December 14, 2026 Pacific. Isolate the existing packed SSIM and custom SSIM autograd paths with the stock weighted image objective. Use the TS-T338 saved DSCF5566 RGB and target at 780×520, alternating the 3,061 and post-prune 4,000 arrays. These are bounded fixed-image fixtures from one trajectory. No trainer update or GPU use until TS-T339 measures a relevant image-loss or backward cost, CPU checks pass and the lead authorizes the frozen worker.
+
+Use 0.8 × L1 + 0.2 × (1 − SSIM) in FP32 with the pinned loss source and a constant target. Run stock, packed, packed, stock, then stock, custom, custom, stock. Each arm has 12 warmups and 100 timed images. Include the forward loss, gradient for the input and device synchronization. Preload fixture data and sample peak allocated driver bytes and RSS. Check loss and all image gradients per draw outside timing against the fixed matched stock reference. Loss atol 2e-6 and rtol 2e-5, gradient atol 1e-6 and rtol 1e-5. Retain stronger descriptive relative errors and spot checks. Never infer convergence, model gradient equivalence or a full-step throughput gain from this microbenchmark.
+
+Require at least 5% median reduction versus both matched stock arms and an absolute reduction greater than the stock median spread. Both candidate p95 values must stay within 105% of stock. Require both stock median and p95 spreads to remain within 5% of the smaller for each statistic. Allow 128 MiB peak RSS and driver growth relative to both stock controls. A pass qualifies a paired full-step trial only. No tuning on completed measurements.
+
+Hold the existing TS-T307 GPU lock. Require four readings spaced by 30 seconds and eight immediate consecutive readings below 35%. GPU-only check, one worker, 500 seconds readiness, 180 seconds worker, 512 MiB outputs, no production edits. Preserve all failures and deferrals. The 6,000-step safeguards remain in force.
