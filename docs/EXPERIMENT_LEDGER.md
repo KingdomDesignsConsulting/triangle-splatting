@@ -2,6 +2,7 @@
 
 | Date | Experiment | Result |
 |---|---|---|
+| 2026-12-14 | [TS-T327, Conservative ordered tile screen](../Testing/TS-T327_ordered-tile-screen/PROTOCOL.md) | Private CPU-only candidate selection and synthetic sparse capacity. |
 | 2026-12-14 | [TS-T326, Standalone Metal error handling and explicit rollback](../Testing/TS-T326_metal-failure-rollback/PROTOCOL.md) | Pending TS-T325 offline pass. Private fault injection and explicit CPU recovery. |
 | 2026-12-14 | [TS-T325, Isolated offline rebuild and boundary controls](../Testing/TS-T325_clean-metal-fixture/PROTOCOL.md) | Fresh allowlisted source staging and offline verification. |
 | 2026-12-14 | [TS-T324, Prepared immutable inference scene](../Testing/TS-T324_prepared-inference-scene/PROTOCOL.md) | Test camera-independent preparation with full outputs and memory charged. |
