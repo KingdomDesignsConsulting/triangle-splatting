@@ -1,0 +1,54 @@
+{
+  "experiment_id": "TS-T316",
+  "run": "parity-02",
+  "status": "DEFERRED",
+  "controller_sha256": "d7340eb82d739e2f6bf1aaadf821b9993368244857261e1816a63037026e70d8",
+  "runner_sha256": "b5a6ee9d73329f796732dec4a67836480f28e75cfd5f35c186d2860d3082081b",
+  "candidate_sha256": "aab409687a72a9baab93f9981a81950ab41c38c57306f07e77c21b378b8d6772",
+  "windows": [
+    {
+      "window": "parity-window-001.json",
+      "percent": [
+        10,
+        8,
+        93
+      ],
+      "sha256": "b78ce3dafd3f27f79959e9afc15f06be0ebf2796467f6c8331cd6364b5ea50be"
+    },
+    {
+      "window": "parity-window-002.json",
+      "percent": [
+        15,
+        10,
+        93
+      ],
+      "sha256": "b55df545198a223f3ab75d426231e83291f76974015ab5d3accd60bb5acb9003"
+    },
+    {
+      "window": "parity-window-003.json",
+      "percent": [
+        2,
+        94
+      ],
+      "sha256": "778af3a17811f2a79d0125fa3408caffb01f922b3e34d228759c5f92378a000e"
+    },
+    {
+      "window": "parity-window-004.json",
+      "percent": [
+        2,
+        92
+      ],
+      "sha256": "2c8e6229f88fd7e8923d8516735787cbf8eae9810a69656d7b0bf3bf0acf7c5b"
+    },
+    {
+      "window": "parity-window-005.json",
+      "percent": [
+        0,
+        67
+      ],
+      "sha256": "507afc4aec11a40d7e4959ceb65a2ff9f31d413da0fbdbfc3aa3af804b0b0d3c"
+    }
+  ],
+  "worker_launch": false,
+  "scientific_result": null
+}

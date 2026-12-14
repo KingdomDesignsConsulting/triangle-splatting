@@ -1,0 +1,149 @@
+{
+  "experiment_id": "TS-T316",
+  "phase": "parity",
+  "run": "parity-03",
+  "status": "PASS",
+  "policy": "gpu-utilization-only-lt35-20261214",
+  "runner_sha256": "b5a6ee9d73329f796732dec4a67836480f28e75cfd5f35c186d2860d3082081b",
+  "candidate_sha256": "aab409687a72a9baab93f9981a81950ab41c38c57306f07e77c21b378b8d6772",
+  "summary_sha256": "4c3cde614ee85ab262635b2da32bbfb104d0b6caed1d571e9e100cc5b5f5f012",
+  "controller_result_sha256": "657a94462cd1a737b2a6cdb5081c18bd28db776f87207101bc09fa5b619cdd49",
+  "gate_samples": {
+    "gpu_slow_gate.json": [
+      16,
+      2,
+      19,
+      14
+    ],
+    "gpu_gate.json": [
+      15,
+      15,
+      16,
+      16,
+      17,
+      13,
+      15,
+      15
+    ]
+  },
+  "gate_digests": {
+    "gpu_slow_gate.json": "28d33c404b8059dba60a7afcea0f0a664581a23cf05d6823855e54b32d0afa86",
+    "gpu_gate.json": "6d22c23283cef2181e06978e2ba16e8f0e1c04ed0101152b3e4f2d6794feae2d"
+  },
+  "deferred_windows": [],
+  "thermal_before": {
+    "status": 0,
+    "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+  },
+  "thermal_after": {
+    "status": 0,
+    "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+  },
+  "cameras": {
+    "DSCF5811": {
+      "exact": true,
+      "associations": 615743,
+      "pixels": 2048,
+      "capacity": 64,
+      "matches_parity01": true,
+      "trace_vs_render": {
+        "rgb": 0.0,
+        "aux": 0.0,
+        "trans": 0.0,
+        "moment1": 0.0,
+        "moment2": 0.0
+      },
+      "image_ranges_ids": [
+        "d3916689e01dcf6fafa24a0aff5ed427c64a5b9032086b7ac3fe50db9eceddd1",
+        "8ebeb83e79679544a0c335c13d700861d0cd5fbe7c3b7d8ebe0fc47a32b9a6bf",
+        "bbb232782260944014998764f5c3b8bec5b719870d8454c2a60856d5c3861af5"
+      ],
+      "trace_sha256": {
+        "schema_version": "26b25d457597a7b0463f9620f666dd10aa2c4373a505967c7c8d70922a2d6ece",
+        "weighted_rgb": "16b8c56a2453d0bc3afee2d23b5043cfad4c5ed8ffbf665bf750d47d3b2c801e",
+        "pixels": "ff2183f85c6e0a2cb89e9873aceb25cf114f70ed394fdc1b19ba2b18a86589a5",
+        "ids": "54a08d94d516e7b8622913a81ec0a263824cbbd6bc333f69007ec0ecb9a2c50a",
+        "values": "e44fcc02705f8125e86605cbcff098398b6254b359efe0d54705b76eb0450d6f",
+        "summary": "183b8b3d4d4859393a17d31c9818107cfe1e1e594a4eeef5ab3ca71d88f95be7",
+        "counts": "2dfd6440b0a7d921b98a5d2952bcce8f15f5810db3ee4059408cd80567c16e77",
+        "aux": "5f5af8f45d62169dab558ece08bb36459be3b48131aa2a458043ecc35e9caf00"
+      }
+    },
+    "DSCF5634": {
+      "exact": true,
+      "associations": 761172,
+      "pixels": 2048,
+      "capacity": 64,
+      "matches_parity01": true,
+      "trace_vs_render": {
+        "rgb": 0.0,
+        "aux": 0.0,
+        "trans": 0.0,
+        "moment1": 0.0,
+        "moment2": 0.0
+      },
+      "image_ranges_ids": [
+        "f2b53f78e8c62fb2386ecb6975a9b924226ff06342968223b990cf02409741ea",
+        "8eea11e5bb7527acb7a48255c66709f62350384565f2833ef98047a1310a3d31",
+        "2d0294aaeb1c283505f934e8e2cddfb635bb15aadfee022873540078b7916010"
+      ],
+      "trace_sha256": {
+        "schema_version": "26b25d457597a7b0463f9620f666dd10aa2c4373a505967c7c8d70922a2d6ece",
+        "weighted_rgb": "d58c5c7194878722a1d261e443cbce6296e191ca246992d41a0e3c76b08389f1",
+        "pixels": "ff2183f85c6e0a2cb89e9873aceb25cf114f70ed394fdc1b19ba2b18a86589a5",
+        "ids": "b2246d72f37aa1f8cf873cddb13ab10f05b549a7dd9e97239d7046f8f74c56db",
+        "values": "9768287563106971ce218dbc435fc5f3c8e6a497418ef127fbc87025e0e1b9e7",
+        "summary": "ea39e5e419fd407890eaad28c7229fc12aeb503e186db677fb93bac466d265a9",
+        "counts": "0882383a610f9646dc4a8575c3e93ae47ef3d646da47486cbee55f9a206ce1da",
+        "aux": "29d27ede1249cde3aede78e9b57a9f0985fc4ee46d70a6a934a419307470af88"
+      }
+    }
+  },
+  "synthetic_ranks_and_hits": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      20
+    ],
+    [
+      31,
+      84
+    ],
+    [
+      32,
+      83
+    ],
+    [
+      33,
+      85
+    ],
+    [
+      63,
+      212
+    ],
+    [
+      64,
+      185
+    ],
+    [
+      65,
+      163
+    ],
+    [
+      1024,
+      2566
+    ],
+    [
+      2049,
+      4657
+    ],
+    [
+      4096,
+      81920
+    ]
+  ],
+  "capacity_rejections": 2
+}

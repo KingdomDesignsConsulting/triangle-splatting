@@ -1,0 +1,98 @@
+{
+  "experiment_id": "TS-T316",
+  "run": "parity-03",
+  "summary_sha256": "4c3cde614ee85ab262635b2da32bbfb104d0b6caed1d571e9e100cc5b5f5f012",
+  "controller_result_sha256": "657a94462cd1a737b2a6cdb5081c18bd28db776f87207101bc09fa5b619cdd49",
+  "runner_sha256": "b5a6ee9d73329f796732dec4a67836480f28e75cfd5f35c186d2860d3082081b",
+  "candidate_sha256": "aab409687a72a9baab93f9981a81950ab41c38c57306f07e77c21b378b8d6772",
+  "gate_hashes": {
+    "gpu_slow_gate.json": "28d33c404b8059dba60a7afcea0f0a664581a23cf05d6823855e54b32d0afa86",
+    "gpu_gate.json": "6d22c23283cef2181e06978e2ba16e8f0e1c04ed0101152b3e4f2d6794feae2d"
+  },
+  "gates": {
+    "spaced": [
+      16,
+      2,
+      19,
+      14
+    ],
+    "immediate": [
+      15,
+      15,
+      16,
+      16,
+      17,
+      13,
+      15,
+      15
+    ],
+    "start": "2026-12-14T09:46:20.158396+00:00",
+    "end": "2026-12-14T09:47:57.826473+00:00"
+  },
+  "thermal": [
+    "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+  ],
+  "cameras": {
+    "DSCF5811": {
+      "associations": 615743,
+      "all_arms_match": true,
+      "all_digests_match_prior": true,
+      "pixel_sha256": "ff2183f85c6e0a2cb89e9873aceb25cf114f70ed394fdc1b19ba2b18a86589a5"
+    },
+    "DSCF5634": {
+      "associations": 761172,
+      "all_arms_match": true,
+      "all_digests_match_prior": true,
+      "pixel_sha256": "ff2183f85c6e0a2cb89e9873aceb25cf114f70ed394fdc1b19ba2b18a86589a5"
+    }
+  },
+  "synthetic_ranks_hits": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      20
+    ],
+    [
+      31,
+      84
+    ],
+    [
+      32,
+      83
+    ],
+    [
+      33,
+      85
+    ],
+    [
+      63,
+      212
+    ],
+    [
+      64,
+      185
+    ],
+    [
+      65,
+      163
+    ],
+    [
+      1024,
+      2566
+    ],
+    [
+      2049,
+      4657
+    ],
+    [
+      4096,
+      81920
+    ]
+  ],
+  "scope": "CPU digest readback against original, SIMD, rectangle and prior screen. Synthetic counts and sampled pixel identity independently recomputed. No raw tensor or GPU replay.",
+  "status": "PASS"
+}

@@ -3,7 +3,7 @@
 | Date | Experiment | Result |
 |---|---|---|
 | 2026-12-14 | [TS-T317, half-power parity](../Testing/TS-T317_half-power-parity/PROTOCOL.md) | [Runtime FAIL](../Testing/TS-T317_half-power-parity/attempt-02-report.md). All 27 half-power cases passed. Two other exponents failed exact zero. |
-| 2026-12-14 | [TS-T316, conservative emission](../Testing/TS-T316_conservative-rectangle-emission/PROTOCOL.md) | [Two-view screen](../Testing/TS-T316_conservative-rectangle-emission/RESULT.md) passed exact parity. Paired median latency fell 15.7–25.0%. No promotion. |
+| 2026-12-14 | [TS-T316, conservative emission](../Testing/TS-T316_conservative-rectangle-emission/PROTOCOL.md) | [Original](../Testing/TS-T316_conservative-rectangle-emission/RESULT.md) and [replica](../Testing/TS-T316_conservative-rectangle-emission/REPLICATION.md) matched exact outputs. Paired median reductions 15.7–25.0% and 14.3–21.7%. No promotion. |
 | 2026-12-13 | [TS-T315, stock round attribution](../Testing/TS-T315_stock-round-attribution/PROTOCOL.md) | [Both replays](../Testing/TS-T315_stock-round-attribution/RESULT.md) first missed at 3315. Largest decline to 3570. Keep pruning fixed and TS-T310 held. |
 | 2026-12-11 | [TS-T311, Bonsai 4K prune attribution](multi-agent-engineering/24-2026-12-11_TS-T311_PRUNE_ATTRIBUTION.md) | Attempt 03 completed the Metal replay and independent verification. Both quality misses precede stock pruning. TS-T310 remains on HOLD. |
 | 2026-12-11 | [TS-T312, standalone Metal fixture endpoint](../Testing/TS-T312_public-metal-forward/REVIEW.md) | [Cutoff readback](../Testing/TS-T312_public-metal-forward/cutoff-RESULT.md) localized the false blend to one ULP of powered coverage. Offline build blocked. |

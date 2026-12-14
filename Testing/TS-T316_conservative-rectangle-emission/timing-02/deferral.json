@@ -1,0 +1,75 @@
+{
+  "experiment_id": "TS-T316",
+  "run": "timing-02",
+  "status": "DEFERRED",
+  "reason": "Immediate gate deferred",
+  "policy": "gpu-utilization-only-lt35-20261214",
+  "controller_sha256": "811a0bb89f66eb249f0b8050f55b5abec1f00081972ce8a672729658f5ca99f9",
+  "runner_sha256": "b5a6ee9d73329f796732dec4a67836480f28e75cfd5f35c186d2860d3082081b",
+  "preflight_sha256": "5d2c7812f8e564d17473a64af49ab732c62e5c5e1274efb11d6be5b582438433",
+  "gate_sha256": "1bd0aa130ff89c881331e6597f9d038675bc976853ed8912e0379011bc974028",
+  "immediate_gate": [
+    14,
+    22,
+    0,
+    71,
+    86,
+    79,
+    76,
+    73,
+    75,
+    73,
+    71,
+    74,
+    75,
+    76,
+    75,
+    74,
+    76,
+    75,
+    76,
+    75,
+    74,
+    75,
+    79,
+    74,
+    75,
+    74,
+    72,
+    69,
+    74,
+    69,
+    67,
+    71,
+    71,
+    74,
+    75,
+    74,
+    75,
+    75,
+    75,
+    75
+  ],
+  "dispatch": false,
+  "windows": [
+    {
+      "file": "timing-window-001.json",
+      "sha256": "258d86327446f0499815862d02fe40de159de5ab461b519d51e099ac034e1c9d",
+      "percent": [
+        72
+      ],
+      "status": "DEFERRED"
+    },
+    {
+      "file": "timing-window-002.json",
+      "sha256": "91df7d40661cb26dcd348cf1082d01248adf75dccac67a9b093f88bfd80a7f6a",
+      "percent": [
+        14,
+        13,
+        27,
+        13
+      ],
+      "status": "CALM"
+    }
+  ]
+}

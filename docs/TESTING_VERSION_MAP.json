@@ -3884,7 +3884,7 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "PASS for two-view parity and full-forward timing only. Independent clean replication, broader parity, source clearance and qualification remain open.",
+      "dependency_status": "PASS for private two-view forward parity and timing, including independent same-host rebuild. Representative 20 FPS, fallback and release remain open.",
       "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",

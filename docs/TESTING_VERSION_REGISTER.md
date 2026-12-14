@@ -382,7 +382,7 @@ Of the 317 dated rows, 191 use run records or reports and 126 use file timestamp
 | `TS-T313` | 2026-12-11 | Private original and SIMD tile builder stage attribution | — | `Testing/TS-T313_tilelist-stage-attribution` | `Testing/TS-T313_tilelist-stage-attribution` | Registered · PASS (two-camera stage profile) | Experiment protocol |
 | `TS-T314` | 2026-12-11 | Bonsai step-3061 quality attribution on frozen development views | — | `Testing/TS-T314_3061-quality-attribution` | `Testing/TS-T314_3061-quality-attribution` | Registered · PASS (diagnostic) | Experiment protocol |
 | `TS-T315` | 2026-12-13 | Stock Bonsai camera-round attribution after step 3061 | — | `Testing/TS-T315_stock-round-attribution` | `Testing/TS-T315_stock-round-attribution` | Registered · PASS (diagnostic only) | Experiment protocol |
-| `TS-T316` | 2026-12-14 | Private conservative rectangle emission and stable tile ordering | — | `Testing/TS-T316_conservative-rectangle-emission` | `Testing/TS-T316_conservative-rectangle-emission` | Registered · PASS (bounded forward screen) | Experiment protocol |
+| `TS-T316` | 2026-12-14 | Private conservative rectangle emission and stable tile ordering | — | `Testing/TS-T316_conservative-rectangle-emission` | `Testing/TS-T316_conservative-rectangle-emission` | Registered · PASS (two-view replication) | Experiment protocol |
 | `TS-T317` | 2026-12-14 | Bounded half-power coverage parity on Metal | — | `Testing/TS-T317_half-power-parity` | `Testing/TS-T317_half-power-parity` | Registered · FAIL (runtime parity) | Experiment protocol |
 
 ## Containers and shared resources

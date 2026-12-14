@@ -1,0 +1,215 @@
+{
+  "experiment_id": "TS-T316",
+  "run": "timing-03",
+  "summary_sha256": "6eb4febf389100a3fb773cdd6654aaeae160cdd636aa08462b586bad5880b3b6",
+  "controller_result_sha256": "531a74f58532438100237e8ed01cb467eecef47c509634c45a9076b2cfdd5502",
+  "runner_sha256": "b5a6ee9d73329f796732dec4a67836480f28e75cfd5f35c186d2860d3082081b",
+  "candidate_sha256": "aab409687a72a9baab93f9981a81950ab41c38c57306f07e77c21b378b8d6772",
+  "gate_hashes": {
+    "gpu_slow_gate.json": "b1953ce08ae8d0ae0c7d82fc2d34156d608a2207d9294d63127dab337dcef860",
+    "gpu_gate.json": "6fcd2149a7b3302d0497f5a0f4cf17ab30ec99247454d253e7b4bbe47c5526a2"
+  },
+  "gates": {
+    "spaced": [
+      15,
+      12,
+      25,
+      14
+    ],
+    "immediate": [
+      10,
+      14,
+      14,
+      0,
+      27,
+      22,
+      15,
+      15
+    ],
+    "start": "2026-12-14T09:52:59.769212+00:00",
+    "end": "2026-12-14T09:54:37.462602+00:00"
+  },
+  "thermal": [
+    "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+  ],
+  "cameras": {
+    "DSCF5811": {
+      "simd_spread_ms": 0.34835340920835733,
+      "blocks": [
+        {
+          "order": [
+            "simd",
+            "rectangle"
+          ],
+          "simd": {
+            "median_ms": 58.779812417924404,
+            "p95_ms": 60.40234551765025,
+            "peak": {
+              "rss_bytes": 559841280,
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 93779968
+            }
+          },
+          "rectangle": {
+            "median_ms": 47.76229150593281,
+            "p95_ms": 49.35932942898944,
+            "peak": {
+              "rss_bytes": 567623680,
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 93779968
+            }
+          },
+          "median_gain_pct": 18.743715671729326,
+          "peak_delta_bytes": {
+            "rss_bytes": 7782400,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        },
+        {
+          "order": [
+            "rectangle",
+            "simd"
+          ],
+          "rectangle": {
+            "median_ms": 50.053374434355646,
+            "p95_ms": 52.383241563802585,
+            "peak": {
+              "rss_bytes": 568705024,
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 93779968
+            }
+          },
+          "simd": {
+            "median_ms": 58.43145900871605,
+            "p95_ms": 75.57128822081722,
+            "peak": {
+              "rss_bytes": 569327616,
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 93779968
+            }
+          },
+          "median_gain_pct": 14.33831144471451,
+          "peak_delta_bytes": {
+            "rss_bytes": -622592,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        }
+      ],
+      "stage_medians": {
+        "simd": {
+          "wrapper_build_ms": 13.090167078189552,
+          "raster_gpu_ms": 10.903791640885174
+        },
+        "rectangle": {
+          "wrapper_build_ms": 1.929833902977407,
+          "raster_gpu_ms": 11.083875084295869
+        }
+      }
+    },
+    "DSCF5634": {
+      "simd_spread_ms": 0.04897953476756811,
+      "blocks": [
+        {
+          "order": [
+            "simd",
+            "rectangle"
+          ],
+          "simd": {
+            "median_ms": 66.97847950272262,
+            "p95_ms": 69.0584517433308,
+            "peak": {
+              "rss_bytes": 586072064,
+              "driver_bytes": 1141768192,
+              "tensor_bytes": 93779968
+            }
+          },
+          "rectangle": {
+            "median_ms": 52.44662496261299,
+            "p95_ms": 53.469344071345404,
+            "peak": {
+              "rss_bytes": 586481664,
+              "driver_bytes": 1141768192,
+              "tensor_bytes": 93779968
+            }
+          },
+          "median_gain_pct": 21.696304018843733,
+          "peak_delta_bytes": {
+            "rss_bytes": 409600,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        },
+        {
+          "order": [
+            "rectangle",
+            "simd"
+          ],
+          "rectangle": {
+            "median_ms": 52.49612557236105,
+            "p95_ms": 54.326687211869285,
+            "peak": {
+              "rss_bytes": 586776576,
+              "driver_bytes": 1141768192,
+              "tensor_bytes": 93779968
+            }
+          },
+          "simd": {
+            "median_ms": 66.92949996795505,
+            "p95_ms": 69.30305829737335,
+            "peak": {
+              "rss_bytes": 587022336,
+              "driver_bytes": 1141768192,
+              "tensor_bytes": 93779968
+            }
+          },
+          "median_gain_pct": 21.565041427927156,
+          "peak_delta_bytes": {
+            "rss_bytes": -245760,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        }
+      ],
+      "stage_medians": {
+        "simd": {
+          "wrapper_build_ms": 17.207750002853572,
+          "raster_gpu_ms": 14.90691676735878
+        },
+        "rectangle": {
+          "wrapper_build_ms": 2.119000069797039,
+          "raster_gpu_ms": 15.585333341732621
+        }
+      }
+    }
+  },
+  "parity_sha256": "4c3cde614ee85ab262635b2da32bbfb104d0b6caed1d571e9e100cc5b5f5f012",
+  "scope": "160 synchronized samples across two cameras, four paired blocks. Medians, linear p95, spread, resource maxima and all criteria recomputed. No sustained or release qualification.",
+  "status": "PASS"
+}
