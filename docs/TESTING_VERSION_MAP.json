@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T330",
+  "next_id": "TS-T331",
   "entries": [
     {
       "id": "TS-T001",
@@ -4124,13 +4124,32 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Read-only training progress and optional snapshots.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "Read-only progress and snapshot transport PASS. Trainer operations unsupported.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
         "TS-T328",
         "TS-T307"
+      ]
+    },
+    {
+      "id": "TS-T330",
+      "original_path": "Testing/TS-T330_native-ordered-tiles",
+      "new_path": "Testing/TS-T330_native-ordered-tiles",
+      "proposed_path": "Testing/TS-T330_native-ordered-tiles",
+      "experiment": "Native Metal ordered tile experiment",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Bounded Swift caller and offline CPU tile screen.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T328",
+        "TS-T327"
       ]
     }
   ]

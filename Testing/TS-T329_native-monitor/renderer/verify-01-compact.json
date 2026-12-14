@@ -1,0 +1,145 @@
+{
+  "attempts": [
+    {
+      "argument": "--verify-metal",
+      "command_s": 0.5855509589891881,
+      "exit_code": 0,
+      "report": {
+        "device": "Apple M4",
+        "frames": [
+          {
+            "height": 1,
+            "index": 0,
+            "maxDelta": 0,
+            "sha256": "bf4571113cd8c2262425e5bc5c38ace8909f4215569f49ad115f87445d596d02",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "index": 1,
+            "maxDelta": 0,
+            "sha256": "45a9b776076920c5bd01b53ae2362392519947b1d3044f6ca424c980658b1a25",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "index": 2,
+            "maxDelta": 0,
+            "sha256": "69393fe116a6380d63a3cba219458f39f21e4de5ab9de4376809045fdb1d8189",
+            "width": 1
+          },
+          {
+            "height": 17,
+            "index": 3,
+            "maxDelta": 0,
+            "sha256": "cb10d7e087b1aaf5965828b705b741efe56608933b8ae50347b8f8d92ce5a719",
+            "width": 33
+          },
+          {
+            "height": 100,
+            "index": 4,
+            "maxDelta": 0,
+            "sha256": "59e381281845b2c2053708bf1780fe21d8e2a4a469eeabebfe7b8d8bc70ba8d2",
+            "width": 160
+          },
+          {
+            "height": 173,
+            "index": 5,
+            "maxDelta": 0,
+            "sha256": "73e22eef71d5ad3945b9b3c9d58dc9458d5b991ee938cf1148e8e82005fe72dc",
+            "width": 257
+          },
+          {
+            "height": 400,
+            "index": 6,
+            "maxDelta": 0,
+            "sha256": "b8a8891a694e6b3162cf4079b8b29b917a1d998cf45d6ee1c82324cbca816811",
+            "width": 640
+          }
+        ],
+        "status": "PASS"
+      },
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "294198cef3d65f22ed2ba05a44717fc4f8f314069f73292d20ed883820ad7bc7"
+    },
+    {
+      "argument": "--verify-offscreen",
+      "command_s": 1.2495682499138638,
+      "exit_code": 0,
+      "report": {
+        "backend": "metal",
+        "coalesced": 6,
+        "display_verified": false,
+        "fixture_revisions": [
+          1,
+          3
+        ],
+        "navigation_sha256": "b3984a88046e6fb177d7f7e6c71a1cb06710016bc5f4be42b4c44abe33cb0c9b",
+        "preview_sha256": "42b6149ec3097196582de54be2083feb5cb8c878f603be3a921dd54c48a19bb2",
+        "render_ms": {
+          "maximum": 3.131833393126726,
+          "median": 0.9600208140909672,
+          "n": 8,
+          "p95_nearest_rank": 3.131833393126726
+        },
+        "roundTrip": true,
+        "sizes": [
+          "570x426",
+          "640x420"
+        ],
+        "steps_sha256": "2f1a0edd29cc6de58b2cd80854e2938fa79f33c2d0986645297488d567d19e7b"
+      },
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "ff5d6d53cbc08decdef6229381bb9a97e970d53454b5fa18a185a64902dab68a"
+    }
+  ],
+  "audit_sha256": "5126a38effca0495c82db25208b8d404034a44776c1a05cdf125b09c3d6a2e03",
+  "binary_sha256": "c528cef4cb9b7624c2b08d89293bff17c185eb6a13c1f5a5ab9b6bc774285df0",
+  "controller_result_sha256": "b5d2195ce9c338de7c7377a4d6f8cd696e8225e41ed9410fa029f11bafdd9493",
+  "elapsed_s": 100.43607437494211,
+  "experiment_id": "TS-T329",
+  "final_budget": {
+    "allocated_bytes": 765063168,
+    "charged_bytes": 765537797,
+    "logical_bytes": 744435598,
+    "xcode_sparse_allocated_bytes": 0,
+    "xcode_sparse_files": 0,
+    "xcode_sparse_logical_bytes": 0
+  },
+  "gates": {
+    "immediate": [
+      0,
+      19,
+      17,
+      16,
+      18,
+      17,
+      16,
+      16
+    ],
+    "immediate_sha256": "34aeed3e607b574ea710c336c492870b6cff02c588baedccfea1a26636bf61c5",
+    "slow": [
+      13,
+      18,
+      16,
+      20
+    ],
+    "slow_sha256": "20435bc6323e5c7b0807e438bf02c024e9cf725c73af75d3f817c98d05b681bd"
+  },
+  "initial_budget": {
+    "allocated_bytes": 765001728,
+    "charged_bytes": 765475525,
+    "logical_bytes": 744412856,
+    "xcode_sparse_allocated_bytes": 0,
+    "xcode_sparse_files": 0,
+    "xcode_sparse_logical_bytes": 0
+  },
+  "inputs_sha256": "d8cc1c02fd6cb239e291e3260b6bd102f4e5bd313f4ab46afd0629fa5c52ecf1",
+  "mode": "verify",
+  "policy": "gpu-utilization-only-lt35-20261214",
+  "run": "verify-01",
+  "runner_sha256": "1ed86a37b68db4e722b44977884772909d1bc1e48a1f19ae1470535eb3f7c192",
+  "status": "PASS"
+}

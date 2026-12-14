@@ -2,14 +2,14 @@
 
 **Architect-approved and assigned · December 7, 2026**
 
-This register covers 329 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
+This register covers 330 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
 
-- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T330`.
+- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T331`.
 - **Current revision** records an explicit `v1`, `v2`, or similar suffix already present in the folder name. A dash means the folder has no such suffix.
 - **Date** uses the run record when available, shown in America/Los_Angeles. Approximate dates come from named result files or matching logs. Undated rows require architect review. A folder's name can carry a campaign date while its recorded run occurred on another date.
 - **Experiment** comes from the run name and the linked research reports. Run numbers, native build tags, and variant suffixes retain their existing meanings.
 
-Of the 329 dated rows, 203 use run records or reports and 126 use file timestamps.
+Of the 330 dated rows, 204 use run records or reports and 126 use file timestamps.
 
 ## Review sources
 
@@ -395,7 +395,8 @@ Of the 329 dated rows, 203 use run records or reports and 126 use file timestamp
 | `TS-T326` | 2026-12-14 | Standalone Metal error handling and explicit rollback | — | `Testing/TS-T326_metal-failure-rollback` | `Testing/TS-T326_metal-failure-rollback` | Registered · PASS | Experiment protocol |
 | `TS-T327` | 2026-12-14 | Conservative ordered tile screen | — | `Testing/TS-T327_ordered-tile-screen` | `Testing/TS-T327_ordered-tile-screen` | Registered · PASS | Experiment protocol |
 | `TS-T328` | 2026-12-14 | Native macOS viewer and Swift engine | — | `Testing/TS-T328_native-viewer` | `Testing/TS-T328_native-viewer` | Registered · PASS | Experiment protocol |
-| `TS-T329` | 2026-12-14 | Native progress and completed snapshots | — | `Testing/TS-T329_native-monitor` | `Testing/TS-T329_native-monitor` | Registered · INCOMPLETE | Experiment protocol |
+| `TS-T329` | 2026-12-14 | Native progress and completed snapshots | — | `Testing/TS-T329_native-monitor` | `Testing/TS-T329_native-monitor` | Registered · PASS | Experiment protocol |
+| `TS-T330` | 2026-12-14 | Native Metal ordered tile experiment | — | `Testing/TS-T330_native-ordered-tiles` | `Testing/TS-T330_native-ordered-tiles` | Registered · INCOMPLETE | Experiment protocol |
 
 ## Containers and shared resources
 
