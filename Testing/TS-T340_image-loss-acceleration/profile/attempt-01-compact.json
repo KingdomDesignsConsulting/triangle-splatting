@@ -1,0 +1,283 @@
+{
+  "controller": {
+    "status": "COMPLETED",
+    "worker_seconds": 32.368921874905936,
+    "report_sha256": "a634150f99cb0d826e654f2461bc2ca611eca2cd278f7444ad1fab961b24ed17",
+    "charged_bytes": 99192052,
+    "passes": {
+      "fused": false,
+      "custom": true
+    },
+    "experiment_id": "TS-T340",
+    "run": "attempt-01",
+    "pin": "77b06d3ab88ac413313014d9ff83c3d8871d7fa65f84ff8c2a8b71a630dc06e4",
+    "elapsed_seconds": 122.54491325002164
+  },
+  "spaced": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "immediate": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "protocol_sha256": "4dd50ab832d9a08679ff64ed672e8d6c1eb54a3184c377504c4db03c5b89a450",
+  "loss_sha256": "22fe01b659e7f7515ac08014b776a11018c4e9392c920521b7ebb6bfe96f7848",
+  "fixture_sha256": "d85202d99a1834bb8c4df01f4825709787be88980b19bd83a03b7aaeb913ec14",
+  "input_sha256": {
+    "3061": "b74491d023f25f70ca81cb1df859dde543fa775929caf8b7358547d227c9f50d",
+    "post_4000": "94c4e932fabafe3f447e253499ae23e11755508606e004763a45ec1cfb1c1489",
+    "target": "6a7f69c47eb96995a8f8cd3021e74327372ee4fe439d4fae1cbfd63327115c93"
+  },
+  "shape": [
+    3,
+    520,
+    780
+  ],
+  "warmups": 12,
+  "timed": 100,
+  "results": {
+    "fused": {
+      "spread": {
+        "median": 0.06622949999999861,
+        "p95": 0.10127710000000079
+      },
+      "stable": true,
+      "pairs": [
+        {
+          "stock": {
+            "median": 21.519625,
+            "p95": 21.60170655,
+            "rss_bytes": 335200256,
+            "driver_bytes": 162299904,
+            "tensor_bytes": 19471616
+          },
+          "test": {
+            "median": 23.1213955,
+            "p95": 23.21193955,
+            "rss_bytes": 344784896,
+            "driver_bytes": 1236123648,
+            "tensor_bytes": 19471616
+          },
+          "growth": {
+            "rss_bytes": 9584640,
+            "driver_bytes": 1073823744
+          },
+          "median_gain_ms": -1.601770499999997,
+          "median_gain_percent": -7.443301172766706,
+          "passes": false
+        },
+        {
+          "stock": {
+            "median": 21.5858545,
+            "p95": 21.70298365,
+            "rss_bytes": 344866816,
+            "driver_bytes": 1236123648,
+            "tensor_bytes": 19471616
+          },
+          "test": {
+            "median": 23.153062,
+            "p95": 23.323164300000002,
+            "rss_bytes": 344834048,
+            "driver_bytes": 1236123648,
+            "tensor_bytes": 19471616
+          },
+          "growth": {
+            "rss_bytes": 9633792,
+            "driver_bytes": 1073823744
+          },
+          "median_gain_ms": -1.5672074999999985,
+          "median_gain_percent": -7.2603449634111,
+          "passes": false
+        }
+      ],
+      "passes": false
+    },
+    "custom": {
+      "spread": {
+        "median": 0.02381250000000179,
+        "p95": 0.08659230000000306
+      },
+      "stable": true,
+      "pairs": [
+        {
+          "stock": {
+            "median": 21.679896,
+            "p95": 21.735178849999997,
+            "rss_bytes": 354828288,
+            "driver_bytes": 1236123648,
+            "tensor_bytes": 19471616
+          },
+          "test": {
+            "median": 13.3273125,
+            "p95": 13.48330065,
+            "rss_bytes": 357105664,
+            "driver_bytes": 1236123648,
+            "tensor_bytes": 19471616
+          },
+          "growth": {
+            "rss_bytes": 2277376,
+            "driver_bytes": 0
+          },
+          "median_gain_ms": 8.3525835,
+          "median_gain_percent": 38.52686147571926,
+          "passes": true
+        },
+        {
+          "stock": {
+            "median": 21.7037085,
+            "p95": 21.82177115,
+            "rss_bytes": 357531648,
+            "driver_bytes": 1236123648,
+            "tensor_bytes": 19471616
+          },
+          "test": {
+            "median": 13.314479500000001,
+            "p95": 13.4139768,
+            "rss_bytes": 357318656,
+            "driver_bytes": 1236123648,
+            "tensor_bytes": 19471616
+          },
+          "growth": {
+            "rss_bytes": 2490368,
+            "driver_bytes": 0
+          },
+          "median_gain_ms": 8.389229,
+          "median_gain_percent": 38.65343565593871,
+          "passes": true
+        }
+      ],
+      "passes": true
+    }
+  },
+  "arms": [
+    {
+      "name": "fused_stock1",
+      "initial": {
+        "rss_bytes": 234815488,
+        "driver_bytes": 34045952,
+        "tensor_bytes": 14601984
+      },
+      "draws": 112,
+      "max_loss": 0.0,
+      "max_ssim": 0.0,
+      "max_gradient": 0.0,
+      "max_rel": 0.0,
+      "max_l2": 0.0,
+      "gradient_hash_count": 2
+    },
+    {
+      "name": "fused_test1",
+      "initial": {
+        "rss_bytes": 335200256,
+        "driver_bytes": 162283520,
+        "tensor_bytes": 14603520
+      },
+      "draws": 112,
+      "max_loss": 0.0,
+      "max_ssim": 0.0,
+      "max_gradient": 2.1827872842550278E-11,
+      "max_rel": 0.0000011800609816179935,
+      "max_l2": 9.912786265008996E-7,
+      "gradient_hash_count": 2
+    },
+    {
+      "name": "fused_test2",
+      "initial": {
+        "rss_bytes": 344784896,
+        "driver_bytes": 1236123648,
+        "tensor_bytes": 14603520
+      },
+      "draws": 112,
+      "max_loss": 0.0,
+      "max_ssim": 0.0,
+      "max_gradient": 2.1827872842550278E-11,
+      "max_rel": 0.0000011800609816179935,
+      "max_l2": 9.912786265008996E-7,
+      "gradient_hash_count": 2
+    },
+    {
+      "name": "fused_stock2",
+      "initial": {
+        "rss_bytes": 344834048,
+        "driver_bytes": 1236123648,
+        "tensor_bytes": 14603520
+      },
+      "draws": 112,
+      "max_loss": 0.0,
+      "max_ssim": 0.0,
+      "max_gradient": 0.0,
+      "max_rel": 0.0,
+      "max_l2": 0.0,
+      "gradient_hash_count": 2
+    },
+    {
+      "name": "custom_stock1",
+      "initial": {
+        "rss_bytes": 344850432,
+        "driver_bytes": 1236123648,
+        "tensor_bytes": 14603520
+      },
+      "draws": 112,
+      "max_loss": 0.0,
+      "max_ssim": 0.0,
+      "max_gradient": 0.0,
+      "max_rel": 0.0,
+      "max_l2": 0.0,
+      "gradient_hash_count": 2
+    },
+    {
+      "name": "custom_test1",
+      "initial": {
+        "rss_bytes": 354828288,
+        "driver_bytes": 1236123648,
+        "tensor_bytes": 14603520
+      },
+      "draws": 112,
+      "max_loss": 9.387731552124023E-7,
+      "max_ssim": 0.000004708766937255859,
+      "max_gradient": 4.474713932722807E-10,
+      "max_rel": 0.000024191250123168867,
+      "max_l2": 0.000012632234562807864,
+      "gradient_hash_count": 2
+    },
+    {
+      "name": "custom_test2",
+      "initial": {
+        "rss_bytes": 357105664,
+        "driver_bytes": 1236123648,
+        "tensor_bytes": 14603520
+      },
+      "draws": 112,
+      "max_loss": 9.387731552124023E-7,
+      "max_ssim": 0.000004708766937255859,
+      "max_gradient": 4.474713932722807E-10,
+      "max_rel": 0.000024191250123168867,
+      "max_l2": 0.000012632234562807864,
+      "gradient_hash_count": 2
+    },
+    {
+      "name": "custom_stock2",
+      "initial": {
+        "rss_bytes": 357335040,
+        "driver_bytes": 1236123648,
+        "tensor_bytes": 14603520
+      },
+      "draws": 112,
+      "max_loss": 0.0,
+      "max_ssim": 0.0,
+      "max_gradient": 0.0,
+      "max_rel": 0.0,
+      "max_l2": 0.0,
+      "gradient_hash_count": 2
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T341",
+  "next_id": "TS-T342",
   "entries": [
     {
       "id": "TS-T001",
@@ -4337,11 +4337,31 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Conditional on TS-T339 training profile.",
+      "dependency_status": "Custom SSIM reduced median isolated image loss and backward time by 38.53% and 38.65%. Packed SSIM missed timing and memory gates.",
+      "phase_status": "PASS",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T339",
+        "TS-T338"
+      ]
+    },
+    {
+      "id": "TS-T341",
+      "original_path": "Testing/TS-T341_custom-ssim-training",
+      "new_path": "Testing/TS-T341_custom-ssim-training",
+      "proposed_path": "Testing/TS-T341_custom-ssim-training",
+      "experiment": "Custom SSIM full-step training screen",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Paired full-step trial pending.",
       "phase_status": "INCOMPLETE",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
+        "TS-T340",
         "TS-T339",
         "TS-T338"
       ]

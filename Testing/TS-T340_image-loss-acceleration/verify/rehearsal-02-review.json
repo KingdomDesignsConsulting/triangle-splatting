@@ -1,0 +1,98 @@
+{
+  "experiment_id": "TS-T340",
+  "run": "rehearsal-02",
+  "report_sha256": "c95c96eb15a539503cd1705400a9b0565fd2d373626cc88511a93c5ca092bd5e",
+  "status": "VERIFIED",
+  "results": {
+    "fused": {
+      "checks": [
+        {
+          "name": "fused_stock1",
+          "distinct_gradients": 2,
+          "all_hashes_retained": true,
+          "loss_abs": 0.0,
+          "ssim_abs": 0.0,
+          "linf": 0.0,
+          "relative_linf": 0.0,
+          "relative_l2": 0.0
+        },
+        {
+          "name": "fused_test1",
+          "distinct_gradients": 2,
+          "all_hashes_retained": true,
+          "loss_abs": 0.0,
+          "ssim_abs": 0.0,
+          "linf": 1.862645149230957e-09,
+          "relative_linf": 2.1733956808107636e-07,
+          "relative_l2": 1.0818876404114953e-07
+        },
+        {
+          "name": "fused_test2",
+          "distinct_gradients": 2,
+          "all_hashes_retained": true,
+          "loss_abs": 0.0,
+          "ssim_abs": 0.0,
+          "linf": 1.862645149230957e-09,
+          "relative_linf": 2.1733956808107636e-07,
+          "relative_l2": 1.0818876404114953e-07
+        },
+        {
+          "name": "fused_stock2",
+          "distinct_gradients": 2,
+          "all_hashes_retained": true,
+          "loss_abs": 0.0,
+          "ssim_abs": 0.0,
+          "linf": 0.0,
+          "relative_linf": 0.0,
+          "relative_l2": 0.0
+        }
+      ]
+    },
+    "custom": {
+      "checks": [
+        {
+          "name": "custom_stock1",
+          "distinct_gradients": 2,
+          "all_hashes_retained": true,
+          "loss_abs": 0.0,
+          "ssim_abs": 0.0,
+          "linf": 0.0,
+          "relative_linf": 0.0,
+          "relative_l2": 0.0
+        },
+        {
+          "name": "custom_test1",
+          "distinct_gradients": 2,
+          "all_hashes_retained": true,
+          "loss_abs": 0.0,
+          "ssim_abs": 0.0,
+          "linf": 1.4901161193847656e-08,
+          "relative_linf": 1.7387165446486109e-06,
+          "relative_l2": 7.654250081023019e-07
+        },
+        {
+          "name": "custom_test2",
+          "distinct_gradients": 2,
+          "all_hashes_retained": true,
+          "loss_abs": 0.0,
+          "ssim_abs": 0.0,
+          "linf": 1.4901161193847656e-08,
+          "relative_linf": 1.7387165446486109e-06,
+          "relative_l2": 7.654250081023019e-07
+        },
+        {
+          "name": "custom_stock2",
+          "distinct_gradients": 2,
+          "all_hashes_retained": true,
+          "loss_abs": 0.0,
+          "ssim_abs": 0.0,
+          "linf": 0.0,
+          "relative_linf": 0.0,
+          "relative_l2": 0.0
+        }
+      ]
+    }
+  },
+  "retained_gradients": 20,
+  "all_draws_matched_saved_hashes": true
+}
