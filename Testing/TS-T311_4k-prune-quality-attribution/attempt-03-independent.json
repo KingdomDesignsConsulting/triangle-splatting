@@ -1,0 +1,475 @@
+{
+  "attempt": "diagnostic-attempt-03",
+  "checkpoint_sha256": {
+    "continuous_post_4000": "a108461f626cbaab48ed4d9cc91a74ddda50d424a4ae78c9fe7e066a04f50c8f",
+    "continuous_pre_4000": "02567e51c31ffb1a3086a6a13d30d9f8843f353dc36ed5dcbf0d0b0224260c71",
+    "post_3000": "c3e247650ac8dc84c7245a03c0d5e3d606c6196e3bc80d63fe356e21d7fbbc4f",
+    "resumed_post_4000": "27cb69e96cb9b2a34952a7a5224964eb472eabcd18ba2f4d5506b76c4fe5ba39",
+    "resumed_pre_4000": "6c7091bc5d61de5b35578aea3d469758ea4ed7aed7186eba99e6d4a15465c96f"
+  },
+  "decision": "The stock prune contributes less than 1% of DSCF5566 excess MSE and both failed gates are present before pruning. Keep stock prune fixed in the next controlled continuation discrimination. TS-T310 remains HOLD.",
+  "dscf5566_mse_by_state": {
+    "continuous_post_4000": 0.009385927851821711,
+    "continuous_pre_4000": 0.009378454988116425,
+    "post_3000": 0.008356137387200764,
+    "resumed_post_4000": 0.009417854940556592,
+    "resumed_pre_4000": 0.009410465433736075
+  },
+  "endpoint_replay": {
+    "cameras": 12,
+    "lineages": 2,
+    "maximum_absolute_delta": 0,
+    "metrics_per_camera": 17
+  },
+  "experiment_id": "TS-T311",
+  "immediate_gate_percent": [
+    10,
+    13,
+    0,
+    12,
+    12,
+    0,
+    14,
+    12
+  ],
+  "lineages": {
+    "continuous": {
+      "phases": {
+        "before_prune": {
+          "detail_improvement_cameras": 8,
+          "dscf5566_mse_delta": 0.0010223176009156593,
+          "dscf5566_top_positive_tiles": [
+            {
+              "full_frame_mse_contribution": 0.0003390751658830704,
+              "xyxy": [
+                260,
+                312,
+                390,
+                416
+              ]
+            },
+            {
+              "full_frame_mse_contribution": 0.0001958170615174798,
+              "xyxy": [
+                390,
+                312,
+                520,
+                416
+              ]
+            },
+            {
+              "full_frame_mse_contribution": 0.00016925089822959722,
+              "xyxy": [
+                260,
+                416,
+                390,
+                520
+              ]
+            }
+          ],
+          "mean_lpips_delta": -0.01739713301261266,
+          "mean_psnr_delta_db": 0.4114678224609592,
+          "mean_relative_detail_delta": -0.04034033916997696,
+          "mean_relative_fine_delta": -0.04076742938884461,
+          "mean_ssim_delta": 0.010554085188968951,
+          "per_camera_detail_mae_delta": {
+            "DSCF5566.JPG": 0.005694123922246941,
+            "DSCF5592.JPG": -0.006821333213082495,
+            "DSCF5618.JPG": -0.011687916291157355,
+            "DSCF5644.JPG": 0.006273518855407556,
+            "DSCF5671.JPG": -0.0024887409735550176,
+            "DSCF5697.JPG": -0.013970872349097205,
+            "DSCF5723.JPG": -0.00405724688150734,
+            "DSCF5750.JPG": -0.009980059406005382,
+            "DSCF5776.JPG": 0.0020336308544929155,
+            "DSCF5802.JPG": 0.0020416607315927177,
+            "DSCF5828.JPG": -0.0015789892851058585,
+            "DSCF5856.JPG": -0.006207423055671651
+          },
+          "per_camera_psnr_delta_db": {
+            "DSCF5566.JPG": -0.5012572654988361,
+            "DSCF5592.JPG": 0.19353360905694927,
+            "DSCF5618.JPG": 0.585585419068245,
+            "DSCF5644.JPG": -0.22137683762967697,
+            "DSCF5671.JPG": 0.5447795314292776,
+            "DSCF5697.JPG": 1.51177960780306,
+            "DSCF5723.JPG": 0.43895836140152866,
+            "DSCF5750.JPG": 1.2821090056220399,
+            "DSCF5776.JPG": -0.024803021804245873,
+            "DSCF5802.JPG": -0.08751027573765313,
+            "DSCF5828.JPG": 0.49850987345138265,
+            "DSCF5856.JPG": 0.7173058623694395
+          },
+          "worst_psnr_camera": "DSCF5566.JPG",
+          "worst_psnr_delta_db": -0.5012572654988361
+        },
+        "during_prune": {
+          "detail_improvement_cameras": 2,
+          "dscf5566_mse_delta": 7.472863705287554e-06,
+          "dscf5566_top_positive_tiles": [
+            {
+              "full_frame_mse_contribution": 8.042230869354982e-06,
+              "xyxy": [
+                520,
+                208,
+                650,
+                312
+              ]
+            },
+            {
+              "full_frame_mse_contribution": 4.118805912625832e-06,
+              "xyxy": [
+                390,
+                208,
+                520,
+                312
+              ]
+            },
+            {
+              "full_frame_mse_contribution": 3.645769170657503e-06,
+              "xyxy": [
+                390,
+                312,
+                520,
+                416
+              ]
+            }
+          ],
+          "mean_lpips_delta": 1.7736107110977173e-05,
+          "mean_psnr_delta_db": -0.0028448229619441414,
+          "mean_relative_detail_delta": 0.0006534862225234436,
+          "mean_relative_fine_delta": -0.000235207629042176,
+          "mean_ssim_delta": -0.0002140768331364377,
+          "per_camera_detail_mae_delta": {
+            "DSCF5566.JPG": 0.00020643276007556444,
+            "DSCF5592.JPG": 5.3333839718061604e-05,
+            "DSCF5618.JPG": 7.822964644664532e-05,
+            "DSCF5644.JPG": 5.885240141814685e-05,
+            "DSCF5671.JPG": 6.274829089546186e-05,
+            "DSCF5697.JPG": -1.955006328036024e-05,
+            "DSCF5723.JPG": 3.9742337819420603e-05,
+            "DSCF5750.JPG": 8.191830782364184e-05,
+            "DSCF5776.JPG": -0.00017926317364160005,
+            "DSCF5802.JPG": 7.21271229771614e-05,
+            "DSCF5828.JPG": 5.663831628409388e-05,
+            "DSCF5856.JPG": 0.00019370103294204244
+          },
+          "per_camera_psnr_delta_db": {
+            "DSCF5566.JPG": -0.0034591317715886305,
+            "DSCF5592.JPG": -0.008299038284366844,
+            "DSCF5618.JPG": -0.00121761298109746,
+            "DSCF5644.JPG": -0.011841607552629085,
+            "DSCF5671.JPG": -0.0023864866916305516,
+            "DSCF5697.JPG": 0.014786577515234711,
+            "DSCF5723.JPG": 0.015954255317481625,
+            "DSCF5750.JPG": -0.025810600402355277,
+            "DSCF5776.JPG": 0.026030588716025704,
+            "DSCF5802.JPG": 0.0424554183088226,
+            "DSCF5828.JPG": -0.009241157720392579,
+            "DSCF5856.JPG": -0.07110907999683391
+          },
+          "worst_psnr_camera": "DSCF5856.JPG",
+          "worst_psnr_delta_db": -0.07110907999683391
+        },
+        "total": {
+          "detail_improvement_cameras": 8,
+          "dscf5566_mse_delta": 0.0010297904646209466,
+          "dscf5566_top_positive_tiles": [
+            {
+              "full_frame_mse_contribution": 0.00033789650215719345,
+              "xyxy": [
+                260,
+                312,
+                390,
+                416
+              ]
+            },
+            {
+              "full_frame_mse_contribution": 0.00019946283068813733,
+              "xyxy": [
+                390,
+                312,
+                520,
+                416
+              ]
+            },
+            {
+              "full_frame_mse_contribution": 0.000161809900769999,
+              "xyxy": [
+                260,
+                416,
+                390,
+                520
+              ]
+            }
+          ],
+          "mean_lpips_delta": -0.017379396905501682,
+          "mean_psnr_delta_db": 0.4086229994990151,
+          "mean_relative_detail_delta": -0.0397239091155683,
+          "mean_relative_fine_delta": -0.04096822089384503,
+          "mean_ssim_delta": 0.010340008355832514,
+          "per_camera_detail_mae_delta": {
+            "DSCF5566.JPG": 0.005900556682322505,
+            "DSCF5592.JPG": -0.006767999373364433,
+            "DSCF5618.JPG": -0.01160968664471071,
+            "DSCF5644.JPG": 0.006332371256825703,
+            "DSCF5671.JPG": -0.0024259926826595557,
+            "DSCF5697.JPG": -0.013990422412377565,
+            "DSCF5723.JPG": -0.004017504543687919,
+            "DSCF5750.JPG": -0.00989814109818174,
+            "DSCF5776.JPG": 0.0018543676808513154,
+            "DSCF5802.JPG": 0.002113787854569879,
+            "DSCF5828.JPG": -0.0015223509688217646,
+            "DSCF5856.JPG": -0.006013722022729609
+          },
+          "per_camera_psnr_delta_db": {
+            "DSCF5566.JPG": -0.5047163972704247,
+            "DSCF5592.JPG": 0.18523457077258243,
+            "DSCF5618.JPG": 0.5843678060871476,
+            "DSCF5644.JPG": -0.23321844518230606,
+            "DSCF5671.JPG": 0.542393044737647,
+            "DSCF5697.JPG": 1.5265661853182948,
+            "DSCF5723.JPG": 0.4549126167190103,
+            "DSCF5750.JPG": 1.2562984052196846,
+            "DSCF5776.JPG": 0.0012275669117798316,
+            "DSCF5802.JPG": -0.04505485742883053,
+            "DSCF5828.JPG": 0.48926871573099007,
+            "DSCF5856.JPG": 0.6461967823726056
+          },
+          "worst_psnr_camera": "DSCF5566.JPG",
+          "worst_psnr_delta_db": -0.5047163972704247
+        }
+      },
+      "preprune_fraction_of_dscf5566_mse_increase": 0.9927433162745025,
+      "prior_endpoint_receipt_sha256": "fe812a1646e9727d27c3a93480fad92faee069c4227d8613647af54217710611"
+    },
+    "resumed": {
+      "phases": {
+        "before_prune": {
+          "detail_improvement_cameras": 8,
+          "dscf5566_mse_delta": 0.0010543280465353095,
+          "dscf5566_top_positive_tiles": [
+            {
+              "full_frame_mse_contribution": 0.0003366045915653873,
+              "xyxy": [
+                260,
+                312,
+                390,
+                416
+              ]
+            },
+            {
+              "full_frame_mse_contribution": 0.0002036009353988483,
+              "xyxy": [
+                390,
+                312,
+                520,
+                416
+              ]
+            },
+            {
+              "full_frame_mse_contribution": 0.00017222533342661179,
+              "xyxy": [
+                260,
+                416,
+                390,
+                520
+              ]
+            }
+          ],
+          "mean_lpips_delta": -0.017541971057653427,
+          "mean_psnr_delta_db": 0.4223211540797065,
+          "mean_relative_detail_delta": -0.04351872635037029,
+          "mean_relative_fine_delta": -0.04677431959100914,
+          "mean_ssim_delta": 0.010655370300921674,
+          "per_camera_detail_mae_delta": {
+            "DSCF5566.JPG": 0.005681800160065975,
+            "DSCF5592.JPG": -0.006635168480747369,
+            "DSCF5618.JPG": -0.01239620180640183,
+            "DSCF5644.JPG": 0.005973411536693993,
+            "DSCF5671.JPG": -0.0028249549763982307,
+            "DSCF5697.JPG": -0.013986425406319739,
+            "DSCF5723.JPG": -0.00422908653372836,
+            "DSCF5750.JPG": -0.010300219472229158,
+            "DSCF5776.JPG": 0.0015756503862905114,
+            "DSCF5802.JPG": 0.002024110962202716,
+            "DSCF5828.JPG": -0.0012081776148972906,
+            "DSCF5856.JPG": -0.007560301028863944
+          },
+          "per_camera_psnr_delta_db": {
+            "DSCF5566.JPG": -0.5160553199204294,
+            "DSCF5592.JPG": 0.19872076503288483,
+            "DSCF5618.JPG": 0.6280249519372347,
+            "DSCF5644.JPG": -0.2121442564070506,
+            "DSCF5671.JPG": 0.5461575083813806,
+            "DSCF5697.JPG": 1.5037578992738645,
+            "DSCF5723.JPG": 0.4632613950379252,
+            "DSCF5750.JPG": 1.2932948989863355,
+            "DSCF5776.JPG": 0.014985581136681247,
+            "DSCF5802.JPG": -0.06855819452531264,
+            "DSCF5828.JPG": 0.4824088760265326,
+            "DSCF5856.JPG": 0.7339997439964314
+          },
+          "worst_psnr_camera": "DSCF5566.JPG",
+          "worst_psnr_delta_db": -0.5160553199204294
+        },
+        "during_prune": {
+          "detail_improvement_cameras": 2,
+          "dscf5566_mse_delta": 7.389506820518326e-06,
+          "dscf5566_top_positive_tiles": [
+            {
+              "full_frame_mse_contribution": 8.049519931987015e-06,
+              "xyxy": [
+                520,
+                208,
+                650,
+                312
+              ]
+            },
+            {
+              "full_frame_mse_contribution": 4.099608843459762e-06,
+              "xyxy": [
+                390,
+                208,
+                520,
+                312
+              ]
+            },
+            {
+              "full_frame_mse_contribution": 3.6453576230642762e-06,
+              "xyxy": [
+                520,
+                312,
+                650,
+                416
+              ]
+            }
+          ],
+          "mean_lpips_delta": 7.866571346918741e-06,
+          "mean_psnr_delta_db": -0.0027753954213484513,
+          "mean_relative_detail_delta": 0.000631446872613702,
+          "mean_relative_fine_delta": -0.00019790575812736466,
+          "mean_ssim_delta": -0.0002147377738984287,
+          "per_camera_detail_mae_delta": {
+            "DSCF5566.JPG": 0.00020880366142222995,
+            "DSCF5592.JPG": 5.235213810039774e-05,
+            "DSCF5618.JPG": 7.396941768592069e-05,
+            "DSCF5644.JPG": 6.486116166447287e-05,
+            "DSCF5671.JPG": 5.746726757974163e-05,
+            "DSCF5697.JPG": -2.394036032503377e-05,
+            "DSCF5723.JPG": 4.04653889950618e-05,
+            "DSCF5750.JPG": 9.909223219363439e-05,
+            "DSCF5776.JPG": -0.00018110569862335446,
+            "DSCF5802.JPG": 6.340571061815015e-05,
+            "DSCF5828.JPG": 4.246640927887957e-05,
+            "DSCF5856.JPG": 0.00018777356441404547
+          },
+          "per_camera_psnr_delta_db": {
+            "DSCF5566.JPG": -0.0034089309477600693,
+            "DSCF5592.JPG": -0.008042241649537374,
+            "DSCF5618.JPG": -0.001433260050259122,
+            "DSCF5644.JPG": -0.011981984249533895,
+            "DSCF5671.JPG": -0.0032054480448451272,
+            "DSCF5697.JPG": 0.014664959479539164,
+            "DSCF5723.JPG": 0.016088784280970714,
+            "DSCF5750.JPG": -0.025711813772431924,
+            "DSCF5776.JPG": 0.026530826474516545,
+            "DSCF5802.JPG": 0.04339653521166653,
+            "DSCF5828.JPG": -0.009040933609213653,
+            "DSCF5856.JPG": -0.07116123817929321
+          },
+          "worst_psnr_camera": "DSCF5856.JPG",
+          "worst_psnr_delta_db": -0.07116123817929321
+        },
+        "total": {
+          "detail_improvement_cameras": 8,
+          "dscf5566_mse_delta": 0.0010617175533558277,
+          "dscf5566_top_positive_tiles": [
+            {
+              "full_frame_mse_contribution": 0.0003356441499290426,
+              "xyxy": [
+                260,
+                312,
+                390,
+                416
+              ]
+            },
+            {
+              "full_frame_mse_contribution": 0.00020680981231553444,
+              "xyxy": [
+                390,
+                312,
+                520,
+                416
+              ]
+            },
+            {
+              "full_frame_mse_contribution": 0.00016474741974468476,
+              "xyxy": [
+                260,
+                416,
+                390,
+                520
+              ]
+            }
+          ],
+          "mean_lpips_delta": -0.017534104486306507,
+          "mean_psnr_delta_db": 0.419545758658358,
+          "mean_relative_detail_delta": -0.04292801207096111,
+          "mean_relative_fine_delta": -0.04694209095277705,
+          "mean_ssim_delta": 0.010440632527023245,
+          "per_camera_detail_mae_delta": {
+            "DSCF5566.JPG": 0.005890603821488205,
+            "DSCF5592.JPG": -0.006582816342646972,
+            "DSCF5618.JPG": -0.012322232388715909,
+            "DSCF5644.JPG": 0.006038272698358466,
+            "DSCF5671.JPG": -0.002767487708818489,
+            "DSCF5697.JPG": -0.014010365766644772,
+            "DSCF5723.JPG": -0.004188621144733298,
+            "DSCF5750.JPG": -0.010201127240035524,
+            "DSCF5776.JPG": 0.0013945446876671569,
+            "DSCF5802.JPG": 0.002087516672820866,
+            "DSCF5828.JPG": -0.001165711205618411,
+            "DSCF5856.JPG": -0.007372527464449899
+          },
+          "per_camera_psnr_delta_db": {
+            "DSCF5566.JPG": -0.5194642508681895,
+            "DSCF5592.JPG": 0.19067852338334745,
+            "DSCF5618.JPG": 0.6265916918869756,
+            "DSCF5644.JPG": -0.22412624065658449,
+            "DSCF5671.JPG": 0.5429520603365354,
+            "DSCF5697.JPG": 1.5184228587534037,
+            "DSCF5723.JPG": 0.4793501793188959,
+            "DSCF5750.JPG": 1.2675830852139036,
+            "DSCF5776.JPG": 0.04151640761119779,
+            "DSCF5802.JPG": -0.025161659313646112,
+            "DSCF5828.JPG": 0.47336794241731894,
+            "DSCF5856.JPG": 0.6628385058171382
+          },
+          "worst_psnr_camera": "DSCF5566.JPG",
+          "worst_psnr_delta_db": -0.5194642508681895
+        }
+      },
+      "preprune_fraction_of_dscf5566_mse_increase": 0.993040044598338,
+      "prior_endpoint_receipt_sha256": "5cf4d92a84c96b04c2b9fc515ac36c8d6fdca75537912d6b69b0d4ebde0caab1"
+    }
+  },
+  "receipts_sha256": {
+    "DSCF5566-float32.npz": "be9f4f4b9063fb166ec3d924d9ba0e8867a4871a60b02defef4db7d0d8693141",
+    "completion.json": "bf4333faedfe693c616fce0874f867f86fee78d6dd885b707f06b42a1661d5b3",
+    "controller-result.json": "57f937297e162df2570c83e1933a2e669fe49c255563f80938a95fac81535df1",
+    "evaluation.json": "28045e2154004da06eacbcbe026e48db603e989d3c55544c36167c281ae3a9a5",
+    "gpu_gate.json": "8347c7427a988f2bf3e7231c2ad455f82b872877612457aa23caea22dbe12262",
+    "gpu_slow_gate.json": "d65b64ac25f4adf3aeee77fc5850aecf27e80a9a14f7e4c035cdc9ebf37dfbdb",
+    "manifest.json": "58cfe8fef85c9c81ac75b7fdad0aed432b4c64ce4c96c95d7cccd0dc081975dd"
+  },
+  "schema": 1,
+  "scope": "Independent local readback and CPU recomputation; five sealed states, twelve frozen development cameras, and DSCF5566 pixel attribution.",
+  "slow_gate_percent": [
+    13,
+    13,
+    13,
+    0
+  ],
+  "status": "PASS"
+}

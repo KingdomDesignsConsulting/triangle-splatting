@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T312",
+  "next_id": "TS-T315",
   "entries": [
     {
       "id": "TS-T001",
@@ -3790,12 +3790,69 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Independent CPU prune witness passed both arms. Six readiness windows flagged Splat-Apple activity; no Metal render launched.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "Attempt 03 passed independent phase attribution. Both failed quality gates were present before the stock prune. TS-T310 remains held.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
         "TS-T309"
+      ]
+    },
+    {
+      "id": "TS-T312",
+      "original_path": "Testing/TS-T312_public-metal-forward",
+      "new_path": "Testing/TS-T312_public-metal-forward",
+      "proposed_path": "Testing/TS-T312_public-metal-forward",
+      "experiment": "Standalone clean Metal RGB and alpha fixture parity",
+      "date": "2026-12-11",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "CPU fixture parity passed, including packing rejection guard. GPU runtime parity and offline metallib pending.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T300",
+        "TS-T308"
+      ]
+    },
+    {
+      "id": "TS-T313",
+      "original_path": "Testing/TS-T313_tilelist-stage-attribution",
+      "new_path": "Testing/TS-T313_tilelist-stage-attribution",
+      "proposed_path": "Testing/TS-T313_tilelist-stage-attribution",
+      "experiment": "Private original and SIMD tile builder stage attribution",
+      "date": "2026-12-11",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Pinned CPU preflight passed. Matched stage measurements pending shared GPU access.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T267",
+        "TS-T301"
+      ]
+    },
+    {
+      "id": "TS-T314",
+      "original_path": "Testing/TS-T314_3061-quality-attribution",
+      "new_path": "Testing/TS-T314_3061-quality-attribution",
+      "proposed_path": "Testing/TS-T314_3061-quality-attribution",
+      "experiment": "Bonsai step-3061 quality attribution on frozen development views",
+      "date": "2026-12-11",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "CPU preflight passed for two sealed step-3061 states and TS-T311 receipts. Twenty-four gated renders pending.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T309",
+        "TS-T311"
       ]
     }
   ]

@@ -2,11 +2,25 @@
 
 December 11, 2026 Pacific. The experiment was frozen on research commit [4c26717](https://github.com/KingdomDesignsConsulting/triangle-splatting/commit/4c2671741f43ffd6c682e3fd3b9f7dcc103e0612). It uses five already-saved states and twelve development cameras under the original Metal engine.
 
-## Render attempt and decision
+## Attempt 03 decision
+
+**Diagnostic PASS.** The original Metal engine replayed the five pinned states across all 12 development views. The independent verifier reproduced the DSCF5566 spatial sums and found zero deviation across the sealed endpoint metrics. Both failed quality gates were already present before the 4,000-step prune. The evaluator took 42.27 seconds including its immediate readiness gate.
+
+| Quantity | Continuous | Resumed |
+|---|---:|---:|
+| DSCF5566 PSNR loss already present pre-prune | 0.5013 dB | 0.5161 dB |
+| Detail MAE reduction already recorded pre-prune | 4.034% | 4.352% |
+| Fraction of DSCF5566 excess MSE already present pre-prune | 99.27% | 99.30% |
+
+The largest positive pre-prune error contribution for DSCF5566 is within x260–390 and y312–416 in both lineages. Keep the stock prune fixed for the next matched continuation. TS-T310 remains on HOLD pending a verified quality improvement and the existing restart prerequisites.
+
+[Independent verification and all 12 camera values](../../Testing/TS-T311_4k-prune-quality-attribution/attempt-03-independent.json)
+
+## Initial readiness deferral
 
 The shared GPU controller deferred all six readiness windows because its Splat-Apple process watch signaled activity. The corresponding device readings were 19%, 17%, 22%, 26%, 11% and 12%. The controller exited with status 75 before entering the immediate GPU gate. There was no evaluation process, image output or phase receipt. The read-only CPU preflight and independent prune witness passed.
 
-**TS-T311 INCOMPLETE.** The two frozen intervals and DSCF5566 localization remain unmeasured. The 4,000 quality result and TS-T310 both remain on HOLD. A fresh run follows the same registered protocol once a shared-GPU window clears. The retry controller also cleans up its process group on interruption. The first run used the freeze commit's controller.
+Attempt 02 also deferred after three readiness windows flagged activity. Attempt 03 used a fresh directory and passed the frozen protocol.
 
 [Readiness and decision receipts](../../Testing/TS-T311_4k-prune-quality-attribution/diagnostic-status.json)
 
