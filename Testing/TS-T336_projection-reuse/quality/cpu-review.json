@@ -1,0 +1,143 @@
+{
+  "binary": "aa60a3243b264d5655bd78eb3c700ca5461af6afa4f6b96dd8e6424c464e0f47",
+  "boundaries": [
+    {
+      "case": "count",
+      "count": 63,
+      "expected": "dense",
+      "projected": 63,
+      "references": 63,
+      "route": "dense",
+      "tiles": 1000
+    },
+    {
+      "case": "count",
+      "count": 64,
+      "expected": "tiled",
+      "projected": 64,
+      "references": 64,
+      "route": "tiled",
+      "tiles": 1000
+    },
+    {
+      "case": "count",
+      "count": 65,
+      "expected": "tiled",
+      "projected": 65,
+      "references": 65,
+      "route": "tiled",
+      "tiles": 1000
+    },
+    {
+      "case": "projected",
+      "count": 65,
+      "expected": "dense",
+      "projected": 63,
+      "references": 63,
+      "route": "dense",
+      "tiles": 1000
+    },
+    {
+      "case": "projected",
+      "count": 65,
+      "expected": "tiled",
+      "projected": 64,
+      "references": 64,
+      "route": "tiled",
+      "tiles": 1000
+    },
+    {
+      "case": "projected",
+      "count": 65,
+      "expected": "tiled",
+      "projected": 65,
+      "references": 65,
+      "route": "tiled",
+      "tiles": 1000
+    },
+    {
+      "case": "quarter",
+      "count": 64,
+      "expected": "tiled",
+      "projected": 64,
+      "references": 15999,
+      "route": "tiled",
+      "tiles": 1000
+    },
+    {
+      "case": "quarter",
+      "count": 64,
+      "expected": "tiled",
+      "projected": 64,
+      "references": 16000,
+      "route": "tiled",
+      "tiles": 1000
+    },
+    {
+      "case": "quarter",
+      "count": 64,
+      "expected": "dense",
+      "projected": 64,
+      "references": 16001,
+      "route": "dense",
+      "tiles": 1000
+    },
+    {
+      "case": "cap",
+      "count": 256,
+      "expected": "tiled",
+      "projected": 256,
+      "references": 65535,
+      "route": "tiled",
+      "tiles": 1050
+    },
+    {
+      "case": "cap",
+      "count": 256,
+      "expected": "tiled",
+      "projected": 256,
+      "references": 65536,
+      "route": "tiled",
+      "tiles": 1050
+    },
+    {
+      "case": "cap",
+      "count": 256,
+      "expected": "dense",
+      "projected": 256,
+      "references": 65537,
+      "route": "dense",
+      "tiles": 1050
+    }
+  ],
+  "cpu_sha256": "e8144dd058ea93daf328cd042c7084da916bd17ee28544748c7154adf64be286",
+  "manifest": "6834bec948b3444ffc4daf622e2fe71c430997285b778fadfdb0ca9b5dddc2c3",
+  "references": [
+    13063,
+    53129,
+    16726,
+    24790,
+    49244,
+    18917
+  ],
+  "rejections": 8,
+  "routes": [
+    "tiled",
+    "dense",
+    "tiled",
+    "tiled",
+    "dense",
+    "tiled"
+  ],
+  "rows": 6,
+  "source_audit": {
+    "list_body_sha256": "264a3ddd81cb89dab96bcdd76312f53bb359c830612672dc683b8d17aa6abe4d",
+    "project_calls": 1,
+    "shader_hashes": [
+      "40aafc3ff9d698fd02d991b5c7853040d93e3aa2d737fffa07e464baef05c7b8",
+      "c3374d8b1c12b0e6558e6210947798b5b78d47ca1bb81aac8fdcc756388afc5f"
+    ],
+    "source": "b7090aacdf5a8dd14a4cdc3003f01159e17af13ec3426451d4db406321040f83"
+  },
+  "status": "PASS"
+}

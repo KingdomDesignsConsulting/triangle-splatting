@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T337",
+  "next_id": "TS-T338",
   "entries": [
     {
       "id": "TS-T001",
@@ -4258,14 +4258,33 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Projection reuse pending.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "Correctness passed. Reuse reduced p95 by 0.50% and 0.72% versus the original adaptive path. Median changes were inconclusive.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
         "TS-T335",
         "TS-T330",
         "TS-T328"
+      ]
+    },
+    {
+      "id": "TS-T337",
+      "original_path": "Testing/TS-T337_reuse-density",
+      "new_path": "Testing/TS-T337_reuse-density",
+      "proposed_path": "Testing/TS-T337_reuse-density",
+      "experiment": "Projection reuse across densities",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Density validation pending.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T336",
+        "TS-T332"
       ]
     }
   ]
