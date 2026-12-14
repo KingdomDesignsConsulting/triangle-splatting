@@ -1,0 +1,685 @@
+{
+  "task": "TS-T314",
+  "role": "Quality",
+  "attempt": "diagnostic-attempt-01",
+  "runtime": "7d53742",
+  "worktree_base": "2a50476",
+  "research_reference": "81e09cf",
+  "python": "3.11.16",
+  "torch": "2.4.0",
+  "commands": [
+    "python -B Testing/run.py Testing/worktrees/overnight-4k-to-6k-20261211/Testing/TS-T314_3061-quality-attribution/evaluate_3061_quality.py --preflight",
+    "python -B Testing/run.py Testing/worktrees/overnight-4k-to-6k-20261211/Testing/TS-T314_3061-quality-attribution/run_diagnostic.py --run diagnostic-attempt-01"
+  ],
+  "inputs": {
+    "status": "INPUTS_VERIFIED",
+    "experiment_id": "TS-T314",
+    "evaluator_sha256": "7b80df0426f16714b392421538facb989a2320139c9f6ad5ec77f4972d3dd67a",
+    "ts_t311_receipt_sha256": "28045e2154004da06eacbcbe026e48db603e989d3c55544c36167c281ae3a9a5",
+    "checkpoints": {
+      "continuous": "21a87dd375ef97371f9c44e6b410fac19de9904f206ae0d09b7caff2a4f33014",
+      "resumed": "b6875981d60d0912f7afe4b40b4e2898cc5a2033e4e5c098f2ac0ce5d4458fa7"
+    },
+    "test_checks": [
+      "spatial_tile_additivity",
+      "spatial_phase_names",
+      "inclusive_psnr_floor",
+      "bridge_replay_tolerance"
+    ],
+    "development_cameras": [
+      "DSCF5566.JPG",
+      "DSCF5592.JPG",
+      "DSCF5618.JPG",
+      "DSCF5644.JPG",
+      "DSCF5671.JPG",
+      "DSCF5697.JPG",
+      "DSCF5723.JPG",
+      "DSCF5750.JPG",
+      "DSCF5776.JPG",
+      "DSCF5802.JPG",
+      "DSCF5828.JPG",
+      "DSCF5856.JPG"
+    ]
+  },
+  "controller": {
+    "status": "COMPLETED"
+  },
+  "sources": {
+    "evaluate_3061_quality.py": "7b80df0426f16714b392421538facb989a2320139c9f6ad5ec77f4972d3dd67a",
+    "run_diagnostic.py": "c54fea73e866f45406e79910074bfd30b332d92b4195ae50f5117ad823f24bc9",
+    "PROTOCOL.md": "64ea5fe6607618b5a7c7dacf6af68e35ce8eb299f4822a655ebe06d7f110e65d",
+    "controller.py": "13c9dd679658c910d5d34628174b9ea24c18584d67bff87753a10d217de7f4d3",
+    "run.py": "782eb15c154b9e1da302fbd87a134e2360ffdf43e2f87a22eaf0a1f28ae7da78"
+  },
+  "readiness": [
+    {
+      "status": "DEFERRED",
+      "percent": [
+        19,
+        0,
+        3,
+        33
+      ],
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "status": "DEFERRED",
+      "percent": [
+        9
+      ],
+      "conflict": [
+        true
+      ]
+    },
+    {
+      "status": "DEFERRED",
+      "percent": [
+        92
+      ],
+      "conflict": [
+        true
+      ]
+    },
+    {
+      "status": "CALM",
+      "percent": [
+        0,
+        3,
+        7,
+        5
+      ],
+      "conflict": [
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "updates": 0,
+  "final_views_opened": 0,
+  "ts_t310": "HOLD",
+  "jobs_active": 0,
+  "started_utc": "2026-12-14T07:42:37.724427+00:00",
+  "finished_utc": "2026-12-14T07:43:09.099377+00:00",
+  "original_engine_sha256": "3e97595e39034e0cb69bbfa9c19ec0fbc89868f54a55d769695f3d7618720fc7",
+  "split_sha256": "df8204647593dd5e6a6ea8ea31bb4c6f3fb6792121b03ba51464a5ad13a7bcd4",
+  "gate_hashes": {
+    "gpu_slow_gate.json": "972839cf5822782f8eadee6fd34b43b867f489246abf230365a85db26ffb64fa",
+    "gpu_gate.json": "157dacb1c972f497ef0443ec9679f55ed2da02c79022a57b24145d8a787d2c15"
+  },
+  "bridge_control": {
+    "tolerance_db": 0.001,
+    "cameras": [
+      "DSCF5592.JPG",
+      "DSCF5750.JPG"
+    ],
+    "lineages": {
+      "continuous": {
+        "delta_psnr_db": {
+          "DSCF5592.JPG": 4.836354321469116e-07,
+          "DSCF5750.JPG": 4.559300847972736e-07
+        },
+        "passes": true
+      },
+      "resumed": {
+        "delta_psnr_db": {
+          "DSCF5592.JPG": 2.114465118552289e-07,
+          "DSCF5750.JPG": 5.820838246961557e-07
+        },
+        "passes": true
+      }
+    }
+  },
+  "worst_camera_floor_db": -0.25,
+  "spatial_rgb_sha256": "c5c8a6a285d9e1a60674fc2c1df6b68bc3f50711651298f9592cf0f52e5b9453",
+  "evaluation_sha256": "c587809450d8f5ce99cebe44f857a20f467c9d9374718bd6296fdc112662e20a",
+  "completion_sha256": "d8fe4ebeec921aa58863dde84853b7074e753746e31ab60e9297ddfe950c04de",
+  "observations": {
+    "continuous": {
+      "DSCF5566": "first_observed_below_floor_at_4000_pre_prune",
+      "step_3000_to_3061": {
+        "psnr_5566_db": -0.2392288455109295,
+        "mean_psnr_delta_db": -0.08068484259851487,
+        "mean_detail_reduction_pct": -0.3867196828502858,
+        "full_frame_mse_5566_delta": 0.0004732069922856346,
+        "largest_positive_tile_xyxy": [
+          260,
+          416,
+          390,
+          520
+        ]
+      },
+      "step_3061_to_4000_pre_prune": {
+        "psnr_5566_db": -0.2620284199879066,
+        "mean_psnr_delta_db": 0.4921526650594741,
+        "mean_detail_reduction_pct": 3.8305219037569387,
+        "full_frame_mse_5566_delta": 0.0005491106086300245,
+        "largest_positive_tile_xyxy": [
+          260,
+          312,
+          390,
+          416
+        ]
+      },
+      "total": {
+        "psnr_5566_db": -0.5012572654988361,
+        "mean_psnr_delta_db": 0.4114678224609592,
+        "mean_detail_reduction_pct": 4.0340339169976955,
+        "full_frame_mse_5566_delta": 0.0010223176009156593,
+        "largest_positive_tile_xyxy": [
+          260,
+          312,
+          390,
+          416
+        ]
+      }
+    },
+    "resumed": {
+      "DSCF5566": "first_observed_below_floor_at_4000_pre_prune",
+      "step_3000_to_3061": {
+        "psnr_5566_db": -0.24059808303656638,
+        "mean_psnr_delta_db": -0.08177934274308225,
+        "mean_detail_reduction_pct": -0.38289334659302643,
+        "full_frame_mse_5566_delta": 0.00047599113441287936,
+        "largest_positive_tile_xyxy": [
+          260,
+          416,
+          390,
+          520
+        ]
+      },
+      "step_3061_to_4000_pre_prune": {
+        "psnr_5566_db": -0.27545723688386303,
+        "mean_psnr_delta_db": 0.5041004968227888,
+        "mean_detail_reduction_pct": 4.179766336425118,
+        "full_frame_mse_5566_delta": 0.0005783369121224301,
+        "largest_positive_tile_xyxy": [
+          260,
+          312,
+          390,
+          416
+        ]
+      },
+      "total": {
+        "psnr_5566_db": -0.5160553199204294,
+        "mean_psnr_delta_db": 0.4223211540797065,
+        "mean_detail_reduction_pct": 4.3518726350370285,
+        "full_frame_mse_5566_delta": 0.0010543280465353095,
+        "largest_positive_tile_xyxy": [
+          260,
+          312,
+          390,
+          416
+        ]
+      }
+    }
+  },
+  "metrics_step_3061": {
+    "continuous": {
+      "DSCF5566.JPG": {
+        "psnr": 20.54071543641274,
+        "mae": 0.058029491804615224,
+        "detail_mae": 0.15194229614316668,
+        "edge_amplitude_ratio": 0.3333207044558929,
+        "ssim": 0.6765719313306972,
+        "fine_relative_error": 1.0074939469728679,
+        "fine_projection": 0.05438431563085409,
+        "fine_cosine": 0.15949743122645665,
+        "mid_relative_error": 0.9190865666731118,
+        "mid_projection": 0.1047526693582917,
+        "mid_cosine": 0.29211797604945033,
+        "coarse_relative_error": 0.7670510245021828,
+        "coarse_projection": 0.22545748824457515,
+        "coarse_cosine": 0.4829145449976928,
+        "edge_profile_mae": 0.16066767457400544,
+        "signed_directional_error": 0.11133621931044617,
+        "lpips": 0.34099993109703064
+      },
+      "DSCF5592.JPG": {
+        "psnr": 26.730832325978056,
+        "mae": 0.02474430671671482,
+        "detail_mae": 0.0866768227499608,
+        "edge_amplitude_ratio": 0.6307063925364739,
+        "ssim": 0.8481550991635002,
+        "fine_relative_error": 0.6524609383559572,
+        "fine_projection": 0.2907925319848892,
+        "fine_cosine": 0.6010804947761668,
+        "mid_relative_error": 0.4083524318319186,
+        "mid_projection": 0.4793120767527822,
+        "mid_cosine": 0.7912235296512492,
+        "coarse_relative_error": 0.19217673271297858,
+        "coarse_projection": 0.7003306007862359,
+        "coarse_cosine": 0.9095678695125908,
+        "edge_profile_mae": 0.07966524936533802,
+        "signed_directional_error": 0.07233343397424082,
+        "lpips": 0.224614217877388
+      },
+      "DSCF5618.JPG": {
+        "psnr": 28.161372984000867,
+        "mae": 0.02154633966469702,
+        "detail_mae": 0.07726555711828503,
+        "edge_amplitude_ratio": 0.6754360118706845,
+        "ssim": 0.8819798137256637,
+        "fine_relative_error": 0.6521600292880019,
+        "fine_projection": 0.31052614007955615,
+        "fine_cosine": 0.5940842431320417,
+        "mid_relative_error": 0.3765802557411519,
+        "mid_projection": 0.5361238553251583,
+        "mid_cosine": 0.8002490680290868,
+        "coarse_relative_error": 0.16433658342967677,
+        "coarse_projection": 0.7563701695005635,
+        "coarse_cosine": 0.9192113678344637,
+        "edge_profile_mae": 0.06989808485246034,
+        "signed_directional_error": 0.06735968116183555,
+        "lpips": 0.19676411151885986
+      },
+      "DSCF5644.JPG": {
+        "psnr": 26.09762034146047,
+        "mae": 0.028452036363366014,
+        "detail_mae": 0.08697727199102416,
+        "edge_amplitude_ratio": 0.49492185627392343,
+        "ssim": 0.8349150111778575,
+        "fine_relative_error": 0.7936508359887726,
+        "fine_projection": 0.18000039292086437,
+        "fine_cosine": 0.4592031713970759,
+        "mid_relative_error": 0.57553427727775,
+        "mid_projection": 0.34020174717221247,
+        "mid_cosine": 0.6724644768113015,
+        "coarse_relative_error": 0.36043774563436975,
+        "coarse_projection": 0.5389623905480196,
+        "coarse_cosine": 0.8140325104240502,
+        "edge_profile_mae": 0.0882254712443183,
+        "signed_directional_error": 0.07633008460489592,
+        "lpips": 0.22603905200958252
+      },
+      "DSCF5671.JPG": {
+        "psnr": 27.167339625802263,
+        "mae": 0.026177870454773065,
+        "detail_mae": 0.07977021891223336,
+        "edge_amplitude_ratio": 0.5302809058444825,
+        "ssim": 0.8727972199936586,
+        "fine_relative_error": 0.76034996993901,
+        "fine_projection": 0.19782452110876528,
+        "fine_cosine": 0.5008632865715862,
+        "mid_relative_error": 0.5407363251275666,
+        "mid_projection": 0.36551209077752544,
+        "mid_cosine": 0.7011461856941179,
+        "coarse_relative_error": 0.2968757687162982,
+        "coarse_projection": 0.6016704764212034,
+        "coarse_cosine": 0.850706201434128,
+        "edge_profile_mae": 0.08318809149421633,
+        "signed_directional_error": 0.07602019022582643,
+        "lpips": 0.1880328357219696
+      },
+      "DSCF5697.JPG": {
+        "psnr": 27.027228448537105,
+        "mae": 0.026543756992567395,
+        "detail_mae": 0.08969159626918137,
+        "edge_amplitude_ratio": 0.49462434499427743,
+        "ssim": 0.8470702817157099,
+        "fine_relative_error": 0.781310103526497,
+        "fine_projection": 0.19251136400968946,
+        "fine_cosine": 0.47202758663241207,
+        "mid_relative_error": 0.5666023999537048,
+        "mid_projection": 0.3472107414494345,
+        "mid_cosine": 0.6795994666474017,
+        "coarse_relative_error": 0.3151941287328567,
+        "coarse_projection": 0.58745029703777,
+        "coarse_cosine": 0.839133606736744,
+        "edge_profile_mae": 0.09138654968270248,
+        "signed_directional_error": 0.08659753109603642,
+        "lpips": 0.23602566123008728
+      },
+      "DSCF5723.JPG": {
+        "psnr": 27.224672783929375,
+        "mae": 0.027502211858441428,
+        "detail_mae": 0.07856209362107373,
+        "edge_amplitude_ratio": 0.597655848475804,
+        "ssim": 0.855145545118653,
+        "fine_relative_error": 0.6338778610551875,
+        "fine_projection": 0.3023397810333478,
+        "fine_cosine": 0.6190116558236838,
+        "mid_relative_error": 0.3993752911449309,
+        "mid_projection": 0.4830545063668577,
+        "mid_cosine": 0.7990275848481693,
+        "coarse_relative_error": 0.19148713573816864,
+        "coarse_projection": 0.7102842436026541,
+        "coarse_cosine": 0.9078973211203373,
+        "edge_profile_mae": 0.07561172226849205,
+        "signed_directional_error": 0.07240744581739156,
+        "lpips": 0.2557865381240845
+      },
+      "DSCF5750.JPG": {
+        "psnr": 27.482190454557983,
+        "mae": 0.028156148363917867,
+        "detail_mae": 0.07326735116424996,
+        "edge_amplitude_ratio": 0.570022710642465,
+        "ssim": 0.8775125745468829,
+        "fine_relative_error": 0.6413978808845011,
+        "fine_projection": 0.2825550798178851,
+        "fine_cosine": 0.621776976329585,
+        "mid_relative_error": 0.41300730240233896,
+        "mid_projection": 0.448535873454625,
+        "mid_cosine": 0.8054915174886892,
+        "coarse_relative_error": 0.2017336575282144,
+        "coarse_projection": 0.6715468684104704,
+        "coarse_cosine": 0.9098019433630159,
+        "edge_profile_mae": 0.07298523253235242,
+        "signed_directional_error": 0.06852950452204466,
+        "lpips": 0.24639712274074554
+      },
+      "DSCF5776.JPG": {
+        "psnr": 27.539505700683744,
+        "mae": 0.02700157602966794,
+        "detail_mae": 0.08107393129550196,
+        "edge_amplitude_ratio": 0.6666698307209379,
+        "ssim": 0.8806894415917125,
+        "fine_relative_error": 0.7194430607611284,
+        "fine_projection": 0.28607712962670073,
+        "fine_cosine": 0.5297748967577586,
+        "mid_relative_error": 0.42830790520562595,
+        "mid_projection": 0.48599814449785206,
+        "mid_cosine": 0.7681385140215669,
+        "coarse_relative_error": 0.1855289326486183,
+        "coarse_projection": 0.7577837007432816,
+        "coarse_cosine": 0.9050163216040502,
+        "edge_profile_mae": 0.07756912077369621,
+        "signed_directional_error": 0.0574979224720027,
+        "lpips": 0.277038037776947
+      },
+      "DSCF5802.JPG": {
+        "psnr": 29.207586521203957,
+        "mae": 0.02316952190832582,
+        "detail_mae": 0.06422575052468936,
+        "edge_amplitude_ratio": 0.655850686369857,
+        "ssim": 0.8976266564364662,
+        "fine_relative_error": 0.6158602512750745,
+        "fine_projection": 0.3166113280897398,
+        "fine_cosine": 0.6343873089992583,
+        "mid_relative_error": 0.3303238004898109,
+        "mid_projection": 0.5356111244033521,
+        "mid_cosine": 0.845243636569656,
+        "coarse_relative_error": 0.1311714872220047,
+        "coarse_projection": 0.7569256018630662,
+        "coarse_cosine": 0.942466014601895,
+        "edge_profile_mae": 0.059500630318372695,
+        "signed_directional_error": 0.06024177715070693,
+        "lpips": 0.2176063060760498
+      },
+      "DSCF5828.JPG": {
+        "psnr": 27.364739446969363,
+        "mae": 0.025419525066752265,
+        "detail_mae": 0.08372916608854103,
+        "edge_amplitude_ratio": 0.619537379531736,
+        "ssim": 0.8571398079660515,
+        "fine_relative_error": 0.684678932164057,
+        "fine_projection": 0.2946684809711685,
+        "fine_cosine": 0.56291886980336,
+        "mid_relative_error": 0.4420312483348105,
+        "mid_projection": 0.46470097024704066,
+        "mid_cosine": 0.7624883733577726,
+        "coarse_relative_error": 0.2419234884486162,
+        "coarse_projection": 0.6662827827487942,
+        "coarse_cosine": 0.8790583666496307,
+        "edge_profile_mae": 0.07613030222111096,
+        "signed_directional_error": 0.06453970818443498,
+        "lpips": 0.2166140228509903
+      },
+      "DSCF5856.JPG": {
+        "psnr": 22.657255147868295,
+        "mae": 0.05154912301812706,
+        "detail_mae": 0.07486640507527902,
+        "edge_amplitude_ratio": 0.6253392081898109,
+        "ssim": 0.8618781270967407,
+        "fine_relative_error": 0.6988684315570373,
+        "fine_projection": 0.2765458737493431,
+        "fine_cosine": 0.5509360979072037,
+        "mid_relative_error": 0.41312577035320347,
+        "mid_projection": 0.47224278248055856,
+        "mid_cosine": 0.7896955504012444,
+        "coarse_relative_error": 0.17452656323908164,
+        "coarse_projection": 0.713757284488713,
+        "coarse_cosine": 0.9198933338831353,
+        "edge_profile_mae": 0.07018988038732096,
+        "signed_directional_error": 0.06061622787406265,
+        "lpips": 0.3090099096298218
+      }
+    },
+    "resumed": {
+      "DSCF5566.JPG": {
+        "psnr": 20.539346198887102,
+        "mae": 0.058033048755955774,
+        "detail_mae": 0.1520223018492022,
+        "edge_amplitude_ratio": 0.33354809888134995,
+        "ssim": 0.6765116482535002,
+        "fine_relative_error": 1.0078657556089758,
+        "fine_projection": 0.05383497209465409,
+        "fine_cosine": 0.15838220782367246,
+        "mid_relative_error": 0.9203895598226172,
+        "mid_projection": 0.10416036478955809,
+        "mid_cosine": 0.29033263708458673,
+        "coarse_relative_error": 0.7678916914329483,
+        "coarse_projection": 0.22524694291343644,
+        "coarse_cosine": 0.48199987859103066,
+        "edge_profile_mae": 0.1607558662125014,
+        "signed_directional_error": 0.11137024817655723,
+        "lpips": 0.34102872014045715
+      },
+      "DSCF5592.JPG": {
+        "psnr": 26.728309192116168,
+        "mae": 0.024751771731637916,
+        "detail_mae": 0.08666907352886837,
+        "edge_amplitude_ratio": 0.6299484933850906,
+        "ssim": 0.8480592555037143,
+        "fine_relative_error": 0.6537700345335105,
+        "fine_projection": 0.29004485137149927,
+        "fine_cosine": 0.5997737191122298,
+        "mid_relative_error": 0.4091322173806493,
+        "mid_projection": 0.47838531766121195,
+        "mid_cosine": 0.7908515030448451,
+        "coarse_relative_error": 0.19214928665493186,
+        "coarse_projection": 0.6998406370291614,
+        "coarse_cosine": 0.9097047513283111,
+        "edge_profile_mae": 0.07968409989041289,
+        "signed_directional_error": 0.07237276062308498,
+        "lpips": 0.22471648454666138
+      },
+      "DSCF5618.JPG": {
+        "psnr": 28.151568487078524,
+        "mae": 0.021563914995795914,
+        "detail_mae": 0.0775303820103029,
+        "edge_amplitude_ratio": 0.674879630025773,
+        "ssim": 0.8818832418183175,
+        "fine_relative_error": 0.6545051342410253,
+        "fine_projection": 0.3091898873923625,
+        "fine_cosine": 0.5918825299968401,
+        "mid_relative_error": 0.3778857584173923,
+        "mid_projection": 0.5349505019738139,
+        "mid_cosine": 0.7994254573266462,
+        "coarse_relative_error": 0.16446181395945114,
+        "coarse_projection": 0.7559443096271792,
+        "coarse_cosine": 0.9191870898184535,
+        "edge_profile_mae": 0.07001799398742863,
+        "signed_directional_error": 0.06749014451092171,
+        "lpips": 0.1967604011297226
+      },
+      "DSCF5644.JPG": {
+        "psnr": 26.098402470038696,
+        "mae": 0.028448023880610615,
+        "detail_mae": 0.08693694722403297,
+        "edge_amplitude_ratio": 0.4947739952599284,
+        "ssim": 0.8349027429257885,
+        "fine_relative_error": 0.79410838315062,
+        "fine_projection": 0.1798854007126648,
+        "fine_cosine": 0.45857035939485635,
+        "mid_relative_error": 0.5754602213577679,
+        "mid_projection": 0.3398587198637979,
+        "mid_cosine": 0.6727862251800625,
+        "coarse_relative_error": 0.36047178813847947,
+        "coarse_projection": 0.5388205045299561,
+        "coarse_cosine": 0.8140501200806085,
+        "edge_profile_mae": 0.08818280402998205,
+        "signed_directional_error": 0.07627919600667711,
+        "lpips": 0.22590084373950958
+      },
+      "DSCF5671.JPG": {
+        "psnr": 27.163244943112144,
+        "mae": 0.02618614579597285,
+        "detail_mae": 0.07987292074985046,
+        "edge_amplitude_ratio": 0.5297340712807044,
+        "ssim": 0.8727589102466675,
+        "fine_relative_error": 0.7607570460994751,
+        "fine_projection": 0.19722127964831015,
+        "fine_cosine": 0.500620311360866,
+        "mid_relative_error": 0.5409368025069153,
+        "mid_projection": 0.3651450751914723,
+        "mid_cosine": 0.7011307668358664,
+        "coarse_relative_error": 0.29717308209010207,
+        "coarse_projection": 0.6014595559102195,
+        "coarse_cosine": 0.850513852603321,
+        "edge_profile_mae": 0.08326422901407791,
+        "signed_directional_error": 0.07600476909845615,
+        "lpips": 0.187849760055542
+      },
+      "DSCF5697.JPG": {
+        "psnr": 27.024466640361062,
+        "mae": 0.026554196698358155,
+        "detail_mae": 0.08970967983699328,
+        "edge_amplitude_ratio": 0.49463275930060213,
+        "ssim": 0.8469319609534415,
+        "fine_relative_error": 0.78261591115043,
+        "fine_projection": 0.1919599665987455,
+        "fine_cosine": 0.47038861743884075,
+        "mid_relative_error": 0.5676750238881645,
+        "mid_projection": 0.34664138495872904,
+        "mid_cosine": 0.678570968484763,
+        "coarse_relative_error": 0.31476095076382116,
+        "coarse_projection": 0.5875812311453728,
+        "coarse_cosine": 0.8394673656706769,
+        "edge_profile_mae": 0.09140112509874264,
+        "signed_directional_error": 0.08666471909175431,
+        "lpips": 0.23610779643058777
+      },
+      "DSCF5723.JPG": {
+        "psnr": 27.22047167859344,
+        "mae": 0.027514738897263104,
+        "detail_mae": 0.07858167662208321,
+        "edge_amplitude_ratio": 0.5974341350426301,
+        "ssim": 0.8550211047520263,
+        "fine_relative_error": 0.6335552866116767,
+        "fine_projection": 0.3026434556234748,
+        "fine_cosine": 0.6192638916153881,
+        "mid_relative_error": 0.3993966342040813,
+        "mid_projection": 0.48306276195865133,
+        "mid_cosine": 0.7989998642781418,
+        "coarse_relative_error": 0.1916881696275784,
+        "coarse_projection": 0.7098929879147626,
+        "coarse_cosine": 0.9078285507998037,
+        "edge_profile_mae": 0.0756156500629507,
+        "signed_directional_error": 0.07240728895891539,
+        "lpips": 0.2557868957519531
+      },
+      "DSCF5750.JPG": {
+        "psnr": 27.47931022233331,
+        "mae": 0.0281592043694618,
+        "detail_mae": 0.07330907984006708,
+        "edge_amplitude_ratio": 0.5694247715056823,
+        "ssim": 0.8774081636214461,
+        "fine_relative_error": 0.642716229432932,
+        "fine_projection": 0.281645740122481,
+        "fine_cosine": 0.6205280959435987,
+        "mid_relative_error": 0.414359091663525,
+        "mid_projection": 0.4476796437031708,
+        "mid_cosine": 0.8044218495784847,
+        "coarse_relative_error": 0.2021828399642095,
+        "coarse_projection": 0.6708879091153567,
+        "coarse_cosine": 0.9096346978738615,
+        "edge_profile_mae": 0.07309554689789301,
+        "signed_directional_error": 0.06864202697914351,
+        "lpips": 0.24649137258529663
+      },
+      "DSCF5776.JPG": {
+        "psnr": 27.54531091753733,
+        "mae": 0.026990223881255136,
+        "detail_mae": 0.08092746737237784,
+        "edge_amplitude_ratio": 0.6664866321680375,
+        "ssim": 0.8807555999059774,
+        "fine_relative_error": 0.722017778571572,
+        "fine_projection": 0.2836182841813078,
+        "fine_cosine": 0.5273443267706674,
+        "mid_relative_error": 0.4281903464383942,
+        "mid_projection": 0.4852589415954454,
+        "mid_cosine": 0.7685036715229512,
+        "coarse_relative_error": 0.18520599984149883,
+        "coarse_projection": 0.7573438986163716,
+        "coarse_cosine": 0.9052677702544941,
+        "edge_profile_mae": 0.07745162919297616,
+        "signed_directional_error": 0.05758446787393693,
+        "lpips": 0.27678313851356506
+      },
+      "DSCF5802.JPG": {
+        "psnr": 29.21650524373281,
+        "mae": 0.02316193081593872,
+        "detail_mae": 0.06406096119783729,
+        "edge_amplitude_ratio": 0.6558647228687429,
+        "ssim": 0.8976821780659403,
+        "fine_relative_error": 0.6140361883243517,
+        "fine_projection": 0.31712865520780215,
+        "fine_cosine": 0.6364331779345898,
+        "mid_relative_error": 0.32886373618692777,
+        "mid_projection": 0.5364870191300716,
+        "mid_cosine": 0.8463185076088205,
+        "coarse_relative_error": 0.13036295478600135,
+        "coarse_projection": 0.7574538315595613,
+        "coarse_cosine": 0.9429425242265835,
+        "edge_profile_mae": 0.05937551158362932,
+        "signed_directional_error": 0.06010152069667451,
+        "lpips": 0.21749788522720337
+      },
+      "DSCF5828.JPG": {
+        "psnr": 27.363984145515396,
+        "mae": 0.025419639670973323,
+        "detail_mae": 0.08371979263630527,
+        "edge_amplitude_ratio": 0.6185709274888805,
+        "ssim": 0.8569267064796667,
+        "fine_relative_error": 0.6886561936683778,
+        "fine_projection": 0.29246275976312053,
+        "fine_cosine": 0.5591483419249226,
+        "mid_relative_error": 0.44295491154240624,
+        "mid_projection": 0.4637962384862548,
+        "mid_cosine": 0.7619129297079602,
+        "coarse_relative_error": 0.24180080977485288,
+        "coarse_projection": 0.6658862901016951,
+        "coarse_cosine": 0.8792362310865341,
+        "edge_profile_mae": 0.07616053326513521,
+        "signed_directional_error": 0.06465435119099949,
+        "lpips": 0.21667690575122833
+      },
+      "DSCF5856.JPG": {
+        "psnr": 22.657005076363426,
+        "mae": 0.05155302132412875,
+        "detail_mae": 0.0748166858821786,
+        "edge_amplitude_ratio": 0.625302992584278,
+        "ssim": 0.8618996195391784,
+        "fine_relative_error": 0.6986691514221681,
+        "fine_projection": 0.2769230537337966,
+        "fine_cosine": 0.5510808235842822,
+        "mid_relative_error": 0.41297106564677233,
+        "mid_projection": 0.4717049188081788,
+        "mid_cosine": 0.7901566379042934,
+        "coarse_relative_error": 0.17414909857573768,
+        "coarse_projection": 0.7139644923639317,
+        "coarse_cosine": 0.9201321475048626,
+        "edge_profile_mae": 0.07017140702512302,
+        "signed_directional_error": 0.060551351520478844,
+        "lpips": 0.309179425239563
+      }
+    }
+  }
+}

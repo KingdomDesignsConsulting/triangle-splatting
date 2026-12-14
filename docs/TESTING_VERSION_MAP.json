@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T315",
+  "next_id": "TS-T316",
   "entries": [
     {
       "id": "TS-T001",
@@ -3808,7 +3808,7 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "CPU fixture parity passed, including packing rejection guard. GPU runtime parity and offline metallib pending.",
+      "dependency_status": "CPU reproduced. Runtime-source parity failed at fractional coverage cutoff. Offline Metal Toolchain missing. Source clearance pending.",
       "phase_status": "INCOMPLETE",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
@@ -3827,8 +3827,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Pinned CPU preflight passed. Matched stage measurements pending shared GPU access.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "Two-camera stage profile and independent receipt review passed. Prioritize conservative rectangle emission with ordered parity.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
@@ -3846,13 +3846,32 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "CPU preflight passed for two sealed step-3061 states and TS-T311 receipts. Twenty-four gated renders pending.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "Independent readback passed. DSCF5566 cleared at 3061 in both lineages. TS-T310 remains held.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
         "TS-T309",
         "TS-T311"
+      ]
+    },
+    {
+      "id": "TS-T315",
+      "original_path": "Testing/TS-T315_stock-round-attribution",
+      "new_path": "Testing/TS-T315_stock-round-attribution",
+      "proposed_path": "Testing/TS-T315_stock-round-attribution",
+      "experiment": "Stock Bonsai camera-round attribution after step 3061",
+      "date": "2026-12-13",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Stock protocol frozen. CPU horizon plan passed. Controller, scoring and live replay pending.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T309",
+        "TS-T314"
       ]
     }
   ]

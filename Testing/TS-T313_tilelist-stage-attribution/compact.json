@@ -1,0 +1,471 @@
+{
+  "experiment": "TS-T313",
+  "run": "profile-attempt-01",
+  "status": "COMPLETED",
+  "source": "a7cfc36a3dcb9825ceb813355ad40cfb6ac547360de16ead1c67351343421e8c",
+  "inputs": {
+    "Testing/TS-T307_resume-repeat-atomic/controller.py": "13c9dd679658c910d5d34628174b9ea24c18584d67bff87753a10d217de7f4d3",
+    "Production/diff_triangle_rasterization/_metal_raster.cpython-311-darwin.so": "3e97595e39034e0cb69bbfa9c19ec0fbc89868f54a55d769695f3d7618720fc7",
+    "Testing/metal-tilelist-simd/dec06_metal_efficiency_v1/native/_tilelist_simd_candidate.cpython-311-darwin.so": "ccc73c92e721536b0362e1848adf05a0f3e36cf899f91a482f108590d1a0b88c",
+    "Testing/TS-T261_dec07-expanded-simd/expanded_parity.py": "c5176b533bb8775b85cc63225f323b299d72ba423bdc7407dc11025e9fc70d25",
+    "Testing/Tools/metal/sustained_simd.py": "cebfcf3468e9d2c24a62fcd4b05282114a3e35fddb30ddb367c73d0a6e4c44a8",
+    "pruning_diagnostics/refinement_late_lr_sweep/late_lr_0.10/annealed_residual/best_psnr/point_cloud/iteration_3000/point_cloud_state_dict.pt": "66af1c72ce026aac93e6a20d4c98af4e5a875bf2a1561aa2b146a721745a08bd",
+    "output/9a168a98-9-approx-importance-v2/cameras.json": "5951898563d34f63e0ee16a1116c93d4a544db59f9af23aec6cdfb60d3ded515",
+    "Testing/ResearchRuns/dec04_split_v1/split.json": "df8204647593dd5e6a6ea8ea31bb4c6f3fb6792121b03ba51464a5ad13a7bcd4"
+  },
+  "digests": {
+    "summary.json": "95a77e25e8aaa7d0acca06dce223868165c86ac032f0c737224c80efa61ad008",
+    "gpu_slow_gate.json": "0008333eca51cc5788a43ab496fbd1c5318e89aaa0dda39799ff2154ac3b49cb",
+    "gpu_gate.json": "38f9f9bff5f2ec9a409347e5df74549fb52406e181cfc24da19b2c4490f4fac5",
+    "completion.json": "a641a7366aeb886be1f16a085d7dd8219a7661e824f4566e37d122abdd76d06a",
+    "controller-result.json": "57f937297e162df2570c83e1933a2e669fe49c255563f80938a95fac81535df1"
+  },
+  "thermal": [
+    {
+      "status": 0,
+      "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+    },
+    {
+      "status": 0,
+      "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+    }
+  ],
+  "gates": {
+    "gpu_slow_gate": [
+      11,
+      18,
+      25,
+      14
+    ],
+    "gpu_gate": [
+      7,
+      11,
+      23,
+      21,
+      15,
+      26,
+      0,
+      14
+    ]
+  },
+  "cameras": {
+    "DSCF5811": {
+      "world_view_sha256": "168e82d6ab7904a4407910b15eb79909f683fd077674993a8b8b7c1863105a9b",
+      "full_projection_sha256": "fa7db3e4b14feff3e1f7b560ff385efc7d81d95d62182c4784c76fd453547b5a",
+      "exact_rgb_and_lists": true,
+      "original": {
+        "plain_median_ms": [
+          90.39293747628108,
+          90.0193335255608
+        ],
+        "memory_byte_ranges": {
+          "rss_bytes": [
+            539312128,
+            571916288
+          ],
+          "tensor_bytes": [
+            87144960,
+            93779968
+          ],
+          "driver_bytes": [
+            1140686848,
+            1140686848
+          ]
+        },
+        "stages": {
+          "build_bbox_count_gpu_ms": [
+            18.578708288259804,
+            16.707083326764405,
+            16.647375072352588
+          ],
+          "fill_gpu_ms": [
+            22.952916682697833,
+            23.25399999972433,
+            23.307374911382794
+          ],
+          "build_counts_readback_ms": [
+            18.793125,
+            16.92975,
+            16.8455
+          ],
+          "build_prefix_stats_ms": [
+            0.030541,
+            0.026167,
+            0.025666
+          ],
+          "build_ranges_upload_ms": [
+            0.174167,
+            0.166375,
+            0.163792
+          ],
+          "build_point_alloc_ms": [
+            0.00125,
+            0.000833,
+            0.002125
+          ],
+          "build_total_ms": [
+            19.027208,
+            17.145375,
+            17.058292
+          ],
+          "p90_candidates": [
+            1066.0,
+            1066.0,
+            1066.0
+          ],
+          "p99_candidates": [
+            2101.0,
+            2101.0,
+            2101.0
+          ],
+          "max_candidates": [
+            2515,
+            2515,
+            2515
+          ],
+          "original_raster_gpu_ms": [
+            10.637999977916479,
+            10.926499962806702,
+            11.120499926619232
+          ],
+          "depth_sort_ms": [
+            1.017,
+            1.911,
+            0.97
+          ],
+          "actual_associations": [
+            615743,
+            615743,
+            615743
+          ],
+          "actual_tiles": [
+            1617,
+            1617,
+            1617
+          ],
+          "tilelist_build_ms": [
+            42.19974996522069,
+            40.72470800019801,
+            40.56283296085894
+          ],
+          "tilelist_raster_ms": [
+            10.864292038604617,
+            11.168499942868948,
+            11.351707973517478
+          ]
+        }
+      },
+      "simd": {
+        "plain_median_ms": [
+          61.580520996358246,
+          61.85247900430113
+        ],
+        "memory_byte_ranges": {
+          "rss_bytes": [
+            557858816,
+            565542912
+          ],
+          "tensor_bytes": [
+            87144960,
+            93779968
+          ],
+          "driver_bytes": [
+            1140686848,
+            1140686848
+          ]
+        },
+        "stages": {
+          "build_bbox_count_gpu_ms": [
+            5.519833299331367,
+            5.25400007609278,
+            4.618541686795652
+          ],
+          "fill_gpu_ms": [
+            6.842166651040316,
+            6.6805832320824265,
+            7.730583311058581
+          ],
+          "build_counts_readback_ms": [
+            5.718834,
+            5.461708,
+            4.819
+          ],
+          "build_prefix_stats_ms": [
+            0.025417,
+            0.030375,
+            0.026667
+          ],
+          "build_ranges_upload_ms": [
+            0.162458,
+            0.170042,
+            0.168541
+          ],
+          "build_point_alloc_ms": [
+            0.00125,
+            0.00125,
+            0.001292
+          ],
+          "build_total_ms": [
+            5.9305,
+            5.686792,
+            5.039791
+          ],
+          "p90_candidates": [
+            1066.0,
+            1066.0,
+            1066.0
+          ],
+          "p99_candidates": [
+            2101.0,
+            2101.0,
+            2101.0
+          ],
+          "max_candidates": [
+            2515,
+            2515,
+            2515
+          ],
+          "original_raster_gpu_ms": [
+            11.119749979116023,
+            11.702749994583428,
+            11.60025002900511
+          ],
+          "depth_sort_ms": [
+            0.975,
+            1.014,
+            1.02
+          ],
+          "actual_associations": [
+            615743,
+            615743,
+            615743
+          ],
+          "actual_tiles": [
+            1617,
+            1617,
+            1617
+          ],
+          "tilelist_build_ms": [
+            12.95875001233071,
+            12.571625062264502,
+            12.959874933585525
+          ],
+          "tilelist_raster_ms": [
+            11.394499917514622,
+            11.929167085327208,
+            11.849042028188705
+          ]
+        }
+      }
+    },
+    "DSCF5634": {
+      "world_view_sha256": "706bd0ed2c0f8165103790621387f21ad5da110bd13198022d0657cf0311e1d7",
+      "full_projection_sha256": "8d9bce8c04fa7ff6082bafe8c3b652dedf3699d0e0585ac3e2d1fc854549db53",
+      "exact_rgb_and_lists": true,
+      "original": {
+        "plain_median_ms": [
+          109.06929202610627,
+          108.39687444968149
+        ],
+        "memory_byte_ranges": {
+          "rss_bytes": [
+            581746688,
+            599982080
+          ],
+          "tensor_bytes": [
+            87144960,
+            93779968
+          ],
+          "driver_bytes": [
+            1141784576,
+            1141784576
+          ]
+        },
+        "stages": {
+          "build_bbox_count_gpu_ms": [
+            24.118166649714112,
+            24.201750056818128,
+            23.64437491632998
+          ],
+          "fill_gpu_ms": [
+            31.07874991837889,
+            30.893875053152442,
+            31.064749928191304
+          ],
+          "build_counts_readback_ms": [
+            24.486916,
+            24.418458,
+            23.9055
+          ],
+          "build_prefix_stats_ms": [
+            0.03825,
+            0.028833,
+            0.033333
+          ],
+          "build_ranges_upload_ms": [
+            0.265625,
+            0.191625,
+            0.22725
+          ],
+          "build_point_alloc_ms": [
+            0.003875,
+            0.002083,
+            0.00275
+          ],
+          "build_total_ms": [
+            24.825417,
+            24.670792,
+            24.213709
+          ],
+          "p90_candidates": [
+            1174.0,
+            1174.0,
+            1174.0
+          ],
+          "p99_candidates": [
+            1703.0,
+            1703.0,
+            1703.0
+          ],
+          "max_candidates": [
+            2153,
+            2153,
+            2153
+          ],
+          "original_raster_gpu_ms": [
+            14.98199999332428,
+            14.969124924391508,
+            15.00666665378958
+          ],
+          "depth_sort_ms": [
+            1.203,
+            1.397,
+            1.295
+          ],
+          "actual_associations": [
+            761172,
+            761172,
+            761172
+          ],
+          "actual_tiles": [
+            1617,
+            1617,
+            1617
+          ],
+          "tilelist_build_ms": [
+            56.09783297404647,
+            55.737833958119154,
+            55.50720798783004
+          ],
+          "tilelist_raster_ms": [
+            15.237792045809329,
+            15.31112496741116,
+            15.341166057623923
+          ]
+        }
+      },
+      "simd": {
+        "plain_median_ms": [
+          69.08758298959583,
+          69.04491648310795
+        ],
+        "memory_byte_ranges": {
+          "rss_bytes": [
+            589053952,
+            594919424
+          ],
+          "tensor_bytes": [
+            87144960,
+            93779968
+          ],
+          "driver_bytes": [
+            1141784576,
+            1141784576
+          ]
+        },
+        "stages": {
+          "build_bbox_count_gpu_ms": [
+            7.3547083884477615,
+            7.480166736058891,
+            6.578749977052212
+          ],
+          "fill_gpu_ms": [
+            8.650125004351139,
+            9.829749935306609,
+            10.108250076882541
+          ],
+          "build_counts_readback_ms": [
+            7.549291,
+            7.723292,
+            6.818292
+          ],
+          "build_prefix_stats_ms": [
+            0.027209,
+            0.0685,
+            0.029917
+          ],
+          "build_ranges_upload_ms": [
+            0.173083,
+            0.247875,
+            0.199792
+          ],
+          "build_point_alloc_ms": [
+            0.001292,
+            0.002375,
+            0.001791
+          ],
+          "build_total_ms": [
+            7.778667,
+            8.07225,
+            7.082667
+          ],
+          "p90_candidates": [
+            1174.0,
+            1174.0,
+            1174.0
+          ],
+          "p99_candidates": [
+            1703.0,
+            1703.0,
+            1703.0
+          ],
+          "max_candidates": [
+            2153,
+            2153,
+            2153
+          ],
+          "original_raster_gpu_ms": [
+            15.342916594818234,
+            15.220875036902726,
+            15.247875009663403
+          ],
+          "depth_sort_ms": [
+            1.205,
+            1.202,
+            1.249
+          ],
+          "actual_associations": [
+            761172,
+            761172,
+            761172
+          ],
+          "actual_tiles": [
+            1617,
+            1617,
+            1617
+          ],
+          "tilelist_build_ms": [
+            16.64387492928654,
+            18.88570806477219,
+            17.385417013429105
+          ],
+          "tilelist_raster_ms": [
+            15.638042008504272,
+            15.551583957858384,
+            15.491416910663247
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "experiment": "TS-T315",
+  "status": "PASS",
+  "scope": "CPU horizon plan and historical continuous schedule only",
+  "runtime": "7d53742",
+  "source_reference": "81e09cf",
+  "plan": {
+    "nominal": 4000,
+    "start": 3061,
+    "until": 4000,
+    "recipe": [
+      "--images",
+      "images_2",
+      "--resolution",
+      "2",
+      "--iterations",
+      "4000",
+      "--densification_interval",
+      "1000",
+      "--densify_from_iter",
+      "999",
+      "--densify_until_iter",
+      "1001"
+    ],
+    "milestones": [
+      3315,
+      3570,
+      3825
+    ],
+    "instrumented_function_sha256": "bd81bb41d9c6fadadb656e6f5bf046caa794d62203bffe4f05e3fef848eeabeb"
+  },
+  "sha256": {
+    "Testing/TS-T309_4k-structural-resume-bridge/horizon.py": "6bab7ff199ec1e8eb16bed7200b860b387b0c9a346b0cf188e122b5132846f3a",
+    "Testing/TS-T309_4k-structural-resume-bridge/campaign-4000-20261211/continuous-attempt-01/resume_3061.pt": "21a87dd375ef97371f9c44e6b410fac19de9904f206ae0d09b7caff2a4f33014",
+    "Testing/TS-T309_4k-structural-resume-bridge/campaign-4000-20261211/continuous-attempt-01/resume_3061.json": "53b4ee0b3e99cdb56ecfdaec2006bb78cb781524401845b9c3875203d7c4be1f",
+    "Testing/TS-T309_4k-structural-resume-bridge/campaign-4000-20261211/readback-pins.json": "fb6d57b51ba211aeb31ec2e1d077cb8790deb631264b328c2cd1d830027b9a79",
+    "Testing/TS-T309_4k-structural-resume-bridge/campaign-4000-20261211/continuous-attempt-01/steps_complete.json": "3fbb5c9b70d50c128e1e132e9145904113ab26777c089817a4ff33eba6c78ce6",
+    "Testing/TS-T309_4k-structural-resume-bridge/campaign-4000-20261211/extend-continuous-attempt-01/steps_complete.json": "e3f73391bb25643643145f54747f62658fde2fb5c98be4965a56252e324e9ee0",
+    "Testing/TS-T309_4k-structural-resume-bridge/campaign-4000-20261211/extend-continuous-attempt-01/protocol.json": "1062d619c1dfbf65502f32a2a7b58c430fe90850e5ace749c228b58d8f416bb6",
+    "Testing/TS-T311_4k-prune-quality-attribution/diagnostic-attempt-03/evaluation/evaluation.json": "28045e2154004da06eacbcbe026e48db603e989d3c55544c36167c281ae3a9a5",
+    "Testing/TS-T314_3061-quality-attribution/diagnostic-attempt-01/evaluation/evaluation.json": "c587809450d8f5ce99cebe44f857a20f467c9d9374718bd6296fdc112662e20a"
+  },
+  "plan_sha256": "54c64d246142bd2d2f4df9d210f493735986579a572147715ac8bc416f87c7e2",
+  "historical_rounds_including_3061": [
+    255,
+    255,
+    255,
+    175
+  ],
+  "steps_after_restore": 939,
+  "expected_pending_at_4000": 80,
+  "expected_cameras": {
+    "3061": "DSCF5584",
+    "3062": "DSCF5771",
+    "3315": "DSCF5678",
+    "3316": "DSCF5726",
+    "3570": "DSCF5604",
+    "3571": "DSCF5824",
+    "3825": "DSCF5598",
+    "3826": "DSCF5775",
+    "4000": "DSCF5834"
+  },
+  "training_launched": false,
+  "notes": [
+    "A sandbox OpenMP shared-memory failure left the initial plan output empty. Approved CPU retry passed.",
+    "The historical run mode only accepts TS-T309 output and cache. TS-T315 needs a pinned controller and evaluator before launch. Separate readiness and worker budgets."
+  ]
+}

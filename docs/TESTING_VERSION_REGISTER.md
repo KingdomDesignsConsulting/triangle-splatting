@@ -2,14 +2,14 @@
 
 **Architect-approved and assigned · December 7, 2026**
 
-This register covers 314 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
+This register covers 315 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
 
-- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T315`.
+- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T316`.
 - **Current revision** records an explicit `v1`, `v2`, or similar suffix already present in the folder name. A dash means the folder has no such suffix.
 - **Date** uses the run record when available, shown in America/Los_Angeles. Approximate dates come from named result files or matching logs. Undated rows require architect review. A folder's name can carry a campaign date while its recorded run occurred on another date.
 - **Experiment** comes from the run name and the linked research reports. Run numbers, native build tags, and variant suffixes retain their existing meanings.
 
-Of the 314 dated rows, 188 use run records or reports and 126 use file timestamps.
+Of the 315 dated rows, 189 use run records or reports and 126 use file timestamps.
 
 ## Review sources
 
@@ -378,9 +378,10 @@ Of the 314 dated rows, 188 use run records or reports and 126 use file timestamp
 | `TS-T309` | 2026-12-11 | Nominal 4000 structural resume bridge and development comparison | — | `Testing/TS-T309_4k-structural-resume-bridge` | `Testing/TS-T309_4k-structural-resume-bridge` | Registered · INCOMPLETE | Experiment manifest |
 | `TS-T310` | 2026-12-11 | Nominal 6001 recipe and 6000-step continuation protocol | — | `Testing/TS-T310_6k-continuation-protocol` | `Testing/TS-T310_6k-continuation-protocol` | Registered · INCOMPLETE | Experiment manifest |
 | `TS-T311` | 2026-12-11 | Bonsai 4K pre/post-prune development quality attribution | — | `Testing/TS-T311_4k-prune-quality-attribution` | `Testing/TS-T311_4k-prune-quality-attribution` | Registered · PASS (diagnostic attribution) | Experiment protocol |
-| `TS-T312` | 2026-12-11 | Standalone clean Metal RGB and alpha fixture parity | — | `Testing/TS-T312_public-metal-forward` | `Testing/TS-T312_public-metal-forward` | Registered · INCOMPLETE | Experiment protocol |
-| `TS-T313` | 2026-12-11 | Private original and SIMD tile builder stage attribution | — | `Testing/TS-T313_tilelist-stage-attribution` | `Testing/TS-T313_tilelist-stage-attribution` | Registered · INCOMPLETE | Experiment protocol |
-| `TS-T314` | 2026-12-11 | Bonsai step-3061 quality attribution on frozen development views | — | `Testing/TS-T314_3061-quality-attribution` | `Testing/TS-T314_3061-quality-attribution` | Registered · INCOMPLETE | Experiment protocol |
+| `TS-T312` | 2026-12-11 | Standalone clean Metal RGB and alpha fixture parity | — | `Testing/TS-T312_public-metal-forward` | `Testing/TS-T312_public-metal-forward` | Registered · INCOMPLETE (runtime parity FAIL) | Experiment protocol |
+| `TS-T313` | 2026-12-11 | Private original and SIMD tile builder stage attribution | — | `Testing/TS-T313_tilelist-stage-attribution` | `Testing/TS-T313_tilelist-stage-attribution` | Registered · PASS (two-camera stage profile) | Experiment protocol |
+| `TS-T314` | 2026-12-11 | Bonsai step-3061 quality attribution on frozen development views | — | `Testing/TS-T314_3061-quality-attribution` | `Testing/TS-T314_3061-quality-attribution` | Registered · PASS (diagnostic) | Experiment protocol |
+| `TS-T315` | 2026-12-13 | Stock Bonsai camera-round attribution after step 3061 | — | `Testing/TS-T315_stock-round-attribution` | `Testing/TS-T315_stock-round-attribution` | Registered · INCOMPLETE (CPU plan passed) | Experiment protocol |
 
 ## Containers and shared resources
 

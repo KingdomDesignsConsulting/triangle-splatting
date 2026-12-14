@@ -1,0 +1,155 @@
+{
+  "experiment": "TS-T313",
+  "attempt": "profile-attempt-01",
+  "status": "PASS",
+  "scope": "Independent CPU receipt and source review. No GPU rerun. Two fixed training views only.",
+  "receipts_sha256": {
+    "summary.json": "95a77e25e8aaa7d0acca06dce223868165c86ac032f0c737224c80efa61ad008",
+    "gpu_gate.json": "38f9f9bff5f2ec9a409347e5df74549fb52406e181cfc24da19b2c4490f4fac5",
+    "gpu_slow_gate.json": "0008333eca51cc5788a43ab496fbd1c5318e89aaa0dda39799ff2154ac3b49cb",
+    "manifest.json": "c1f7b02b4a4af0d920d02478b3d5ecdd2b797a2fac6eb094dd370216be132da5",
+    "completion.json": "a641a7366aeb886be1f16a085d7dd8219a7661e824f4566e37d122abdd76d06a"
+  },
+  "runner_sha256": "a7cfc36a3dcb9825ceb813355ad40cfb6ac547360de16ead1c67351343421e8c",
+  "matched_input_hashes": 8,
+  "gates": {
+    "gpu_slow_gate": [
+      11,
+      18,
+      25,
+      14
+    ],
+    "gpu_gate": [
+      7,
+      11,
+      23,
+      21,
+      15,
+      26,
+      0,
+      14
+    ]
+  },
+  "cameras": {
+    "DSCF5811": {
+      "hits": 615743,
+      "timing_ms": [
+        {
+          "original": {
+            "median": 90.39293747628108,
+            "p95": 95.9688107133843
+          },
+          "simd": {
+            "median": 61.580520996358246,
+            "p95": 64.92307087173685
+          }
+        },
+        {
+          "simd": {
+            "median": 61.85247900430113,
+            "p95": 84.52429101453163
+          },
+          "original": {
+            "median": 90.0193335255608,
+            "p95": 93.585599999642
+          }
+        }
+      ],
+      "stages_median_ms": {
+        "original": {
+          "build_bbox_count_gpu_ms": 16.707083326764405,
+          "fill_gpu_ms": 23.25399999972433,
+          "build_counts_readback_ms": 16.92975,
+          "build_prefix_stats_ms": 0.026167,
+          "build_ranges_upload_ms": 0.166375,
+          "raster_gpu_ms": 10.926499962806702,
+          "wrapper_build_ms": 40.72470800019801
+        },
+        "simd": {
+          "build_bbox_count_gpu_ms": 5.25400007609278,
+          "fill_gpu_ms": 6.842166651040316,
+          "build_counts_readback_ms": 5.461708,
+          "build_prefix_stats_ms": 0.026667,
+          "build_ranges_upload_ms": 0.168541,
+          "raster_gpu_ms": 11.60025002900511,
+          "wrapper_build_ms": 12.95875001233071
+        }
+      },
+      "sampled_bytes_min_max": {
+        "rss_bytes": [
+          539312128,
+          571916288
+        ],
+        "tensor_bytes": [
+          87144960,
+          93779968
+        ],
+        "driver_bytes": [
+          1140686848,
+          1140686848
+        ]
+      }
+    },
+    "DSCF5634": {
+      "hits": 761172,
+      "timing_ms": [
+        {
+          "original": {
+            "median": 109.06929202610627,
+            "p95": 111.88503127777949
+          },
+          "simd": {
+            "median": 69.08758298959583,
+            "p95": 76.6055764106568
+          }
+        },
+        {
+          "simd": {
+            "median": 69.04491648310795,
+            "p95": 73.60306453192607
+          },
+          "original": {
+            "median": 108.39687444968149,
+            "p95": 111.41327676014043
+          }
+        }
+      ],
+      "stages_median_ms": {
+        "original": {
+          "build_bbox_count_gpu_ms": 24.118166649714112,
+          "fill_gpu_ms": 31.064749928191304,
+          "build_counts_readback_ms": 24.418458,
+          "build_prefix_stats_ms": 0.033333,
+          "build_ranges_upload_ms": 0.22725,
+          "raster_gpu_ms": 14.98199999332428,
+          "wrapper_build_ms": 55.737833958119154
+        },
+        "simd": {
+          "build_bbox_count_gpu_ms": 7.3547083884477615,
+          "fill_gpu_ms": 9.829749935306609,
+          "build_counts_readback_ms": 7.549291,
+          "build_prefix_stats_ms": 0.029917,
+          "build_ranges_upload_ms": 0.199792,
+          "raster_gpu_ms": 15.247875009663403,
+          "wrapper_build_ms": 17.385417013429105
+        }
+      },
+      "sampled_bytes_min_max": {
+        "rss_bytes": [
+          581746688,
+          599982080
+        ],
+        "tensor_bytes": [
+          87144960,
+          93779968
+        ],
+        "driver_bytes": [
+          1141784576,
+          1141784576
+        ]
+      }
+    }
+  },
+  "parity": "Frozen code asserts exact RGB at timed draws 1, 10 and 20 per arm and block. Three diagnostic pairs per camera compare exact RGB to original and ordered IDs and ranges across builders. No raw tensors retained for offline parity reproduction.",
+  "limitations": "Count readback includes queued GPU work. Do not add it to count GPU time. SIMD only replaces builder. No sustained or training claim. Memory samples are not a peak footprint."
+}

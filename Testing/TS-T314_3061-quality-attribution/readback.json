@@ -1,0 +1,107 @@
+{
+  "scope": "Independent CPU readback of existing receipts and RGB, no rerender",
+  "experiment": "TS-T314",
+  "attempt": "diagnostic-attempt-01",
+  "evaluation_sha256": "c587809450d8f5ce99cebe44f857a20f467c9d9374718bd6296fdc112662e20a",
+  "rgb_sha256": "c5c8a6a285d9e1a60674fc2c1df6b68bc3f50711651298f9592cf0f52e5b9453",
+  "spaced_percent": [
+    0,
+    3,
+    7,
+    5
+  ],
+  "immediate_percent": [
+    10,
+    3,
+    13,
+    0,
+    4,
+    4,
+    3,
+    5
+  ],
+  "lineages": {
+    "continuous": {
+      "payload_sha256": "21a87dd375ef97371f9c44e6b410fac19de9904f206ae0d09b7caff2a4f33014",
+      "bridge_delta_db": {
+        "DSCF5592": 4.836354321469116e-07,
+        "DSCF5750": 4.559300847972736e-07
+      },
+      "missed_floor_at_3061": false,
+      "intervals": {
+        "step_3000_to_3061": {
+          "dscf5566_delta_db": -0.2392288455109295,
+          "delta_mse": 0.0004732069922856346,
+          "peak_tile_xyxy": [
+            260,
+            416,
+            390,
+            520
+          ]
+        },
+        "step_3061_to_4000_pre_prune": {
+          "dscf5566_delta_db": -0.2620284199879066,
+          "delta_mse": 0.0005491106086300245,
+          "peak_tile_xyxy": [
+            260,
+            312,
+            390,
+            416
+          ]
+        },
+        "total": {
+          "dscf5566_delta_db": -0.5012572654988361,
+          "delta_mse": 0.001022317600915659,
+          "peak_tile_xyxy": [
+            260,
+            312,
+            390,
+            416
+          ]
+        }
+      }
+    },
+    "resumed": {
+      "payload_sha256": "b6875981d60d0912f7afe4b40b4e2898cc5a2033e4e5c098f2ac0ce5d4458fa7",
+      "bridge_delta_db": {
+        "DSCF5592": 2.114465118552289e-07,
+        "DSCF5750": 5.820838246961557e-07
+      },
+      "missed_floor_at_3061": false,
+      "intervals": {
+        "step_3000_to_3061": {
+          "dscf5566_delta_db": -0.24059808303656638,
+          "delta_mse": 0.0004759911344128793,
+          "peak_tile_xyxy": [
+            260,
+            416,
+            390,
+            520
+          ]
+        },
+        "step_3061_to_4000_pre_prune": {
+          "dscf5566_delta_db": -0.27545723688386303,
+          "delta_mse": 0.0005783369121224301,
+          "peak_tile_xyxy": [
+            260,
+            312,
+            390,
+            416
+          ]
+        },
+        "total": {
+          "dscf5566_delta_db": -0.5160553199204294,
+          "delta_mse": 0.0010543280465353095,
+          "peak_tile_xyxy": [
+            260,
+            312,
+            390,
+            416
+          ]
+        }
+      }
+    }
+  },
+  "status": "PASS",
+  "verified": "Engine, split, 12 camera identities, both payload and sidecar hashes, anchors, all camera metric deltas, floor decisions, target and 30 signed tile contributions per phase and lineage."
+}
