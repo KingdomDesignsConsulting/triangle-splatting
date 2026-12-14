@@ -2,6 +2,7 @@
 
 | Date | Experiment | Result |
 |---|---|---|
+| 2026-12-14 | [TS-T333, Selector cost attribution](../Testing/TS-T333_selector-attribution/PROTOCOL.md) | Fresh paired controls pending. |
 | 2026-12-14 | [TS-T332, Adaptive native renderer selection](../Testing/TS-T332_adaptive-native-renderer/PROTOCOL.md) | [Result](../Testing/TS-T332_adaptive-native-renderer/RESULT.md) All 24 images matched. Adaptive routing passed 11 of 16 comparisons. Changing views missed all four p95 gates and broad overlap missed one median gate. |
 | 2026-12-14 | [TS-T331, Native mixed density screen](../Testing/TS-T331_native-density-screen/PROTOCOL.md) | [Result](../Testing/TS-T331_native-density-screen/RESULT.md) 24 exact Metal images. Only 9 of 16 performance comparisons passed. Reject an unconditional switch. |
 | 2026-12-14 | [TS-T330, Native Metal ordered tile experiment](../Testing/TS-T330_native-ordered-tiles/PROTOCOL.md) | [Result](../Testing/TS-T330_native-ordered-tiles/RESULT.md) 35 exact Metal cases and 82.24–83.02% median improvement in sparse 300-frame pairs. No app promotion. |

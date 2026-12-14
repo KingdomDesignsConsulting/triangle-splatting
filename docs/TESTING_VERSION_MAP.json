@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T333",
+  "next_id": "TS-T334",
   "entries": [
     {
       "id": "TS-T001",
@@ -4189,6 +4189,25 @@
         "TS-T331",
         "TS-T330",
         "TS-T328"
+      ]
+    },
+    {
+      "id": "TS-T333",
+      "original_path": "Testing/TS-T333_selector-attribution",
+      "new_path": "Testing/TS-T333_selector-attribution",
+      "proposed_path": "Testing/TS-T333_selector-attribution",
+      "experiment": "Selector cost attribution",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Fresh paired controls pending.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T332",
+        "TS-T330"
       ]
     }
   ]
