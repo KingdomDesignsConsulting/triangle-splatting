@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T332",
+  "next_id": "TS-T333",
   "entries": [
     {
       "id": "TS-T001",
@@ -4167,6 +4167,26 @@
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
+        "TS-T330",
+        "TS-T328"
+      ]
+    },
+    {
+      "id": "TS-T332",
+      "original_path": "Testing/TS-T332_adaptive-native-renderer",
+      "new_path": "Testing/TS-T332_adaptive-native-renderer",
+      "proposed_path": "Testing/TS-T332_adaptive-native-renderer",
+      "experiment": "Adaptive native renderer selection",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Frozen per-frame tile density policy on independent scenes.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T331",
         "TS-T330",
         "TS-T328"
       ]
