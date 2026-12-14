@@ -1,0 +1,14 @@
+{
+  "SDK_link_inputs": 45,
+  "build": "5b576f0dfe79cabab7821ec3b1ec56ab0148646d8c5ecf8017cb901a3c8ad9fa",
+  "clang_runtime_members": 285,
+  "experiment_id": "TS-T325",
+  "fresh_files": true,
+  "link_inputs_sha256": "34828accf009c89e75eedbd92f64dbd1b5158e289e2932d53723a4f261c15c11",
+  "previous_air_equal": false,
+  "previous_host_equal": true,
+  "previous_metallib_equal": true,
+  "revision": "4ae590ebfef36e5f3e67cc32c2fff0c8160f3ce0",
+  "scope": "Fresh physical staging. Source digests bind the fetched reviews and oracle blobs. Host and final library match prior receipts. Intermediate AIR digest differs, cause undetermined. No earlier binary was loaded.",
+  "staging": "b7e86742041cfdfb242074e99ed7cedc4417eddd87677d3d1d38bbe5281ecca3"
+}

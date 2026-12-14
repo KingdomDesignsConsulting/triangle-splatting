@@ -1,0 +1,952 @@
+{
+  "experiment_id": "TS-T324",
+  "base": "f3ea0811516df784f38f75f49afb29b4c0a84cef",
+  "runner_sha256": "5b065bbf1b157464dce96e5ead27826d7a1a2ae809092e3a20c7bd02c9c70e01",
+  "protocol_sha256": "75c1a09f46c699f219b2751bfbdab7b69d3cd06cbb4914efdfad8c62f0e955d0",
+  "source_sha256": "309b0a5192d785d8083821d0275c8d4d67aba3e1b60cfcdba176100137dfce68",
+  "manifest_sha256": "b24aae771e303944bcf52c1c831a0e57ec3c2ef89cb7ee39417d3ab475eb0f81",
+  "modules": {
+    "_ts319_control": "ddf7691872e6b836528ad81e34124470a12c5c5c57448bfe8f53d520ba7fe64a",
+    "_ts319_tile": "d33c85e833c62387abe940961015f7354d4aa661216f7d4ac1a4e67f58ef9097",
+    "_ts316_rectangle": "aab409687a72a9baab93f9981a81950ab41c38c57306f07e77c21b378b8d6772",
+    "_ts320_color": "0832e5b41dfd5180686efb308bf10d10e753a42e05d021bd67227a3d1ba152a1"
+  },
+  "policy": "gpu-utilization-only-lt35-20261214",
+  "controller_sha256": "aee4e70fb43029778763681a9f27c6cd21393dae262388565a64278a13a871a6",
+  "summary_sha256": "450e166714d37d1f5176cf78db10e83554e92068ec6a99849badd489b1f18506",
+  "local_bytes": 3034915,
+  "elapsed_s": 151.90969416697044,
+  "worker_s": 61.023607457987964,
+  "spaced_windows": [
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "immediate": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "scope": "Private Apple M4 synchronized forward draws. Six training poses at most. No training, sustained app or release claim.",
+  "model_sha256": {
+    "_triangles_points": "8780becdebf77f2eabdc29aeda7adfd76902e30b8018cd1ed16655ea7587a9bc",
+    "_features_dc": "582339cc5f262ee6a2a0f65f0815fcdb10a51d3a57d2b253a13ca43f5c72870a",
+    "_features_rest": "4aead33202dcf7023a390c305b9c76413a51a9ea4ed1fe2f4fdd97442cc13991",
+    "_mask": "ca86fb1da0358d2965e6adb5eb6074023251760c373c83b48476dcfb43d7a537",
+    "_opacity": "21976cb627d088f53d8475dad1c5e6214768b4186b0ea0cb487db04f47a2351f",
+    "_sigma": "c47548e1e650b2c08fdb9cb669d91987901e8aa5db4d314827aee19b93b00da4",
+    "_num_points_per_triangle": "fb4e2173fdead0771c59b1659675160dc2aadb6f850bc1c98819c16451c8a71e",
+    "_cumsum_of_points_per_triangle": "a95b19929ad1b40d9b9cfdd634c6474c679f4cf5ba3e4af9cdb489d44c784608"
+  },
+  "derived": [
+    "85449ed7fe00ac5a5e1fbe541f29fa343782a1ef926fd63f1fca80950b7c6e61",
+    "85c4522192516695aace1503b259797ef5d3e5c866820e2e6815f1daf234a01c"
+  ],
+  "preparation": {
+    "elapsed_ms": 67.0569590292871,
+    "pre_idle": {
+      "rss_bytes": 686129152,
+      "tensor_bytes": 106618368,
+      "driver_bytes": 1140686848
+    },
+    "post_idle": {
+      "rss_bytes": 686129152,
+      "tensor_bytes": 168544512,
+      "driver_bytes": 1140686848
+    },
+    "milestones": {
+      "centers": {
+        "rss_bytes": 686129152,
+        "tensor_bytes": 109935872,
+        "driver_bytes": 1140686848
+      },
+      "world": {
+        "rss_bytes": 686129152,
+        "tensor_bytes": 113253376,
+        "driver_bytes": 1140686848
+      },
+      "activated": {
+        "rss_bytes": 686129152,
+        "tensor_bytes": 115465216,
+        "driver_bytes": 1140686848
+      },
+      "packed": {
+        "rss_bytes": 686129152,
+        "tensor_bytes": 168544512,
+        "driver_bytes": 1140686848
+      }
+    },
+    "bytes": {
+      "centers": 3317448,
+      "normal_world": 3317448,
+      "sigma": 1105816,
+      "opacity": 1105816,
+      "shs": 53079168
+    },
+    "unique_bytes": 61925696,
+    "peak": {
+      "rss_bytes": 686129152,
+      "tensor_bytes": 168544512,
+      "driver_bytes": 1140686848
+    },
+    "setup_growth": {
+      "rss_bytes": 0,
+      "tensor_bytes": 61926144,
+      "driver_bytes": 0
+    },
+    "idle_growth": {
+      "rss_bytes": 0,
+      "tensor_bytes": 61926144,
+      "driver_bytes": 0
+    },
+    "released": true,
+    "after_release": {
+      "rss_bytes": 716374016,
+      "tensor_bytes": 106618368,
+      "driver_bytes": 1140686848
+    },
+    "retention": {
+      "rss_bytes": 30244864,
+      "tensor_bytes": 0,
+      "driver_bytes": 0
+    }
+  },
+  "phase": "motion",
+  "run": "motion-01",
+  "status": "PASS",
+  "thermal_before": {
+    "status": 0,
+    "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+  },
+  "thermal_after": {
+    "status": 0,
+    "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+  },
+  "memory_before": {
+    "rss_bytes": 322256896,
+    "tensor_bytes": 0,
+    "driver_bytes": 475136
+  },
+  "memory_after": {
+    "rss_bytes": 731791360,
+    "tensor_bytes": 106618368,
+    "driver_bytes": 1140686848
+  },
+  "route": {
+    "fused": 1248,
+    "fallback": 0
+  },
+  "gates": {
+    "gpu_slow_gate.json": "0ccce9e3769d48c0abf13ad660fe3afa1a0bb28b6a29dfa394a4e03721caa6dc",
+    "gpu_gate.json": "666a97121b6dd71bf833c75fbd7d9022bf58ba6ad9ce13d78d5562fb7ab2a7be"
+  },
+  "parity_sha256": "3883aa20374959ee9a7706611712b140da93b81068e0ee34913ce188b2e33ad9",
+  "review_sha256": "ac2930ff52d1a9e2c35665db39a6ddbbf9c30270f0d9535d14d116ca09ea5bf1",
+  "deferrals": [],
+  "method": "UP then PU with 12 warmups per arm. The first 100 draws are a subset of the 300. Each block starts at the first listed view. Timings are in milliseconds. Memory is in bytes.",
+  "schedule": [
+    "DSCF5811_780x520",
+    "DSCF5634_780x520",
+    "DSCF5566_780x520",
+    "DSCF5618_780x520",
+    "DSCF5697_780x520",
+    "DSCF5776_780x520"
+  ],
+  "sampled_frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    295,
+    296,
+    297,
+    298,
+    299,
+    300
+  ],
+  "memory_frames": [
+    0,
+    1,
+    10,
+    20,
+    50,
+    100,
+    150,
+    200,
+    250,
+    300
+  ],
+  "blocks": [
+    {
+      "U": {
+        "thermal_before": {
+          "status": 0,
+          "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        "thermal_after": {
+          "status": 0,
+          "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        "warmups": 12,
+        "native_warmups": 12,
+        "native_calls": 300,
+        "raster": "_ts319_tile",
+        "builder": "_ts316_rectangle",
+        "windows": {
+          "100": {
+            "draws": 100,
+            "median_ms": 31.936582934577018,
+            "p95_ms": 33.24311665492132,
+            "max_ms": 33.54320803191513,
+            "per_camera": {
+              "DSCF5811_780x520": {
+                "draws": 17,
+                "median_ms": 30.898249940946698,
+                "p95_ms": 31.621341640129685,
+                "max_ms": 32.11620799265802
+              },
+              "DSCF5634_780x520": {
+                "draws": 17,
+                "median_ms": 32.17191691510379,
+                "p95_ms": 32.94832524843514,
+                "max_ms": 33.04995805956423
+              },
+              "DSCF5566_780x520": {
+                "draws": 17,
+                "median_ms": 31.390707939863205,
+                "p95_ms": 32.12841704953462,
+                "max_ms": 32.25591697264463
+              },
+              "DSCF5618_780x520": {
+                "draws": 17,
+                "median_ms": 32.24400000181049,
+                "p95_ms": 32.78452439699322,
+                "max_ms": 32.85045793745667
+              },
+              "DSCF5697_780x520": {
+                "draws": 16,
+                "median_ms": 33.11847953591496,
+                "p95_ms": 33.40248923632316,
+                "max_ms": 33.54320803191513
+              },
+              "DSCF5776_780x520": {
+                "draws": 16,
+                "median_ms": 30.83491651341319,
+                "p95_ms": 31.212125235470012,
+                "max_ms": 31.219500000588596
+              }
+            },
+            "peak": {
+              "rss_bytes": 679837696,
+              "tensor_bytes": 150848256,
+              "driver_bytes": 1140686848
+            },
+            "trend": {
+              "rss_bytes": 52117504,
+              "tensor_bytes": 44229888,
+              "driver_bytes": 0
+            },
+            "budget": {
+              "50": {
+                "median": true,
+                "p95": true,
+                "frames": 100
+              },
+              "33.33": {
+                "median": true,
+                "p95": true,
+                "frames": 98
+              }
+            }
+          },
+          "300": {
+            "draws": 300,
+            "median_ms": 31.86897950945422,
+            "p95_ms": 33.3557975711301,
+            "max_ms": 34.644083003513515,
+            "per_camera": {
+              "DSCF5811_780x520": {
+                "draws": 50,
+                "median_ms": 30.986958532594144,
+                "p95_ms": 31.65626444388181,
+                "max_ms": 32.174292020499706
+              },
+              "DSCF5634_780x520": {
+                "draws": 50,
+                "median_ms": 32.236749946605414,
+                "p95_ms": 32.89897298673168,
+                "max_ms": 33.04995805956423
+              },
+              "DSCF5566_780x520": {
+                "draws": 50,
+                "median_ms": 31.328333483543247,
+                "p95_ms": 32.08321080892347,
+                "max_ms": 33.29591709189117
+              },
+              "DSCF5618_780x520": {
+                "draws": 50,
+                "median_ms": 32.32235455652699,
+                "p95_ms": 32.84948322689161,
+                "max_ms": 33.606457989662886
+              },
+              "DSCF5697_780x520": {
+                "draws": 50,
+                "median_ms": 33.19237503455952,
+                "p95_ms": 33.856422937242314,
+                "max_ms": 34.644083003513515
+              },
+              "DSCF5776_780x520": {
+                "draws": 50,
+                "median_ms": 30.855062534101307,
+                "p95_ms": 31.388462340692058,
+                "max_ms": 31.55579196754843
+              }
+            },
+            "peak": {
+              "rss_bytes": 686047232,
+              "tensor_bytes": 152388096,
+              "driver_bytes": 1140686848
+            },
+            "trend": {
+              "rss_bytes": 58327040,
+              "tensor_bytes": 45769728,
+              "driver_bytes": 0
+            },
+            "budget": {
+              "50": {
+                "median": true,
+                "p95": true,
+                "frames": 300
+              },
+              "33.33": {
+                "median": true,
+                "p95": false,
+                "frames": 283
+              }
+            }
+          }
+        }
+      },
+      "P": {
+        "thermal_before": {
+          "status": 0,
+          "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        "thermal_after": {
+          "status": 0,
+          "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        "warmups": 12,
+        "native_warmups": 12,
+        "native_calls": 300,
+        "raster": "_ts319_tile",
+        "builder": "_ts316_rectangle",
+        "windows": {
+          "100": {
+            "draws": 100,
+            "median_ms": 29.891083482652903,
+            "p95_ms": 31.486023269826546,
+            "max_ms": 32.80566702596843,
+            "per_camera": {
+              "DSCF5811_780x520": {
+                "draws": 17,
+                "median_ms": 28.890790999867022,
+                "p95_ms": 30.690599628724158,
+                "max_ms": 30.718166031874716
+              },
+              "DSCF5634_780x520": {
+                "draws": 17,
+                "median_ms": 30.099541996605694,
+                "p95_ms": 31.345016951672733,
+                "max_ms": 31.490417080931365
+              },
+              "DSCF5566_780x520": {
+                "draws": 17,
+                "median_ms": 29.353458900004625,
+                "p95_ms": 30.766824772581458,
+                "max_ms": 31.485792016610503
+              },
+              "DSCF5618_780x520": {
+                "draws": 17,
+                "median_ms": 30.278041027486324,
+                "p95_ms": 30.742466682568192,
+                "max_ms": 31.582833034917712
+              },
+              "DSCF5697_780x520": {
+                "draws": 16,
+                "median_ms": 30.9781875112094,
+                "p95_ms": 32.01710429857485,
+                "max_ms": 32.80566702596843
+              },
+              "DSCF5776_780x520": {
+                "draws": 16,
+                "median_ms": 28.8320624968037,
+                "p95_ms": 29.851041443180293,
+                "max_ms": 30.748915974982083
+              }
+            },
+            "peak": {
+              "rss_bytes": 696205312,
+              "tensor_bytes": 212185088,
+              "driver_bytes": 1140686848
+            },
+            "trend": {
+              "rss_bytes": 10043392,
+              "tensor_bytes": 42968832,
+              "driver_bytes": 0
+            },
+            "budget": {
+              "50": {
+                "median": true,
+                "p95": true,
+                "frames": 100
+              },
+              "33.33": {
+                "median": true,
+                "p95": true,
+                "frames": 100
+              }
+            }
+          },
+          "300": {
+            "draws": 300,
+            "median_ms": 29.83262453926727,
+            "p95_ms": 31.27946812310256,
+            "max_ms": 32.947833999060094,
+            "per_camera": {
+              "DSCF5811_780x520": {
+                "draws": 50,
+                "median_ms": 28.884479019325227,
+                "p95_ms": 30.200372956460342,
+                "max_ms": 30.718166031874716
+              },
+              "DSCF5634_780x520": {
+                "draws": 50,
+                "median_ms": 30.0985419889912,
+                "p95_ms": 31.038322288077325,
+                "max_ms": 31.490417080931365
+              },
+              "DSCF5566_780x520": {
+                "draws": 50,
+                "median_ms": 29.115520999766886,
+                "p95_ms": 30.296814511530098,
+                "max_ms": 31.485792016610503
+              },
+              "DSCF5618_780x520": {
+                "draws": 50,
+                "median_ms": 30.228583491407335,
+                "p95_ms": 30.70266248541884,
+                "max_ms": 31.582833034917712
+              },
+              "DSCF5697_780x520": {
+                "draws": 50,
+                "median_ms": 31.01614600745961,
+                "p95_ms": 31.874601601157337,
+                "max_ms": 32.947833999060094
+              },
+              "DSCF5776_780x520": {
+                "draws": 50,
+                "median_ms": 28.57772953575477,
+                "p95_ms": 29.45606872672215,
+                "max_ms": 30.748915974982083
+              }
+            },
+            "peak": {
+              "rss_bytes": 699809792,
+              "tensor_bytes": 212185088,
+              "driver_bytes": 1140686848
+            },
+            "trend": {
+              "rss_bytes": 13647872,
+              "tensor_bytes": 42968832,
+              "driver_bytes": 0
+            },
+            "budget": {
+              "50": {
+                "median": true,
+                "p95": true,
+                "frames": 300
+              },
+              "33.33": {
+                "median": true,
+                "p95": true,
+                "frames": 300
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "P": {
+        "thermal_before": {
+          "status": 0,
+          "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        "thermal_after": {
+          "status": 0,
+          "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        "warmups": 12,
+        "native_warmups": 12,
+        "native_calls": 300,
+        "raster": "_ts319_tile",
+        "builder": "_ts316_rectangle",
+        "windows": {
+          "100": {
+            "draws": 100,
+            "median_ms": 29.70962499966845,
+            "p95_ms": 31.234166293870658,
+            "max_ms": 32.30887500103563,
+            "per_camera": {
+              "DSCF5811_780x520": {
+                "draws": 17,
+                "median_ms": 28.69629196356982,
+                "p95_ms": 29.525749338790774,
+                "max_ms": 30.57758300565183
+              },
+              "DSCF5634_780x520": {
+                "draws": 17,
+                "median_ms": 30.03587492275983,
+                "p95_ms": 31.014625052921474,
+                "max_ms": 31.4551250776276
+              },
+              "DSCF5566_780x520": {
+                "draws": 17,
+                "median_ms": 29.156208038330078,
+                "p95_ms": 30.916633643209934,
+                "max_ms": 31.240500044077635
+              },
+              "DSCF5618_780x520": {
+                "draws": 17,
+                "median_ms": 30.12304089497775,
+                "p95_ms": 30.67793359514326,
+                "max_ms": 30.815000063739717
+              },
+              "DSCF5697_780x520": {
+                "draws": 16,
+                "median_ms": 31.003395502921194,
+                "p95_ms": 32.23328175954521,
+                "max_ms": 32.30887500103563
+              },
+              "DSCF5776_780x520": {
+                "draws": 16,
+                "median_ms": 28.54985394515097,
+                "p95_ms": 28.96418800810352,
+                "max_ms": 28.997499961405993
+              }
+            },
+            "peak": {
+              "rss_bytes": 705282048,
+              "tensor_bytes": 212185088,
+              "driver_bytes": 1140686848
+            },
+            "trend": {
+              "rss_bytes": 5373952,
+              "tensor_bytes": 42968832,
+              "driver_bytes": 0
+            },
+            "budget": {
+              "50": {
+                "median": true,
+                "p95": true,
+                "frames": 100
+              },
+              "33.33": {
+                "median": true,
+                "p95": true,
+                "frames": 100
+              }
+            }
+          },
+          "300": {
+            "draws": 300,
+            "median_ms": 29.760541510768235,
+            "p95_ms": 31.286231259582564,
+            "max_ms": 32.45291707571596,
+            "per_camera": {
+              "DSCF5811_780x520": {
+                "draws": 50,
+                "median_ms": 28.963521006517112,
+                "p95_ms": 29.923852474894375,
+                "max_ms": 30.57758300565183
+              },
+              "DSCF5634_780x520": {
+                "draws": 50,
+                "median_ms": 30.253166507463902,
+                "p95_ms": 31.009104329859838,
+                "max_ms": 31.4551250776276
+              },
+              "DSCF5566_780x520": {
+                "draws": 50,
+                "median_ms": 29.234686982817948,
+                "p95_ms": 30.213826888939366,
+                "max_ms": 31.240500044077635
+              },
+              "DSCF5618_780x520": {
+                "draws": 50,
+                "median_ms": 30.24787548929453,
+                "p95_ms": 31.04962672223337,
+                "max_ms": 32.03212493099272
+              },
+              "DSCF5697_780x520": {
+                "draws": 50,
+                "median_ms": 31.040500558447093,
+                "p95_ms": 32.15370872057974,
+                "max_ms": 32.45291707571596
+              },
+              "DSCF5776_780x520": {
+                "draws": 50,
+                "median_ms": 28.635458031203598,
+                "p95_ms": 29.042622522683814,
+                "max_ms": 29.799666022881866
+              }
+            },
+            "peak": {
+              "rss_bytes": 716374016,
+              "tensor_bytes": 212185088,
+              "driver_bytes": 1140686848
+            },
+            "trend": {
+              "rss_bytes": 16465920,
+              "tensor_bytes": 42968832,
+              "driver_bytes": 0
+            },
+            "budget": {
+              "50": {
+                "median": true,
+                "p95": true,
+                "frames": 300
+              },
+              "33.33": {
+                "median": true,
+                "p95": true,
+                "frames": 300
+              }
+            }
+          }
+        }
+      },
+      "U": {
+        "thermal_before": {
+          "status": 0,
+          "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        "thermal_after": {
+          "status": 0,
+          "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        "warmups": 12,
+        "native_warmups": 12,
+        "native_calls": 300,
+        "raster": "_ts319_tile",
+        "builder": "_ts316_rectangle",
+        "windows": {
+          "100": {
+            "draws": 100,
+            "median_ms": 32.15291700325906,
+            "p95_ms": 33.72211419628002,
+            "max_ms": 34.60458305198699,
+            "per_camera": {
+              "DSCF5811_780x520": {
+                "draws": 17,
+                "median_ms": 31.374208978377283,
+                "p95_ms": 32.32014998793602,
+                "max_ms": 32.8557500615716
+              },
+              "DSCF5634_780x520": {
+                "draws": 17,
+                "median_ms": 32.50800003297627,
+                "p95_ms": 33.49643386900425,
+                "max_ms": 33.532333094626665
+              },
+              "DSCF5566_780x520": {
+                "draws": 17,
+                "median_ms": 31.56775003299117,
+                "p95_ms": 33.619999373331666,
+                "max_ms": 34.19683291576803
+              },
+              "DSCF5618_780x520": {
+                "draws": 17,
+                "median_ms": 32.54362498410046,
+                "p95_ms": 33.007475174963474,
+                "max_ms": 33.162707928568125
+              },
+              "DSCF5697_780x520": {
+                "draws": 16,
+                "median_ms": 33.52352051297203,
+                "p95_ms": 34.16648926213384,
+                "max_ms": 34.60458305198699
+              },
+              "DSCF5776_780x520": {
+                "draws": 16,
+                "median_ms": 31.012082938104868,
+                "p95_ms": 31.827489816350862,
+                "max_ms": 32.119584036991
+              }
+            },
+            "peak": {
+              "rss_bytes": 720601088,
+              "tensor_bytes": 150848256,
+              "driver_bytes": 1140686848
+            },
+            "trend": {
+              "rss_bytes": 4079616,
+              "tensor_bytes": 44229888,
+              "driver_bytes": 0
+            },
+            "budget": {
+              "50": {
+                "median": true,
+                "p95": true,
+                "frames": 100
+              },
+              "33.33": {
+                "median": true,
+                "p95": false,
+                "frames": 86
+              }
+            }
+          },
+          "300": {
+            "draws": 300,
+            "median_ms": 32.11939602624625,
+            "p95_ms": 33.6188044748269,
+            "max_ms": 34.60458305198699,
+            "per_camera": {
+              "DSCF5811_780x520": {
+                "draws": 50,
+                "median_ms": 31.249791500158608,
+                "p95_ms": 32.17957514571026,
+                "max_ms": 32.8557500615716
+              },
+              "DSCF5634_780x520": {
+                "draws": 50,
+                "median_ms": 32.48860448366031,
+                "p95_ms": 33.26068106107414,
+                "max_ms": 33.532333094626665
+              },
+              "DSCF5566_780x520": {
+                "draws": 50,
+                "median_ms": 31.550874933600426,
+                "p95_ms": 32.92433518799953,
+                "max_ms": 34.19683291576803
+              },
+              "DSCF5618_780x520": {
+                "draws": 50,
+                "median_ms": 32.5246665161103,
+                "p95_ms": 33.254214795306325,
+                "max_ms": 33.6121249711141
+              },
+              "DSCF5697_780x520": {
+                "draws": 50,
+                "median_ms": 33.44600001582876,
+                "p95_ms": 34.04960854095407,
+                "max_ms": 34.60458305198699
+              },
+              "DSCF5776_780x520": {
+                "draws": 50,
+                "median_ms": 30.94152093399316,
+                "p95_ms": 31.54953750781715,
+                "max_ms": 32.119584036991
+              }
+            },
+            "peak": {
+              "rss_bytes": 731791360,
+              "tensor_bytes": 152388096,
+              "driver_bytes": 1140686848
+            },
+            "trend": {
+              "rss_bytes": 15269888,
+              "tensor_bytes": 45769728,
+              "driver_bytes": 0
+            },
+            "budget": {
+              "50": {
+                "median": true,
+                "p95": true,
+                "frames": 300
+              },
+              "33.33": {
+                "median": true,
+                "p95": false,
+                "frames": 263
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "decisions": {
+    "windows": {
+      "100": {
+        "pairs": [
+          {
+            "checks": {
+              "speed": true,
+              "spread": true,
+              "tail": true,
+              "memory": true
+            },
+            "passed": true,
+            "median_gain_ms": 2.0454994519241154,
+            "median_reduction_pct": 6.404878869208951,
+            "p95_reduction_pct": 5.2855855945584285,
+            "peak_delta": {
+              "rss_bytes": 16367616,
+              "tensor_bytes": 61336832,
+              "driver_bytes": 0
+            },
+            "peak_delta_vs_U1": {
+              "rss_bytes": 16367616,
+              "tensor_bytes": 61336832,
+              "driver_bytes": 0
+            },
+            "working_set_vs_pre_idle": {
+              "rss_bytes": 10076160,
+              "tensor_bytes": 105566720,
+              "driver_bytes": 0
+            }
+          },
+          {
+            "checks": {
+              "speed": true,
+              "spread": true,
+              "tail": true,
+              "memory": true
+            },
+            "passed": true,
+            "median_gain_ms": 2.4432920035906136,
+            "median_reduction_pct": 7.598974622871568,
+            "p95_reduction_pct": 7.377793361140483,
+            "peak_delta": {
+              "rss_bytes": -15319040,
+              "tensor_bytes": 61336832,
+              "driver_bytes": 0
+            },
+            "peak_delta_vs_U1": {
+              "rss_bytes": 25444352,
+              "tensor_bytes": 61336832,
+              "driver_bytes": 0
+            },
+            "working_set_vs_pre_idle": {
+              "rss_bytes": 19152896,
+              "tensor_bytes": 105566720,
+              "driver_bytes": 0
+            }
+          }
+        ],
+        "spread_ms": 0.21633406868204474,
+        "passed": true
+      },
+      "300": {
+        "pairs": [
+          {
+            "checks": {
+              "speed": true,
+              "spread": true,
+              "tail": true,
+              "memory": true
+            },
+            "passed": true,
+            "median_gain_ms": 2.0363549701869488,
+            "median_reduction_pct": 6.389771500473825,
+            "p95_reduction_pct": 6.2247932869835765,
+            "peak_delta": {
+              "rss_bytes": 13762560,
+              "tensor_bytes": 59796992,
+              "driver_bytes": 0
+            },
+            "peak_delta_vs_U1": {
+              "rss_bytes": 13762560,
+              "tensor_bytes": 59796992,
+              "driver_bytes": 0
+            },
+            "working_set_vs_pre_idle": {
+              "rss_bytes": 13680640,
+              "tensor_bytes": 105566720,
+              "driver_bytes": 0
+            }
+          },
+          {
+            "checks": {
+              "speed": true,
+              "spread": true,
+              "tail": true,
+              "memory": true
+            },
+            "passed": true,
+            "median_gain_ms": 2.358854515478015,
+            "median_reduction_pct": 7.344018902318354,
+            "p95_reduction_pct": 6.9382991206332845,
+            "peak_delta": {
+              "rss_bytes": -15417344,
+              "tensor_bytes": 59796992,
+              "driver_bytes": 0
+            },
+            "peak_delta_vs_U1": {
+              "rss_bytes": 30326784,
+              "tensor_bytes": 59796992,
+              "driver_bytes": 0
+            },
+            "working_set_vs_pre_idle": {
+              "rss_bytes": 30244864,
+              "tensor_bytes": 105566720,
+              "driver_bytes": 0
+            }
+          }
+        ],
+        "spread_ms": 0.25041651679202914,
+        "passed": true
+      }
+    },
+    "setup_memory": true,
+    "passed": true,
+    "amortized": {
+      "100": {
+        "U_mean_ms": 31.823064184281975,
+        "P_plain_mean_ms": 29.831390817416832,
+        "P_including_setup_mean_ms": 30.501960407709703,
+        "paid_reduction_pct": 4.151403425270372,
+        "estimated_crossover_frames": 34
+      },
+      "300": {
+        "U_mean_ms": 31.856525560142472,
+        "P_plain_mean_ms": 29.729414026563365,
+        "P_including_setup_mean_ms": 29.952937223327655,
+        "paid_reduction_pct": 5.9755051856518415,
+        "estimated_crossover_frames": 32
+      },
+      "600": {
+        "U_mean_ms": 31.964232638517085,
+        "P_plain_mean_ms": 29.755767476356898,
+        "P_including_setup_mean_ms": 29.867529074739043,
+        "paid_reduction_pct": 6.559530421047876,
+        "estimated_crossover_frames": 31
+      }
+    }
+  }
+}

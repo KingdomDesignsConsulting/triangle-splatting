@@ -1,0 +1,200 @@
+{
+  "experiment_id": "TS-T324",
+  "run": "parity-01",
+  "summary_sha256": "3883aa20374959ee9a7706611712b140da93b81068e0ee34913ce188b2e33ad9",
+  "runner_sha256": "5b065bbf1b157464dce96e5ead27826d7a1a2ae809092e3a20c7bd02c9c70e01",
+  "controller_sha256": "c5388818ce5e822f8c28405f6c8fff2397a87af152c77816f0753b9242a20801",
+  "verifier": "de818270ae334de28f1002b76b51611c54b6d17018400bf3a4202d220badefbf",
+  "metrics": "546d80aeba72673031d58c3be0228adeb9ed0c2e4c58fb120ea5018d5ff5c100",
+  "preflight": "631c35ae0d86b942857ea1985b3303421a44c97bc0cdf3104f7667071406afb9",
+  "gpu": {
+    "first": "2026-12-14T11:22:23.352683+00:00",
+    "last": "2026-12-14T11:24:01.121403+00:00",
+    "slow": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "immediate": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "prior_windows": 0
+  },
+  "elapsed_s": 26.47030154208187,
+  "observed_decision": "PASS",
+  "route": {
+    "fused": 72,
+    "fallback": 0
+  },
+  "preparation": {
+    "elapsed_ms": 87.97433401923627,
+    "pre_idle": {
+      "rss_bytes": 664715264,
+      "tensor_bytes": 111128832,
+      "driver_bytes": 1135378432
+    },
+    "post_idle": {
+      "rss_bytes": 671268864,
+      "tensor_bytes": 175783168,
+      "driver_bytes": 1135378432
+    },
+    "milestones": {
+      "centers": {
+        "rss_bytes": 665681920,
+        "tensor_bytes": 114446336,
+        "driver_bytes": 1135378432
+      },
+      "world": {
+        "rss_bytes": 666484736,
+        "tensor_bytes": 117763840,
+        "driver_bytes": 1135378432
+      },
+      "activated": {
+        "rss_bytes": 670515200,
+        "tensor_bytes": 122703872,
+        "driver_bytes": 1135378432
+      },
+      "packed": {
+        "rss_bytes": 671268864,
+        "tensor_bytes": 175783168,
+        "driver_bytes": 1135378432
+      }
+    },
+    "bytes": {
+      "centers": 3317448,
+      "normal_world": 3317448,
+      "sigma": 1105816,
+      "opacity": 1105816,
+      "shs": 53079168
+    },
+    "unique_bytes": 61925696,
+    "peak": {
+      "rss_bytes": 671268864,
+      "tensor_bytes": 175783168,
+      "driver_bytes": 1135378432
+    },
+    "setup_growth": {
+      "rss_bytes": 6553600,
+      "tensor_bytes": 64654336,
+      "driver_bytes": 0
+    },
+    "idle_growth": {
+      "rss_bytes": 6553600,
+      "tensor_bytes": 64654336,
+      "driver_bytes": 0
+    },
+    "released": true,
+    "after_release": {
+      "rss_bytes": 1033650176,
+      "tensor_bytes": 129732096,
+      "driver_bytes": 1166983168
+    },
+    "retention": {
+      "rss_bytes": 368934912,
+      "tensor_bytes": 18603264,
+      "driver_bytes": 31604736
+    }
+  },
+  "setup_tests": {
+    "unique": true,
+    "idle": true,
+    "milestones": true
+  },
+  "status": "PASS",
+  "workloads": {
+    "DSCF5811_780x520": {
+      "associations": 615743,
+      "partial_pixels": 12384,
+      "rgb_sha256": "d3916689e01dcf6fafa24a0aff5ed427c64a5b9032086b7ac3fe50db9eceddd1",
+      "full_output_record": "47885513c1d85d246e412bb4f528b97c9a7af627595184b48427c2f5f6801db9"
+    },
+    "DSCF5634_780x520": {
+      "associations": 761172,
+      "partial_pixels": 12384,
+      "rgb_sha256": "f2b53f78e8c62fb2386ecb6975a9b924226ff06342968223b990cf02409741ea",
+      "full_output_record": "d470bb238082b457cad18355e7bf2c71ad0730238dc740bc4d3788ef6652c9c3"
+    },
+    "DSCF5566_780x520": {
+      "associations": 675781,
+      "partial_pixels": 12384,
+      "rgb_sha256": "a961a1ff6c39c5e2e68216b20dbbcb8ab6237e0903581db57de80768dda797b0",
+      "full_output_record": "6645b5ab12b22bc6cd5a1a7b6c33c99e0fccc1b5d0108f80b025f1c4587977b9"
+    },
+    "DSCF5618_780x520": {
+      "associations": 759710,
+      "partial_pixels": 12384,
+      "rgb_sha256": "6b2072d14530a7b8aa5110162ab584dfba0218b61ac5c46ef16f7238ab6366a7",
+      "full_output_record": "07a855ce9ed2f90966e65e3f69c982e0e59261a7a0d09a4e657ed5ba30f8db4a"
+    },
+    "DSCF5697_780x520": {
+      "associations": 846974,
+      "partial_pixels": 12384,
+      "rgb_sha256": "72b998abd614e4b6497c5c7f087de6617ec31f063847e852143156f782f96467",
+      "full_output_record": "0e4f4d710f3a6b0b3c648d1d13b0b7f31d929f4e701c680dfd4c8cad99e064ee"
+    },
+    "DSCF5776_780x520": {
+      "associations": 566189,
+      "partial_pixels": 12384,
+      "rgb_sha256": "9f14c084cd884d5b4f4dd8862cdf0bbcb54f58eb0d6bdbb57a44f841a9fda049",
+      "full_output_record": "0b56be58020d010c1c47f4bfcbf5c1e981ebb6bd41d53b0f870afed1ed6bd94d"
+    },
+    "DSCF5811_585x390": {
+      "associations": 417294,
+      "partial_pixels": 6966,
+      "rgb_sha256": "1c060d7d402c1407deb62ef6c6b9950cad7e8a489c5dbf2ab2a12d944c6d94f7",
+      "full_output_record": "f943749125ddfec4edbfad6fedce5a4c08c17418d040c3d1b61217b3d2cb69e3"
+    },
+    "DSCF5634_585x390": {
+      "associations": 527944,
+      "partial_pixels": 6966,
+      "rgb_sha256": "92e7f69a7570bc8ad963f8ad6a45487d8c620eddfe515df0c0a61d58cdb7234c",
+      "full_output_record": "e410e72fde67776d2eab0d44a02d6a587b3e77f4499fe2ffd067b8e383ddc473"
+    },
+    "DSCF5566_585x390": {
+      "associations": 462327,
+      "partial_pixels": 6966,
+      "rgb_sha256": "2959e2e05db9ef6667fdad8d7ba79af0cbe1000b488ef7eb5ad001cfe48a3d96",
+      "full_output_record": "ed8831f52b7f4e7462b24cbd4d4ac5d25adc30b288aba44c7158929d07b1f043"
+    },
+    "DSCF5618_585x390": {
+      "associations": 536495,
+      "partial_pixels": 6966,
+      "rgb_sha256": "8f4a4ecc04509b70e493a78c1299b5064bee04ca3f36b241876f461daa2b6fe2",
+      "full_output_record": "fc7bcea4d3974ad0480bcd6b1dffaa9baaa9504aa788c136dc723ff8c632247d"
+    },
+    "DSCF5697_585x390": {
+      "associations": 598785,
+      "partial_pixels": 6966,
+      "rgb_sha256": "391350821e6b9a8f26ea38b5d0ed5da8a69aecd069d1f890fee27987d53ececa",
+      "full_output_record": "2f6f337fb9e9dcccc1dfdfabc1e5631858003f22ecd7bfefb59125095de5fcea"
+    },
+    "DSCF5776_585x390": {
+      "associations": 384353,
+      "partial_pixels": 6966,
+      "rgb_sha256": "31a7fbf0d734d5b71ef1958b333d47af3a8d5be91c1a01e1f4555b9be2ee3f48",
+      "full_output_record": "ea01e3c5ca8763ca71665e95453c339481236edaf1836f6486d2c5d29704421e"
+    }
+  },
+  "guards": 7,
+  "synthetic": 56,
+  "builder_cases": 11,
+  "capacity_fallbacks": 2,
+  "motion_checks": 48,
+  "static_fields_compared": 144,
+  "prepared_sha256": {
+    "centers": "a27df632813c8a885fbb5d7eadf011292f9824da8e753c4e671b982a0d803059",
+    "normal_world": "bfad12416d9e4ec1e67ad8d8722c7e48792b9d9e0d6fae00196be6ae3fb74605",
+    "sigma": "378bba2514617d866a019de16152eb79162f66dca4a62bc21601a46b63a92e5c",
+    "opacity": "a9fba2e74e931892bd07d1e95eb1d1e8ebead86b0434037a53374f32bf4e2be1",
+    "shs": "fa89f8e4084f31d213b7896b93626b38ab5672ab8e4ed8a179121726047b94a8"
+  },
+  "scope": "Independent CPU review of recorded digests, gates, shapes, sampled outputs and lifetimes. Full motion tensor checks occur in the pinned worker. Parity has no timing promotion effect."
+}

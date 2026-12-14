@@ -1,0 +1,84 @@
+{
+  "air": "34d427a31e0e1856e19bf45e5625d8cb33310251948eb5c0b7f32a590b8753b5",
+  "base": "f3ea0811516df784f38f75f49afb29b4c0a84cef",
+  "dependencies": {
+    "host": {
+      "count": 1687,
+      "roots": [
+        "sdk",
+        "stage",
+        "xcode"
+      ],
+      "sha256": "c1f723371aa50e5e98006278d3b4d43d3984a59f15152048146ba88c09df2f18"
+    },
+    "shader": {
+      "count": 65,
+      "roots": [
+        "metal",
+        "stage"
+      ],
+      "sha256": "4cd10eca7d97a1041a356b05f788b8eff7c21abacbdc31a081d5af29b5a75bf8"
+    }
+  },
+  "elapsed_s": {
+    "host": 1.2172722909599543,
+    "library": 0.02941900002770126,
+    "shader": 0.5152100409613922
+  },
+  "experiment_id": "TS-T325",
+  "flags": {
+    "host": [
+      "-arch",
+      "arm64",
+      "-std=c++20",
+      "-O2",
+      "-fobjc-arc",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ],
+    "shader": [
+      "-std=metal3.1",
+      "-fno-fast-math",
+      "-ffp-contract=off"
+    ]
+  },
+  "host": "d9919d3d2672e1ac17e820817538cacfc6d1a5c92b1f972573547d331dfc5631",
+  "linked": [
+    "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+    "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+    "/System/Library/Frameworks/Metal.framework/Versions/A/Metal",
+    "/usr/lib/libSystem.B.dylib",
+    "/usr/lib/libc++.1.dylib",
+    "/usr/lib/libobjc.A.dylib"
+  ],
+  "metallib": "2b69f7c89913072e37eee6f75559fac365e1fc4a535cb23bdb90a20c9cb8230f",
+  "revision": "4ae590ebfef36e5f3e67cc32c2fff0c8160f3ce0",
+  "script": "499b90918ec6b6f206cc68e17b975485b8151e3207ad137881c9a6ee097283f5",
+  "sdk": "MacOSX 27.2",
+  "source": {
+    "TS-T308_cpu-renderer-oracle/oracle.py": "58f909e220e3e862866348f2b75805afe6508afa0c6aaa70409a31876f615b66",
+    "TS-T308_cpu-renderer-oracle/test_oracle.py": "4df6143843af2d21c81ab852c01120da6a1f359f3e210ee28f336558ebed7452",
+    "TS-T312_public-metal-forward/Blend.h": "88050df6541d32a2a0651685d10cc9655076df693cce48e62d1f44a7db7fd460",
+    "TS-T312_public-metal-forward/Forward.metal": "7f757488db38400715c24bae6eff8d41409f9fece84b7270e1c9a3b81832d8bd",
+    "TS-T312_public-metal-forward/Forward.mm": "81d3eee35b025314cccedc48c96672cf1701b4e76e8b76dce839fcf46fe520d9",
+    "TS-T312_public-metal-forward/test_forward.py": "103afb2ffe09016f814b81fe8aa9cf3bb70f1abcd53aac73214721bab3b944fe"
+  },
+  "staging": "b7e86742041cfdfb242074e99ed7cedc4417eddd87677d3d1d38bbe5281ecca3",
+  "status": "BUILT",
+  "tools": {
+    "SDKSettings.json": "82165b15ee21419d4cffaba8895797391b908ac9499ba70f561f3e1bd16758d6",
+    "clang++": "fc5e3cbba6ad54059295cad716aacb05ace8235f5f7a6031f1d8c15d24bd6d66",
+    "ld": "7f7041b1bb30e5e6a815a55edf374065d5c82e1ab93f84d5b6ed5656ded24bcf",
+    "metal": "3902a53efd3c6d41959355f17273138b83e28593aca0b89c20df2acb2b4a3fe2",
+    "metallib": "b99f1bc9c7d9f727759baa1b2dc0dc8021ee83a5f4277d40735c66ba263291a2",
+    "otool": "bb522e392b7834c29ff579ba8c9259293229163e0fd28b7c64d323d7a858f9d4"
+  },
+  "versions": {
+    "clang++": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "metal": "Apple metal version 32023.922 (metalfe-32023.922.4)",
+    "metallib": "AIR-LLD 32023.922 (metalfe-32023.922.4) (compatible with legacy metallib linker)"
+  }
+}

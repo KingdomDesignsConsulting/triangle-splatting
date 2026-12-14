@@ -4,8 +4,8 @@
 |---|---|---|
 | 2026-12-14 | [TS-T327, Conservative ordered tile screen](../Testing/TS-T327_ordered-tile-screen/PROTOCOL.md) | Private CPU-only candidate selection and synthetic sparse capacity. |
 | 2026-12-14 | [TS-T326, Standalone Metal error handling and explicit rollback](../Testing/TS-T326_metal-failure-rollback/PROTOCOL.md) | Pending TS-T325 offline pass. Private fault injection and explicit CPU recovery. |
-| 2026-12-14 | [TS-T325, Isolated offline rebuild and boundary controls](../Testing/TS-T325_clean-metal-fixture/PROTOCOL.md) | Fresh allowlisted source staging and offline verification. |
-| 2026-12-14 | [TS-T324, Prepared immutable inference scene](../Testing/TS-T324_prepared-inference-scene/PROTOCOL.md) | Test camera-independent preparation with full outputs and memory charged. |
+| 2026-12-14 | [TS-T325, Isolated offline rebuild and boundary controls](../Testing/TS-T325_clean-metal-fixture/PROTOCOL.md) | [Isolated build](../Testing/TS-T325_clean-metal-fixture/RESULT.md) reproduced host and library. All bounded checks passed. Source hold remains. |
+| 2026-12-14 | [TS-T324, Prepared immutable inference scene](../Testing/TS-T324_prepared-inference-scene/PROTOCOL.md) | [Prepared scene](../Testing/TS-T324_prepared-inference-scene/RESULT.md) passed both workloads. All 600 motion frames within 33.33 ms. No 60 FPS. |
 | 2026-12-14 | [TS-T323, Compensated powered coverage](../Testing/TS-T323_compensated-coverage/PROTOCOL.md) | [Compensated power](../Testing/TS-T323_compensated-coverage/RESULT.md) passed both Metal modes and 53 tagged extra checks. |
 | 2026-12-14 | [TS-T322, Fractional coverage and offline Metal controls](../Testing/TS-T322_offline-cutoff-controls/PROTOCOL.md) | [Cutoff comparison](../Testing/TS-T322_offline-cutoff-controls/RESULT.md) matched probes across compilation modes. Four false blends in eleven cases. |
 | 2026-12-14 | [TS-T321, Sustained private forward comparisons](../Testing/TS-T321_sustained-forward/PROTOCOL.md) | [Independent builds](../Testing/TS-T321_sustained-forward/RESULT.md) passed both sustained relative comparisons. Motion medians 32.41/32.34 ms. 30 FPS tail target open. |

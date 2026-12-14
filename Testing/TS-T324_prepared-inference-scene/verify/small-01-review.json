@@ -1,0 +1,528 @@
+{
+  "experiment_id": "TS-T324",
+  "run": "small-01",
+  "summary_sha256": "64d0f801112505258ee08e5823f54cb7f0b87191d6f4324580a5246405056259",
+  "runner_sha256": "5b065bbf1b157464dce96e5ead27826d7a1a2ae809092e3a20c7bd02c9c70e01",
+  "controller_sha256": "e466f835982204461558927fcb89f9e1504840a10c1ff245a559e3212e219084",
+  "verifier": "de818270ae334de28f1002b76b51611c54b6d17018400bf3a4202d220badefbf",
+  "metrics": "546d80aeba72673031d58c3be0228adeb9ed0c2e4c58fb120ea5018d5ff5c100",
+  "preflight": "631c35ae0d86b942857ea1985b3303421a44c97bc0cdf3104f7667071406afb9",
+  "gpu": {
+    "first": "2026-12-14T11:24:57.126039+00:00",
+    "last": "2026-12-14T11:26:34.852803+00:00",
+    "slow": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "immediate": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "prior_windows": 0
+  },
+  "elapsed_s": 53.820350209018216,
+  "observed_decision": "PASS",
+  "route": {
+    "fused": 1248,
+    "fallback": 0
+  },
+  "preparation": {
+    "elapsed_ms": 59.444457991048694,
+    "pre_idle": {
+      "rss_bytes": 647888896,
+      "tensor_bytes": 123045888,
+      "driver_bytes": 1149059072
+    },
+    "post_idle": {
+      "rss_bytes": 647888896,
+      "tensor_bytes": 184972032,
+      "driver_bytes": 1149059072
+    },
+    "milestones": {
+      "centers": {
+        "rss_bytes": 647888896,
+        "tensor_bytes": 126363392,
+        "driver_bytes": 1149059072
+      },
+      "world": {
+        "rss_bytes": 647888896,
+        "tensor_bytes": 129680896,
+        "driver_bytes": 1149059072
+      },
+      "activated": {
+        "rss_bytes": 647888896,
+        "tensor_bytes": 131892736,
+        "driver_bytes": 1149059072
+      },
+      "packed": {
+        "rss_bytes": 647888896,
+        "tensor_bytes": 184972032,
+        "driver_bytes": 1149059072
+      }
+    },
+    "bytes": {
+      "centers": 3317448,
+      "normal_world": 3317448,
+      "sigma": 1105816,
+      "opacity": 1105816,
+      "shs": 53079168
+    },
+    "unique_bytes": 61925696,
+    "peak": {
+      "rss_bytes": 647888896,
+      "tensor_bytes": 184972032,
+      "driver_bytes": 1149059072
+    },
+    "setup_growth": {
+      "rss_bytes": 0,
+      "tensor_bytes": 61926144,
+      "driver_bytes": 0
+    },
+    "idle_growth": {
+      "rss_bytes": 0,
+      "tensor_bytes": 61926144,
+      "driver_bytes": 0
+    },
+    "released": true,
+    "after_release": {
+      "rss_bytes": 666075136,
+      "tensor_bytes": 123045888,
+      "driver_bytes": 1149059072
+    },
+    "retention": {
+      "rss_bytes": 18186240,
+      "tensor_bytes": 0,
+      "driver_bytes": 0
+    }
+  },
+  "setup_tests": {
+    "unique": true,
+    "idle": true,
+    "milestones": true
+  },
+  "status": "VERIFIED",
+  "performance_pass": true,
+  "windows": {
+    "100": {
+      "rows": [
+        {
+          "U": {
+            "n": 100,
+            "median": 26.879896060563624,
+            "p95": 27.7226337173488,
+            "maximum": 28.583249892108142,
+            "mean": 26.942699541104957,
+            "miss_50": 0,
+            "miss_33": 0,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 175268352,
+              "rss_bytes": 643825664
+            },
+            "trend": {
+              "driver_bytes": 0,
+              "tensor_bytes": 52222464,
+              "rss_bytes": 21413888
+            },
+            "by_view": {
+              "DSCF5811_585x390": {
+                "n": 100,
+                "median": 26.879896060563624,
+                "p95": 27.7226337173488,
+                "maximum": 28.583249892108142,
+                "mean": 26.942699541104957,
+                "miss_50": 0,
+                "miss_33": 0
+              }
+            }
+          },
+          "P": {
+            "n": 100,
+            "median": 24.908916500862688,
+            "p95": 26.092371152481064,
+            "maximum": 27.19741698820144,
+            "mean": 25.141604194650427,
+            "miss_50": 0,
+            "miss_33": 0,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 219501312,
+              "rss_bytes": 649232384
+            },
+            "trend": {
+              "driver_bytes": 0,
+              "tensor_bytes": 34529280,
+              "rss_bytes": 1294336
+            },
+            "by_view": {
+              "DSCF5811_585x390": {
+                "n": 100,
+                "median": 24.908916500862688,
+                "p95": 26.092371152481064,
+                "maximum": 27.19741698820144,
+                "mean": 25.141604194650427,
+                "miss_50": 0,
+                "miss_33": 0
+              }
+            }
+          }
+        },
+        {
+          "P": {
+            "n": 100,
+            "median": 24.769916955847293,
+            "p95": 25.7918648829218,
+            "maximum": 27.023624978028238,
+            "mean": 24.92970626335591,
+            "miss_50": 0,
+            "miss_33": 0,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 219501312,
+              "rss_bytes": 664961024
+            },
+            "trend": {
+              "driver_bytes": 0,
+              "tensor_bytes": 34529280,
+              "rss_bytes": 5062656
+            },
+            "by_view": {
+              "DSCF5811_585x390": {
+                "n": 100,
+                "median": 24.769916955847293,
+                "p95": 25.7918648829218,
+                "maximum": 27.023624978028238,
+                "mean": 24.92970626335591,
+                "miss_50": 0,
+                "miss_33": 0
+              }
+            }
+          },
+          "U": {
+            "n": 100,
+            "median": 26.917249953839928,
+            "p95": 28.248727007303387,
+            "maximum": 30.36191698629409,
+            "mean": 27.05999911064282,
+            "miss_50": 0,
+            "miss_33": 0,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 175268352,
+              "rss_bytes": 669614080
+            },
+            "trend": {
+              "driver_bytes": 0,
+              "tensor_bytes": 52222464,
+              "rss_bytes": 3407872
+            },
+            "by_view": {
+              "DSCF5811_585x390": {
+                "n": 100,
+                "median": 26.917249953839928,
+                "p95": 28.248727007303387,
+                "maximum": 30.36191698629409,
+                "mean": 27.05999911064282,
+                "miss_50": 0,
+                "miss_33": 0
+              }
+            }
+          }
+        }
+      ],
+      "spread": 0.03735389327630401,
+      "pairs": [
+        {
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "p95": true,
+            "paired_rss": true,
+            "paired_driver": true,
+            "u1_rss": true,
+            "u1_driver": true
+          },
+          "passed": true,
+          "gain_ms": 1.970979559700936,
+          "gain_pct": 7.332541596366605,
+          "p95_pct": -5.880619357775951,
+          "delta_paired": {
+            "driver_bytes": 0,
+            "tensor_bytes": 44232960,
+            "rss_bytes": 5406720
+          },
+          "delta_u1": {
+            "driver_bytes": 0,
+            "tensor_bytes": 44232960,
+            "rss_bytes": 5406720
+          },
+          "setup": {
+            "frames": 100,
+            "mean_u": 26.942699541104957,
+            "mean_p": 25.141604194650427,
+            "charged_mean_p": 25.736048774560913,
+            "break_even_frames": 34,
+            "strictly_faster_after": 34
+          }
+        },
+        {
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "p95": true,
+            "paired_rss": true,
+            "paired_driver": true,
+            "u1_rss": true,
+            "u1_driver": true
+          },
+          "passed": true,
+          "gain_ms": 2.1473329979926348,
+          "gain_pct": 7.977534858408903,
+          "p95_pct": -8.697248990180661,
+          "delta_paired": {
+            "driver_bytes": 0,
+            "tensor_bytes": 44232960,
+            "rss_bytes": -4653056
+          },
+          "delta_u1": {
+            "driver_bytes": 0,
+            "tensor_bytes": 44232960,
+            "rss_bytes": 21135360
+          },
+          "setup": {
+            "frames": 100,
+            "mean_u": 27.05999911064282,
+            "mean_p": 24.92970626335591,
+            "charged_mean_p": 25.524150843266398,
+            "break_even_frames": 28,
+            "strictly_faster_after": 28
+          }
+        }
+      ],
+      "passed": true
+    },
+    "300": {
+      "rows": [
+        {
+          "U": {
+            "n": 300,
+            "median": 27.02389599289745,
+            "p95": 28.103597956942394,
+            "maximum": 28.893667040392756,
+            "mean": 27.128475826078404,
+            "miss_50": 0,
+            "miss_33": 0,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 175268352,
+              "rss_bytes": 647806976
+            },
+            "trend": {
+              "driver_bytes": 0,
+              "tensor_bytes": 52222464,
+              "rss_bytes": 25395200
+            },
+            "by_view": {
+              "DSCF5811_585x390": {
+                "n": 300,
+                "median": 27.02389599289745,
+                "p95": 28.103597956942394,
+                "maximum": 28.893667040392756,
+                "mean": 27.128475826078404,
+                "miss_50": 0,
+                "miss_33": 0
+              }
+            }
+          },
+          "P": {
+            "n": 300,
+            "median": 24.966729048173875,
+            "p95": 25.989437219686806,
+            "maximum": 27.19741698820144,
+            "mean": 25.06125565307836,
+            "miss_50": 0,
+            "miss_33": 0,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 219501312,
+              "rss_bytes": 659816448
+            },
+            "trend": {
+              "driver_bytes": 0,
+              "tensor_bytes": 34529280,
+              "rss_bytes": 11878400
+            },
+            "by_view": {
+              "DSCF5811_585x390": {
+                "n": 300,
+                "median": 24.966729048173875,
+                "p95": 25.989437219686806,
+                "maximum": 27.19741698820144,
+                "mean": 25.06125565307836,
+                "miss_50": 0,
+                "miss_33": 0
+              }
+            }
+          }
+        },
+        {
+          "P": {
+            "n": 300,
+            "median": 24.751708493568003,
+            "p95": 25.837778550339863,
+            "maximum": 27.61179197113961,
+            "mean": 24.88365136630212,
+            "miss_50": 0,
+            "miss_33": 0,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 219501312,
+              "rss_bytes": 666075136
+            },
+            "trend": {
+              "driver_bytes": 0,
+              "tensor_bytes": 34529280,
+              "rss_bytes": 6176768
+            },
+            "by_view": {
+              "DSCF5811_585x390": {
+                "n": 300,
+                "median": 24.751708493568003,
+                "p95": 25.837778550339863,
+                "maximum": 27.61179197113961,
+                "mean": 24.88365136630212,
+                "miss_50": 0,
+                "miss_33": 0
+              }
+            }
+          },
+          "U": {
+            "n": 300,
+            "median": 27.170624933205545,
+            "p95": 28.461236832663417,
+            "maximum": 30.417874921113253,
+            "mean": 27.272668328369036,
+            "miss_50": 0,
+            "miss_33": 0,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 175268352,
+              "rss_bytes": 670859264
+            },
+            "trend": {
+              "driver_bytes": 0,
+              "tensor_bytes": 52222464,
+              "rss_bytes": 4653056
+            },
+            "by_view": {
+              "DSCF5811_585x390": {
+                "n": 300,
+                "median": 27.170624933205545,
+                "p95": 28.461236832663417,
+                "maximum": 30.417874921113253,
+                "mean": 27.272668328369036,
+                "miss_50": 0,
+                "miss_33": 0
+              }
+            }
+          }
+        }
+      ],
+      "spread": 0.14672894030809402,
+      "pairs": [
+        {
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "p95": true,
+            "paired_rss": true,
+            "paired_driver": true,
+            "u1_rss": true,
+            "u1_driver": true
+          },
+          "passed": true,
+          "gain_ms": 2.0571669447235763,
+          "gain_pct": 7.612399578744126,
+          "p95_pct": -7.522740470792034,
+          "delta_paired": {
+            "driver_bytes": 0,
+            "tensor_bytes": 44232960,
+            "rss_bytes": 12009472
+          },
+          "delta_u1": {
+            "driver_bytes": 0,
+            "tensor_bytes": 44232960,
+            "rss_bytes": 12009472
+          },
+          "setup": {
+            "frames": 300,
+            "mean_u": 27.128475826078404,
+            "mean_p": 25.06125565307836,
+            "charged_mean_p": 25.259403846381854,
+            "break_even_frames": 29,
+            "strictly_faster_after": 29
+          }
+        },
+        {
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "p95": true,
+            "paired_rss": true,
+            "paired_driver": true,
+            "u1_rss": true,
+            "u1_driver": true
+          },
+          "passed": true,
+          "gain_ms": 2.4189164396375418,
+          "gain_pct": 8.902689745208455,
+          "p95_pct": -9.217653813669656,
+          "delta_paired": {
+            "driver_bytes": 0,
+            "tensor_bytes": 44232960,
+            "rss_bytes": -4784128
+          },
+          "delta_u1": {
+            "driver_bytes": 0,
+            "tensor_bytes": 44232960,
+            "rss_bytes": 18268160
+          },
+          "setup": {
+            "frames": 300,
+            "mean_u": 27.272668328369036,
+            "mean_p": 24.88365136630212,
+            "charged_mean_p": 25.081799559605617,
+            "break_even_frames": 25,
+            "strictly_faster_after": 25
+          }
+        }
+      ],
+      "passed": true
+    },
+    "amortized_600": {
+      "frames": 600,
+      "mean_u": 27.200572077223722,
+      "mean_p": 24.97245350969024,
+      "charged_mean_p": 25.071527606341988,
+      "break_even_frames": 27,
+      "strictly_faster_after": 27
+    }
+  },
+  "draws": 1200,
+  "warmups": 48,
+  "sampled_frames": 96,
+  "sampled_fields": 1152,
+  "resource_samples": 40,
+  "parity_sha256": "3883aa20374959ee9a7706611712b140da93b81068e0ee34913ce188b2e33ad9",
+  "parity_review": "ac2930ff52d1a9e2c35665db39a6ddbbf9c30270f0d9535d14d116ca09ea5bf1",
+  "timing_verifier": "67d01d72296696e28e64d9be365bc963958413355ebd7ed8f8ccdc1e0dca03db",
+  "scope": "Independent CPU readback of every duration and sampled full tensor record. Setup includes four synchronized resource snapshots. The 100 and 300 draw amortized estimates apply to each pair separately, the 600 estimate charges one setup across both blocks."
+}

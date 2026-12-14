@@ -1,0 +1,24 @@
+{
+  "tool": "4debbe87f7ae1b4f9b7ad17bbd51049dd23bf3ee7d3df23ccd19319741d0bd6c",
+  "inputs": [
+    {
+      "bytes": 11440,
+      "sha256": "6e0876f9df7b6d6fa2415eaa93364497ced5c062944d82e6c171d32f63502d53",
+      "ir_sha256": "e4339b064b678eeb627101aecf4e845ec7c6baa8f7ed284972a62ebeedc6554b",
+      "ir_lines": 1410,
+      "normalized_sha256": "2bbde0043e8e4f67ad22d9399df24e48fdd9f6e64aa9b3f8b44b2f549ae5be7f"
+    },
+    {
+      "bytes": 11168,
+      "sha256": "34d427a31e0e1856e19bf45e5625d8cb33310251948eb5c0b7f32a590b8753b5",
+      "ir_sha256": "e54a221df20a5fae8258196e53dcea832c2f1ea55c647dea38d1ac1649972ce0",
+      "ir_lines": 1410,
+      "normalized_sha256": "2bbde0043e8e4f67ad22d9399df24e48fdd9f6e64aa9b3f8b44b2f549ae5be7f"
+    }
+  ],
+  "diff_lines": 2,
+  "ir_deltas": [
+    "source_filename absolute TS323 build path versus relative Forward.metal in TS325",
+    "metadata !25 absolute Forward.metal path in TS323 build vs TS325 staged source"
+  ]
+}
