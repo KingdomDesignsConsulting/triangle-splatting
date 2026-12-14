@@ -401,7 +401,7 @@ Of the 335 dated rows, 209 use run records or reports and 126 use file timestamp
 | `TS-T332` | 2026-12-14 | Adaptive native renderer selection | — | `Testing/TS-T332_adaptive-native-renderer` | `Testing/TS-T332_adaptive-native-renderer` | Registered · FAIL | Experiment protocol |
 | `TS-T333` | 2026-12-14 | Selector cost attribution | — | `Testing/TS-T333_selector-attribution` | `Testing/TS-T333_selector-attribution` | Registered · PASS | Experiment protocol |
 | `TS-T334` | 2026-12-14 | Interleaved selector controls | — | `Testing/TS-T334_interleaved-selector` | `Testing/TS-T334_interleaved-selector` | Registered · PASS | Experiment protocol |
-| `TS-T335` | 2026-12-14 | Conditioned selector controls | — | `Testing/TS-T335_conditioned-selector` | `Testing/TS-T335_conditioned-selector` | Registered · INCOMPLETE | Experiment protocol |
+| `TS-T335` | 2026-12-14 | Conditioned selector controls | — | `Testing/TS-T335_conditioned-selector` | `Testing/TS-T335_conditioned-selector` | Registered · PASS | Experiment protocol |
 
 ## Containers and shared resources
 

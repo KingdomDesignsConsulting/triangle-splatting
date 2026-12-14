@@ -4239,8 +4239,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Conditioned controls pending.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "Diagnostic execution passed. Extra projection increased aggregate p95 in both pairs. Neither dense pose showed a consistent additional cost from the prior route.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
