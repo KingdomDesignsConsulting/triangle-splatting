@@ -1,0 +1,9 @@
+{
+  "experiment_id": "TS-T321",
+  "status": "PASS",
+  "runner": "48d6753bd21f3914f230d41b79026e9abf8b756492df563eee7bf1fcc073e441",
+  "identity": "7d8f5dbbd40900da22d46029068662614deae3691cf499e58ec282c8fdd1a5c5",
+  "original_review": "40a6acb74089d584476e72e153811dd80fcd53a51e6168671e55aad37602a719",
+  "verifier": "5dab48248a0b3d58ba9395543211e381a5bc05ccac63ec81d58d9b885b436923",
+  "scope": "Only script binding and canonical synthetic reference verification changed. Checked strict resolved path, same file and pinned digest. Legacy path and evidence preserved."
+}

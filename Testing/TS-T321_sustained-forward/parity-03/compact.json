@@ -1,0 +1,606 @@
+{
+  "experiment_id": "TS-T321",
+  "base": "b64c935439b82d28b968b51a24896712dbe89a29",
+  "runner_sha256": "48d6753bd21f3914f230d41b79026e9abf8b756492df563eee7bf1fcc073e441",
+  "protocol_sha256": "fc698516059b5683a155024acf6111f3012de5fd3bd526add0b02a5a2ce1896a",
+  "manifest_sha256": "b24aae771e303944bcf52c1c831a0e57ec3c2ef89cb7ee39417d3ab475eb0f81",
+  "modules": {
+    "_ts319_control": "ddf7691872e6b836528ad81e34124470a12c5c5c57448bfe8f53d520ba7fe64a",
+    "_ts319_tile": "d33c85e833c62387abe940961015f7354d4aa661216f7d4ac1a4e67f58ef9097",
+    "_ts316_rectangle": "aab409687a72a9baab93f9981a81950ab41c38c57306f07e77c21b378b8d6772",
+    "_ts320_color": "0832e5b41dfd5180686efb308bf10d10e753a42e05d021bd67227a3d1ba152a1"
+  },
+  "policy": "gpu-utilization-only-lt35-20261214",
+  "controller_sha256": "c9049641730a3d5f169b62f61051b6f3efe4a16f07cef785d6818a735c050b6b",
+  "summary_sha256": "25056f66654f7ce0f531e89017c983dd792928a76e9d324a73e693c70dbc06a5",
+  "local_bytes": 7990251,
+  "elapsed_s": 119.52945475000888,
+  "worker_s": 28.59086350002326,
+  "spaced_windows": [
+    [
+      6,
+      18,
+      21,
+      7
+    ]
+  ],
+  "immediate": [
+    7,
+    7,
+    15,
+    14,
+    15,
+    7,
+    7,
+    23
+  ],
+  "scope": "Private Apple M4 synchronized forward draws. Six training poses at most. No training, sustained app or release claim.",
+  "phase": "parity",
+  "run": "parity-03",
+  "status": "PASS",
+  "thermal_before": {
+    "status": 0,
+    "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+  },
+  "thermal_after": {
+    "status": 0,
+    "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+  },
+  "memory_before": {
+    "rss_bytes": 316948480,
+    "tensor_bytes": 0,
+    "driver_bytes": 475136
+  },
+  "memory_after": {
+    "rss_bytes": 972898304,
+    "tensor_bytes": 131033856,
+    "driver_bytes": 1166983168
+  },
+  "route": {
+    "fused": 36,
+    "fallback": 0
+  },
+  "gates": {
+    "gpu_slow_gate.json": "ecdd006e810b11c7bc6f1e5b46dd4340ad388246eeb099102a10189ea72d8cc4",
+    "gpu_gate.json": "69c1ae664d68bc7069f14932e370706bb5fa82d95039a0e0ed30768afd439258"
+  },
+  "parity_sha256": null,
+  "review_sha256": null,
+  "prior_attempts": [
+    {
+      "run": "parity-01",
+      "status": "DEFERRED",
+      "reason": "No usable GPU window remains before the campaign deadline",
+      "controller_sha256": "589cbe3d21230191e55825689670cf98ae855df196e7b60a4f39137e890a9b4f",
+      "spaced_windows": [
+        [
+          25,
+          38
+        ],
+        [
+          34,
+          38
+        ],
+        [
+          36
+        ],
+        [
+          39
+        ],
+        [
+          40
+        ],
+        [
+          0,
+          36
+        ],
+        [
+          37
+        ]
+      ],
+      "immediate": []
+    },
+    {
+      "run": "parity-02",
+      "status": "INCOMPLETE",
+      "reason": "Synthetic reference compatibility alias compared against resolved file before any render. Corrected in v2 with strict canonical path and binary hash checks.",
+      "controller_sha256": "2112cbcc117e7643c5e42969c667210d3d57e681177dc930f092693ccf9da013",
+      "spaced_windows": [
+        [
+          28,
+          47
+        ],
+        [
+          42
+        ],
+        [
+          17,
+          10,
+          16,
+          9
+        ]
+      ],
+      "immediate": [
+        21,
+        0,
+        0,
+        29,
+        21,
+        13,
+        19,
+        28
+      ]
+    }
+  ],
+  "previous": "243ddccdb81bf05818fdac4b6dda9e16a6b770ac16f378c9c7c54609cd4a9612",
+  "synthetic_cases": 56,
+  "synthetic_words": 61992,
+  "builder_cases": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      20
+    ],
+    [
+      31,
+      84
+    ],
+    [
+      32,
+      83
+    ],
+    [
+      33,
+      85
+    ],
+    [
+      63,
+      212
+    ],
+    [
+      64,
+      185
+    ],
+    [
+      65,
+      163
+    ],
+    [
+      1024,
+      2566
+    ],
+    [
+      2049,
+      4657
+    ],
+    [
+      4096,
+      81920
+    ]
+  ],
+  "fallback_checks": [
+    {
+      "n": 4097,
+      "width": 1,
+      "height": 1,
+      "total": 4097,
+      "hashes": {
+        "original": [
+          "793f695cbb1e6006702d0ba0ce09adf7e9ce36368ae4a5bdfa5c0b75aecd1f8e",
+          "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7"
+        ],
+        "simd": [
+          "793f695cbb1e6006702d0ba0ce09adf7e9ce36368ae4a5bdfa5c0b75aecd1f8e",
+          "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7"
+        ],
+        "fallback": [
+          "793f695cbb1e6006702d0ba0ce09adf7e9ce36368ae4a5bdfa5c0b75aecd1f8e",
+          "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7"
+        ]
+      },
+      "exact": true
+    },
+    {
+      "n": 4096,
+      "width": 257,
+      "height": 256,
+      "total": 1114112,
+      "hashes": {
+        "original": [
+          "6e79a97a7a0e017743dc0de4b4f7fe3923740c302763e8135e244c1209269bb3",
+          "5e8dd1ccefdb89c5887ec64ba15ad3f0931153368e6d772e80e45cfc3a977d23"
+        ],
+        "simd": [
+          "6e79a97a7a0e017743dc0de4b4f7fe3923740c302763e8135e244c1209269bb3",
+          "5e8dd1ccefdb89c5887ec64ba15ad3f0931153368e6d772e80e45cfc3a977d23"
+        ],
+        "fallback": [
+          "6e79a97a7a0e017743dc0de4b4f7fe3923740c302763e8135e244c1209269bb3",
+          "5e8dd1ccefdb89c5887ec64ba15ad3f0931153368e6d772e80e45cfc3a977d23"
+        ]
+      },
+      "exact": true
+    }
+  ],
+  "guards": [
+    {
+      "case": "cpu",
+      "route": "eager",
+      "native_rejection": "TS-T320 expected contiguous MPS float32"
+    },
+    {
+      "case": "half",
+      "route": "eager",
+      "native_rejection": "TS-T320 expected contiguous MPS float32"
+    },
+    {
+      "case": "degree",
+      "route": "eager",
+      "native_rejection": "TS-T320 unsupported degree"
+    },
+    {
+      "case": "coefficients",
+      "route": "eager",
+      "native_rejection": "TS-T320 shape or population"
+    },
+    {
+      "case": "strided",
+      "route": "eager",
+      "native_rejection": "TS-T320 expected contiguous MPS float32"
+    },
+    {
+      "case": "directions",
+      "route": "eager",
+      "native_rejection": "TS-T320 expected contiguous MPS float32"
+    },
+    {
+      "case": "training",
+      "route": "eager",
+      "native_rejection": "TS-T320 gradients enabled"
+    }
+  ],
+  "frames": 24,
+  "arms": [
+    "A",
+    "B",
+    "C"
+  ],
+  "native_tensors": [
+    "color",
+    "others",
+    "max_blending",
+    "final_m1",
+    "final_m2",
+    "final_trans",
+    "median_ids"
+  ],
+  "cameras": {
+    "DSCF5811_780x520": {
+      "camera": {
+        "world_view_sha256": "168e82d6ab7904a4407910b15eb79909f683fd077674993a8b8b7c1863105a9b",
+        "full_projection_sha256": "fa7db3e4b14feff3e1f7b560ff385efc7d81d95d62182c4784c76fd453547b5a"
+      },
+      "exact": true,
+      "fallback": false,
+      "tiles": 1617,
+      "associations": 615743,
+      "max_candidates": 2515,
+      "pixels": 2048,
+      "capacity": 64,
+      "partial_pixels": 12384,
+      "colors": {
+        "degree": 3,
+        "population": 276454,
+        "sh_sha256": "fa89f8e4084f31d213b7896b93626b38ab5672ab8e4ed8a179121726047b94a8",
+        "dirs_sha256": "f4da489502d9b4c64614d03284d0f1f157cee131a2c2a4cf8c1dc10d6e2e1b2c",
+        "rgb_sha256": "fa6fd06192da9f695040d0fcb41189444c001aaeb163c87cb709a994e8498a80"
+      },
+      "image_ranges_ids": [
+        "d3916689e01dcf6fafa24a0aff5ed427c64a5b9032086b7ac3fe50db9eceddd1",
+        "8ebeb83e79679544a0c335c13d700861d0cd5fbe7c3b7d8ebe0fc47a32b9a6bf",
+        "bbb232782260944014998764f5c3b8bec5b719870d8454c2a60856d5c3861af5"
+      ],
+      "max_trace_error": 0.0
+    },
+    "DSCF5634_780x520": {
+      "camera": {
+        "world_view_sha256": "706bd0ed2c0f8165103790621387f21ad5da110bd13198022d0657cf0311e1d7",
+        "full_projection_sha256": "8d9bce8c04fa7ff6082bafe8c3b652dedf3699d0e0585ac3e2d1fc854549db53"
+      },
+      "exact": true,
+      "fallback": false,
+      "tiles": 1617,
+      "associations": 761172,
+      "max_candidates": 2153,
+      "pixels": 2048,
+      "capacity": 64,
+      "partial_pixels": 12384,
+      "colors": {
+        "degree": 3,
+        "population": 276454,
+        "sh_sha256": "fa89f8e4084f31d213b7896b93626b38ab5672ab8e4ed8a179121726047b94a8",
+        "dirs_sha256": "9fdabf2fb8be8e360e32006eda602322baea4394054025f6274bf806cc71eb3b",
+        "rgb_sha256": "f758879ae60df741d928d4a8207584415cb5827f231a0bb701e828b7db5f52ca"
+      },
+      "image_ranges_ids": [
+        "f2b53f78e8c62fb2386ecb6975a9b924226ff06342968223b990cf02409741ea",
+        "8eea11e5bb7527acb7a48255c66709f62350384565f2833ef98047a1310a3d31",
+        "2d0294aaeb1c283505f934e8e2cddfb635bb15aadfee022873540078b7916010"
+      ],
+      "max_trace_error": 0.0
+    },
+    "DSCF5566_780x520": {
+      "camera": {
+        "world_view_sha256": "c71bbc39b2a1af71e04eb99dc5dbcdb4908bb863be10eeb909499e4bc3b5462e",
+        "full_projection_sha256": "e29d3dd93c4799699b9442635762d01f76814a7ece7798ae8890accb9ee7cb35"
+      },
+      "exact": true,
+      "fallback": false,
+      "tiles": 1617,
+      "associations": 675781,
+      "max_candidates": 2448,
+      "pixels": 2048,
+      "capacity": 64,
+      "partial_pixels": 12384,
+      "colors": {
+        "degree": 3,
+        "population": 276454,
+        "sh_sha256": "fa89f8e4084f31d213b7896b93626b38ab5672ab8e4ed8a179121726047b94a8",
+        "dirs_sha256": "9a5455813727f4f44f42923ac10c60b3e8750b7612d8d5214ae67017cd24e586",
+        "rgb_sha256": "91eb0ce612f5f34344b268ef84e9a596f57a50dd191b4440db281ed6261a459c"
+      },
+      "image_ranges_ids": [
+        "a961a1ff6c39c5e2e68216b20dbbcb8ab6237e0903581db57de80768dda797b0",
+        "b5cf3a397971f549b4fd81575a70674b5247c53053c96aeb4983072c770be3ab",
+        "ef4c386542162446be579a6747a16e5869acc01b8e994b4a59d34ff32c6e75bc"
+      ],
+      "max_trace_error": 0.0
+    },
+    "DSCF5618_780x520": {
+      "camera": {
+        "world_view_sha256": "56ceb4c790a7257439660a20f7a84fc987a8fa3be0d384f6da1ddb654ebb0784",
+        "full_projection_sha256": "2ff840d5ff69fb9dd1f1be0cd57c00a795979e65316eae296c71061e4326c6b8"
+      },
+      "exact": true,
+      "fallback": false,
+      "tiles": 1617,
+      "associations": 759710,
+      "max_candidates": 2839,
+      "pixels": 2048,
+      "capacity": 64,
+      "partial_pixels": 12384,
+      "colors": {
+        "degree": 3,
+        "population": 276454,
+        "sh_sha256": "fa89f8e4084f31d213b7896b93626b38ab5672ab8e4ed8a179121726047b94a8",
+        "dirs_sha256": "6b548a4c2420cfd7eeefe2040dbb6a77b003ecbd7886cb60ae964b5a5685119a",
+        "rgb_sha256": "2cee09f6f0ed51bb484db859528af3986c7cec18ecff13625c3b18bd362718b5"
+      },
+      "image_ranges_ids": [
+        "6b2072d14530a7b8aa5110162ab584dfba0218b61ac5c46ef16f7238ab6366a7",
+        "6ba9ee85492b7ffb89acbd3d8467fff3cdc8472b2d65ca390358ea538e7575fc",
+        "0610e018a4ef0fedd87dade2e824fa0c3a4b42679e034a463203509feb32a215"
+      ],
+      "max_trace_error": 0.0
+    },
+    "DSCF5697_780x520": {
+      "camera": {
+        "world_view_sha256": "ef0de84fc19db624cb4832823191b0b78e48265009932b4b4deff722241c3ebc",
+        "full_projection_sha256": "be163662c2fdf1936d43ebab1c6e9851c64cb6be5da6667a0d05c12ce0bc2194"
+      },
+      "exact": true,
+      "fallback": false,
+      "tiles": 1617,
+      "associations": 846974,
+      "max_candidates": 2794,
+      "pixels": 2048,
+      "capacity": 64,
+      "partial_pixels": 12384,
+      "colors": {
+        "degree": 3,
+        "population": 276454,
+        "sh_sha256": "fa89f8e4084f31d213b7896b93626b38ab5672ab8e4ed8a179121726047b94a8",
+        "dirs_sha256": "b0cfc35958e560018e47077926bef84988137c2479c5774a0e8fb3d4da98045f",
+        "rgb_sha256": "96a0db4eccae2fa705ec1aa3994d3fe4242dddd6ac158d114b5cbf624564af54"
+      },
+      "image_ranges_ids": [
+        "72b998abd614e4b6497c5c7f087de6617ec31f063847e852143156f782f96467",
+        "b7acb013b3ca6b198dab31114e0b5255c7e68db1581c1459283ab6457fafbd8a",
+        "44a5d5671915122b2d14701d813d9d5a0cc6827e0fee7934827c4d476b71ff81"
+      ],
+      "max_trace_error": 0.0
+    },
+    "DSCF5776_780x520": {
+      "camera": {
+        "world_view_sha256": "276a8ee779363c7605ed4c4d37e76d069c0aae1072c38f739f825a73e425c95a",
+        "full_projection_sha256": "5b0a2634271b4665c2f526a03ecf9bb7d38df505b3c9167ce8831f7c84b5d7ed"
+      },
+      "exact": true,
+      "fallback": false,
+      "tiles": 1617,
+      "associations": 566189,
+      "max_candidates": 2943,
+      "pixels": 2048,
+      "capacity": 64,
+      "partial_pixels": 12384,
+      "colors": {
+        "degree": 3,
+        "population": 276454,
+        "sh_sha256": "fa89f8e4084f31d213b7896b93626b38ab5672ab8e4ed8a179121726047b94a8",
+        "dirs_sha256": "e94e51c6142aad1954de25f244e66bfff30eac69cea1065e0f66a2459342101c",
+        "rgb_sha256": "a66b0660c7c013b40a45e67f17bfd9f8e34516ed2aecac0906039b4cb4ba8889"
+      },
+      "image_ranges_ids": [
+        "9f14c084cd884d5b4f4dd8862cdf0bbcb54f58eb0d6bdbb57a44f841a9fda049",
+        "8df679bfa844917364614755a875ef951061109ab4813cef84bd2ea5ea4bfe40",
+        "8db2aef8cc8364d033ba31b5111c547e39f61a96ccb743b379ea9c13ccfe5ccb"
+      ],
+      "max_trace_error": 0.0
+    },
+    "DSCF5811_585x390": {
+      "camera": {
+        "world_view_sha256": "168e82d6ab7904a4407910b15eb79909f683fd077674993a8b8b7c1863105a9b",
+        "full_projection_sha256": "fa7db3e4b14feff3e1f7b560ff385efc7d81d95d62182c4784c76fd453547b5a"
+      },
+      "exact": true,
+      "fallback": false,
+      "tiles": 925,
+      "associations": 417294,
+      "max_candidates": 2983,
+      "pixels": 2048,
+      "capacity": 64,
+      "partial_pixels": 6966,
+      "colors": {
+        "degree": 3,
+        "population": 276454,
+        "sh_sha256": "fa89f8e4084f31d213b7896b93626b38ab5672ab8e4ed8a179121726047b94a8",
+        "dirs_sha256": "f4da489502d9b4c64614d03284d0f1f157cee131a2c2a4cf8c1dc10d6e2e1b2c",
+        "rgb_sha256": "fa6fd06192da9f695040d0fcb41189444c001aaeb163c87cb709a994e8498a80"
+      },
+      "image_ranges_ids": [
+        "1c060d7d402c1407deb62ef6c6b9950cad7e8a489c5dbf2ab2a12d944c6d94f7",
+        "b4585b75aa5287c47bc8d1f5c17eed0fd44feba7eb4ea0381537056986440408",
+        "dd0c66777dd5c871e25d3de60146bf660ee443c22a81f0c525c4e2765fe36f48"
+      ],
+      "max_trace_error": 0.0
+    },
+    "DSCF5634_585x390": {
+      "camera": {
+        "world_view_sha256": "706bd0ed2c0f8165103790621387f21ad5da110bd13198022d0657cf0311e1d7",
+        "full_projection_sha256": "8d9bce8c04fa7ff6082bafe8c3b652dedf3699d0e0585ac3e2d1fc854549db53"
+      },
+      "exact": true,
+      "fallback": false,
+      "tiles": 925,
+      "associations": 527944,
+      "max_candidates": 2447,
+      "pixels": 2048,
+      "capacity": 64,
+      "partial_pixels": 6966,
+      "colors": {
+        "degree": 3,
+        "population": 276454,
+        "sh_sha256": "fa89f8e4084f31d213b7896b93626b38ab5672ab8e4ed8a179121726047b94a8",
+        "dirs_sha256": "9fdabf2fb8be8e360e32006eda602322baea4394054025f6274bf806cc71eb3b",
+        "rgb_sha256": "f758879ae60df741d928d4a8207584415cb5827f231a0bb701e828b7db5f52ca"
+      },
+      "image_ranges_ids": [
+        "92e7f69a7570bc8ad963f8ad6a45487d8c620eddfe515df0c0a61d58cdb7234c",
+        "65e62a141e53887bf43ae545ddf298126dac424a6affdd09662f2e24f7de8a75",
+        "26b4105428ca5c9774acd3e66080408499d8c6530e1ccc83b3f27315783271dc"
+      ],
+      "max_trace_error": 0.0
+    },
+    "DSCF5566_585x390": {
+      "camera": {
+        "world_view_sha256": "c71bbc39b2a1af71e04eb99dc5dbcdb4908bb863be10eeb909499e4bc3b5462e",
+        "full_projection_sha256": "e29d3dd93c4799699b9442635762d01f76814a7ece7798ae8890accb9ee7cb35"
+      },
+      "exact": true,
+      "fallback": false,
+      "tiles": 925,
+      "associations": 462327,
+      "max_candidates": 2857,
+      "pixels": 2048,
+      "capacity": 64,
+      "partial_pixels": 6966,
+      "colors": {
+        "degree": 3,
+        "population": 276454,
+        "sh_sha256": "fa89f8e4084f31d213b7896b93626b38ab5672ab8e4ed8a179121726047b94a8",
+        "dirs_sha256": "9a5455813727f4f44f42923ac10c60b3e8750b7612d8d5214ae67017cd24e586",
+        "rgb_sha256": "91eb0ce612f5f34344b268ef84e9a596f57a50dd191b4440db281ed6261a459c"
+      },
+      "image_ranges_ids": [
+        "2959e2e05db9ef6667fdad8d7ba79af0cbe1000b488ef7eb5ad001cfe48a3d96",
+        "e43e326a2cc3cacc766d454b35502d9d939e069f896e6654d69bde2051e4ac74",
+        "5b2a2348f014dd9b4b43bf7e4184acd0bf3a1d7984b743be7f45a9dd030e8298"
+      ],
+      "max_trace_error": 0.0
+    },
+    "DSCF5618_585x390": {
+      "camera": {
+        "world_view_sha256": "56ceb4c790a7257439660a20f7a84fc987a8fa3be0d384f6da1ddb654ebb0784",
+        "full_projection_sha256": "2ff840d5ff69fb9dd1f1be0cd57c00a795979e65316eae296c71061e4326c6b8"
+      },
+      "exact": true,
+      "fallback": false,
+      "tiles": 925,
+      "associations": 536495,
+      "max_candidates": 3395,
+      "pixels": 2048,
+      "capacity": 64,
+      "partial_pixels": 6966,
+      "colors": {
+        "degree": 3,
+        "population": 276454,
+        "sh_sha256": "fa89f8e4084f31d213b7896b93626b38ab5672ab8e4ed8a179121726047b94a8",
+        "dirs_sha256": "6b548a4c2420cfd7eeefe2040dbb6a77b003ecbd7886cb60ae964b5a5685119a",
+        "rgb_sha256": "2cee09f6f0ed51bb484db859528af3986c7cec18ecff13625c3b18bd362718b5"
+      },
+      "image_ranges_ids": [
+        "8f4a4ecc04509b70e493a78c1299b5064bee04ca3f36b241876f461daa2b6fe2",
+        "c3d4f07563302f8caa70d29fa919edda50035bed2c253e9308011a8010248e85",
+        "614d9fdf3c395968d9ea5a89f55714e9c33b5349a0b2e38c07cddc0ba7b2049a"
+      ],
+      "max_trace_error": 0.0
+    },
+    "DSCF5697_585x390": {
+      "camera": {
+        "world_view_sha256": "ef0de84fc19db624cb4832823191b0b78e48265009932b4b4deff722241c3ebc",
+        "full_projection_sha256": "be163662c2fdf1936d43ebab1c6e9851c64cb6be5da6667a0d05c12ce0bc2194"
+      },
+      "exact": true,
+      "fallback": false,
+      "tiles": 925,
+      "associations": 598785,
+      "max_candidates": 3394,
+      "pixels": 2048,
+      "capacity": 64,
+      "partial_pixels": 6966,
+      "colors": {
+        "degree": 3,
+        "population": 276454,
+        "sh_sha256": "fa89f8e4084f31d213b7896b93626b38ab5672ab8e4ed8a179121726047b94a8",
+        "dirs_sha256": "b0cfc35958e560018e47077926bef84988137c2479c5774a0e8fb3d4da98045f",
+        "rgb_sha256": "96a0db4eccae2fa705ec1aa3994d3fe4242dddd6ac158d114b5cbf624564af54"
+      },
+      "image_ranges_ids": [
+        "391350821e6b9a8f26ea38b5d0ed5da8a69aecd069d1f890fee27987d53ececa",
+        "72482bb0f392ac55bdf8eeb9660cdc930c6aebf100e399ce64456c9af58eb7a4",
+        "c0a8f5d650db98b0c04aea5cfca7adf81707ac893778fc958e5ec49fb1867d76"
+      ],
+      "max_trace_error": 0.0
+    },
+    "DSCF5776_585x390": {
+      "camera": {
+        "world_view_sha256": "276a8ee779363c7605ed4c4d37e76d069c0aae1072c38f739f825a73e425c95a",
+        "full_projection_sha256": "5b0a2634271b4665c2f526a03ecf9bb7d38df505b3c9167ce8831f7c84b5d7ed"
+      },
+      "exact": true,
+      "fallback": false,
+      "tiles": 925,
+      "associations": 384353,
+      "max_candidates": 3307,
+      "pixels": 2048,
+      "capacity": 64,
+      "partial_pixels": 6966,
+      "colors": {
+        "degree": 3,
+        "population": 276454,
+        "sh_sha256": "fa89f8e4084f31d213b7896b93626b38ab5672ab8e4ed8a179121726047b94a8",
+        "dirs_sha256": "e94e51c6142aad1954de25f244e66bfff30eac69cea1065e0f66a2459342101c",
+        "rgb_sha256": "a66b0660c7c013b40a45e67f17bfd9f8e34516ed2aecac0906039b4cb4ba8889"
+      },
+      "image_ranges_ids": [
+        "31a7fbf0d734d5b71ef1958b333d47af3a8d5be91c1a01e1f4555b9be2ee3f48",
+        "5c355d086e2326e32565978ec36c96400630a60a2b96a60ab50113cc98f3ec1f",
+        "9a54a30f589aa8a658f4327986036433189e9b0833fd6c42983b8a2612dfc548"
+      ],
+      "max_trace_error": 0.0
+    }
+  }
+}

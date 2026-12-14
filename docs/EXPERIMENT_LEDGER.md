@@ -2,9 +2,10 @@
 
 | Date | Experiment | Result |
 |---|---|---|
+| 2026-12-14 | [TS-T324, Prepared immutable inference scene](../Testing/TS-T324_prepared-inference-scene/PROTOCOL.md) | Test camera-independent preparation with full outputs and memory charged. |
 | 2026-12-14 | [TS-T323, Compensated powered coverage](../Testing/TS-T323_compensated-coverage/PROTOCOL.md) | Check unchanged fixture gates in runtime and offline modes. |
 | 2026-12-14 | [TS-T322, Fractional coverage and offline Metal controls](../Testing/TS-T322_offline-cutoff-controls/PROTOCOL.md) | [Cutoff comparison](../Testing/TS-T322_offline-cutoff-controls/RESULT.md) matched probes across compilation modes. Four false blends in eleven cases. |
-| 2026-12-14 | [TS-T321, Sustained private forward comparisons](../Testing/TS-T321_sustained-forward/PROTOCOL.md) | Independent rebuild and parity before two sustained workloads. |
+| 2026-12-14 | [TS-T321, Sustained private forward comparisons](../Testing/TS-T321_sustained-forward/PROTOCOL.md) | [Independent builds](../Testing/TS-T321_sustained-forward/RESULT.md) passed both sustained relative comparisons. Motion medians 32.41/32.34 ms. 30 FPS tail target open. |
 | 2026-12-14 | [TS-T320, Fused spherical harmonic color evaluation](../Testing/TS-T320_fused-sh-color/PROTOCOL.md) | [Color fusion](../Testing/TS-T320_fused-sh-color/RESULT.md) exact, 23 of 24 relative blocks passed. DSCF5811 reduced block 2 failed spread and p95. |
 | 2026-12-14 | [TS-T319, Tile-major raster dispatch](../Testing/TS-T319_tile-major-raster/PROTOCOL.md) | [Tile-major](../Testing/TS-T319_tile-major-raster/RESULT.md) passed all 24 paired comparisons. Reference p95 missed 50 ms in one block. |
 | 2026-12-14 | [TS-T318, Broader private forward workload screen](../Testing/TS-T318_forward-workload-screen/PROTOCOL.md) | [Results](../Testing/TS-T318_forward-workload-screen/RESULT.md) matched all views and passed 24 relative comparisons. Only 2/12 full-size medians reached 50 ms. |

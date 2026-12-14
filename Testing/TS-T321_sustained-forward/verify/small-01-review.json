@@ -1,0 +1,636 @@
+{
+  "experiment_id": "TS-T321",
+  "run": "small-01",
+  "summary_sha256": "460d36a4b8732b7cc1da18065e661da132f5d9e458dd4ab4c94d4fea6f7f39f6",
+  "runner_sha256": "48d6753bd21f3914f230d41b79026e9abf8b756492df563eee7bf1fcc073e441",
+  "controller_sha256": "88500e282459ebaa12e0520741d5f4266a0dd0217de06ca594e26ec668c1a902",
+  "verifier": "8959c3864121fd3ef5f36bdaea3df11c494757f5ee8e3d489069229877e24557",
+  "preflight": "3010ec8b037da49dac72e2b5a03ee1dc5ca259d777d1ee4ac3298fc15c2abd67",
+  "gpu": {
+    "first": "2026-12-14T11:07:01.007077+00:00",
+    "last": "2026-12-14T11:08:38.609860+00:00",
+    "slow": [
+      15,
+      14,
+      0,
+      8
+    ],
+    "immediate": [
+      6,
+      18,
+      7,
+      8,
+      19,
+      9,
+      9,
+      22
+    ],
+    "prior_windows": 0
+  },
+  "elapsed_s": 93.24262637505308,
+  "observed_decision": "PASS",
+  "route": {
+    "fused": 624,
+    "fallback": 0
+  },
+  "status": "VERIFIED",
+  "comparisons": {
+    "AB": true,
+    "BC": true
+  },
+  "windows": {
+    "100": {
+      "rows": [
+        {
+          "A": {
+            "count": 100,
+            "median": 42.349562456365675,
+            "p95": 45.358831831254065,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": false,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 126363392,
+              "rss_bytes": 589627392
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 3317504,
+              "rss_bytes": 13533184
+            },
+            "cameras": {
+              "DSCF5811_585x390": {
+                "count": 100,
+                "median": 42.349562456365675,
+                "p95": 45.358831831254065,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 99,
+              "33.33": 0
+            }
+          },
+          "B": {
+            "count": 100,
+            "median": 38.6575004667975,
+            "p95": 41.11885682796128,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": false,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 126363392,
+              "rss_bytes": 592265216
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 3317504,
+              "rss_bytes": 606208
+            },
+            "cameras": {
+              "DSCF5811_585x390": {
+                "count": 100,
+                "median": 38.6575004667975,
+                "p95": 41.11885682796128,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 100,
+              "33.33": 0
+            }
+          },
+          "C": {
+            "count": 100,
+            "median": 30.64764605369419,
+            "p95": 33.43237085500732,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": true,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 126363392,
+              "rss_bytes": 593821696
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 3317504,
+              "rss_bytes": 163840
+            },
+            "cameras": {
+              "DSCF5811_585x390": {
+                "count": 100,
+                "median": 30.64764605369419,
+                "p95": 33.43237085500732,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 100,
+              "33.33": 94
+            }
+          }
+        },
+        {
+          "C": {
+            "count": 100,
+            "median": 30.532437551300973,
+            "p95": 32.83392312587239,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": true,
+            "p95_33_33": true,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 126363392,
+              "rss_bytes": 595558400
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 3317504,
+              "rss_bytes": 573440
+            },
+            "cameras": {
+              "DSCF5811_585x390": {
+                "count": 100,
+                "median": 30.532437551300973,
+                "p95": 32.83392312587239,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": true
+              }
+            },
+            "frames_le": {
+              "50": 100,
+              "33.33": 97
+            }
+          },
+          "B": {
+            "count": 100,
+            "median": 40.32477049622685,
+            "p95": 44.96699967421591,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": false,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 126363392,
+              "rss_bytes": 597917696
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 3317504,
+              "rss_bytes": 999424
+            },
+            "cameras": {
+              "DSCF5811_585x390": {
+                "count": 100,
+                "median": 40.32477049622685,
+                "p95": 44.96699967421591,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 99,
+              "33.33": 0
+            }
+          },
+          "A": {
+            "count": 100,
+            "median": 45.76129198540002,
+            "p95": 48.766585678095,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": false,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 126363392,
+              "rss_bytes": 603652096
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 3317504,
+              "rss_bytes": 671744
+            },
+            "cameras": {
+              "DSCF5811_585x390": {
+                "count": 100,
+                "median": 45.76129198540002,
+                "p95": 48.766585678095,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 96,
+              "33.33": 0
+            }
+          }
+        }
+      ],
+      "AB": [
+        {
+          "gain_ms": 3.692061989568174,
+          "gain_pct": 8.71806407296945,
+          "spread": 3.4117295290343463,
+          "p95_change_pct": -9.347628305478695,
+          "peak_delta": {
+            "driver_bytes": 0,
+            "tensor_bytes": 0,
+            "rss_bytes": 2637824
+          },
+          "tests": {
+            "gain": true,
+            "spread": true,
+            "tail": true,
+            "driver": true,
+            "rss": true
+          },
+          "passed": true
+        },
+        {
+          "gain_ms": 5.436521489173174,
+          "gain_pct": 11.880174823096509,
+          "spread": 3.4117295290343463,
+          "p95_change_pct": -7.79137179904269,
+          "peak_delta": {
+            "driver_bytes": 0,
+            "tensor_bytes": 0,
+            "rss_bytes": -5734400
+          },
+          "tests": {
+            "gain": true,
+            "spread": true,
+            "tail": true,
+            "driver": true,
+            "rss": true
+          },
+          "passed": true
+        }
+      ],
+      "BC": [
+        {
+          "gain_ms": 8.009854413103312,
+          "gain_pct": 20.720052554827976,
+          "spread": 1.6672700294293463,
+          "p95_change_pct": -18.693335773204332,
+          "peak_delta": {
+            "driver_bytes": 0,
+            "tensor_bytes": 0,
+            "rss_bytes": 1556480
+          },
+          "tests": {
+            "gain": true,
+            "spread": true,
+            "tail": true,
+            "driver": true,
+            "rss": true
+          },
+          "passed": true
+        },
+        {
+          "gain_ms": 9.792332944925874,
+          "gain_pct": 24.283666898593097,
+          "spread": 1.6672700294293463,
+          "p95_change_pct": -26.98217945659521,
+          "peak_delta": {
+            "driver_bytes": 0,
+            "tensor_bytes": 0,
+            "rss_bytes": -2359296
+          },
+          "tests": {
+            "gain": true,
+            "spread": true,
+            "tail": true,
+            "driver": true,
+            "rss": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    "300": {
+      "rows": [
+        {
+          "A": {
+            "count": 300,
+            "median": 42.733104492072016,
+            "p95": 47.03989142435603,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": false,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 126363392,
+              "rss_bytes": 591200256
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 3317504,
+              "rss_bytes": 15106048
+            },
+            "cameras": {
+              "DSCF5811_585x390": {
+                "count": 300,
+                "median": 42.733104492072016,
+                "p95": 47.03989142435603,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 298,
+              "33.33": 0
+            }
+          },
+          "B": {
+            "count": 300,
+            "median": 38.53795799659565,
+            "p95": 41.43570144660771,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": false,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 126363392,
+              "rss_bytes": 593625088
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 3317504,
+              "rss_bytes": 1966080
+            },
+            "cameras": {
+              "DSCF5811_585x390": {
+                "count": 300,
+                "median": 38.53795799659565,
+                "p95": 41.43570144660771,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 300,
+              "33.33": 0
+            }
+          },
+          "C": {
+            "count": 300,
+            "median": 30.303354433272034,
+            "p95": 32.84790181205608,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": true,
+            "p95_33_33": true,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 126363392,
+              "rss_bytes": 594903040
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 3317504,
+              "rss_bytes": 1245184
+            },
+            "cameras": {
+              "DSCF5811_585x390": {
+                "count": 300,
+                "median": 30.303354433272034,
+                "p95": 32.84790181205608,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": true
+              }
+            },
+            "frames_le": {
+              "50": 300,
+              "33.33": 294
+            }
+          }
+        },
+        {
+          "C": {
+            "count": 300,
+            "median": 31.35485394159332,
+            "p95": 33.915141643956304,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": true,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 126363392,
+              "rss_bytes": 596525056
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 3317504,
+              "rss_bytes": 1540096
+            },
+            "cameras": {
+              "DSCF5811_585x390": {
+                "count": 300,
+                "median": 31.35485394159332,
+                "p95": 33.915141643956304,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 299,
+              "33.33": 268
+            }
+          },
+          "B": {
+            "count": 300,
+            "median": 40.21112498594448,
+            "p95": 44.96699967421591,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": false,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 126363392,
+              "rss_bytes": 602947584
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 3317504,
+              "rss_bytes": 6029312
+            },
+            "cameras": {
+              "DSCF5811_585x390": {
+                "count": 300,
+                "median": 40.21112498594448,
+                "p95": 44.96699967421591,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 294,
+              "33.33": 0
+            }
+          },
+          "A": {
+            "count": 300,
+            "median": 45.261229504831135,
+            "p95": 49.01255029835738,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": false,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1149059072,
+              "tensor_bytes": 126363392,
+              "rss_bytes": 608387072
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 3317504,
+              "rss_bytes": 5406720
+            },
+            "cameras": {
+              "DSCF5811_585x390": {
+                "count": 300,
+                "median": 45.261229504831135,
+                "p95": 49.01255029835738,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 294,
+              "33.33": 0
+            }
+          }
+        }
+      ],
+      "AB": [
+        {
+          "gain_ms": 4.195146495476365,
+          "gain_pct": 9.817088052319397,
+          "spread": 2.5281250127591193,
+          "p95_change_pct": -11.913696669050166,
+          "peak_delta": {
+            "driver_bytes": 0,
+            "tensor_bytes": 0,
+            "rss_bytes": 2424832
+          },
+          "tests": {
+            "gain": true,
+            "spread": true,
+            "tail": true,
+            "driver": true,
+            "rss": true
+          },
+          "passed": true
+        },
+        {
+          "gain_ms": 5.050104518886656,
+          "gain_pct": 11.1576830195203,
+          "spread": 2.5281250127591193,
+          "p95_change_pct": -8.254111650005392,
+          "peak_delta": {
+            "driver_bytes": 0,
+            "tensor_bytes": 0,
+            "rss_bytes": -5439488
+          },
+          "tests": {
+            "gain": true,
+            "spread": true,
+            "tail": true,
+            "driver": true,
+            "rss": true
+          },
+          "passed": true
+        }
+      ],
+      "BC": [
+        {
+          "gain_ms": 8.234603563323617,
+          "gain_pct": 21.367513982061638,
+          "spread": 1.6731669893488288,
+          "p95_change_pct": -20.72560457463838,
+          "peak_delta": {
+            "driver_bytes": 0,
+            "tensor_bytes": 0,
+            "rss_bytes": 1277952
+          },
+          "tests": {
+            "gain": true,
+            "spread": true,
+            "tail": true,
+            "driver": true,
+            "rss": true
+          },
+          "passed": true
+        },
+        {
+          "gain_ms": 8.85627104435116,
+          "gain_pct": 22.02442992442218,
+          "spread": 1.6731669893488288,
+          "p95_change_pct": -24.577708342406368,
+          "peak_delta": {
+            "driver_bytes": 0,
+            "tensor_bytes": 0,
+            "rss_bytes": -6422528
+          },
+          "tests": {
+            "gain": true,
+            "spread": true,
+            "tail": true,
+            "driver": true,
+            "rss": true
+          },
+          "passed": true
+        }
+      ]
+    }
+  },
+  "draws": 1800,
+  "warmups": 72,
+  "sampled_rgb": 144,
+  "resource_samples": 60,
+  "parity_sha256": "25056f66654f7ce0f531e89017c983dd792928a76e9d324a73e693c70dbc06a5",
+  "parity_review": "23edbd606b2d4da2acb242dc2fee541e56eeb22196eaeaa28651dc2edb989b81",
+  "metrics": "f6548824b732ade4f55fe43f08d10cfcd9b9f6bf902bfa37c06c72b547237dc4",
+  "timing_verifier": "0f2cd65cb789f8aa87bde4b58ce3cf2a2d4e6ce4a958c8f0945997c084eb094c",
+  "scope": "CPU review of all synchronized duration records, nested windows, sampled RGB hashes, memory snapshots, thermal status and relative decisions. No independent device execution."
+}

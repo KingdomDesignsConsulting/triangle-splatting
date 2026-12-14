@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T324",
+  "next_id": "TS-T325",
   "entries": [
     {
       "id": "TS-T001",
@@ -3975,8 +3975,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Independent rebuild and parity before two sustained workloads.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "PASS for two private sustained comparisons. Motion medians under 33.33 ms but p95 above it. TS320 failure retained.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
@@ -4022,6 +4022,24 @@
         "TS-T312",
         "TS-T317",
         "TS-T322"
+      ]
+    },
+    {
+      "id": "TS-T324",
+      "original_path": "Testing/TS-T324_prepared-inference-scene",
+      "new_path": "Testing/TS-T324_prepared-inference-scene",
+      "proposed_path": "Testing/TS-T324_prepared-inference-scene",
+      "experiment": "Prepared immutable inference scene",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Test camera-independent preparation with full outputs and memory charged.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T321"
       ]
     }
   ]

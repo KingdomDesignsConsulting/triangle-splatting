@@ -1,0 +1,131 @@
+{
+  "experiment_id": "TS-T321",
+  "run": "parity-03",
+  "summary_sha256": "25056f66654f7ce0f531e89017c983dd792928a76e9d324a73e693c70dbc06a5",
+  "runner_sha256": "48d6753bd21f3914f230d41b79026e9abf8b756492df563eee7bf1fcc073e441",
+  "controller_sha256": "c9049641730a3d5f169b62f61051b6f3efe4a16f07cef785d6818a735c050b6b",
+  "verifier": "8959c3864121fd3ef5f36bdaea3df11c494757f5ee8e3d489069229877e24557",
+  "preflight": "3010ec8b037da49dac72e2b5a03ee1dc5ca259d777d1ee4ac3298fc15c2abd67",
+  "gpu": {
+    "first": "2026-12-14T11:04:28.833752+00:00",
+    "last": "2026-12-14T11:06:06.440440+00:00",
+    "slow": [
+      6,
+      18,
+      21,
+      7
+    ],
+    "immediate": [
+      7,
+      7,
+      15,
+      14,
+      15,
+      7,
+      7,
+      23
+    ],
+    "prior_windows": 0
+  },
+  "elapsed_s": 28.59086350002326,
+  "observed_decision": "PASS",
+  "route": {
+    "fused": 36,
+    "fallback": 0
+  },
+  "status": "PASS",
+  "workloads": {
+    "DSCF5811_780x520": {
+      "associations": 615743,
+      "partial_pixels": 12384,
+      "rgb_sha256": "d3916689e01dcf6fafa24a0aff5ed427c64a5b9032086b7ac3fe50db9eceddd1",
+      "sh_output_sha256": "fa6fd06192da9f695040d0fcb41189444c001aaeb163c87cb709a994e8498a80",
+      "trace_max": 0.0
+    },
+    "DSCF5634_780x520": {
+      "associations": 761172,
+      "partial_pixels": 12384,
+      "rgb_sha256": "f2b53f78e8c62fb2386ecb6975a9b924226ff06342968223b990cf02409741ea",
+      "sh_output_sha256": "f758879ae60df741d928d4a8207584415cb5827f231a0bb701e828b7db5f52ca",
+      "trace_max": 0.0
+    },
+    "DSCF5566_780x520": {
+      "associations": 675781,
+      "partial_pixels": 12384,
+      "rgb_sha256": "a961a1ff6c39c5e2e68216b20dbbcb8ab6237e0903581db57de80768dda797b0",
+      "sh_output_sha256": "91eb0ce612f5f34344b268ef84e9a596f57a50dd191b4440db281ed6261a459c",
+      "trace_max": 0.0
+    },
+    "DSCF5618_780x520": {
+      "associations": 759710,
+      "partial_pixels": 12384,
+      "rgb_sha256": "6b2072d14530a7b8aa5110162ab584dfba0218b61ac5c46ef16f7238ab6366a7",
+      "sh_output_sha256": "2cee09f6f0ed51bb484db859528af3986c7cec18ecff13625c3b18bd362718b5",
+      "trace_max": 0.0
+    },
+    "DSCF5697_780x520": {
+      "associations": 846974,
+      "partial_pixels": 12384,
+      "rgb_sha256": "72b998abd614e4b6497c5c7f087de6617ec31f063847e852143156f782f96467",
+      "sh_output_sha256": "96a0db4eccae2fa705ec1aa3994d3fe4242dddd6ac158d114b5cbf624564af54",
+      "trace_max": 0.0
+    },
+    "DSCF5776_780x520": {
+      "associations": 566189,
+      "partial_pixels": 12384,
+      "rgb_sha256": "9f14c084cd884d5b4f4dd8862cdf0bbcb54f58eb0d6bdbb57a44f841a9fda049",
+      "sh_output_sha256": "a66b0660c7c013b40a45e67f17bfd9f8e34516ed2aecac0906039b4cb4ba8889",
+      "trace_max": 0.0
+    },
+    "DSCF5811_585x390": {
+      "associations": 417294,
+      "partial_pixels": 6966,
+      "rgb_sha256": "1c060d7d402c1407deb62ef6c6b9950cad7e8a489c5dbf2ab2a12d944c6d94f7",
+      "sh_output_sha256": "fa6fd06192da9f695040d0fcb41189444c001aaeb163c87cb709a994e8498a80",
+      "trace_max": 0.0
+    },
+    "DSCF5634_585x390": {
+      "associations": 527944,
+      "partial_pixels": 6966,
+      "rgb_sha256": "92e7f69a7570bc8ad963f8ad6a45487d8c620eddfe515df0c0a61d58cdb7234c",
+      "sh_output_sha256": "f758879ae60df741d928d4a8207584415cb5827f231a0bb701e828b7db5f52ca",
+      "trace_max": 0.0
+    },
+    "DSCF5566_585x390": {
+      "associations": 462327,
+      "partial_pixels": 6966,
+      "rgb_sha256": "2959e2e05db9ef6667fdad8d7ba79af0cbe1000b488ef7eb5ad001cfe48a3d96",
+      "sh_output_sha256": "91eb0ce612f5f34344b268ef84e9a596f57a50dd191b4440db281ed6261a459c",
+      "trace_max": 0.0
+    },
+    "DSCF5618_585x390": {
+      "associations": 536495,
+      "partial_pixels": 6966,
+      "rgb_sha256": "8f4a4ecc04509b70e493a78c1299b5064bee04ca3f36b241876f461daa2b6fe2",
+      "sh_output_sha256": "2cee09f6f0ed51bb484db859528af3986c7cec18ecff13625c3b18bd362718b5",
+      "trace_max": 0.0
+    },
+    "DSCF5697_585x390": {
+      "associations": 598785,
+      "partial_pixels": 6966,
+      "rgb_sha256": "391350821e6b9a8f26ea38b5d0ed5da8a69aecd069d1f890fee27987d53ececa",
+      "sh_output_sha256": "96a0db4eccae2fa705ec1aa3994d3fe4242dddd6ac158d114b5cbf624564af54",
+      "trace_max": 0.0
+    },
+    "DSCF5776_585x390": {
+      "associations": 384353,
+      "partial_pixels": 6966,
+      "rgb_sha256": "31a7fbf0d734d5b71ef1958b333d47af3a8d5be91c1a01e1f4555b9be2ee3f48",
+      "sh_output_sha256": "a66b0660c7c013b40a45e67f17bfd9f8e34516ed2aecac0906039b4cb4ba8889",
+      "trace_max": 0.0
+    }
+  },
+  "guards": 7,
+  "synthetic": 56,
+  "synthetic_words": 61992,
+  "builder_cases": 11,
+  "capacity_fallbacks": 2,
+  "motion_rgb_checks": 72,
+  "static_color_words_per_arm": 9952344,
+  "scope": "CPU verification of recorded digests against pinned TS320, gate records and workload identities. No GPU replay or raw image inspection."
+}

@@ -1,0 +1,47 @@
+{
+  "approach": "Fresh host builds via Testing/run.py. Only the physical directory assertion was rebound in each frozen build script.",
+  "base": "fc8959e0bb0cbc37d831780d103716117e3320c0",
+  "builds": {
+    "_ts316_rectangle": {
+      "binary": "aab409687a72a9baab93f9981a81950ab41c38c57306f07e77c21b378b8d6772",
+      "bytes_identical": true,
+      "compiler_linker_match": true,
+      "fresh_inode": true,
+      "shader": "9868a461a1401b9cbd4366cde67ef5981e7cb7b71e1798e7199fa56c39ffa4dd",
+      "source": "65ac17395c2df8ab3a449e468ad647f414d56333e0928de7b4956de69307b4aa"
+    },
+    "_ts319_control": {
+      "binary": "ddf7691872e6b836528ad81e34124470a12c5c5c57448bfe8f53d520ba7fe64a",
+      "bytes_identical": true,
+      "compiler_linker_match": true,
+      "fresh_inode": true,
+      "shader": "9abe57a3c0c9159d44553628208ee1c84a80a7a53c2e19a38ae540062250ea63",
+      "source": "8fb7a924377d2760dc19efa3b453b3742b8c4f72cee49b2ff102f63d11f4fd6b"
+    },
+    "_ts319_tile": {
+      "binary": "d33c85e833c62387abe940961015f7354d4aa661216f7d4ac1a4e67f58ef9097",
+      "bytes_identical": true,
+      "compiler_linker_match": true,
+      "fresh_inode": true,
+      "shader": "9efb2293ad4c7696e1e828bc1aa335a14cd69b1adbf634c1e93257098e15ce1a",
+      "source": "87dd2ea6ddc6d88d9de2c014c7f71554ba18899dbe0b7ddcacb334cd1d6ee029"
+    },
+    "_ts320_color": {
+      "binary": "0832e5b41dfd5180686efb308bf10d10e753a42e05d021bd67227a3d1ba152a1",
+      "bytes_identical": true,
+      "compiler_linker_match": true,
+      "fresh_inode": true,
+      "shader": "6d362de22e2e8c1e86bac3247fc782f2abd2af69c2f2bd49c411c35d420d8b2a",
+      "source": "f97fe6739a927bde553dd76d272a36dbf1147d86b67b44da4d3c108245feae9e"
+    }
+  },
+  "elapsed_s": {
+    "color": 7,
+    "raster": 19,
+    "rectangle": 11
+  },
+  "experiment_id": "TS-T321",
+  "manifest_sha256": "b24aae771e303944bcf52c1c831a0e57ec3c2ef89cb7ee39417d3ab475eb0f81",
+  "prior_attempt": "Rectangle build-01 stopped before compilation at OpenMP shared memory. Fresh build-02 and remaining CPU builds used elevated execution and confined caches.",
+  "status": "PASS"
+}

@@ -1,0 +1,32 @@
+{
+  "experiment_id": "TS-T321",
+  "run": "parity-02",
+  "status": "INCOMPLETE",
+  "gpu": {
+    "first": "2026-12-14T10:56:06.385745+00:00",
+    "last": "2026-12-14T10:59:44.236944+00:00",
+    "slow": [
+      17,
+      10,
+      16,
+      9
+    ],
+    "immediate": [
+      21,
+      0,
+      0,
+      29,
+      21,
+      13,
+      19,
+      28
+    ],
+    "prior_windows": 2
+  },
+  "elapsed_s": 229.00810520804953,
+  "controller_sha256": "2112cbcc117e7643c5e42969c667210d3d57e681177dc930f092693ccf9da013",
+  "completion_sha256": "568ad707ddd766302c3bb4c559d6234ba40be3f1ff5782b71577571cd26f8150",
+  "reviewer_sha256": "145d162637ae066799dbd6eb69d4b40052e96c74f9b534a5a12d372e3487b410",
+  "legacy_target_sha256": "ccc73c92e721536b0362e1848adf05a0f3e36cf899f91a482f108590d1a0b88c",
+  "reason": "The loader resolved the pinned SIMD path and compared it to an unresolved legacy alias. The paths refer to the same pinned file. No synthetic or workload result was recorded."
+}

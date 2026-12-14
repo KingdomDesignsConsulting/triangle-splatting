@@ -1,0 +1,1176 @@
+{
+  "experiment_id": "TS-T321",
+  "run": "motion-01",
+  "summary_sha256": "0fe867c30fa392bc0608fd0d183f4091e94a304007a9580d441a9a10ec080df5",
+  "runner_sha256": "48d6753bd21f3914f230d41b79026e9abf8b756492df563eee7bf1fcc073e441",
+  "controller_sha256": "8251420846eb6ae0f76170d0f3ab7dcb9fb4118e70c52cc05a691a578938afda",
+  "verifier": "8959c3864121fd3ef5f36bdaea3df11c494757f5ee8e3d489069229877e24557",
+  "preflight": "3010ec8b037da49dac72e2b5a03ee1dc5ca259d777d1ee4ac3298fc15c2abd67",
+  "gpu": {
+    "first": "2026-12-14T11:10:26.836094+00:00",
+    "last": "2026-12-14T11:12:04.549896+00:00",
+    "slow": [
+      9,
+      22,
+      0,
+      0
+    ],
+    "immediate": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "prior_windows": 0
+  },
+  "elapsed_s": 95.21955058304593,
+  "observed_decision": "PASS",
+  "route": {
+    "fused": 624,
+    "fallback": 0
+  },
+  "status": "VERIFIED",
+  "comparisons": {
+    "AB": true,
+    "BC": true
+  },
+  "windows": {
+    "100": {
+      "rows": [
+        {
+          "A": {
+            "count": 100,
+            "median": 47.28691704804078,
+            "p95": 50.727814581478015,
+            "median_50": true,
+            "p95_50": false,
+            "median_33_33": false,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 113253376,
+              "rss_bytes": 606289920
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 6635008,
+              "rss_bytes": 16252928
+            },
+            "cameras": {
+              "DSCF5811_780x520": {
+                "count": 17,
+                "median": 44.00470806285739,
+                "p95": 46.383383427746594,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5634_780x520": {
+                "count": 17,
+                "median": 48.10779192484915,
+                "p95": 49.53874999191612,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5566_780x520": {
+                "count": 17,
+                "median": 45.345415943302214,
+                "p95": 46.85542497318238,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5618_780x520": {
+                "count": 17,
+                "median": 48.42283402103931,
+                "p95": 49.90090865176171,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5697_780x520": {
+                "count": 16,
+                "median": 50.45749997952953,
+                "p95": 51.71981200692244,
+                "median_50": false,
+                "p95_50": false,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5776_780x520": {
+                "count": 16,
+                "median": 42.67981246812269,
+                "p95": 44.15224972763099,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 84,
+              "33.33": 0
+            }
+          },
+          "B": {
+            "count": 100,
+            "median": 40.00881244428456,
+            "p95": 42.00337913352996,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": false,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 113253376,
+              "rss_bytes": 608813056
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 6635008,
+              "rss_bytes": 606208
+            },
+            "cameras": {
+              "DSCF5811_780x520": {
+                "count": 17,
+                "median": 39.59425003267825,
+                "p95": 40.21808276884258,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5634_780x520": {
+                "count": 17,
+                "median": 40.42208299506456,
+                "p95": 41.63269142154604,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5566_780x520": {
+                "count": 17,
+                "median": 39.08074996434152,
+                "p95": 41.226325021125376,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5618_780x520": {
+                "count": 17,
+                "median": 40.65437498502433,
+                "p95": 41.730841784738004,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5697_780x520": {
+                "count": 16,
+                "median": 41.28614597721025,
+                "p95": 42.65183350071311,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5776_780x520": {
+                "count": 16,
+                "median": 38.749728933908045,
+                "p95": 39.772249961970374,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 100,
+              "33.33": 0
+            }
+          },
+          "C": {
+            "count": 100,
+            "median": 32.204228453338146,
+            "p95": 33.96651877555996,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": true,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 113253376,
+              "rss_bytes": 610435072
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 6635008,
+              "rss_bytes": 409600
+            },
+            "cameras": {
+              "DSCF5811_780x520": {
+                "count": 17,
+                "median": 31.202166923321784,
+                "p95": 32.38155774306506,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": true
+              },
+              "DSCF5634_780x520": {
+                "count": 17,
+                "median": 32.439708011224866,
+                "p95": 33.41818356420845,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": false
+              },
+              "DSCF5566_780x520": {
+                "count": 17,
+                "median": 31.548958038911223,
+                "p95": 32.91716661769897,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": true
+              },
+              "DSCF5618_780x520": {
+                "count": 17,
+                "median": 32.54254208877683,
+                "p95": 34.17408359237015,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": false
+              },
+              "DSCF5697_780x520": {
+                "count": 16,
+                "median": 33.39189599500969,
+                "p95": 34.68034396064468,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5776_780x520": {
+                "count": 16,
+                "median": 30.93235450796783,
+                "p95": 32.3789170361124,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": true
+              }
+            },
+            "frames_le": {
+              "50": 100,
+              "33.33": 85
+            }
+          }
+        },
+        {
+          "C": {
+            "count": 100,
+            "median": 32.04195847501978,
+            "p95": 34.05443534720689,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": true,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 113253376,
+              "rss_bytes": 622100480
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 6635008,
+              "rss_bytes": 524288
+            },
+            "cameras": {
+              "DSCF5811_780x520": {
+                "count": 17,
+                "median": 31.12554200924933,
+                "p95": 32.16212468687445,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": true
+              },
+              "DSCF5634_780x520": {
+                "count": 17,
+                "median": 32.607208006083965,
+                "p95": 33.58389218337834,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": false
+              },
+              "DSCF5566_780x520": {
+                "count": 17,
+                "median": 31.651334022171795,
+                "p95": 32.3957086307928,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": true
+              },
+              "DSCF5618_780x520": {
+                "count": 17,
+                "median": 32.521541928872466,
+                "p95": 33.702599396929145,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": false
+              },
+              "DSCF5697_780x520": {
+                "count": 16,
+                "median": 33.209333021659404,
+                "p95": 34.62772903731093,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": false
+              },
+              "DSCF5776_780x520": {
+                "count": 16,
+                "median": 30.75797948986292,
+                "p95": 31.168031215202063,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": true
+              }
+            },
+            "frames_le": {
+              "50": 100,
+              "33.33": 88
+            }
+          },
+          "B": {
+            "count": 100,
+            "median": 39.57804158562794,
+            "p95": 41.53181404690258,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": false,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 113253376,
+              "rss_bytes": 624689152
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 6635008,
+              "rss_bytes": 753664
+            },
+            "cameras": {
+              "DSCF5811_780x520": {
+                "count": 17,
+                "median": 38.72658405452967,
+                "p95": 39.70724178943783,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5634_780x520": {
+                "count": 17,
+                "median": 39.96333398390561,
+                "p95": 41.48934183176607,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5566_780x520": {
+                "count": 17,
+                "median": 38.88370795175433,
+                "p95": 40.19319140352309,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5618_780x520": {
+                "count": 17,
+                "median": 39.707374991849065,
+                "p95": 40.81330818589777,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5697_780x520": {
+                "count": 16,
+                "median": 40.91379151213914,
+                "p95": 41.91177073516883,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5776_780x520": {
+                "count": 16,
+                "median": 38.30856195418164,
+                "p95": 40.07322897086851,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 100,
+              "33.33": 0
+            }
+          },
+          "A": {
+            "count": 100,
+            "median": 46.769083477556705,
+            "p95": 50.15999141614884,
+            "median_50": true,
+            "p95_50": false,
+            "median_33_33": false,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 113253376,
+              "rss_bytes": 626737152
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 6635008,
+              "rss_bytes": 589824
+            },
+            "cameras": {
+              "DSCF5811_780x520": {
+                "count": 17,
+                "median": 44.03637500945479,
+                "p95": 45.38693397771567,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5634_780x520": {
+                "count": 17,
+                "median": 47.72758297622204,
+                "p95": 48.75913294963539,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5566_780x520": {
+                "count": 17,
+                "median": 45.211374992504716,
+                "p95": 46.40733341220766,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5618_780x520": {
+                "count": 17,
+                "median": 47.780249966308475,
+                "p95": 48.78371700178832,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5697_780x520": {
+                "count": 16,
+                "median": 49.97964546782896,
+                "p95": 50.50728117930703,
+                "median_50": true,
+                "p95_50": false,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5776_780x520": {
+                "count": 16,
+                "median": 42.561687470879406,
+                "p95": 43.864594015758485,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 93,
+              "33.33": 0
+            }
+          }
+        }
+      ],
+      "AB": [
+        {
+          "gain_ms": 7.278104603756219,
+          "gain_pct": 15.391370506057912,
+          "spread": 0.517833570484072,
+          "p95_change_pct": -17.198524162587447,
+          "peak_delta": {
+            "driver_bytes": 0,
+            "tensor_bytes": 0,
+            "rss_bytes": 2523136
+          },
+          "tests": {
+            "gain": true,
+            "spread": true,
+            "tail": true,
+            "driver": true,
+            "rss": true
+          },
+          "passed": true
+        },
+        {
+          "gain_ms": 7.191041891928762,
+          "gain_pct": 15.375631415525943,
+          "spread": 0.517833570484072,
+          "p95_change_pct": -17.20131348839994,
+          "peak_delta": {
+            "driver_bytes": 0,
+            "tensor_bytes": 0,
+            "rss_bytes": -2048000
+          },
+          "tests": {
+            "gain": true,
+            "spread": true,
+            "tail": true,
+            "driver": true,
+            "rss": true
+          },
+          "passed": true
+        }
+      ],
+      "BC": [
+        {
+          "gain_ms": 7.804583990946412,
+          "gain_pct": 19.507162332835833,
+          "spread": 0.430770858656615,
+          "p95_change_pct": -19.133842380682243,
+          "peak_delta": {
+            "driver_bytes": 0,
+            "tensor_bytes": 0,
+            "rss_bytes": 1622016
+          },
+          "tests": {
+            "gain": true,
+            "spread": true,
+            "tail": true,
+            "driver": true,
+            "rss": true
+          },
+          "passed": true
+        },
+        {
+          "gain_ms": 7.5360831106081605,
+          "gain_pct": 19.041071282680026,
+          "spread": 0.430770858656615,
+          "p95_change_pct": -18.00397808593518,
+          "peak_delta": {
+            "driver_bytes": 0,
+            "tensor_bytes": 0,
+            "rss_bytes": -2588672
+          },
+          "tests": {
+            "gain": true,
+            "spread": true,
+            "tail": true,
+            "driver": true,
+            "rss": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    "300": {
+      "rows": [
+        {
+          "A": {
+            "count": 300,
+            "median": 47.39993799012154,
+            "p95": 50.83977088215761,
+            "median_50": true,
+            "p95_50": false,
+            "median_33_33": false,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 113253376,
+              "rss_bytes": 607780864
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 6635008,
+              "rss_bytes": 17743872
+            },
+            "cameras": {
+              "DSCF5811_780x520": {
+                "count": 50,
+                "median": 44.02443754952401,
+                "p95": 46.52431492577307,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5634_780x520": {
+                "count": 50,
+                "median": 48.213478992693126,
+                "p95": 50.445603468688205,
+                "median_50": true,
+                "p95_50": false,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5566_780x520": {
+                "count": 50,
+                "median": 45.76920799445361,
+                "p95": 47.48459375696257,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5618_780x520": {
+                "count": 50,
+                "median": 48.525999940466136,
+                "p95": 50.19203736446798,
+                "median_50": true,
+                "p95_50": false,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5697_780x520": {
+                "count": 50,
+                "median": 50.502958009019494,
+                "p95": 52.123479021247476,
+                "median_50": false,
+                "p95_50": false,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5776_780x520": {
+                "count": 50,
+                "median": 42.62631252640858,
+                "p95": 44.476450339425355,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 249,
+              "33.33": 0
+            }
+          },
+          "B": {
+            "count": 300,
+            "median": 39.991791476495564,
+            "p95": 42.01628265436739,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": false,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 113253376,
+              "rss_bytes": 609992704
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 6635008,
+              "rss_bytes": 1785856
+            },
+            "cameras": {
+              "DSCF5811_780x520": {
+                "count": 50,
+                "median": 39.173229481093585,
+                "p95": 40.78270375030115,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5634_780x520": {
+                "count": 50,
+                "median": 40.3957290109247,
+                "p95": 41.90327081014402,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5566_780x520": {
+                "count": 50,
+                "median": 39.300583011936396,
+                "p95": 41.009079065406695,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5618_780x520": {
+                "count": 50,
+                "median": 40.362416475545615,
+                "p95": 41.76767893368378,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5697_780x520": {
+                "count": 50,
+                "median": 41.37735394760966,
+                "p95": 42.698083305731416,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5776_780x520": {
+                "count": 50,
+                "median": 38.75285398680717,
+                "p95": 39.86524993670173,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 300,
+              "33.33": 0
+            }
+          },
+          "C": {
+            "count": 300,
+            "median": 32.41220844211057,
+            "p95": 34.56431393278763,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": true,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 113253376,
+              "rss_bytes": 621461504
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 6635008,
+              "rss_bytes": 11436032
+            },
+            "cameras": {
+              "DSCF5811_780x520": {
+                "count": 50,
+                "median": 31.410458032041788,
+                "p95": 32.66983522917144,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": true
+              },
+              "DSCF5634_780x520": {
+                "count": 50,
+                "median": 32.89604152087122,
+                "p95": 33.92012762487866,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": false
+              },
+              "DSCF5566_780x520": {
+                "count": 50,
+                "median": 31.87270846683532,
+                "p95": 33.25855990406126,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": true
+              },
+              "DSCF5618_780x520": {
+                "count": 50,
+                "median": 32.954375026747584,
+                "p95": 34.895319072529674,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": false
+              },
+              "DSCF5697_780x520": {
+                "count": 50,
+                "median": 33.880500006489456,
+                "p95": 35.47533761593513,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5776_780x520": {
+                "count": 50,
+                "median": 31.103333516512066,
+                "p95": 32.234621385578066,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": true
+              }
+            },
+            "frames_le": {
+              "50": 300,
+              "33.33": 224
+            }
+          }
+        },
+        {
+          "C": {
+            "count": 300,
+            "median": 32.340937526896596,
+            "p95": 34.274481574539095,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": true,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 113253376,
+              "rss_bytes": 623263744
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 6635008,
+              "rss_bytes": 1687552
+            },
+            "cameras": {
+              "DSCF5811_780x520": {
+                "count": 50,
+                "median": 31.294229498598725,
+                "p95": 32.64651021454483,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": true
+              },
+              "DSCF5634_780x520": {
+                "count": 50,
+                "median": 32.69012493547052,
+                "p95": 34.07946495572105,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": false
+              },
+              "DSCF5566_780x520": {
+                "count": 50,
+                "median": 31.717312522232533,
+                "p95": 33.22963158134371,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": true
+              },
+              "DSCF5618_780x520": {
+                "count": 50,
+                "median": 32.68654196290299,
+                "p95": 34.30403307429515,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": false
+              },
+              "DSCF5697_780x520": {
+                "count": 50,
+                "median": 33.52091647684574,
+                "p95": 35.14226251281798,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5776_780x520": {
+                "count": 50,
+                "median": 30.970895488280803,
+                "p95": 32.31984785525128,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": true,
+                "p95_33_33": true
+              }
+            },
+            "frames_le": {
+              "50": 300,
+              "33.33": 244
+            }
+          },
+          "B": {
+            "count": 300,
+            "median": 39.97545799938962,
+            "p95": 41.940928797703236,
+            "median_50": true,
+            "p95_50": true,
+            "median_33_33": false,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 113253376,
+              "rss_bytes": 625967104
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 6635008,
+              "rss_bytes": 2031616
+            },
+            "cameras": {
+              "DSCF5811_780x520": {
+                "count": 50,
+                "median": 39.061354007571936,
+                "p95": 40.566378860967234,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5634_780x520": {
+                "count": 50,
+                "median": 40.36158346571028,
+                "p95": 41.716456261929125,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5566_780x520": {
+                "count": 50,
+                "median": 39.52597896568477,
+                "p95": 41.67433911934495,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5618_780x520": {
+                "count": 50,
+                "median": 40.43687507510185,
+                "p95": 41.686740127624944,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5697_780x520": {
+                "count": 50,
+                "median": 41.363708034623414,
+                "p95": 42.6491734222509,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5776_780x520": {
+                "count": 50,
+                "median": 38.843208516482264,
+                "p95": 40.476201893761754,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 300,
+              "33.33": 0
+            }
+          },
+          "A": {
+            "count": 300,
+            "median": 46.87052097870037,
+            "p95": 50.18197919707745,
+            "median_50": true,
+            "p95_50": false,
+            "median_33_33": false,
+            "p95_33_33": false,
+            "peak": {
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 113253376,
+              "rss_bytes": 644726784
+            },
+            "growth": {
+              "driver_bytes": 0,
+              "tensor_bytes": 6635008,
+              "rss_bytes": 18579456
+            },
+            "cameras": {
+              "DSCF5811_780x520": {
+                "count": 50,
+                "median": 43.83350000716746,
+                "p95": 45.21233354462311,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5634_780x520": {
+                "count": 50,
+                "median": 47.69320855848491,
+                "p95": 48.76075172214769,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5566_780x520": {
+                "count": 50,
+                "median": 45.144624542444944,
+                "p95": 46.602512581739575,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5618_780x520": {
+                "count": 50,
+                "median": 47.857875004410744,
+                "p95": 49.57134980359115,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5697_780x520": {
+                "count": 50,
+                "median": 49.85987499821931,
+                "p95": 51.303385582286865,
+                "median_50": true,
+                "p95_50": false,
+                "median_33_33": false,
+                "p95_33_33": false
+              },
+              "DSCF5776_780x520": {
+                "count": 50,
+                "median": 42.35258302651346,
+                "p95": 43.79937931080349,
+                "median_50": true,
+                "p95_50": true,
+                "median_33_33": false,
+                "p95_33_33": false
+              }
+            },
+            "frames_le": {
+              "50": 276,
+              "33.33": 0
+            }
+          }
+        }
+      ],
+      "AB": [
+        {
+          "gain_ms": 7.408146513625979,
+          "gain_pct": 15.62902152988024,
+          "spread": 0.5294170114211738,
+          "p95_change_pct": -17.355483855822918,
+          "peak_delta": {
+            "driver_bytes": 0,
+            "tensor_bytes": 0,
+            "rss_bytes": 2211840
+          },
+          "tests": {
+            "gain": true,
+            "spread": true,
+            "tail": true,
+            "driver": true,
+            "rss": true
+          },
+          "passed": true
+        },
+        {
+          "gain_ms": 6.895062979310751,
+          "gain_pct": 14.710873349251042,
+          "spread": 0.5294170114211738,
+          "p95_change_pct": -16.42233034892766,
+          "peak_delta": {
+            "driver_bytes": 0,
+            "tensor_bytes": 0,
+            "rss_bytes": -18759680
+          },
+          "tests": {
+            "gain": true,
+            "spread": true,
+            "tail": true,
+            "driver": true,
+            "rss": true
+          },
+          "passed": true
+        }
+      ],
+      "BC": [
+        {
+          "gain_ms": 7.579583034384996,
+          "gain_pct": 18.9528469582058,
+          "spread": 0.01633347710594535,
+          "p95_change_pct": -17.73590677423997,
+          "peak_delta": {
+            "driver_bytes": 0,
+            "tensor_bytes": 0,
+            "rss_bytes": 11468800
+          },
+          "tests": {
+            "gain": true,
+            "spread": true,
+            "tail": true,
+            "driver": true,
+            "rss": true
+          },
+          "passed": true
+        },
+        {
+          "gain_ms": 7.634520472493023,
+          "gain_pct": 19.098018770940893,
+          "spread": 0.01633347710594535,
+          "p95_change_pct": -18.279154618015923,
+          "peak_delta": {
+            "driver_bytes": 0,
+            "tensor_bytes": 0,
+            "rss_bytes": -2703360
+          },
+          "tests": {
+            "gain": true,
+            "spread": true,
+            "tail": true,
+            "driver": true,
+            "rss": true
+          },
+          "passed": true
+        }
+      ]
+    }
+  },
+  "draws": 1800,
+  "warmups": 72,
+  "sampled_rgb": 144,
+  "resource_samples": 60,
+  "parity_sha256": "25056f66654f7ce0f531e89017c983dd792928a76e9d324a73e693c70dbc06a5",
+  "parity_review": "23edbd606b2d4da2acb242dc2fee541e56eeb22196eaeaa28651dc2edb989b81",
+  "metrics": "f6548824b732ade4f55fe43f08d10cfcd9b9f6bf902bfa37c06c72b547237dc4",
+  "timing_verifier": "0f2cd65cb789f8aa87bde4b58ce3cf2a2d4e6ce4a958c8f0945997c084eb094c",
+  "scope": "CPU review of all synchronized duration records, nested windows, sampled RGB hashes, memory snapshots, thermal status and relative decisions. No independent device execution."
+}
