@@ -3,7 +3,7 @@
 | Date | Experiment | Result |
 |---|---|---|
 | 2026-12-14 | [TS-T329, Native progress and completed snapshots](../Testing/TS-T329_native-monitor/PROTOCOL.md) | Read-only development monitor. |
-| 2026-12-14 | [TS-T328, Native macOS viewer and Swift engine](../Testing/TS-T328_native-viewer/PROTOCOL.md) | Native viewer first. Release holds preserved. |
+| 2026-12-14 | [TS-T328, Native macOS viewer and Swift engine](../Testing/TS-T328_native-viewer/PROTOCOL.md) | [Result](../Testing/TS-T328_native-viewer/RESULT.md) Seven exact Metal frames, 16 tests and visible macOS navigation passed after unlocking. No trainer. |
 | 2026-12-14 | [TS-T327, Conservative ordered tile screen](../Testing/TS-T327_ordered-tile-screen/PROTOCOL.md) | [Ordered tiles](../Testing/TS-T327_ordered-tile-screen/RESULT.md) passed dense oracle and sparse capacity checks. No GPU claim. |
 | 2026-12-14 | [TS-T326, Standalone Metal error handling and explicit rollback](../Testing/TS-T326_metal-failure-rollback/PROTOCOL.md) | [Fault handling](../Testing/TS-T326_metal-failure-rollback/RESULT.md) passed 35 calls. No in-process or hardware failure claim. |
 | 2026-12-14 | [TS-T325, Isolated offline rebuild and boundary controls](../Testing/TS-T325_clean-metal-fixture/PROTOCOL.md) | [Isolated build](../Testing/TS-T325_clean-metal-fixture/RESULT.md) reproduced host and library. All bounded checks passed. Source hold remains. |

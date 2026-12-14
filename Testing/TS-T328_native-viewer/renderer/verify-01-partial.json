@@ -1,0 +1,135 @@
+{
+  "audit_sha256": "a1ed692fab399414e2ba84a93ffdf788fd414cf32aa5efc50dfda5349e69a319",
+  "binary_sha256": "f25f2471894a9a52599c8dfae667b3a3d2b807a7f8f9adfca4f4c1cbdb27b293",
+  "controller_result_sha256": "c6ed4ac4329a23698ed1a2ca7ee2ed17253a6cff7bc9fff8e6bc6eb1cb237fb0",
+  "device": "Apple M4",
+  "elapsed_s": 136.04033470898867,
+  "exit_records": {
+    "metal-exit.json": {
+      "argument": "--verify-metal",
+      "command_s": 0.6311277500353754,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "294198cef3d65f22ed2ba05a44717fc4f8f314069f73292d20ed883820ad7bc7"
+    },
+    "window-exit.json": {
+      "argument": "--verify-window",
+      "command_s": 36.96779583406169,
+      "exit_code": 1,
+      "stderr_bytes": 59,
+      "stderr_sha256": "a9de69ad1917c6d0505a9fa28332c643132910f1e48c61dbe080605de170a308",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "experiment_id": "TS-T328",
+  "final_budget": {
+    "allocated_bytes": 896081920,
+    "charged_bytes": 896691036,
+    "logical_bytes": 872406158,
+    "xcode_sparse_allocated_bytes": 0,
+    "xcode_sparse_files": 0,
+    "xcode_sparse_logical_bytes": 0
+  },
+  "gates": {
+    "immediate": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "immediate_sha256": "39c4e01fcc1bfde7aab159011a413b3264d7abc9af728329b08807aacda22719",
+    "slow": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "slow_sha256": "83d9ea596cc3155900a1e5d92fcc777bf827479c72e8d94fd695b7acc060a6f1"
+  },
+  "initial_budget": {
+    "allocated_bytes": 769646592,
+    "charged_bytes": 770228362,
+    "logical_bytes": 748080529,
+    "xcode_sparse_allocated_bytes": 0,
+    "xcode_sparse_files": 0,
+    "xcode_sparse_logical_bytes": 0
+  },
+  "inputs_sha256": "e981aa6ef1d4b46d4d7adc2eea3632ec0b24ec5d5a44134d0ebf8c6e15b076b4",
+  "parity_frames": [
+    {
+      "height": 1,
+      "index": 0,
+      "maxDelta": 0,
+      "sha256": "bf4571113cd8c2262425e5bc5c38ace8909f4215569f49ad115f87445d596d02",
+      "width": 1
+    },
+    {
+      "height": 1,
+      "index": 1,
+      "maxDelta": 0,
+      "sha256": "45a9b776076920c5bd01b53ae2362392519947b1d3044f6ca424c980658b1a25",
+      "width": 1
+    },
+    {
+      "height": 1,
+      "index": 2,
+      "maxDelta": 0,
+      "sha256": "69393fe116a6380d63a3cba219458f39f21e4de5ab9de4376809045fdb1d8189",
+      "width": 1
+    },
+    {
+      "height": 17,
+      "index": 3,
+      "maxDelta": 0,
+      "sha256": "cb10d7e087b1aaf5965828b705b741efe56608933b8ae50347b8f8d92ce5a719",
+      "width": 33
+    },
+    {
+      "height": 100,
+      "index": 4,
+      "maxDelta": 0,
+      "sha256": "59e381281845b2c2053708bf1780fe21d8e2a4a469eeabebfe7b8d8bc70ba8d2",
+      "width": 160
+    },
+    {
+      "height": 173,
+      "index": 5,
+      "maxDelta": 0,
+      "sha256": "73e22eef71d5ad3945b9b3c9d58dc9458d5b991ee938cf1148e8e82005fe72dc",
+      "width": 257
+    },
+    {
+      "height": 400,
+      "index": 6,
+      "maxDelta": 0,
+      "sha256": "b8a8891a694e6b3162cf4079b8b29b917a1d998cf45d6ee1c82324cbca816811",
+      "width": 640
+    }
+  ],
+  "policy": "gpu-utilization-only-lt35-20261214",
+  "protocol_sha256": "7df21927757bf20122882d1e8e4ad1e30eaf4a360fc073e23e2915515c4f8eef",
+  "renderer_sha256": "3181013007dda0ac27a012a29fe6e801444e56a0784b2010f252ac07b3f3563f",
+  "run": "verify-01",
+  "runner_sha256": "fbe955168e491e2bb039623db1b0b9f3a2229bae7184aacfe76a7aab3e8fa0ee",
+  "status": "INCOMPLETE",
+  "supplement_sha256": "7111ed5ca9222896291f069eacd7a20d0ade0a7620c7ad33c875718f04737fbc",
+  "window_error": "Window timeout after 0 presentations and 2 completed draws",
+  "window_status": "INCOMPLETE",
+  "windows": [
+    {
+      "percent": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sha256": "83d9ea596cc3155900a1e5d92fcc777bf827479c72e8d94fd695b7acc060a6f1",
+      "status": "CALM"
+    }
+  ]
+}

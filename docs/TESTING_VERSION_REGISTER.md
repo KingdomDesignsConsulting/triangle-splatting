@@ -394,7 +394,7 @@ Of the 329 dated rows, 203 use run records or reports and 126 use file timestamp
 | `TS-T325` | 2026-12-14 | Isolated offline rebuild and boundary controls | — | `Testing/TS-T325_clean-metal-fixture` | `Testing/TS-T325_clean-metal-fixture` | Registered · PASS | Experiment protocol |
 | `TS-T326` | 2026-12-14 | Standalone Metal error handling and explicit rollback | — | `Testing/TS-T326_metal-failure-rollback` | `Testing/TS-T326_metal-failure-rollback` | Registered · PASS | Experiment protocol |
 | `TS-T327` | 2026-12-14 | Conservative ordered tile screen | — | `Testing/TS-T327_ordered-tile-screen` | `Testing/TS-T327_ordered-tile-screen` | Registered · PASS | Experiment protocol |
-| `TS-T328` | 2026-12-14 | Native macOS viewer and Swift engine | — | `Testing/TS-T328_native-viewer` | `Testing/TS-T328_native-viewer` | Registered · INCOMPLETE | Experiment protocol |
+| `TS-T328` | 2026-12-14 | Native macOS viewer and Swift engine | — | `Testing/TS-T328_native-viewer` | `Testing/TS-T328_native-viewer` | Registered · PASS | Experiment protocol |
 | `TS-T329` | 2026-12-14 | Native progress and completed snapshots | — | `Testing/TS-T329_native-monitor` | `Testing/TS-T329_native-monitor` | Registered · INCOMPLETE | Experiment protocol |
 
 ## Containers and shared resources

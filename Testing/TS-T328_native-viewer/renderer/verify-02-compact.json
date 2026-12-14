@@ -1,0 +1,157 @@
+{
+  "audit_sha256": "a1ed692fab399414e2ba84a93ffdf788fd414cf32aa5efc50dfda5349e69a319",
+  "binary_sha256": "f25f2471894a9a52599c8dfae667b3a3d2b807a7f8f9adfca4f4c1cbdb27b293",
+  "controller_result_sha256": "51a4609b06e9422b26d9962ebda79611bc78af1ebb1f5651974b35e9a8a34d7c",
+  "device": "Apple M4",
+  "elapsed_s": 101.53900062502362,
+  "experiment_id": "TS-T328",
+  "final_budget": {
+    "allocated_bytes": 896151552,
+    "charged_bytes": 896761692,
+    "logical_bytes": 872438954,
+    "xcode_sparse_allocated_bytes": 0,
+    "xcode_sparse_files": 0,
+    "xcode_sparse_logical_bytes": 0
+  },
+  "gates": {
+    "immediate": [
+      0,
+      17,
+      6,
+      0,
+      7,
+      8,
+      0,
+      10
+    ],
+    "immediate_sha256": "dde7d51b347eb2e6fbcb24d1327baa46a8d4090705a3ca4eb97fb5e4f58c9910",
+    "slow": [
+      16,
+      7,
+      6,
+      6
+    ],
+    "slow_sha256": "2b92e5f13839b7832e8cefcb96259329c9081e0d1eaaea3235aa2fe2a7550ae8"
+  },
+  "initial_budget": {
+    "allocated_bytes": 896102400,
+    "charged_bytes": 896711868,
+    "logical_bytes": 872420006,
+    "xcode_sparse_allocated_bytes": 0,
+    "xcode_sparse_files": 0,
+    "xcode_sparse_logical_bytes": 0
+  },
+  "inputs_sha256": "e981aa6ef1d4b46d4d7adc2eea3632ec0b24ec5d5a44134d0ebf8c6e15b076b4",
+  "parity_frames": [
+    {
+      "height": 1,
+      "index": 0,
+      "maxDelta": 0,
+      "sha256": "bf4571113cd8c2262425e5bc5c38ace8909f4215569f49ad115f87445d596d02",
+      "width": 1
+    },
+    {
+      "height": 1,
+      "index": 1,
+      "maxDelta": 0,
+      "sha256": "45a9b776076920c5bd01b53ae2362392519947b1d3044f6ca424c980658b1a25",
+      "width": 1
+    },
+    {
+      "height": 1,
+      "index": 2,
+      "maxDelta": 0,
+      "sha256": "69393fe116a6380d63a3cba219458f39f21e4de5ab9de4376809045fdb1d8189",
+      "width": 1
+    },
+    {
+      "height": 17,
+      "index": 3,
+      "maxDelta": 0,
+      "sha256": "cb10d7e087b1aaf5965828b705b741efe56608933b8ae50347b8f8d92ce5a719",
+      "width": 33
+    },
+    {
+      "height": 100,
+      "index": 4,
+      "maxDelta": 0,
+      "sha256": "59e381281845b2c2053708bf1780fe21d8e2a4a469eeabebfe7b8d8bc70ba8d2",
+      "width": 160
+    },
+    {
+      "height": 173,
+      "index": 5,
+      "maxDelta": 0,
+      "sha256": "73e22eef71d5ad3945b9b3c9d58dc9458d5b991ee938cf1148e8e82005fe72dc",
+      "width": 257
+    },
+    {
+      "height": 400,
+      "index": 6,
+      "maxDelta": 0,
+      "sha256": "b8a8891a694e6b3162cf4079b8b29b917a1d998cf45d6ee1c82324cbca816811",
+      "width": 640
+    }
+  ],
+  "policy": "gpu-utilization-only-lt35-20261214",
+  "protocol_sha256": "7df21927757bf20122882d1e8e4ad1e30eaf4a360fc073e23e2915515c4f8eef",
+  "renderer_sha256": "3181013007dda0ac27a012a29fe6e801444e56a0784b2010f252ac07b3f3563f",
+  "run": "verify-02",
+  "runner_sha256": "fbe955168e491e2bb039623db1b0b9f3a2229bae7184aacfe76a7aab3e8fa0ee",
+  "status": "PASS",
+  "verification": [
+    {
+      "argument": "--verify-metal",
+      "command_s": 0.20971466600894928,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "294198cef3d65f22ed2ba05a44717fc4f8f314069f73292d20ed883820ad7bc7"
+    },
+    {
+      "argument": "--verify-window",
+      "command_s": 2.302832832909189,
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "f448aa7703b00734b9419c9147d53e82ca2a3459e8ece61d0f4420809b4d1c03"
+    }
+  ],
+  "window": {
+    "backend": "metal",
+    "coalescedRequests": 4,
+    "completedDraws": 29,
+    "edit_to_presentation_ms": {
+      "count": 25,
+      "maximum": 40.70337500888854,
+      "median": 27.242499985732138,
+      "p95_nearest_rank": 40.614291676320136
+    },
+    "peakRSSBytes": 80805888,
+    "render_ms": {
+      "count": 29,
+      "maximum": 2.3385415552183986,
+      "median": 0.9839582489803433,
+      "p95_nearest_rank": 1.1764999944716692
+    },
+    "roundTrip": true,
+    "scale": 1,
+    "scene_sha256": "6f262e142cb2ed692a96a20f1a6d030da6048ec7dba390e81757ff6789216f92",
+    "sizes": [
+      "570x426",
+      "640x420"
+    ]
+  },
+  "windows": [
+    {
+      "percent": [
+        16,
+        7,
+        6,
+        6
+      ],
+      "sha256": "2b92e5f13839b7832e8cefcb96259329c9081e0d1eaaea3235aa2fe2a7550ae8",
+      "status": "CALM"
+    }
+  ]
+}
