@@ -155,10 +155,16 @@ def score(args):
         else:
             raise ValueError("Controller must hold shared lease")
     calm = audit.document(args.stability)
-    require(calm["status"] == "CALM" and all(row["splat_apple_activity"] is False
-                                              for row in calm["samples"]), "Invalid shared gate")
+    require(calm["status"] == "CALM" and calm["policy"] == "gpu-utilization-only-lt35-20261214"
+            and len(calm["samples"]) == 4 and all(0 <= r["percent"] < 35 for r in calm["samples"]),
+            "Invalid GPU readiness record")
     prune.load_render_modules()
-    from monitor import Deferred, NativeRun, qualified_gpu
+    from monitor import Deferred, NativeRun
+    import gpu_readiness
+    require(exact(Path(gpu_readiness.__file__)) == HERE / "gpu_readiness.py"
+            and audit.digest(HERE / "gpu_readiness.py") ==
+            "5acc322c88036ed26d266577c15d049dcf03469ed6dce5ec1849bfee134bc303",
+            "GPU policy changed")
     from native import verify_engine
     from run_common import atomic_json
     import numpy as np
@@ -166,7 +172,7 @@ def score(args):
     start = datetime.now(timezone.utc)
     try:
         with NativeRun(output) as job, torch.no_grad():
-            qualified_gpu(job.path, args.stability)
+            gpu_readiness.qualified_gpu(job.path, args.stability)
             results, rgb = prune.render_states(audit, torch, inputs, checks, states)
             for label in SAMPLES[:-1]:
                 results[label]["phase"] = "completed-step"

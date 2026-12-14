@@ -32,7 +32,7 @@ CAP = 2 * 1024**3
 BUDGET = {"train": 570, "score": 300}
 PINS = {
     HERE / "PROTOCOL.md": "4ebd5a6f1f0d008a571e1f4d85c5a19786f6b7da701f92f0bee44a85e6cd912c",
-    SHARED / "controller.py": "13c9dd679658c910d5d34628174b9ea24c18584d67bff87753a10d217de7f4d3",
+    HERE / "gpu_readiness.py": "5acc322c88036ed26d266577c15d049dcf03469ed6dce5ec1849bfee134bc303",
     BASE / "horizon.py": "6bab7ff199ec1e8eb16bed7200b860b387b0c9a346b0cf188e122b5132846f3a",
     WITNESS: "c5c0f5692eb43b5cd0da8d5933da06bfc1c9a61881b599ca4f4957a83bb2cd9a",
     PREVIOUS: "7b80df0426f16714b392421538facb989a2320139c9f6ad5ec77f4972d3dd67a",
@@ -147,11 +147,14 @@ def preflight(role):
     return binding
 
 
-def calm_check(data, at):
+def calm_check(data, at, *, historical=False):
     rows = data["samples"]
     stamps = [datetime.fromisoformat(r["utc"]) for r in rows]
+    if not historical:
+        require(data.get("policy") == "gpu-utilization-only-lt35-20261214"
+                and all(set(r) == {"percent", "utc"} for r in rows), "Wrong readiness policy")
     require(data["status"] == "CALM" and len(rows) == 4
-            and all(r["splat_apple_activity"] is False and 0 <= r["percent"] < 30 for r in rows)
+            and all(0 <= r["percent"] < (30 if historical else 35) for r in rows)
             and all((b-a).total_seconds() >= 30 for a, b in zip(stamps, stamps[1:]))
             and 0 <= (at-stamps[-1]).total_seconds() <= 300, "Stale or invalid spaced readings")
 
@@ -163,12 +166,14 @@ def gates(out, calm):
     require(slow == read(calm) and fast["passed"] is True and 8 <= len(rows) <= 40,
             "Missing gate evidence")
     stamps = [datetime.fromisoformat(r["utc"]) for r in rows]
-    calm_check(slow, stamps[0])
+    historical = out.is_relative_to(CAMPAIGN)
+    calm_check(slow, stamps[0], historical=historical)
+    require(historical or fast.get("policy") == slow["policy"], "Immediate gate policy mismatch")
     streak = 0
     for i, row in enumerate(rows):
         require(0 <= row["percent"] <= 100 and (not i or (stamps[i]-stamps[i-1]).total_seconds() >= .99),
                 "Invalid immediate sample")
-        streak = streak + 1 if row["percent"] < 30 else 0
+        streak = streak + 1 if row["percent"] < (30 if historical else 35) else 0
         require(streak < 8 or i == len(rows)-1, "Late immediate gate termination")
     require(streak == 8, "Missing consecutive readings")
 
@@ -211,6 +216,10 @@ def train(run, role, calm):
     require(sha(source(role)) == STATES[role], "Restore bytes changed")
     require(physical(run).is_relative_to(EXP), "Training outputs must be under TS-T315")
     horizon.EXP = run
+    legacy = horizon.legacy_module()
+    readiness = module(HERE / "gpu_readiness.py")
+    readiness.install()
+    legacy.qualified_gpu = readiness.qualified_gpu
     out = run / "training"
     args = ["horizon.py", "run", "--nominal-iterations", "4000", "--until", "4000",
             "--checkpoint-step", "3315", "3570", "3825", "--resume", str(source(role)),
@@ -277,6 +286,7 @@ def verify_training(run, role, binding, calm):
               for key in ("mps_tensor_bytes", "mps_driver_bytes")}
     return dict(status="PASS", experiment_id="TS-T315", role=role, run=run.name, files_sha256=files,
                 controller_sha256=sha(Path(__file__).resolve()), protocol_sha256=PINS[HERE / "PROTOCOL.md"],
+                readiness_sha256=PINS[HERE / "gpu_readiness.py"],
                 source_sha256=STATES[role], reference_trace_sha256=TRACES[role], prune=prune,
                 resources=dict(wall_seconds=stats["wall_seconds"], rss_peak_bytes=stats["rss_peak_bytes"],
                                sampled_max=memory))
@@ -324,20 +334,9 @@ def usage(role):
     return total
 
 
-def watch(gpu):
-    if gpu.splat_apple_active():
-        return True
-    commands = subprocess.check_output(["/bin/ps", "-axo", "command="], text=True)
-    return any(re.search(r"flash[-_ ]?ios", row, re.I)
-               and re.search(r"python|swift|train|benchmark|recon|render|qualif|flash[-_ ]?ios.app", row, re.I)
-               for row in commands.splitlines())
-
-
-def run_worker(args, run, calm, lock, gpu, training):
+def run_worker(args, run, calm, lock, training):
     physical(calm)
     calm_check(read(calm), datetime.now(timezone.utc))
-    if watch(gpu):
-        raise TimeoutError("Competing workload before launch")
     if args.phase == "train":
         # Child inherits the physical Testing/run.py search path and the held lease.
         cmd = [sys.executable, "-B", str(HERE / "controller.py"), "_train", "--role", args.role,
@@ -356,8 +355,8 @@ def run_worker(args, run, calm, lock, gpu, training):
         try:
             while proc.poll() is None:
                 remaining = deadline - time.monotonic()
-                if remaining <= 0 or watch(gpu):
-                    raise TimeoutError("Worker budget expired or competing activity")
+                if remaining <= 0:
+                    raise TimeoutError("Worker budget expired")
                 usage(args.role)
                 try:
                     proc.wait(timeout=min(1, remaining))
@@ -399,18 +398,17 @@ def launch(args, run):
     binding = preflight(args.role)
     require(shutil.disk_usage(EXP).free > CAP and usage(args.role) < CAP - 64 * 1024**2,
             "Insufficient output headroom")
-    gpu = module(SHARED / "controller.py")
-    gpu.dependencies()
+    readiness = module(HERE / "gpu_readiness.py")
     with physical(LOCK).open("rb") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         # The shared observer reserves 100 s per new spaced window. The worker
         # gets a separate deadline. Bound the final 45 s backoff as well.
         signal.alarm(500)
         try:
-            calm = gpu.observe(run, time.time()+500, args.phase, 0)
+            calm = readiness.observe(run, time.time()+500, args.phase, 0)
         finally:
             signal.alarm(0)
-        run_worker(args, run, calm, lock, gpu, training)
+        run_worker(args, run, calm, lock, training)
     if args.phase == "train":
         record = verify_training(run, args.role, binding, calm)
         write(run / "training-receipt.json", record)

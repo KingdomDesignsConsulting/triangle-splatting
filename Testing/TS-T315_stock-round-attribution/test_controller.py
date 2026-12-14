@@ -53,12 +53,41 @@ class Checks(unittest.TestCase):
 
     def test_stale(self):
         now = datetime.now(timezone.utc)
-        rows = [{"utc": (now-timedelta(seconds=i)).isoformat(), "percent": 20, "splat_apple_activity": False}
+        rows = [{"utc": (now-timedelta(seconds=i)).isoformat(), "percent": 20}
                 for i in [91, 61, 31, 1]]
-        calm = {"status": "CALM", "samples": rows}
+        calm = {"status": "CALM", "samples": rows, "policy": "gpu-utilization-only-lt35-20261214"}
         c.calm_check(calm, now)
         with self.assertRaises(ValueError):
             c.calm_check(calm, now+timedelta(seconds=301))
+
+    def test_gpu_only(self):
+        readiness = c.module(c.HERE / "gpu_readiness.py")
+        now = datetime.now(timezone.utc)
+        rows = [{"utc": (now-timedelta(seconds=i)).isoformat(), "percent": 34}
+                for i in [91, 61, 31, 1]]
+        data = dict(samples=rows, status="CALM", policy=readiness.POLICY)
+        c.calm_check(data, now)
+        for bad in (data | {"policy": "unknown"}, data | {"samples": rows[:3]},
+                    data | {"samples": [*rows[:3], rows[-1] | {"percent": 35}]}):
+            with self.assertRaises(ValueError):
+                c.calm_check(bad, now)
+
+    def test_live_gate_receipt(self):
+        now = datetime.now(timezone.utc)
+        policy = c.module(c.HERE / "gpu_readiness.py").POLICY
+        slow = self.run / "gpu_slow_gate.json"
+        c.write(slow, dict(policy=policy, status="CALM", samples=[
+            dict(utc=(now-timedelta(seconds=n)).isoformat(), percent=34) for n in [91, 61, 31, 1]]))
+        c.write(self.run / "completion.json", dict(status="PASSED"))
+        fast = self.run / "gpu_gate.json"
+        rows = [dict(utc=(now+timedelta(seconds=n)).isoformat(), percent=34) for n in range(8)]
+        data = dict(policy=policy, passed=True, samples=rows)
+        c.write(fast, data)
+        c.gates(self.run, slow)
+        rows[-1]["percent"] = 35
+        fast.write_text(json.dumps(data))
+        with self.assertRaises(ValueError):
+            c.gates(self.run, slow)
 
     def test_gate_and_trace(self):
         for role in c.STATES:
@@ -106,8 +135,21 @@ def rehearsal():
     (run / "cache").mkdir()
     calm = run / "unused.json"
     c.write(calm, {})
-    legacy = c.module(c.BASE / "horizon.py").legacy_module()
-    with patch.object(legacy, "qualified_gpu", stop):
+    original = c.module
+    def controlled_loader(path):
+        obj = original(path)
+        if path == c.BASE / "horizon.py":
+            successor = obj.successor_main
+            def runner(legacy, nominal):
+                fn = successor(legacy, nominal)
+                import monitor
+                if fn.__globals__["qualified_gpu"] is not monitor.qualified_gpu:
+                    raise AssertionError("Trainer did not import the updated gate")
+                fn.__globals__["qualified_gpu"] = stop
+                return fn
+            obj.successor_main = runner
+        return obj
+    with patch.object(c, "module", controlled_loader):
         try:
             c.train(run, role, calm)
         except Boundary:
