@@ -1,6 +1,6 @@
 # Triangle Splatting roadmap and execution plan
 
-Updated December 13, 2026 Pacific. The original execution baseline was [`024013c`](https://github.com/KingdomDesignsConsulting/triangle-splatting/commit/024013ca055bda56fcd74ab2fb663f2dcea23308) on `experiment/ts-t301-backward-isolation`. Start the ready work in the current session. GPU access and observed results determine when dependent work can start. The architecture handoff sets the priorities. The constitution and succession protocol govern experimentation, publication and promotion. [Project constitution](01-PROJECT-CONSTITUTION.md) · [Succession protocol](05-CONTEXT-CONTINUITY-PROTOCOL.md)
+Updated December 13, 2026 Pacific. The original execution baseline was [`024013c`](https://github.com/KingdomDesignsConsulting/triangle-splatting/commit/024013ca055bda56fcd74ab2fb663f2dcea23308) on `experiment/ts-t301-backward-isolation`. Start the ready work in the current session. GPU access and observed results determine when dependent work can start. The architecture handoff sets the priorities. The constitution and succession protocol govern experimentation, publication and promotion. [Project constitution](../01-PROJECT-CONSTITUTION.md) · [Succession protocol](../05-CONTEXT-CONTINUITY-PROTOCOL.md)
 
 ## Current decisions
 
@@ -10,7 +10,7 @@ Updated December 13, 2026 Pacific. The original execution baseline was [`024013c
 
 ## Completion of previously established goals
 
-Each engineering goal has five milestones worth 20 percentage points each. The score counts completed evidence milestones. The milestones vary in effort and calendar time. A bounded result earns credit for that exact scope. The earlier goals and their rationale are preserved in the [historical roadmap](04-ADAPTIVE-PHASES-ROADMAP.md).
+Each engineering goal has five milestones worth 20 percentage points each. The score counts completed evidence milestones. The milestones vary in effort and calendar time. A bounded result earns credit for that exact scope. The earlier goals and their rationale are preserved in the [historical roadmap](../04-ADAPTIVE-PHASES-ROADMAP.md).
 
 | Previous goal | Complete | Milestones with evidence | Milestones still to earn |
 |---|---:|---|---|
@@ -23,7 +23,7 @@ Each engineering goal has five milestones worth 20 percentage points each. The s
 | Adaptive triangle allocation and better quality per triangle | **40%** | 1. Bounded contributor attribution tooling. 2. Bounded independent child insertion and depth ordering. | 3. Train-time candidate through a structural event. 4. Equal-population or equal-compute quality/resource win with matched controls. 5. Reproduced gain on additional scenes with a release decision. |
 | Generalization across scenes | **20%** | 1. A pinned Bonsai benchmark and split with measurable development and final evaluation scope. | 2. Frozen splits and baselines on at least two additional scenes. 3. Cross-scene inference parity and memory stability. 4. Cross-scene training and resume qualification through structural events. 5. Independent confirmation of quality and resource claims at the stated scope. |
 
-The earlier work spans different backends and workloads. Keep the receipt attached to each claim when changing qualification scope. [Technical evidence](02-CURRENT-TECHNICAL-STATE.md) · [Private SIMD forward benchmark](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/81e09cfeef8be125765aec55c34edce5ff1ae27b/docs/METAL_SIMD_QUALIFICATION_2026-12-07.md) · [TS-T303 training confirmation](16-2026-12-10_TS-T303_CONFIRMATION_RESULTS.md) · [TS-T305 training confirmation](18-2026-12-10_TS-T305_LONGER_WINDOW_RESULTS.md) · [TS-T307 and TS-T309 outcomes](22-2026-12-11_4K_TO_6K_OVERNIGHT_CLOSEOUT.md)
+The earlier work spans different backends and workloads. Keep the receipt attached to each claim when changing qualification scope. [Technical evidence](../02-CURRENT-TECHNICAL-STATE.md) · [Private SIMD forward benchmark](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/81e09cfeef8be125765aec55c34edce5ff1ae27b/docs/METAL_SIMD_QUALIFICATION_2026-12-07.md) · [TS-T303 training confirmation](16-2026-12-10_TS-T303_CONFIRMATION_RESULTS.md) · [TS-T305 training confirmation](18-2026-12-10_TS-T305_LONGER_WINDOW_RESULTS.md) · [TS-T307 and TS-T309 outcomes](22-2026-12-11_4K_TO_6K_OVERNIGHT_CLOSEOUT.md)
 
 ### Historical frame-rate targets
 
@@ -101,4 +101,4 @@ Use one shared GPU window at a time. Preserve the four spaced samples where requ
 
 Check the host register because TS-T312 through TS-T314 are already reserved. Use disjoint registered worktrees and fresh run directories. Record exact commands, digests, quality/performance/resource evidence, publication state and the next decision. Keep raw private outputs within the physical checkout.
 
-[First runnable work package](STARTUP-PROMPT.md#first-work-packages) · [TS-T309 timing and gate receipts](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/81e09cfeef8be125765aec55c34edce5ff1ae27b/Testing/TS-T310_6k-continuation-protocol/overnight-decision.json)
+[First runnable work package](../STARTUP-PROMPT.md#first-work-packages) · [TS-T309 timing and gate receipts](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/81e09cfeef8be125765aec55c34edce5ff1ae27b/Testing/TS-T310_6k-continuation-protocol/overnight-decision.json)

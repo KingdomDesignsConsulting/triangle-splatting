@@ -1,6 +1,6 @@
 # Adaptive phases roadmap
 
-Reviewed December 13, 2026 Pacific. The [execution roadmap](25-2026-12-11_TRIANGLE_SPLATTING_ROADMAP_AND_EXECUTION.md) preserves the measured milestones, roles and gates. The [technical state](02-CURRENT-TECHNICAL-STATE.md) and [campaign checkpoint](26-2026-12-11_TRIANGLE_SPLATTING_CAMPAIGN_CHECKPOINT.md) govern current priorities.
+Reviewed December 13, 2026 Pacific. The [execution roadmap](checkpoints/25-2026-12-11_TRIANGLE_SPLATTING_ROADMAP_AND_EXECUTION.md) preserves the measured milestones, roles and gates. The [technical state](02-CURRENT-TECHNICAL-STATE.md) and [campaign checkpoint](checkpoints/26-2026-12-11_TRIANGLE_SPLATTING_CAMPAIGN_CHECKPOINT.md) govern current priorities.
 
 | Track | Next evidence | Decision gate |
 |---|---|---|
