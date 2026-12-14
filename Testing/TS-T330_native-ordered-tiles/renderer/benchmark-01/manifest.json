@@ -1,0 +1,51 @@
+{
+  "commands": [
+    [
+      "$DEVELOPER/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-swift-version",
+      "5",
+      "-target",
+      "arm64-apple-macosx14",
+      "-sdk",
+      "$DEVELOPER/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
+      "-module-cache-path",
+      "$ROOT/Testing/TS-T330_native-ordered-tiles/renderer/benchmark-01/cache",
+      "-O",
+      "-whole-module-optimization",
+      "-I",
+      "$ROOT/Testing/TS-T330_native-ordered-tiles/renderer/modules-01",
+      "$ROOT/Testing/TS-T330_native-ordered-tiles/profile/main.swift",
+      "$ROOT/Testing/TS-T330_native-ordered-tiles/renderer/modules-01/TriangleKit.o",
+      "$ROOT/Testing/TS-T330_native-ordered-tiles/renderer/modules-01/TriangleMetal.o",
+      "-o",
+      "$ROOT/Testing/TS-T330_native-ordered-tiles/renderer/benchmark-01/render330"
+    ]
+  ],
+  "elapsed_s": 3.513029082911089,
+  "experiment_id": "TS-T330",
+  "files": {
+    "command-01.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "render330": "4516c47973115d3c950010769496b3f8917c6901adc0253e18d3b36b286b164f"
+  },
+  "source": {
+    "Testing/TS-T330_native-ordered-tiles/renderer/TiledRenderer.swift": "e152231a7f4cd92033c288594c4a108b735ac371cb933a6f8b6845e22129511b",
+    "Testing/run.py": "782eb15c154b9e1da302fbd87a134e2360ffdf43e2f87a22eaf0a1f28ae7da78",
+    "Testing/worktrees/overnight-4k-to-6k-20261211/Testing/TS-T328_native-viewer/Sources/TriangleKit/CPU.swift": "102821aac57d59f1c4ac851069a707ad14dbe77086389d11840e7e1f43322601",
+    "Testing/worktrees/overnight-4k-to-6k-20261211/Testing/TS-T328_native-viewer/Sources/TriangleKit/Demo.swift": "b0f58a5d146ff2e157466a828f18cd81b5773534ee993960d43620faef94a930",
+    "Testing/worktrees/overnight-4k-to-6k-20261211/Testing/TS-T328_native-viewer/Sources/TriangleKit/Scene.swift": "c668095b406588b6aff72834c832b851db01dc2b30594c26f584e461f0f422fd",
+    "Testing/worktrees/overnight-4k-to-6k-20261211/Testing/TS-T328_native-viewer/Sources/TriangleMetal/MetalRenderer.swift": "3181013007dda0ac27a012a29fe6e801444e56a0784b2010f252ac07b3f3563f",
+    "Testing/worktrees/overnight-4k-to-6k-20261211/Testing/TS-T329_native-monitor/viewer.sha256": "63245f49cda878b06a3c1e9717de1898013c97cdca0c4cca5bf0963032d7a0f2",
+    "Testing/worktrees/overnight-4k-to-6k-20261211/Testing/TS-T330_native-ordered-tiles/PROTOCOL.md": "a7e28bc22065f6475952865fbb5bab0a0d31de626ddfc9a553e6b654b224abe6",
+    "benchmark": "a38c8cb5e12848af64cfccd8ae39c94fd4614e9a3cb32ad610c9154021dc3cbc",
+    "build330.py": "d9b91f53a2ea467299c7c66b307793e8dfdac9fe592f00d39ff6c6753a5b2b12",
+    "inputs330.py": "822a4ff2748aa120cf19a2d18215f34b6b1327b33a4a3a87cc234b282e4031a9",
+    "modules": "6cbc894dbfb7f9653120da2731dd18cb06adfcc9bff99ebe9f2a12b07e452adb"
+  },
+  "tools": {
+    "SDKSettings.json": "82165b15ee21419d4cffaba8895797391b908ac9499ba70f561f3e1bd16758d6",
+    "ld": "7f7041b1bb30e5e6a815a55edf374065d5c82e1ab93f84d5b6ed5656ded24bcf",
+    "metal": "b5a27d6aa4f412e7e1a15ee8a6da1f0c02f5fad66203398ac0368cc580c4cc0a",
+    "swift-frontend": "448457da9a8a56741f2c8c4b8931e85b7377fc009c16918cd8ac1a8a3210ea1f",
+    "swiftc": "448457da9a8a56741f2c8c4b8931e85b7377fc009c16918cd8ac1a8a3210ea1f"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "controller": "COMPLETED",
+  "controller_sha256": "d819525d5651f3e7ae1f8ffb73cf9236aad3e0f68008fe254fdef15684f8023b",
+  "cpu_exact": 30,
+  "experiment_id": "TS-T330",
+  "frames": 1248,
+  "immediate": [
+    0,
+    0,
+    0,
+    0,
+    7,
+    0,
+    0,
+    0
+  ],
+  "inputs_sha256": "2630a4da0caf3d226cab8a0465f172e3a87bb39817caa43be947db3af7781e5c",
+  "parity": 35,
+  "preparation_sha256": "b3d80955102b04549446bcb2fd60c3daaf259fea3c5415125a728cbf4186e831",
+  "raw_sha256": "c10c1264ed414b783a8407df255edf51d238151162c60f2cb1d1899ec9329a9e",
+  "review_scripts": {
+    "freeze.py": "3d4249488db094f56cddfb9239ad5120cbfcf172779d953edff85b95dcecf8f9",
+    "review.py": "69e9c168e46e75cec6b2bcda75eaa3352792caa02c0e53942354a097f66f077b",
+    "stats.py": "46cfd23ce86ce43c641fc869f64390b647327cc14e5ecc722bc1aaa1c6bbb2ea",
+    "verify.py": "c8cd0f47d32ae2f54683be106eae0bf9db985787993727e3664446dccb25ad36"
+  },
+  "run": "parity-01",
+  "slow": [
+    13,
+    17,
+    0,
+    0
+  ],
+  "status": "PASS",
+  "windows": {
+    "100": {
+      "arms": [
+        {
+          "max_driver": 1507328,
+          "max_rss": 31719424,
+          "median": 2.338125,
+          "n": 100,
+          "p95": 3.0424767499999996,
+          "within_ms": {
+            "16.67": 100,
+            "33.33": 100,
+            "50": 100
+          }
+        },
+        {
+          "max_driver": 1507328,
+          "max_rss": 30736384,
+          "median": 0.40475000000000005,
+          "n": 100,
+          "p95": 0.6376955,
+          "within_ms": {
+            "16.67": 100,
+            "33.33": 100,
+            "50": 100
+          }
+        },
+        {
+          "max_driver": 1507328,
+          "max_rss": 30736384,
+          "median": 0.408104,
+          "n": 100,
+          "p95": 0.6662035500000001,
+          "within_ms": {
+            "16.67": 100,
+            "33.33": 100,
+            "50": 100
+          }
+        },
+        {
+          "max_driver": 1507328,
+          "max_rss": 30752768,
+          "median": 2.2714999999999996,
+          "n": 100,
+          "p95": 2.9215204999999997,
+          "within_ms": {
+            "16.67": 100,
+            "33.33": 100,
+            "50": 100
+          }
+        }
+      ],
+      "dense_spread_ms": 0.06662500000000016,
+      "pairs": [
+        {
+          "checks": {
+            "beyond_spread": true,
+            "max_driver_dense1": true,
+            "max_driver_paired": true,
+            "max_rss_dense1": true,
+            "max_rss_paired": true,
+            "median_gain": true,
+            "p95": true
+          },
+          "gain_ms": 1.9333749999999998,
+          "gain_pct": 82.68912055600107,
+          "growth": {
+            "max_driver_dense1": 0,
+            "max_driver_paired": 0,
+            "max_rss_dense1": -983040,
+            "max_rss_paired": -983040
+          },
+          "p95_ratio": 0.20959749322653,
+          "passed": true
+        },
+        {
+          "checks": {
+            "beyond_spread": true,
+            "max_driver_dense1": true,
+            "max_driver_paired": true,
+            "max_rss_dense1": true,
+            "max_rss_paired": true,
+            "median_gain": true,
+            "p95": true
+          },
+          "gain_ms": 1.8633959999999996,
+          "gain_pct": 82.03372220999339,
+          "growth": {
+            "max_driver_dense1": 0,
+            "max_driver_paired": 0,
+            "max_rss_dense1": -983040,
+            "max_rss_paired": -16384
+          },
+          "p95_ratio": 0.22803315944556957,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    "300": {
+      "arms": [
+        {
+          "max_driver": 1507328,
+          "max_rss": 31719424,
+          "median": 2.3325625,
+          "n": 300,
+          "p95": 3.08572675,
+          "within_ms": {
+            "16.67": 300,
+            "33.33": 300,
+            "50": 300
+          }
+        },
+        {
+          "max_driver": 1507328,
+          "max_rss": 30736384,
+          "median": 0.396104,
+          "n": 300,
+          "p95": 0.61708575,
+          "within_ms": {
+            "16.67": 300,
+            "33.33": 300,
+            "50": 300
+          }
+        },
+        {
+          "max_driver": 1507328,
+          "max_rss": 30752768,
+          "median": 0.40624950000000004,
+          "n": 300,
+          "p95": 0.7228999999999999,
+          "within_ms": {
+            "16.67": 300,
+            "33.33": 300,
+            "50": 300
+          }
+        },
+        {
+          "max_driver": 1507328,
+          "max_rss": 30801920,
+          "median": 2.287167,
+          "n": 300,
+          "p95": 3.0526944000000005,
+          "within_ms": {
+            "16.67": 300,
+            "33.33": 300,
+            "50": 300
+          }
+        }
+      ],
+      "dense_spread_ms": 0.0453954999999997,
+      "pairs": [
+        {
+          "checks": {
+            "beyond_spread": true,
+            "max_driver_dense1": true,
+            "max_driver_paired": true,
+            "max_rss_dense1": true,
+            "max_rss_paired": true,
+            "median_gain": true,
+            "p95": true
+          },
+          "gain_ms": 1.9364584999999999,
+          "gain_pct": 83.01850432732242,
+          "growth": {
+            "max_driver_dense1": 0,
+            "max_driver_paired": 0,
+            "max_rss_dense1": -983040,
+            "max_rss_paired": -983040
+          },
+          "p95_ratio": 0.1999806852632042,
+          "passed": true
+        },
+        {
+          "checks": {
+            "beyond_spread": true,
+            "max_driver_dense1": true,
+            "max_driver_paired": true,
+            "max_rss_dense1": true,
+            "max_rss_paired": true,
+            "median_gain": true,
+            "p95": true
+          },
+          "gain_ms": 1.8809175000000002,
+          "gain_pct": 82.2378733166402,
+          "growth": {
+            "max_driver_dense1": 0,
+            "max_driver_paired": 0,
+            "max_rss_dense1": -966656,
+            "max_rss_paired": -49152
+          },
+          "p95_ratio": 0.23680719563674626,
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  }
+}

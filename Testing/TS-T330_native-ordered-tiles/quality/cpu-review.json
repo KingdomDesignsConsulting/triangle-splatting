@@ -1,0 +1,26 @@
+{
+  "baseline_sha256": "63245f49cda878b06a3c1e9717de1898013c97cdca0c4cca5bf0963032d7a0f2",
+  "binary_sha256": "4516c47973115d3c950010769496b3f8917c6901adc0253e18d3b36b286b164f",
+  "build_sha256": {
+    "benchmark": "2b00233442733a60beef4f7f4cf5c399972c244d31d714e821ef8a54ec5b77ff",
+    "modules": "6cbc894dbfb7f9653120da2731dd18cb06adfcc9bff99ebe9f2a12b07e452adb",
+    "test": "e0555f0632ec2dd673008959f4f3cade74c94357652e91e89c8d66a3eb0fe9c8"
+  },
+  "cpu_sha256": "f26a8d986be98843f87f51e3b869d379123cb9c0cdc2a69c2250ed0bd1ee25f3",
+  "list_tests": {
+    "checks": 62,
+    "expectedMemberships": 1429171,
+    "seed": 330,
+    "status": "PASS"
+  },
+  "rows": 35,
+  "sparse_640_references": [
+    1120,
+    1030,
+    907,
+    905,
+    1024,
+    1047
+  ],
+  "status": "PASS"
+}
