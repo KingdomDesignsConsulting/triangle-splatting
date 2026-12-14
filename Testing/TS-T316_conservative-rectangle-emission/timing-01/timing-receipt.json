@@ -1,0 +1,243 @@
+{
+  "experiment_id": "TS-T316",
+  "policy": "gpu-utilization-only-lt35-20261214",
+  "runner_sha256": "9bc053641f472a36ac4d0f187039efbef7c1548208636adea92e041bea77cfe6",
+  "candidate_sha256": "aab409687a72a9baab93f9981a81950ab41c38c57306f07e77c21b378b8d6772",
+  "phase": "timing",
+  "run": "timing-01",
+  "status": "PASS",
+  "thermal_before": {
+    "status": 0,
+    "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+  },
+  "thermal_after": {
+    "status": 0,
+    "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+  },
+  "parity_sha256": "7a411735b212b1605d9ec0e7f449f6db5a2f15b3646cb4ec3dfc3afa77e1908c",
+  "gates": {
+    "gpu_slow_gate.json": "95d9dd8fd51e6be0da6a56e59fdad167eb2db70f690cb449a06f16f47f0e712d",
+    "gpu_gate.json": "a8c9c09594c69ff387acff63b5ce2ecaf7fc27b876ab6822a97a6da772f05890"
+  },
+  "summary_sha256": "117ecae69ab7017ecdc28657795d9b094e7249aa22e9f6fd1eee775884dc4a9a",
+  "controller_result_sha256": "d392c89a8e72994d0f29c281c5cc71d1ef61b8637054c83f8543a5e3c9f8da39",
+  "gate_samples": {
+    "gpu_slow_gate.json": [
+      5,
+      23,
+      18,
+      24
+    ],
+    "gpu_gate.json": [
+      15,
+      21,
+      22,
+      26,
+      16,
+      33,
+      22,
+      17
+    ]
+  },
+  "cameras": {
+    "DSCF5811": {
+      "simd_spread_ms": 1.0852505220100284,
+      "paired_blocks": [
+        {
+          "order": [
+            "simd",
+            "rectangle"
+          ],
+          "simd": {
+            "median_ms": 59.42543753189966,
+            "p95_ms": 61.65569191216491,
+            "peak": {
+              "rss_bytes": 567083008,
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 93779968
+            }
+          },
+          "rectangle": {
+            "median_ms": 48.32547949627042,
+            "p95_ms": 50.42417293298058,
+            "peak": {
+              "rss_bytes": 573194240,
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 93779968
+            }
+          },
+          "median_reduction_pct": 18.678799007025855,
+          "p95_reduction_pct": 18.216515995286898,
+          "peak_delta": {
+            "rss_bytes": 6111232,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        },
+        {
+          "order": [
+            "rectangle",
+            "simd"
+          ],
+          "rectangle": {
+            "median_ms": 49.207978998310864,
+            "p95_ms": 50.98605423117988,
+            "peak": {
+              "rss_bytes": 573423616,
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 93779968
+            }
+          },
+          "simd": {
+            "median_ms": 58.34018700988963,
+            "p95_ms": 60.894674726296216,
+            "peak": {
+              "rss_bytes": 573538304,
+              "driver_bytes": 1140670464,
+              "tensor_bytes": 93779968
+            }
+          },
+          "median_reduction_pct": 15.653374594138183,
+          "p95_reduction_pct": 16.27173564790796,
+          "peak_delta": {
+            "rss_bytes": -114688,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        }
+      ],
+      "diagnostic_medians_ms": {
+        "simd": {
+          "build_bbox_count_gpu_ms": 5.1582499872893095,
+          "fill_gpu_ms": 6.647750036790967,
+          "build_counts_readback_ms": 5.372958,
+          "build_prefix_stats_ms": 0.029917,
+          "build_total_ms": 5.600042,
+          "wrapper_build_ms": 12.735167052596807,
+          "original_raster_gpu_ms": 10.891458368860185
+        },
+        "rectangle": {
+          "build_bbox_count_gpu_ms": 0.29954162891954184,
+          "fill_gpu_ms": 0.6143749924376607,
+          "build_counts_readback_ms": 0.512875,
+          "build_prefix_stats_ms": 0.025375,
+          "build_total_ms": 1.863,
+          "wrapper_build_ms": 1.8694999162107706,
+          "original_raster_gpu_ms": 10.5232500936836
+        }
+      }
+    },
+    "DSCF5634": {
+      "simd_spread_ms": 4.108812601771206,
+      "paired_blocks": [
+        {
+          "order": [
+            "simd",
+            "rectangle"
+          ],
+          "simd": {
+            "median_ms": 67.51052098115906,
+            "p95_ms": 70.79998716362752,
+            "peak": {
+              "rss_bytes": 583614464,
+              "driver_bytes": 1141768192,
+              "tensor_bytes": 93779968
+            }
+          },
+          "rectangle": {
+            "median_ms": 53.54556249221787,
+            "p95_ms": 55.5935506534297,
+            "peak": {
+              "rss_bytes": 590315520,
+              "driver_bytes": 1141768192,
+              "tensor_bytes": 93779968
+            }
+          },
+          "median_reduction_pct": 20.685603200778964,
+          "p95_reduction_pct": 21.478021563837103,
+          "peak_delta": {
+            "rss_bytes": 6701056,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        },
+        {
+          "order": [
+            "rectangle",
+            "simd"
+          ],
+          "rectangle": {
+            "median_ms": 53.71450004167855,
+            "p95_ms": 55.10187346371822,
+            "peak": {
+              "rss_bytes": 590462976,
+              "driver_bytes": 1141768192,
+              "tensor_bytes": 93779968
+            }
+          },
+          "simd": {
+            "median_ms": 71.61933358293027,
+            "p95_ms": 85.01852502813563,
+            "peak": {
+              "rss_bytes": 592232448,
+              "driver_bytes": 1141768192,
+              "tensor_bytes": 93779968
+            }
+          },
+          "median_reduction_pct": 25.000000203184175,
+          "p95_reduction_pct": 35.18839165289792,
+          "peak_delta": {
+            "rss_bytes": -1769472,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        }
+      ],
+      "diagnostic_medians_ms": {
+        "simd": {
+          "build_bbox_count_gpu_ms": 6.8558750208467245,
+          "fill_gpu_ms": 9.841916617006063,
+          "build_counts_readback_ms": 7.029166,
+          "build_prefix_stats_ms": 0.03,
+          "build_total_ms": 7.587708,
+          "wrapper_build_ms": 17.60783395729959,
+          "original_raster_gpu_ms": 15.374124981462955
+        },
+        "rectangle": {
+          "build_bbox_count_gpu_ms": 0.37575000897049904,
+          "fill_gpu_ms": 0.6829167250543833,
+          "build_counts_readback_ms": 0.586292,
+          "build_prefix_stats_ms": 0.027,
+          "build_total_ms": 2.151333,
+          "wrapper_build_ms": 2.1597499726340175,
+          "original_raster_gpu_ms": 15.581250074319541
+        }
+      }
+    }
+  },
+  "scope": "Private bounded two-camera full-forward comparison. Five warmups then 20 plain synchronized draws per arm per block. Separate three-draw profiled diagnostics. No training performance or release claim."
+}

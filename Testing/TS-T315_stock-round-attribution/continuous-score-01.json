@@ -1,0 +1,240 @@
+{
+  "policy": "gpu-utilization-only-lt35-20261214",
+  "status": "PASS",
+  "experiment_id": "TS-T315",
+  "role": "continuous",
+  "score_run": "continuous-score-01",
+  "training_run": "continuous-train-02",
+  "evaluation_sha256": "76f1d4655d83358c5bb3c0275958800094c9865fb6448e9511f09bff2d98b961",
+  "training_receipt_sha256": "8a6b72fd5e75a9ff3e5e4f66a320e540992c951d3970853d488922426c095d8e",
+  "rgb_sha256": "452d23d29100e4b314c196497c84c580a96e0b1ae582ba5c721e39fcc027dab6",
+  "evaluator_sha256": "eaccf9b55112eb55ccf84801c07f506e62df6ef9a74757ffe91332b37d82d089",
+  "verifier_sha256": "58244a75f6f62cf4030675ddb0d6df96a59ad8afb72e26c47fb111c0ab2c44ba",
+  "scope": "CPU readback of seven states, twelve development cameras, 2448 metric deltas and 360 signed tile contributions. No rerender or training qualification.",
+  "gates": {
+    "spaced_percent": [
+      22,
+      20,
+      21,
+      16
+    ],
+    "immediate_percent": [
+      15,
+      23,
+      11,
+      19,
+      18,
+      19,
+      20,
+      20
+    ]
+  },
+  "pre_prune_miss": true,
+  "primary": {
+    "first_miss": "3315",
+    "missed_samples": [
+      "3315",
+      "3570",
+      "3825",
+      "pre_4000"
+    ],
+    "recoveries": [],
+    "endpoint_reproduced": true
+  },
+  "max_reference_error": 0.0,
+  "summary": {
+    "3061": {
+      "delta_db": -0.2392288455109295,
+      "mean_delta_db": -0.08068484259851487,
+      "mean_detail_reduction_pct": -0.3867196828502858,
+      "mean_fine_reduction_pct": -0.7678448392860231,
+      "worst_camera": "DSCF5776.JPG",
+      "worst_delta_db": -1.2032165063388014,
+      "peak_tile": [
+        260,
+        416,
+        390,
+        520
+      ],
+      "adjacent_delta_db": -0.2392288455109295
+    },
+    "3315": {
+      "delta_db": -0.31205859857949747,
+      "mean_delta_db": 0.284797078548866,
+      "mean_detail_reduction_pct": 3.0664678489441726,
+      "mean_fine_reduction_pct": 2.229198634233311,
+      "worst_camera": "DSCF5802.JPG",
+      "worst_delta_db": -0.6533694410711739,
+      "peak_tile": [
+        260,
+        416,
+        390,
+        520
+      ],
+      "adjacent_delta_db": -0.07282975306856798
+    },
+    "3570": {
+      "delta_db": -0.6604816679963079,
+      "mean_delta_db": 0.36478874361301994,
+      "mean_detail_reduction_pct": 3.622833643013506,
+      "mean_fine_reduction_pct": 4.0739936960566245,
+      "worst_camera": "DSCF5566.JPG",
+      "worst_delta_db": -0.6604816679963079,
+      "peak_tile": [
+        260,
+        312,
+        390,
+        416
+      ],
+      "adjacent_delta_db": -0.34842306941681045
+    },
+    "3825": {
+      "delta_db": -0.6594034396015118,
+      "mean_delta_db": 0.48281085779714533,
+      "mean_detail_reduction_pct": 4.712158968675868,
+      "mean_fine_reduction_pct": 5.570139388162162,
+      "worst_camera": "DSCF5566.JPG",
+      "worst_delta_db": -0.6594034396015118,
+      "peak_tile": [
+        260,
+        312,
+        390,
+        416
+      ],
+      "adjacent_delta_db": 0.0010782283947960991
+    },
+    "pre_4000": {
+      "delta_db": -0.5060107492135479,
+      "mean_delta_db": 0.4120674747451716,
+      "mean_detail_reduction_pct": 3.932594788121038,
+      "mean_fine_reduction_pct": 4.313621819459076,
+      "worst_camera": "DSCF5566.JPG",
+      "worst_delta_db": -0.5060107492135479,
+      "peak_tile": [
+        260,
+        312,
+        390,
+        416
+      ],
+      "adjacent_delta_db": 0.15339269038796388
+    },
+    "post_4000": {
+      "delta_db": -0.5094264296682525,
+      "mean_delta_db": 0.4091070503383489,
+      "mean_detail_reduction_pct": 3.8697204287240985,
+      "mean_fine_reduction_pct": 4.332498958417841,
+      "worst_camera": "DSCF5566.JPG",
+      "worst_delta_db": -0.5094264296682525,
+      "peak_tile": [
+        260,
+        312,
+        390,
+        416
+      ],
+      "adjacent_delta_db": -0.0034156804547045283
+    }
+  },
+  "observations": {
+    "DSCF5566.JPG": {
+      "first_miss": "3315",
+      "missed_samples": [
+        "3315",
+        "3570",
+        "3825",
+        "pre_4000"
+      ],
+      "recoveries": [],
+      "endpoint_reproduced": true
+    },
+    "DSCF5592.JPG": {
+      "first_miss": null,
+      "missed_samples": [],
+      "recoveries": [],
+      "endpoint_reproduced": false
+    },
+    "DSCF5618.JPG": {
+      "first_miss": null,
+      "missed_samples": [],
+      "recoveries": [],
+      "endpoint_reproduced": false
+    },
+    "DSCF5644.JPG": {
+      "first_miss": "3061",
+      "missed_samples": [
+        "3061",
+        "3315"
+      ],
+      "recoveries": [
+        "3570"
+      ],
+      "endpoint_reproduced": false
+    },
+    "DSCF5671.JPG": {
+      "first_miss": null,
+      "missed_samples": [],
+      "recoveries": [],
+      "endpoint_reproduced": false
+    },
+    "DSCF5697.JPG": {
+      "first_miss": "3061",
+      "missed_samples": [
+        "3061"
+      ],
+      "recoveries": [
+        "3315"
+      ],
+      "endpoint_reproduced": false
+    },
+    "DSCF5723.JPG": {
+      "first_miss": null,
+      "missed_samples": [],
+      "recoveries": [],
+      "endpoint_reproduced": false
+    },
+    "DSCF5750.JPG": {
+      "first_miss": null,
+      "missed_samples": [],
+      "recoveries": [],
+      "endpoint_reproduced": false
+    },
+    "DSCF5776.JPG": {
+      "first_miss": "3061",
+      "missed_samples": [
+        "3061"
+      ],
+      "recoveries": [
+        "3315"
+      ],
+      "endpoint_reproduced": false
+    },
+    "DSCF5802.JPG": {
+      "first_miss": "3061",
+      "missed_samples": [
+        "3061",
+        "3315"
+      ],
+      "recoveries": [
+        "3570"
+      ],
+      "endpoint_reproduced": false
+    },
+    "DSCF5828.JPG": {
+      "first_miss": "3061",
+      "missed_samples": [
+        "3061",
+        "3570"
+      ],
+      "recoveries": [
+        "3315",
+        "3825"
+      ],
+      "endpoint_reproduced": false
+    },
+    "DSCF5856.JPG": {
+      "first_miss": null,
+      "missed_samples": [],
+      "recoveries": [],
+      "endpoint_reproduced": false
+    }
+  }
+}

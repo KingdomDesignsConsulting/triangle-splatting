@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "experiment_id": "TS-T315",
+  "role": "continuous",
+  "run": "continuous-train-02",
+  "files_sha256": {
+    "completion.json": "e90c503a3e8e18695b955d0d25d58a234a6d939df16cfe15f960a3b6f35ffbfb",
+    "gpu_gate.json": "cf2811b17de76826ba1790b6a2c61d86b036134eae28b07c025edc00574455f0",
+    "gpu_slow_gate.json": "6a7eda4e1411363aeab9fa28f3601288f1c955ea42eba65ccf92bf4584d8829a",
+    "loader.json": "bd66104b088e860528c384291fb0e655ff455a8743dd86a3f41d96a6afcf953a",
+    "optimizer-calls.json": "f18768d61952c14d0140694e1f6470524376b6fa5877b60b2f79690b1facbfd4",
+    "preprune_4000.json": "72ebc43deb43f2ac7ae494ded1f1d3ca94116f90a9e4acc783114985fbf5fa72",
+    "preprune_4000.pt": "48185d01b7292b3ff7a20ca3891ffd4069e49066ad24cd93c6f3aeb5f271ebb0",
+    "protocol.json": "3577f401cc8cbf0e032fa3699776a6585202027381db88aa61d08b95888af693",
+    "restore_exact.json": "c7764293c0d3ecef1458a22849dcadbf2e4fc7b35f64ca2d476e3988795831f7",
+    "resume_3315.json": "f30d09bb6f615e41f3dc113808208a2430af2184878d6d2db561006dce0a51fb",
+    "resume_3315.pt": "f3265f91e9e78ffda880ee940c0c479ab2cf0738f3755645ef007f50d5f27f9b",
+    "resume_3570.json": "dc5c56cded5c22fdb696733730785a8ee13dfd2484dc294fb54c03df6c7308c3",
+    "resume_3570.pt": "8fc311d9679c6940baa2e6162185df87cac21062a5af2630393ca68930a634eb",
+    "resume_3825.json": "136d6d55dd9dbd2d796d9298895623c5c7ff29fb2ae9a135e937118636ebbec1",
+    "resume_3825.pt": "a7cf12dd6277fa2801225916aec7f87721e060570b094a48856f8daa56e59ba0",
+    "resume_4000.json": "170be77c170fed4d4552137b3cb58de31361a9117644a3e324fe3fcb4b751bd2",
+    "resume_4000.pt": "4ff305b5b9a1b114e5339bb475e3313e687724bc810d708e9e5e9de001f7e6a7",
+    "steps.jsonl": "79efd4525e3771cfd45dab9026e9d3395e8de482e86abb0d6bad0faf5f6b5ca3",
+    "steps_complete.json": "766d51dca1fbd5df6bd6a39ee7d8d096369be027ee0f309ba9416a18c9d0d59b",
+    "summary.json": "8ad8e40a6fea10ce7de2700621d048ae899f892155c39f5a010cf14b69436034"
+  },
+  "controller_sha256": "fd2d39d34eb9cd0e833fc09c2cd4d21ba552d19d2449060ae4fa048a96cb10db",
+  "protocol_sha256": "4ebd5a6f1f0d008a571e1f4d85c5a19786f6b7da701f92f0bee44a85e6cd912c",
+  "readiness_sha256": "5acc322c88036ed26d266577c15d049dcf03469ed6dce5ec1849bfee134bc303",
+  "source_sha256": "21a87dd375ef97371f9c44e6b410fac19de9904f206ae0d09b7caff2a4f33014",
+  "reference_trace_sha256": "e3f73391bb25643643145f54747f62658fde2fb5c98be4965a56252e324e9ee0",
+  "prune": {
+    "inputs_sha256": {
+      "protocol.json": "3577f401cc8cbf0e032fa3699776a6585202027381db88aa61d08b95888af693",
+      "preprune_4000.pt": "48185d01b7292b3ff7a20ca3891ffd4069e49066ad24cd93c6f3aeb5f271ebb0",
+      "resume_4000.pt": "4ff305b5b9a1b114e5339bb475e3313e687724bc810d708e9e5e9de001f7e6a7"
+    },
+    "population_before": 127919,
+    "population_after": 123692,
+    "keep_sha256": "3ba0d4753bf7c0b8e7f899023217ea57afc2b3d4af2f19c2a99b5058ebaab555",
+    "removed_by_exclusive_reason": {
+      "importance": 2137,
+      "opacity": 7,
+      "importance+opacity": 181,
+      "area": 117,
+      "importance+area": 1779,
+      "opacity+area": 0,
+      "importance+opacity+area": 6
+    },
+    "exact_survivor_tensors": [
+      "_triangles_points",
+      "_features_dc",
+      "_features_rest",
+      "_opacity",
+      "_sigma",
+      "_mask"
+    ],
+    "exact_gathered_vertex_counts": true,
+    "exact_repacked_vertex_offsets": true,
+    "surviving_rows_with_shifted_offsets": 123692,
+    "changed_scalar": "_number_of_points",
+    "active_sh_degree": 3,
+    "reset_statistics": [
+      "importance_score",
+      "image_size",
+      "triangle_area"
+    ],
+    "unchanged_other_arrays": [
+      "denom",
+      "max_density_factor",
+      "max_radii2D",
+      "max_scaling"
+    ],
+    "optimizer_steps": {
+      "f_dc": 3996,
+      "f_rest": 3996,
+      "opacity": 3996,
+      "triangles_points": 3996,
+      "sigma": 3996,
+      "mask": 3996
+    }
+  },
+  "resources": {
+    "wall_seconds": 175.8298614170635,
+    "rss_peak_bytes": 2619899904,
+    "sampled_max": {
+      "mps_tensor_bytes": 1472021504,
+      "mps_driver_bytes": 2611658752
+    }
+  }
+}

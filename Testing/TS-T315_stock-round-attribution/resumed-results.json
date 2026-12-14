@@ -1,0 +1,285 @@
+{
+  "experiment_id": "TS-T315",
+  "role": "resumed",
+  "status": "PASS",
+  "scope": "Stock camera-round attribution. Twelve training views, no final views.",
+  "jobs_active": 0,
+  "runs": {
+    "resumed-train-02": {
+      "controller": {
+        "status": "COMPLETED",
+        "receipt_sha256": "38fe163b3efa67af6e5e9a98def873a0d819bb10fa73e54bc0753895f5b73637",
+        "arm_bytes": 430720238,
+        "experiment_id": "TS-T315",
+        "role": "resumed",
+        "run": "resumed-train-02",
+        "elapsed_seconds": 287.28292895900086
+      },
+      "controller_sha256": "fd2d39d34eb9cd0e833fc09c2cd4d21ba552d19d2449060ae4fa048a96cb10db",
+      "windows": [
+        [
+          16,
+          26,
+          10,
+          13
+        ]
+      ],
+      "immediate": [
+        7,
+        9,
+        8,
+        18,
+        7,
+        10,
+        24,
+        13
+      ],
+      "protocol_sha256": "4ebd5a6f1f0d008a571e1f4d85c5a19786f6b7da701f92f0bee44a85e6cd912c",
+      "source_sha256": "b6875981d60d0912f7afe4b40b4e2898cc5a2033e4e5c098f2ac0ce5d4458fa7",
+      "prune": {
+        "inputs_sha256": {
+          "protocol.json": "bf6b6a1953206385795f97bf619aaab1dae84dfa4c7959948cb8ab407bf082e0",
+          "preprune_4000.pt": "71f7aaa31a62db87703a1f758745636342ee64c3d8b03693f538244c16137ca1",
+          "resume_4000.pt": "c62c6be7fa1ef78504483d30156b414632bb50138a00ebdb9ad073e4b04f5ae9"
+        },
+        "population_before": 127919,
+        "population_after": 123700,
+        "keep_sha256": "bb8938742b42b090939a33148e5f5ee600e082e2085133ef555dcc5538301947",
+        "removed_by_exclusive_reason": {
+          "importance": 2136,
+          "opacity": 7,
+          "importance+opacity": 171,
+          "area": 118,
+          "importance+area": 1781,
+          "opacity+area": 0,
+          "importance+opacity+area": 6
+        },
+        "exact_survivor_tensors": [
+          "_triangles_points",
+          "_features_dc",
+          "_features_rest",
+          "_opacity",
+          "_sigma",
+          "_mask"
+        ],
+        "exact_gathered_vertex_counts": true,
+        "exact_repacked_vertex_offsets": true,
+        "surviving_rows_with_shifted_offsets": 123700,
+        "changed_scalar": "_number_of_points",
+        "active_sh_degree": 3,
+        "reset_statistics": [
+          "importance_score",
+          "image_size",
+          "triangle_area"
+        ],
+        "unchanged_other_arrays": [
+          "denom",
+          "max_density_factor",
+          "max_radii2D",
+          "max_scaling"
+        ],
+        "optimizer_steps": {
+          "f_dc": 3996,
+          "f_rest": 3996,
+          "opacity": 3996,
+          "triangles_points": 3996,
+          "sigma": 3996,
+          "mask": 3996
+        }
+      },
+      "resources": {
+        "wall_seconds": 175.5319794160314,
+        "rss_peak_bytes": 2515845120,
+        "sampled_max": {
+          "mps_tensor_bytes": 1472021504,
+          "mps_driver_bytes": 2611658752
+        }
+      },
+      "readiness_sha256": "5acc322c88036ed26d266577c15d049dcf03469ed6dce5ec1849bfee134bc303",
+      "reference_trace_sha256": "48cbc61d7d76435796c03b873eac070f806d5c4e849bdb4e155e3e96789c709e",
+      "result_sha256": "28235ce288e65b1bbda47be5abba8dd97a8b64810577606720631896df8d137f"
+    },
+    "resumed-score-01": {
+      "controller": {
+        "status": "COMPLETED",
+        "receipt_sha256": "8d2f5c47bad16adff385f19544bec7d791a857b08f7bcaea7f9bb597ac66b4d8",
+        "arm_bytes": 463092993,
+        "experiment_id": "TS-T315",
+        "role": "resumed",
+        "run": "resumed-score-01",
+        "elapsed_seconds": 144.47635420795996
+      },
+      "controller_sha256": "7458b26c865b698336691ca030a235b939f15e0ae6a21355b24e6901382a726f",
+      "windows": [
+        [
+          14,
+          0,
+          3,
+          0
+        ]
+      ],
+      "immediate": [
+        0,
+        16,
+        0,
+        3,
+        2,
+        4,
+        2,
+        0
+      ],
+      "primary": {
+        "first_miss": "3315",
+        "missed_samples": [
+          "3315",
+          "3570",
+          "3825",
+          "pre_4000"
+        ],
+        "recoveries": [],
+        "endpoint_reproduced": true
+      },
+      "reference_max_abs": {
+        "3000": {
+          "coarse_cosine": 0.0,
+          "coarse_projection": 0.0,
+          "coarse_relative_error": 0.0,
+          "detail_mae": 0.0,
+          "edge_amplitude_ratio": 0.0,
+          "edge_profile_mae": 0.0,
+          "fine_cosine": 0.0,
+          "fine_projection": 0.0,
+          "fine_relative_error": 0.0,
+          "lpips": 0.0,
+          "mae": 0.0,
+          "mid_cosine": 0.0,
+          "mid_projection": 0.0,
+          "mid_relative_error": 0.0,
+          "psnr": 0.0,
+          "signed_directional_error": 0.0,
+          "ssim": 0.0
+        },
+        "3061": {
+          "coarse_cosine": 0.0,
+          "coarse_projection": 0.0,
+          "coarse_relative_error": 0.0,
+          "detail_mae": 0.0,
+          "edge_amplitude_ratio": 0.0,
+          "edge_profile_mae": 0.0,
+          "fine_cosine": 0.0,
+          "fine_projection": 0.0,
+          "fine_relative_error": 0.0,
+          "lpips": 0.0,
+          "mae": 0.0,
+          "mid_cosine": 0.0,
+          "mid_projection": 0.0,
+          "mid_relative_error": 0.0,
+          "psnr": 0.0,
+          "signed_directional_error": 0.0,
+          "ssim": 0.0
+        }
+      },
+      "evaluator_sha256": "eaccf9b55112eb55ccf84801c07f506e62df6ef9a74757ffe91332b37d82d089",
+      "training_receipt_sha256": "38fe163b3efa67af6e5e9a98def873a0d819bb10fa73e54bc0753895f5b73637",
+      "gate_hashes": {
+        "gpu_gate.json": "d4a27aa806895dd7cbdc6835ac557eb6b8d51b5322894d013192b100c093dfd3",
+        "gpu_slow_gate.json": "836538d4a01fe84b0c8eb3130fecb09ec5bc9eab6af6fe32d812e6f389f49818"
+      },
+      "rgb_sha256": "46a9965a0680b72bd98e78766827f62c72091a2cb9d1ac7c8664194566075be4",
+      "delta_psnr_from_3000_db": {
+        "3061": {
+          "DSCF5566.JPG": -0.24059808303656638,
+          "DSCF5592.JPG": 0.3395850870144592,
+          "DSCF5618.JPG": 0.734422700543508,
+          "DSCF5644.JPG": -0.6063347957069887,
+          "DSCF5671.JPG": 0.36823154518971535,
+          "DSCF5697.JPG": -0.454784629096487,
+          "DSCF5723.JPG": -0.003358960079449247,
+          "DSCF5750.JPG": 0.7566504932291451,
+          "DSCF5776.JPG": -1.197411289485217,
+          "DSCF5802.JPG": -0.3730821238926616,
+          "DSCF5828.JPG": -1.037161007799348,
+          "DSCF5856.JPG": 0.732488950202903
+        },
+        "3315": {
+          "DSCF5566.JPG": -0.31252837796241195,
+          "DSCF5592.JPG": 0.6407398958368304,
+          "DSCF5618.JPG": 0.6400449908213872,
+          "DSCF5644.JPG": -0.3057329736497003,
+          "DSCF5671.JPG": 1.1914834125965434,
+          "DSCF5697.JPG": 0.717272220584956,
+          "DSCF5723.JPG": 0.21320143641303346,
+          "DSCF5750.JPG": 0.8943020119605052,
+          "DSCF5776.JPG": 0.37740008460756513,
+          "DSCF5802.JPG": -0.6518627918732136,
+          "DSCF5828.JPG": 0.0709656314500009,
+          "DSCF5856.JPG": -0.0536910994357811
+        },
+        "3570": {
+          "DSCF5566.JPG": -0.6715951088447376,
+          "DSCF5592.JPG": 0.8947562988464881,
+          "DSCF5618.JPG": 0.40087008855674,
+          "DSCF5644.JPG": 0.06520129095284233,
+          "DSCF5671.JPG": 0.6426903134644846,
+          "DSCF5697.JPG": 0.9857124275899523,
+          "DSCF5723.JPG": 0.5396744575498182,
+          "DSCF5750.JPG": 1.4036665083836226,
+          "DSCF5776.JPG": -0.21446595856699702,
+          "DSCF5802.JPG": 0.3338309467814291,
+          "DSCF5828.JPG": -0.2822467893766252,
+          "DSCF5856.JPG": 0.22518605768914668
+        },
+        "3825": {
+          "DSCF5566.JPG": -0.6900443532292506,
+          "DSCF5592.JPG": 0.7035784713460522,
+          "DSCF5618.JPG": 1.5324438172252925,
+          "DSCF5644.JPG": 0.18736886262075814,
+          "DSCF5671.JPG": 0.49763732532867877,
+          "DSCF5697.JPG": 0.45583628421628575,
+          "DSCF5723.JPG": 0.8323868021115644,
+          "DSCF5750.JPG": 0.4931830576903842,
+          "DSCF5776.JPG": 0.8012493120273305,
+          "DSCF5802.JPG": 0.07688816090556116,
+          "DSCF5828.JPG": 0.8950015055295069,
+          "DSCF5856.JPG": 0.025377949644752817
+        },
+        "pre_4000": {
+          "DSCF5566.JPG": -0.515316109062379,
+          "DSCF5592.JPG": 0.19327625088930844,
+          "DSCF5618.JPG": 0.6358093968788054,
+          "DSCF5644.JPG": -0.21176283262466455,
+          "DSCF5671.JPG": 0.5580473910302111,
+          "DSCF5697.JPG": 1.5076481306366425,
+          "DSCF5723.JPG": 0.4296010621163937,
+          "DSCF5750.JPG": 1.2205042853981176,
+          "DSCF5776.JPG": -0.0051948666017977985,
+          "DSCF5802.JPG": -0.11722740192354308,
+          "DSCF5828.JPG": 0.5157698400086375,
+          "DSCF5856.JPG": 0.7150504465793652
+        },
+        "post_4000": {
+          "DSCF5566.JPG": -0.5188909502100856,
+          "DSCF5592.JPG": 0.18518414037110276,
+          "DSCF5618.JPG": 0.6342692705273727,
+          "DSCF5644.JPG": -0.22366901200546607,
+          "DSCF5671.JPG": 0.5555977498741314,
+          "DSCF5697.JPG": 1.5219250518449918,
+          "DSCF5723.JPG": 0.445860920189066,
+          "DSCF5750.JPG": 1.1946707191383226,
+          "DSCF5776.JPG": 0.02037665719990045,
+          "DSCF5802.JPG": -0.07509292804847689,
+          "DSCF5828.JPG": 0.5077102705034449,
+          "DSCF5856.JPG": 0.6438981242953936
+        }
+      },
+      "mean_detail_change_from_3000_pct": {
+        "3061": 0.38289334659302643,
+        "3315": -3.2408314503609934,
+        "3570": -3.7519693608011355,
+        "3825": -4.722165638343387,
+        "pre_4000": -4.144121534839018,
+        "post_4000": -4.0783460914365115
+      }
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "controller": {
+    "status": "DEFERRED",
+    "reason": "No usable calm window remains before the campaign deadline",
+    "experiment_id": "TS-T315",
+    "role": "continuous",
+    "run": "continuous-train-01",
+    "elapsed_seconds": 407.63055454194546
+  },
+  "gpu_dispatch": false,
+  "exit_code": 75,
+  "windows": [
+    {
+      "samples": [
+        {
+          "utc": "2026-12-14T08:25:03.369143+00:00",
+          "percent": 0,
+          "splat_apple_activity": true
+        }
+      ],
+      "status": "DEFERRED"
+    },
+    {
+      "samples": [
+        {
+          "utc": "2026-12-14T08:25:48.384415+00:00",
+          "percent": 16,
+          "splat_apple_activity": true
+        }
+      ],
+      "status": "DEFERRED"
+    },
+    {
+      "samples": [
+        {
+          "utc": "2026-12-14T08:26:33.470696+00:00",
+          "percent": 20,
+          "splat_apple_activity": true
+        }
+      ],
+      "status": "DEFERRED"
+    },
+    {
+      "samples": [
+        {
+          "utc": "2026-12-14T08:27:18.556518+00:00",
+          "percent": 8,
+          "splat_apple_activity": true
+        }
+      ],
+      "status": "DEFERRED"
+    },
+    {
+      "samples": [
+        {
+          "utc": "2026-12-14T08:28:03.629610+00:00",
+          "percent": 9,
+          "splat_apple_activity": true
+        }
+      ],
+      "status": "DEFERRED"
+    },
+    {
+      "samples": [
+        {
+          "utc": "2026-12-14T08:28:48.687287+00:00",
+          "percent": 9,
+          "splat_apple_activity": true
+        }
+      ],
+      "status": "DEFERRED"
+    },
+    {
+      "samples": [
+        {
+          "utc": "2026-12-14T08:29:33.765744+00:00",
+          "percent": 18,
+          "splat_apple_activity": true
+        }
+      ],
+      "status": "DEFERRED"
+    },
+    {
+      "samples": [
+        {
+          "utc": "2026-12-14T08:30:18.852403+00:00",
+          "percent": 21,
+          "splat_apple_activity": true
+        }
+      ],
+      "status": "DEFERRED"
+    },
+    {
+      "samples": [
+        {
+          "utc": "2026-12-14T08:31:03.935734+00:00",
+          "percent": 22,
+          "splat_apple_activity": true
+        }
+      ],
+      "status": "DEFERRED"
+    }
+  ],
+  "files_sha256": {
+    "train-window-001.json": "35c6ae83475d8067fb7ffc16b547ff685f5521cc6a48081490c90c436a8bc85e",
+    "train-window-002.json": "3d938b0e4dbf6e0d80ca82e2697b9fe70b33890d75146f453cc91347145b0e91",
+    "train-window-003.json": "a40652b107cea44c93a63a97f4bed0b3051ff3aba13e539d1511d8ef3c7b23c6",
+    "train-window-004.json": "3c310a61a73c65f4f13b39b32b7c6f92ce5b34103fa290cc2d0570775205f9f2",
+    "train-window-005.json": "7ff72d53bea1692cbcdf0488d0ee3f774f172b49d63a6eb63c507aaea19268db",
+    "train-window-006.json": "c3b8867f55ad44a4d5873ef98b90e84caaf5d7d0d4078410a15a70641875e4b2",
+    "train-window-007.json": "3f57a555a3e0092d5b60fd88825dbf60433f36a2f8cce260ede3916621282d57",
+    "train-window-008.json": "7444f58e4e0657e06ad1ec9aa0834f0f8ed2ece11f3c28521e7d85e4453b0792",
+    "train-window-009.json": "65a91d61d2f7b07aadb7f0fb452d5dc67ab44c647e4885ddcc88763dab6f633c",
+    "controller-result.json": "3a2021ae9dd82f3efe7a9499faa79b87630196bb3dfa71f610ab955f82acd4b8"
+  }
+}

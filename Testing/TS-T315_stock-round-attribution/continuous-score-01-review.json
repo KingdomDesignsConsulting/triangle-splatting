@@ -1,0 +1,70 @@
+{
+  "policy": "gpu-utilization-only-lt35-20261214",
+  "experiment_id": "TS-T315",
+  "role": "continuous",
+  "status": "PASS",
+  "evaluation_sha256": "76f1d4655d83358c5bb3c0275958800094c9865fb6448e9511f09bff2d98b961",
+  "score_run": "continuous-score-01",
+  "pre_prune_miss": true,
+  "training_receipt_sha256": "8a6b72fd5e75a9ff3e5e4f66a320e540992c951d3970853d488922426c095d8e",
+  "training_run": "continuous-train-02",
+  "training_gate_percent": [
+    [
+      13,
+      20,
+      13,
+      24
+    ],
+    [
+      15,
+      21,
+      18,
+      18,
+      30,
+      16,
+      19,
+      17
+    ]
+  ],
+  "score_gate_percent": [
+    [
+      22,
+      20,
+      21,
+      16
+    ],
+    [
+      15,
+      23,
+      11,
+      19,
+      18,
+      19,
+      20,
+      20
+    ]
+  ],
+  "primary": {
+    "first_miss": "3315",
+    "missed_samples": [
+      "3315",
+      "3570",
+      "3825",
+      "pre_4000"
+    ],
+    "recoveries": [],
+    "endpoint_reproduced": true
+  },
+  "DSCF5566_psnr_delta_db": {
+    "3061": -0.2392288455109295,
+    "3315": -0.31205859857949747,
+    "3570": -0.6604816679963079,
+    "3825": -0.6594034396015118,
+    "pre_4000": -0.5060107492135479,
+    "post_4000": -0.5094264296682525
+  },
+  "development_cameras": 12,
+  "states": 7,
+  "verified_tiles": 360,
+  "scope": "CPU receipt, sampler, prune and all per-camera metric deltas. Recomputed DSCF5566 PSNR and signed MSE grid from saved RGB. No GPU rerun."
+}

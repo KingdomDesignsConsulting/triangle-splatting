@@ -1,0 +1,122 @@
+{
+  "experiment_id": "TS-T317",
+  "status": "FAIL",
+  "policy": "gpu-utilization-only-lt35-20261214",
+  "scope": "Three direct replays, 24 generated half-power and 12 other-power cases on Apple M4 runtime source. The original suite passed separately.",
+  "capacity": "Synthetic fixture only",
+  "attempt": "attempt-02",
+  "cpu_sha256": "0923cedbfe851a22decd522a0f674eb0d7cc473fdf975fc3fb174019a913d97f",
+  "private_manifest_sha256": "c5bf2ea504e508dcf8c12adaaff36050ec989844b94b23429ccd00abd1656e19",
+  "receipt_sha256": {
+    "runtime-verification.json": "76be9e54478efc11043ef1cb8448c88725f54ce7db8c793b1d3d8723bf3d5a41",
+    "controller-result.json": "f91612b1d9aaabce4de1ce38270466fffa637df727074b7ca9f582f6e95c1f83",
+    "input-pins.json": "85d136e4c77a0608896f06ee7e4f87beea8cd454840b102d69e6457f489925b7",
+    "readiness/gpu_gate.json": "709fc2128c8035738e3fd80b82a923295a28e828ba214896a9991483aae3fbb2",
+    "readiness/gpu_slow_gate.json": "3923be7802d4951cd5e2cc839ee3ba260dd0055ee32413dc2322b6f759daaabd"
+  },
+  "original_suite": {
+    "absolute_tolerance": 2e-06,
+    "backend": "runtime",
+    "devices": [
+      "Metal device: Apple M4"
+    ],
+    "extra_canaries": 25,
+    "forced_unavailable": true,
+    "host_sha256": "2692881b469bf48f23ede077d693a0887f0256a8b33ab66f27dd89b4661e332c",
+    "max_absolute_image_difference": 5.960464477539063e-08,
+    "oracle_expected_errors": 13,
+    "oracle_invocations": 45,
+    "oracle_sha256": {
+      "oracle.py": "58f909e220e3e862866348f2b75805afe6508afa0c6aaa70409a31876f615b66",
+      "test_oracle.py": "4df6143843af2d21c81ab852c01120da6a1f359f3e210ee28f336558ebed7452"
+    },
+    "oracle_tests": 20,
+    "relative_tolerance": 2e-05,
+    "shader_source_sha256": {
+      "Blend.h": "c84f9de1865279329d192fbf66a9b695c1c7cf0ebc60e11fb0135640a5472cb4",
+      "Forward.metal": "7f757488db38400715c24bae6eff8d41409f9fece84b7270e1c9a3b81832d8bd"
+    },
+    "status": "PASS"
+  },
+  "added_controls": {
+    "replay": {
+      "count": 3,
+      "passed": 3,
+      "exact_rgba": 3
+    },
+    "half": {
+      "count": 24,
+      "passed": 24,
+      "exact_rgba": 24
+    },
+    "other": {
+      "count": 12,
+      "passed": 10,
+      "exact_rgba": 6
+    }
+  },
+  "failures": [
+    {
+      "group": "other",
+      "d": 0.5,
+      "sigma": "3effffff",
+      "opacity": "3bb5baae",
+      "payload_sha256": "3a8289259ecccb399e81daa5f73a46f5c9ab43ea5a408c2aa118ef1355c10bc9",
+      "rgba": [
+        "3b808081",
+        "00000000",
+        "00000000",
+        "3b808080"
+      ],
+      "oracle": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000"
+      ],
+      "planes": false,
+      "trace": "070c6045",
+      "expected_trace": "050c5d1f",
+      "passed": false
+    },
+    {
+      "group": "other",
+      "d": 0.5,
+      "sigma": "3f400000",
+      "opacity": "3bd81d1a",
+      "payload_sha256": "107d19c3f2a7674d946dcfae948b3f3ea309c42c206181c0abb07d3589805e7a",
+      "rgba": [
+        "3b808081",
+        "00000000",
+        "00000000",
+        "3b808080"
+      ],
+      "oracle": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000"
+      ],
+      "planes": false,
+      "trace": "070c6045",
+      "expected_trace": "050c5d1f",
+      "passed": false
+    }
+  ],
+  "immediate": [
+    0,
+    2,
+    0,
+    2,
+    0,
+    2,
+    2,
+    15
+  ],
+  "spaced": [
+    10,
+    10,
+    21,
+    18
+  ]
+}

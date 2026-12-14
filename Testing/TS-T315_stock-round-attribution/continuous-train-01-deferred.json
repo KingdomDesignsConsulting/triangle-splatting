@@ -1,0 +1,52 @@
+{
+  "experiment_id": "TS-T315",
+  "role": "continuous",
+  "run": "continuous-train-01",
+  "status": "DEFERRED",
+  "source_sha256": "b37d9b4cae67b7172aa5d222d354183c75e2b2a799e473c0897764de91b24e4e",
+  "elapsed_seconds": 407.63055454194546,
+  "windows": 9,
+  "samples_percent": [
+    [
+      0
+    ],
+    [
+      16
+    ],
+    [
+      20
+    ],
+    [
+      8
+    ],
+    [
+      9
+    ],
+    [
+      9
+    ],
+    [
+      18
+    ],
+    [
+      21
+    ],
+    [
+      22
+    ]
+  ],
+  "watch_activity": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "controller_sha256": "3a2021ae9dd82f3efe7a9499faa79b87630196bb3dfa71f610ab955f82acd4b8",
+  "worker_launch_evidence": false,
+  "assessment": "No training or scoring outcome. The shared readiness gate deferred before the immediate gate. Preserve the attempt and use a fresh run name."
+}

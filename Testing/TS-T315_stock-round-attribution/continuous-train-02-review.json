@@ -1,0 +1,63 @@
+{
+  "experiment_id": "TS-T315",
+  "role": "continuous",
+  "status": "PASS",
+  "scope": "CPU rehash and deterministic stock training checks from emitted checkpoints. No scoring or GPU repeat.",
+  "training_run": "continuous-train-02",
+  "training_receipt_sha256": "8a6b72fd5e75a9ff3e5e4f66a320e540992c951d3970853d488922426c095d8e",
+  "controller_result_sha256": "faafb5da787e762067a56508ee85f021c32cd42d9b1010498646e7a6c48b8502",
+  "source_sha256": "21a87dd375ef97371f9c44e6b410fac19de9904f206ae0d09b7caff2a4f33014",
+  "controller_sha256": "fd2d39d34eb9cd0e833fc09c2cd4d21ba552d19d2449060ae4fa048a96cb10db",
+  "verifier_sha256": "413c4cdd2a23c0abced94d44c2ae8bcb170d24efb362909d495446728e1fc409",
+  "historical_replay_sha256": "94392f03ab4fcb9a790d647251e2b29642d90dae782367cf69040679617a904f",
+  "policy": "gpu-utilization-only-lt35-20261214",
+  "gates": [
+    [
+      13,
+      20,
+      13,
+      24
+    ],
+    [
+      15,
+      21,
+      18,
+      18,
+      30,
+      16,
+      19,
+      17
+    ]
+  ],
+  "steps": 939,
+  "matched_iteration_camera_rows": 939,
+  "actual_adam_calls": 938,
+  "terminal_skip": true,
+  "exact_restore_tensors": 35,
+  "sampler_and_python_rng_snapshots": [
+    3315,
+    3570,
+    3825,
+    4000
+  ],
+  "terminal_pending": 80,
+  "adam_counters": {
+    "f_dc": 3996,
+    "f_rest": 3996,
+    "opacity": 3996,
+    "triangles_points": 3996,
+    "sigma": 3996,
+    "mask": 3996
+  },
+  "population_before": 127919,
+  "population_after": 123692,
+  "ordered_survivor_parameters": 6,
+  "resources": {
+    "wall_seconds": 175.8298614170635,
+    "rss_peak_bytes": 2619899904,
+    "sampled_max": {
+      "mps_tensor_bytes": 1472021504,
+      "mps_driver_bytes": 2611658752
+    }
+  }
+}

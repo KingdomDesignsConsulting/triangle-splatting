@@ -1,0 +1,308 @@
+{
+  "experiment_id": "TS-T315",
+  "role": "continuous",
+  "status": "PASS",
+  "scope": "Stock camera-round attribution. Twelve training views, no final views.",
+  "jobs_active": 0,
+  "runs": {
+    "continuous-train-02": {
+      "controller": {
+        "status": "COMPLETED",
+        "receipt_sha256": "8a6b72fd5e75a9ff3e5e4f66a320e540992c951d3970853d488922426c095d8e",
+        "arm_bytes": 430410503,
+        "experiment_id": "TS-T315",
+        "role": "continuous",
+        "run": "continuous-train-02",
+        "elapsed_seconds": 635.1324194580084
+      },
+      "controller_sha256": "fd2d39d34eb9cd0e833fc09c2cd4d21ba552d19d2449060ae4fa048a96cb10db",
+      "windows": [
+        [
+          93
+        ],
+        [
+          20,
+          92
+        ],
+        [
+          93
+        ],
+        [
+          20,
+          9,
+          16,
+          94
+        ],
+        [
+          94
+        ],
+        [
+          13,
+          20,
+          13,
+          24
+        ]
+      ],
+      "immediate": [
+        15,
+        21,
+        18,
+        18,
+        30,
+        16,
+        19,
+        17
+      ],
+      "protocol_sha256": "4ebd5a6f1f0d008a571e1f4d85c5a19786f6b7da701f92f0bee44a85e6cd912c",
+      "source_sha256": "21a87dd375ef97371f9c44e6b410fac19de9904f206ae0d09b7caff2a4f33014",
+      "prune": {
+        "inputs_sha256": {
+          "protocol.json": "3577f401cc8cbf0e032fa3699776a6585202027381db88aa61d08b95888af693",
+          "preprune_4000.pt": "48185d01b7292b3ff7a20ca3891ffd4069e49066ad24cd93c6f3aeb5f271ebb0",
+          "resume_4000.pt": "4ff305b5b9a1b114e5339bb475e3313e687724bc810d708e9e5e9de001f7e6a7"
+        },
+        "population_before": 127919,
+        "population_after": 123692,
+        "keep_sha256": "3ba0d4753bf7c0b8e7f899023217ea57afc2b3d4af2f19c2a99b5058ebaab555",
+        "removed_by_exclusive_reason": {
+          "importance": 2137,
+          "opacity": 7,
+          "importance+opacity": 181,
+          "area": 117,
+          "importance+area": 1779,
+          "opacity+area": 0,
+          "importance+opacity+area": 6
+        },
+        "exact_survivor_tensors": [
+          "_triangles_points",
+          "_features_dc",
+          "_features_rest",
+          "_opacity",
+          "_sigma",
+          "_mask"
+        ],
+        "exact_gathered_vertex_counts": true,
+        "exact_repacked_vertex_offsets": true,
+        "surviving_rows_with_shifted_offsets": 123692,
+        "changed_scalar": "_number_of_points",
+        "active_sh_degree": 3,
+        "reset_statistics": [
+          "importance_score",
+          "image_size",
+          "triangle_area"
+        ],
+        "unchanged_other_arrays": [
+          "denom",
+          "max_density_factor",
+          "max_radii2D",
+          "max_scaling"
+        ],
+        "optimizer_steps": {
+          "f_dc": 3996,
+          "f_rest": 3996,
+          "opacity": 3996,
+          "triangles_points": 3996,
+          "sigma": 3996,
+          "mask": 3996
+        }
+      },
+      "resources": {
+        "wall_seconds": 175.8298614170635,
+        "rss_peak_bytes": 2619899904,
+        "sampled_max": {
+          "mps_tensor_bytes": 1472021504,
+          "mps_driver_bytes": 2611658752
+        }
+      },
+      "readiness_sha256": "5acc322c88036ed26d266577c15d049dcf03469ed6dce5ec1849bfee134bc303",
+      "reference_trace_sha256": "e3f73391bb25643643145f54747f62658fde2fb5c98be4965a56252e324e9ee0",
+      "result_sha256": "faafb5da787e762067a56508ee85f021c32cd42d9b1010498646e7a6c48b8502"
+    },
+    "continuous-score-01": {
+      "controller": {
+        "status": "COMPLETED",
+        "receipt_sha256": "76f1d4655d83358c5bb3c0275958800094c9865fb6448e9511f09bff2d98b961",
+        "arm_bytes": 462783672,
+        "experiment_id": "TS-T315",
+        "role": "continuous",
+        "run": "continuous-score-01",
+        "elapsed_seconds": 220.84047450008802
+      },
+      "controller_sha256": "2781abf617a057b095d3073dc9a9560956c8330aa632de49d927e0a9fd3c91c7",
+      "windows": [
+        [
+          15,
+          78
+        ],
+        [
+          22,
+          20,
+          21,
+          16
+        ]
+      ],
+      "immediate": [
+        15,
+        23,
+        11,
+        19,
+        18,
+        19,
+        20,
+        20
+      ],
+      "primary": {
+        "first_miss": "3315",
+        "missed_samples": [
+          "3315",
+          "3570",
+          "3825",
+          "pre_4000"
+        ],
+        "recoveries": [],
+        "endpoint_reproduced": true
+      },
+      "reference_max_abs": {
+        "3000": {
+          "coarse_cosine": 0.0,
+          "coarse_projection": 0.0,
+          "coarse_relative_error": 0.0,
+          "detail_mae": 0.0,
+          "edge_amplitude_ratio": 0.0,
+          "edge_profile_mae": 0.0,
+          "fine_cosine": 0.0,
+          "fine_projection": 0.0,
+          "fine_relative_error": 0.0,
+          "lpips": 0.0,
+          "mae": 0.0,
+          "mid_cosine": 0.0,
+          "mid_projection": 0.0,
+          "mid_relative_error": 0.0,
+          "psnr": 0.0,
+          "signed_directional_error": 0.0,
+          "ssim": 0.0
+        },
+        "3061": {
+          "coarse_cosine": 0.0,
+          "coarse_projection": 0.0,
+          "coarse_relative_error": 0.0,
+          "detail_mae": 0.0,
+          "edge_amplitude_ratio": 0.0,
+          "edge_profile_mae": 0.0,
+          "fine_cosine": 0.0,
+          "fine_projection": 0.0,
+          "fine_relative_error": 0.0,
+          "lpips": 0.0,
+          "mae": 0.0,
+          "mid_cosine": 0.0,
+          "mid_projection": 0.0,
+          "mid_relative_error": 0.0,
+          "psnr": 0.0,
+          "signed_directional_error": 0.0,
+          "ssim": 0.0
+        }
+      },
+      "evaluator_sha256": "eaccf9b55112eb55ccf84801c07f506e62df6ef9a74757ffe91332b37d82d089",
+      "training_receipt_sha256": "8a6b72fd5e75a9ff3e5e4f66a320e540992c951d3970853d488922426c095d8e",
+      "gate_hashes": {
+        "gpu_gate.json": "da60cb193a28d0ec1de353135b2c841a9752cb9899d94842a10d1691e7f28c23",
+        "gpu_slow_gate.json": "87cac1d9d2d0829c826710db851cc6e062961d966eb3e36abaed32dec2c0d009"
+      },
+      "rgb_sha256": "452d23d29100e4b314c196497c84c580a96e0b1ae582ba5c721e39fcc027dab6",
+      "delta_psnr_from_3000_db": {
+        "3061": {
+          "DSCF5566.JPG": -0.2392288455109295,
+          "DSCF5592.JPG": 0.34210822087634796,
+          "DSCF5618.JPG": 0.7442271974658503,
+          "DSCF5644.JPG": -0.607116924285215,
+          "DSCF5671.JPG": 0.37232622787983516,
+          "DSCF5697.JPG": -0.452022820920444,
+          "DSCF5723.JPG": 0.0008421452564846277,
+          "DSCF5750.JPG": 0.7595307254538177,
+          "DSCF5776.JPG": -1.2032165063388014,
+          "DSCF5802.JPG": -0.38200084642151566,
+          "DSCF5828.JPG": -1.0364057063453807,
+          "DSCF5856.JPG": 0.732739021707772
+        },
+        "3315": {
+          "DSCF5566.JPG": -0.31205859857949747,
+          "DSCF5592.JPG": 0.6651886028159915,
+          "DSCF5618.JPG": 0.6485413647457179,
+          "DSCF5644.JPG": -0.28612193786541695,
+          "DSCF5671.JPG": 1.197827793779279,
+          "DSCF5697.JPG": 0.6974182763586718,
+          "DSCF5723.JPG": 0.19665936146672536,
+          "DSCF5750.JPG": 0.8821148287047222,
+          "DSCF5776.JPG": 0.3441948614655601,
+          "DSCF5802.JPG": -0.6533694410711739,
+          "DSCF5828.JPG": 0.0879633380663094,
+          "DSCF5856.JPG": -0.050793507300497254
+        },
+        "3570": {
+          "DSCF5566.JPG": -0.6604816679963079,
+          "DSCF5592.JPG": 0.8788197604511616,
+          "DSCF5618.JPG": 0.4374149325076644,
+          "DSCF5644.JPG": 0.06414544849310744,
+          "DSCF5671.JPG": 0.6432256851746629,
+          "DSCF5697.JPG": 0.9961363262739944,
+          "DSCF5723.JPG": 0.6117083238660079,
+          "DSCF5750.JPG": 1.4020423966992936,
+          "DSCF5776.JPG": -0.20828624653191596,
+          "DSCF5802.JPG": 0.294793945714634,
+          "DSCF5828.JPG": -0.2975547944430659,
+          "DSCF5856.JPG": 0.21550081314700265
+        },
+        "3825": {
+          "DSCF5566.JPG": -0.6594034396015118,
+          "DSCF5592.JPG": 0.6827312215093073,
+          "DSCF5618.JPG": 1.5203279757174109,
+          "DSCF5644.JPG": 0.16566797453056026,
+          "DSCF5671.JPG": 0.5010964491599097,
+          "DSCF5697.JPG": 0.4811168244341886,
+          "DSCF5723.JPG": 0.8098272351340228,
+          "DSCF5750.JPG": 0.47792672157758886,
+          "DSCF5776.JPG": 0.783186695841664,
+          "DSCF5802.JPG": 0.08432955574422252,
+          "DSCF5828.JPG": 0.9163264796693653,
+          "DSCF5856.JPG": 0.03059659984901586
+        },
+        "pre_4000": {
+          "DSCF5566.JPG": -0.5060107492135479,
+          "DSCF5592.JPG": 0.21268204108492839,
+          "DSCF5618.JPG": 0.6007233598321271,
+          "DSCF5644.JPG": -0.2270950518182211,
+          "DSCF5671.JPG": 0.563601489545217,
+          "DSCF5697.JPG": 1.5136595203287015,
+          "DSCF5723.JPG": 0.4265095643236556,
+          "DSCF5750.JPG": 1.2339665248655827,
+          "DSCF5776.JPG": -0.0036981516235492506,
+          "DSCF5802.JPG": -0.07064405164664933,
+          "DSCF5828.JPG": 0.48419304117746265,
+          "DSCF5856.JPG": 0.7169221600863516
+        },
+        "post_4000": {
+          "DSCF5566.JPG": -0.5094264296682525,
+          "DSCF5592.JPG": 0.20499989418713938,
+          "DSCF5618.JPG": 0.5981012410962379,
+          "DSCF5644.JPG": -0.23947947906987466,
+          "DSCF5671.JPG": 0.560708882593552,
+          "DSCF5697.JPG": 1.5284104666616471,
+          "DSCF5723.JPG": 0.4428582461868551,
+          "DSCF5750.JPG": 1.208331825456888,
+          "DSCF5776.JPG": 0.022965132943642885,
+          "DSCF5802.JPG": -0.02778550420373449,
+          "DSCF5828.JPG": 0.4741455359680131,
+          "DSCF5856.JPG": 0.6454547919080724
+        }
+      },
+      "mean_detail_change_from_3000_pct": {
+        "3061": 0.3867196828502858,
+        "3315": -3.0664678489441726,
+        "3570": -3.622833643013506,
+        "3825": -4.712158968675868,
+        "pre_4000": -3.932594788121038,
+        "post_4000": -3.8697204287240985
+      }
+    }
+  }
+}

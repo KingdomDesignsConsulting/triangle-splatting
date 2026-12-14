@@ -1,0 +1,240 @@
+{
+  "policy": "gpu-utilization-only-lt35-20261214",
+  "status": "PASS",
+  "experiment_id": "TS-T315",
+  "role": "resumed",
+  "score_run": "resumed-score-01",
+  "training_run": "resumed-train-02",
+  "evaluation_sha256": "8d2f5c47bad16adff385f19544bec7d791a857b08f7bcaea7f9bb597ac66b4d8",
+  "training_receipt_sha256": "38fe163b3efa67af6e5e9a98def873a0d819bb10fa73e54bc0753895f5b73637",
+  "rgb_sha256": "46a9965a0680b72bd98e78766827f62c72091a2cb9d1ac7c8664194566075be4",
+  "evaluator_sha256": "eaccf9b55112eb55ccf84801c07f506e62df6ef9a74757ffe91332b37d82d089",
+  "verifier_sha256": "58244a75f6f62cf4030675ddb0d6df96a59ad8afb72e26c47fb111c0ab2c44ba",
+  "scope": "CPU readback of seven states, twelve development cameras, 2448 metric deltas and 360 signed tile contributions. No rerender or training qualification.",
+  "gates": {
+    "spaced_percent": [
+      14,
+      0,
+      3,
+      0
+    ],
+    "immediate_percent": [
+      0,
+      16,
+      0,
+      3,
+      2,
+      4,
+      2,
+      0
+    ]
+  },
+  "pre_prune_miss": true,
+  "primary": {
+    "first_miss": "3315",
+    "missed_samples": [
+      "3315",
+      "3570",
+      "3825",
+      "pre_4000"
+    ],
+    "recoveries": [],
+    "endpoint_reproduced": true
+  },
+  "max_reference_error": 0.0,
+  "summary": {
+    "3061": {
+      "delta_db": -0.24059808303656638,
+      "mean_delta_db": -0.08177934274308225,
+      "mean_detail_reduction_pct": -0.38289334659302643,
+      "mean_fine_reduction_pct": -0.9075166289753717,
+      "worst_camera": "DSCF5776.JPG",
+      "worst_delta_db": -1.197411289485217,
+      "peak_tile": [
+        260,
+        416,
+        390,
+        520
+      ],
+      "adjacent_delta_db": -0.24059808303656638
+    },
+    "3315": {
+      "delta_db": -0.31252837796241195,
+      "mean_delta_db": 0.28513287011247623,
+      "mean_detail_reduction_pct": 3.2408314503609934,
+      "mean_fine_reduction_pct": 1.951478221840695,
+      "worst_camera": "DSCF5802.JPG",
+      "worst_delta_db": -0.6518627918732136,
+      "peak_tile": [
+        260,
+        416,
+        390,
+        520
+      ],
+      "adjacent_delta_db": -0.07193029492584557
+    },
+    "3570": {
+      "delta_db": -0.6715951088447376,
+      "mean_delta_db": 0.3602733777521803,
+      "mean_detail_reduction_pct": 3.7519693608011355,
+      "mean_fine_reduction_pct": 4.148586165636116,
+      "worst_camera": "DSCF5566.JPG",
+      "worst_delta_db": -0.6715951088447376,
+      "peak_tile": [
+        260,
+        312,
+        390,
+        416
+      ],
+      "adjacent_delta_db": -0.35906673088232566
+    },
+    "3825": {
+      "delta_db": -0.6900443532292506,
+      "mean_delta_db": 0.48424226628474304,
+      "mean_detail_reduction_pct": 4.722165638343387,
+      "mean_fine_reduction_pct": 5.621778116048529,
+      "worst_camera": "DSCF5566.JPG",
+      "worst_delta_db": -0.6900443532292506,
+      "peak_tile": [
+        260,
+        312,
+        390,
+        416
+      ],
+      "adjacent_delta_db": -0.01844924438451301
+    },
+    "pre_4000": {
+      "delta_db": -0.515316109062379,
+      "mean_delta_db": 0.4105171327770914,
+      "mean_detail_reduction_pct": 4.144121534839018,
+      "mean_fine_reduction_pct": 4.215423194626423,
+      "worst_camera": "DSCF5566.JPG",
+      "worst_delta_db": -0.515316109062379,
+      "peak_tile": [
+        260,
+        312,
+        390,
+        416
+      ],
+      "adjacent_delta_db": 0.1747282441668716
+    },
+    "post_4000": {
+      "delta_db": -0.5188909502100856,
+      "mean_delta_db": 0.40765333447330815,
+      "mean_detail_reduction_pct": 4.0783460914365115,
+      "mean_fine_reduction_pct": 4.232608815843281,
+      "worst_camera": "DSCF5566.JPG",
+      "worst_delta_db": -0.5188909502100856,
+      "peak_tile": [
+        260,
+        312,
+        390,
+        416
+      ],
+      "adjacent_delta_db": -0.0035748411477065645
+    }
+  },
+  "observations": {
+    "DSCF5566.JPG": {
+      "first_miss": "3315",
+      "missed_samples": [
+        "3315",
+        "3570",
+        "3825",
+        "pre_4000"
+      ],
+      "recoveries": [],
+      "endpoint_reproduced": true
+    },
+    "DSCF5592.JPG": {
+      "first_miss": null,
+      "missed_samples": [],
+      "recoveries": [],
+      "endpoint_reproduced": false
+    },
+    "DSCF5618.JPG": {
+      "first_miss": null,
+      "missed_samples": [],
+      "recoveries": [],
+      "endpoint_reproduced": false
+    },
+    "DSCF5644.JPG": {
+      "first_miss": "3061",
+      "missed_samples": [
+        "3061",
+        "3315"
+      ],
+      "recoveries": [
+        "3570"
+      ],
+      "endpoint_reproduced": false
+    },
+    "DSCF5671.JPG": {
+      "first_miss": null,
+      "missed_samples": [],
+      "recoveries": [],
+      "endpoint_reproduced": false
+    },
+    "DSCF5697.JPG": {
+      "first_miss": "3061",
+      "missed_samples": [
+        "3061"
+      ],
+      "recoveries": [
+        "3315"
+      ],
+      "endpoint_reproduced": false
+    },
+    "DSCF5723.JPG": {
+      "first_miss": null,
+      "missed_samples": [],
+      "recoveries": [],
+      "endpoint_reproduced": false
+    },
+    "DSCF5750.JPG": {
+      "first_miss": null,
+      "missed_samples": [],
+      "recoveries": [],
+      "endpoint_reproduced": false
+    },
+    "DSCF5776.JPG": {
+      "first_miss": "3061",
+      "missed_samples": [
+        "3061"
+      ],
+      "recoveries": [
+        "3315"
+      ],
+      "endpoint_reproduced": false
+    },
+    "DSCF5802.JPG": {
+      "first_miss": "3061",
+      "missed_samples": [
+        "3061",
+        "3315"
+      ],
+      "recoveries": [
+        "3570"
+      ],
+      "endpoint_reproduced": false
+    },
+    "DSCF5828.JPG": {
+      "first_miss": "3061",
+      "missed_samples": [
+        "3061",
+        "3570"
+      ],
+      "recoveries": [
+        "3315",
+        "3825"
+      ],
+      "endpoint_reproduced": false
+    },
+    "DSCF5856.JPG": {
+      "first_miss": null,
+      "missed_samples": [],
+      "recoveries": [],
+      "endpoint_reproduced": false
+    }
+  }
+}

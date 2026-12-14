@@ -2,11 +2,11 @@
 
 | Date | Experiment | Result |
 |---|---|---|
-| 2026-12-14 | [TS-T317, half-power parity](../Testing/TS-T317_half-power-parity/PROTOCOL.md) | Preserve the cutoff branch and all existing tests. |
-| 2026-12-14 | [TS-T316, conservative emission](../Testing/TS-T316_conservative-rectangle-emission/PROTOCOL.md) | Verify exact list and output order before timing. |
-| 2026-12-13 | [TS-T315, stock round attribution](../Testing/TS-T315_stock-round-attribution/PROTOCOL.md) | CPU plan passed for 3315, 3570, 3825 and 4000. GPU replay pending. TS-T310 remains held. |
+| 2026-12-14 | [TS-T317, half-power parity](../Testing/TS-T317_half-power-parity/PROTOCOL.md) | [Runtime FAIL](../Testing/TS-T317_half-power-parity/attempt-02-report.md). All 27 half-power cases passed. Two other exponents failed exact zero. |
+| 2026-12-14 | [TS-T316, conservative emission](../Testing/TS-T316_conservative-rectangle-emission/PROTOCOL.md) | [Two-view screen](../Testing/TS-T316_conservative-rectangle-emission/RESULT.md) passed exact parity. Paired median latency fell 15.7–25.0%. No promotion. |
+| 2026-12-13 | [TS-T315, stock round attribution](../Testing/TS-T315_stock-round-attribution/PROTOCOL.md) | [Both replays](../Testing/TS-T315_stock-round-attribution/RESULT.md) first missed at 3315. Largest decline to 3570. Keep pruning fixed and TS-T310 held. |
 | 2026-12-11 | [TS-T311, Bonsai 4K prune attribution](multi-agent-engineering/24-2026-12-11_TS-T311_PRUNE_ATTRIBUTION.md) | Attempt 03 completed the Metal replay and independent verification. Both quality misses precede stock pruning. TS-T310 remains on HOLD. |
-| 2026-12-11 | [TS-T312, standalone Metal fixture endpoint](../Testing/TS-T312_public-metal-forward/REVIEW.md) | CPU reproduced. Runtime-source canary failed at the fractional alpha cutoff. Offline shader build blocked. |
+| 2026-12-11 | [TS-T312, standalone Metal fixture endpoint](../Testing/TS-T312_public-metal-forward/REVIEW.md) | [Cutoff readback](../Testing/TS-T312_public-metal-forward/cutoff-RESULT.md) localized the false blend to one ULP of powered coverage. Offline build blocked. |
 | 2026-12-11 | [TS-T313, tile-list stage attribution](../Testing/TS-T313_tilelist-stage-attribution/PROTOCOL.md) | Six diagnostic pairs matched. SIMD medians 61.73 and 69.04 ms. [Independent readback](../Testing/TS-T313_tilelist-stage-attribution/readback.json) |
 | 2026-12-11 | [TS-T314, step-3061 quality attribution](../Testing/TS-T314_3061-quality-attribution/PROTOCOL.md) | 24 development renders passed independent readback. Both lineages cleared the DSCF5566 floor at 3061. |
 | 2026-12-08 | [Backward numerical isolation, TS-T297–TS-T302](reports/2026-12-08_SIMD_BACKWARD_ISOLATION.md) | Fixed-state parity passed. Bounded native rounding reproduced. The ten-step screen triggered review and public source provenance remains open. |

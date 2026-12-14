@@ -1,0 +1,255 @@
+{
+  "experiment_id": "TS-T315",
+  "scope": "CPU readback of two stock lineages on 12 Bonsai development views. Intervals are sampled endpoints. Spatial summaries are descriptive.",
+  "camera": "DSCF5566.JPG",
+  "region_xyxy": [
+    260,
+    312,
+    390,
+    416
+  ],
+  "reference": "post-prune 3000",
+  "arms": {
+    "continuous": {
+      "review_sha256": "41e079c19491750683f477bd56f1a9749fe59d43260c4228f081bdcec5c7bdbd",
+      "evaluation_sha256": "76f1d4655d83358c5bb3c0275958800094c9865fb6448e9511f09bff2d98b961",
+      "first_miss": "3315",
+      "pre_prune_miss": true,
+      "recoveries": [],
+      "samples": {
+        "3061": {
+          "previous": "3000",
+          "psnr_delta_db": -0.23922884551092882,
+          "mean_psnr_delta_db": -0.08068484259851487,
+          "missed_cameras": 5,
+          "detail_reduction_pct": -0.38671968285028574,
+          "fine_reduction_pct": -0.7678448392860231,
+          "adjacent_signed_mse_change": 0.0004732069922856346,
+          "region_contribution": 4.529854953349483e-05,
+          "largest_positive_tile": [
+            260,
+            416,
+            390,
+            520
+          ],
+          "largest_positive_contribution": 0.00011285757295820637
+        },
+        "3315": {
+          "previous": "3061",
+          "psnr_delta_db": -0.3120585985794944,
+          "mean_psnr_delta_db": 0.284797078548866,
+          "missed_cameras": 3,
+          "detail_reduction_pct": 3.066467848944173,
+          "fine_reduction_pct": 2.229198634233311,
+          "adjacent_signed_mse_change": 0.00014931366617412122,
+          "region_contribution": 0.0001274443731289329,
+          "largest_positive_tile": [
+            260,
+            312,
+            390,
+            416
+          ],
+          "largest_positive_contribution": 0.0001274443731289329
+        },
+        "3570": {
+          "previous": "3315",
+          "psnr_delta_db": -0.6604816679963075,
+          "mean_psnr_delta_db": 0.36478874361301994,
+          "missed_cameras": 2,
+          "detail_reduction_pct": 3.6228336430135055,
+          "fine_reduction_pct": 4.0739936960566245,
+          "adjacent_signed_mse_change": 0.0007500179217781715,
+          "region_contribution": 0.00012022044656503245,
+          "largest_positive_tile": [
+            260,
+            312,
+            390,
+            416
+          ],
+          "largest_positive_contribution": 0.00012022044656503245
+        },
+        "3825": {
+          "previous": "3570",
+          "psnr_delta_db": -0.6594034396015082,
+          "mean_psnr_delta_db": 0.48281085779714533,
+          "missed_cameras": 1,
+          "detail_reduction_pct": 4.712158968675868,
+          "fine_reduction_pct": 5.570139388162161,
+          "adjacent_signed_mse_change": -2.415050862229803e-06,
+          "region_contribution": 0.00010308444807661978,
+          "largest_positive_tile": [
+            260,
+            312,
+            390,
+            416
+          ],
+          "largest_positive_contribution": 0.00010308444807661978
+        },
+        "pre_4000": {
+          "previous": "3825",
+          "psnr_delta_db": -0.5060107492135473,
+          "mean_psnr_delta_db": 0.4120674747451716,
+          "missed_cameras": 1,
+          "detail_reduction_pct": 3.932594788121038,
+          "fine_reduction_pct": 4.313621819459075,
+          "adjacent_signed_mse_change": -0.0003375353077003722,
+          "region_contribution": -5.585539997572103e-05,
+          "largest_positive_tile": [
+            520,
+            208,
+            650,
+            312
+          ],
+          "largest_positive_contribution": 1.5476560225833645e-05
+        },
+        "post_4000": {
+          "previous": "pre_4000",
+          "psnr_delta_db": -0.5094264296682509,
+          "mean_psnr_delta_db": 0.4091070503383489,
+          "missed_cameras": 1,
+          "detail_reduction_pct": 3.8697204287240985,
+          "fine_reduction_pct": 4.332498958417841,
+          "adjacent_signed_mse_change": 7.387038546772728e-06,
+          "region_contribution": -1.1386633755343313e-06,
+          "largest_positive_tile": [
+            520,
+            208,
+            650,
+            312
+          ],
+          "largest_positive_contribution": 8.075938712377947e-06
+        }
+      }
+    },
+    "resumed": {
+      "review_sha256": "877ad4c2318eef655c6559af2e7eef5ad07c1d0c446a73cea21cd1900648ffef",
+      "evaluation_sha256": "8d2f5c47bad16adff385f19544bec7d791a857b08f7bcaea7f9bb597ac66b4d8",
+      "first_miss": "3315",
+      "pre_prune_miss": true,
+      "recoveries": [],
+      "samples": {
+        "3061": {
+          "previous": "3000",
+          "psnr_delta_db": -0.24059808303656788,
+          "mean_psnr_delta_db": -0.08177934274308225,
+          "missed_cameras": 5,
+          "detail_reduction_pct": -0.38289334659302643,
+          "fine_reduction_pct": -0.9075166289753717,
+          "adjacent_signed_mse_change": 0.00047599113441287936,
+          "region_contribution": 4.4956673525681775e-05,
+          "largest_positive_tile": [
+            260,
+            416,
+            390,
+            520
+          ],
+          "largest_positive_contribution": 0.00011233011910942784
+        },
+        "3315": {
+          "previous": "3061",
+          "psnr_delta_db": -0.312528377962411,
+          "mean_psnr_delta_db": 0.28513287011247623,
+          "missed_cameras": 3,
+          "detail_reduction_pct": 3.2408314503609934,
+          "fine_reduction_pct": 1.951478221840695,
+          "adjacent_signed_mse_change": 0.00014750080430750342,
+          "region_contribution": 0.00013181909738379068,
+          "largest_positive_tile": [
+            260,
+            312,
+            390,
+            416
+          ],
+          "largest_positive_contribution": 0.00013181909738379068
+        },
+        "3570": {
+          "previous": "3315",
+          "psnr_delta_db": -0.6715951088447341,
+          "mean_psnr_delta_db": 0.3602733777521803,
+          "missed_cameras": 2,
+          "detail_reduction_pct": 3.7519693608011355,
+          "fine_reduction_pct": 4.148586165636116,
+          "adjacent_signed_mse_change": 0.0007739738565521219,
+          "region_contribution": 0.00010863344917487172,
+          "largest_positive_tile": [
+            260,
+            312,
+            390,
+            416
+          ],
+          "largest_positive_contribution": 0.00010863344917487172
+        },
+        "3825": {
+          "previous": "3570",
+          "psnr_delta_db": -0.6900443532292495,
+          "mean_psnr_delta_db": 0.48424226628474304,
+          "missed_cameras": 1,
+          "detail_reduction_pct": 4.722165638343388,
+          "fine_reduction_pct": 5.621778116048528,
+          "adjacent_signed_mse_change": 4.152237093762281e-05,
+          "region_contribution": 0.00011356650339039906,
+          "largest_positive_tile": [
+            260,
+            312,
+            390,
+            416
+          ],
+          "largest_positive_contribution": 0.00011356650339039906
+        },
+        "pre_4000": {
+          "previous": "3825",
+          "psnr_delta_db": -0.515316109062377,
+          "mean_psnr_delta_db": 0.4105171327770914,
+          "missed_cameras": 1,
+          "detail_reduction_pct": 4.144121534839017,
+          "fine_reduction_pct": 4.215423194626423,
+          "adjacent_signed_mse_change": -0.0003862617348311991,
+          "region_contribution": -5.792446115810133e-05,
+          "largest_positive_tile": [
+            520,
+            208,
+            650,
+            312
+          ],
+          "largest_positive_contribution": 1.3499998588192063e-05
+        },
+        "post_4000": {
+          "previous": "pre_4000",
+          "psnr_delta_db": -0.5188909502100864,
+          "mean_psnr_delta_db": 0.40765333447330815,
+          "missed_cameras": 1,
+          "detail_reduction_pct": 4.0783460914365115,
+          "fine_reduction_pct": 4.232608815843281,
+          "adjacent_signed_mse_change": 7.74797791111251e-06,
+          "region_contribution": -8.142920488081101e-07,
+          "largest_positive_tile": [
+            520,
+            208,
+            650,
+            312
+          ],
+          "largest_positive_contribution": 8.049624680016438e-06
+        }
+      }
+    }
+  },
+  "status": "PASS",
+  "common_interval": [
+    "3061",
+    "3315"
+  ],
+  "shared_region_largest_intervals": [
+    "3315",
+    "3570",
+    "3825"
+  ],
+  "signed_grid_cosine_similarity": {
+    "3061": 0.9998682355187389,
+    "3315": 0.9952476368615417,
+    "3570": 0.9869746201029614,
+    "3825": 0.9920811306140119,
+    "pre_4000": 0.9925653927684452,
+    "post_4000": 0.9991130790179856
+  },
+  "interpretation": "Each tile contributes to whole-frame MSE. Positive and negative values can cancel. Neither signed tile similarity nor shared camera order identifies a causal update. No final-view or release decision."
+}
