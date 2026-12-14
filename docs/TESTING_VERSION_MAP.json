@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T321",
+  "next_id": "TS-T322",
   "entries": [
     {
       "id": "TS-T001",
@@ -3957,12 +3957,32 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Require exact raw color words before native timing.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "Exact color and output parity PASS. Relative FAIL on one reduced block. No general promotion.",
+      "phase_status": "FAIL",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
         "TS-T319"
+      ]
+    },
+    {
+      "id": "TS-T321",
+      "original_path": "Testing/TS-T321_sustained-forward",
+      "new_path": "Testing/TS-T321_sustained-forward",
+      "proposed_path": "Testing/TS-T321_sustained-forward",
+      "experiment": "Sustained private forward comparisons",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Independent rebuild and parity before two sustained workloads.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T316",
+        "TS-T319",
+        "TS-T320"
       ]
     }
   ]

@@ -1,0 +1,1035 @@
+{
+  "experiment_id": "TS-T320",
+  "run": "timing-01",
+  "summary_sha256": "e647f607967c49c31c5b3b4159904ba912ba13fe4aa59b90edd5e67ca1886a64",
+  "runner_sha256": "02b9f330f6ed25dbb2a1d5387f2efefb5dffd68de7096af8682fa63e5af4b0a5",
+  "controller_result_sha256": "fcd74ccd0e2d7533591713cd4d7ec8e3c49ec82442e257e15d5541a7e81ad231",
+  "candidate_sha256": "0832e5b41dfd5180686efb308bf10d10e753a42e05d021bd67227a3d1ba152a1",
+  "raster_sha256": "d33c85e833c62387abe940961015f7354d4aa661216f7d4ac1a4e67f58ef9097",
+  "gpu": {
+    "spaced": [
+      29,
+      31,
+      27,
+      20
+    ],
+    "immediate": [
+      22,
+      20,
+      19,
+      28,
+      21,
+      43,
+      19,
+      20,
+      41,
+      18,
+      20,
+      26,
+      21,
+      27,
+      20,
+      33,
+      25
+    ],
+    "first": "2026-12-14T10:41:08.794763+00:00",
+    "last": "2026-12-14T10:42:55.690228+00:00"
+  },
+  "observed_status": "FAIL",
+  "workloads": {
+    "DSCF5811_780x520": {
+      "spread": 0.8063334389589727,
+      "blocks": [
+        {
+          "order": [
+            "baseline",
+            "fused"
+          ],
+          "baseline": 46.245291421655566,
+          "candidate": 37.12252096738666,
+          "baseline_p95": 49.368529551429674,
+          "candidate_p95": 43.73575903009623,
+          "reduction_pct": 19.726917430553648,
+          "peak_delta_bytes": {
+            "rss_bytes": -37339136,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        },
+        {
+          "order": [
+            "fused",
+            "baseline"
+          ],
+          "baseline": 45.43895798269659,
+          "candidate": 37.89587499340996,
+          "baseline_p95": 51.05188121087849,
+          "candidate_p95": 46.24136271304451,
+          "reduction_pct": 16.600475284136312,
+          "peak_delta_bytes": {
+            "rss_bytes": -4653056,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        }
+      ],
+      "passed": true,
+      "fallback": false,
+      "stages": {
+        "baseline": {
+          "build": 2.3614170495420694,
+          "raster": 5.827917018905282,
+          "sorting": 1.051,
+          "colors": 10.497,
+          "renderer": 57.24129197187722,
+          "normals": 7.847792003303766,
+          "raster_gpu": 5.587375024333596,
+          "sync_nested": 40.20270425826311
+        },
+        "fused": {
+          "build": 2.0778330508619547,
+          "raster": 5.588124971836805,
+          "sorting": 1.132,
+          "colors": 1.265,
+          "renderer": 51.55379208736122,
+          "normals": 8.44595895614475,
+          "raster_gpu": 5.336749949492514,
+          "sync_nested": 34.60512601304799
+        }
+      }
+    },
+    "DSCF5634_780x520": {
+      "spread": 1.3548129936680198,
+      "blocks": [
+        {
+          "order": [
+            "baseline",
+            "fused"
+          ],
+          "baseline": 49.05075050191954,
+          "candidate": 39.61812547640875,
+          "baseline_p95": 52.323601715033874,
+          "candidate_p95": 44.199687463697046,
+          "reduction_pct": 19.230337821521516,
+          "peak_delta_bytes": {
+            "rss_bytes": 1015808,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        },
+        {
+          "order": [
+            "fused",
+            "baseline"
+          ],
+          "baseline": 47.69593750825152,
+          "candidate": 40.56987498188391,
+          "baseline_p95": 50.65538500784896,
+          "candidate_p95": 43.044067395385355,
+          "reduction_pct": 14.940606891592765,
+          "peak_delta_bytes": {
+            "rss_bytes": -3342336,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        }
+      ],
+      "passed": true,
+      "fallback": false,
+      "stages": {
+        "baseline": {
+          "build": 2.493915962986648,
+          "raster": 7.257582969032228,
+          "sorting": 1.229,
+          "colors": 9.517,
+          "renderer": 58.84370894636959,
+          "normals": 8.144375053234398,
+          "raster_gpu": 7.023500045761466,
+          "sync_nested": 45.20882689394057
+        },
+        "fused": {
+          "build": 2.1072919480502605,
+          "raster": 7.35416600946337,
+          "sorting": 1.335,
+          "colors": 1.294,
+          "renderer": 50.13366707134992,
+          "normals": 7.511125062592328,
+          "raster_gpu": 6.853749975562096,
+          "sync_nested": 38.529002806171775
+        }
+      }
+    },
+    "DSCF5566_780x520": {
+      "spread": 0.4076453624293208,
+      "blocks": [
+        {
+          "order": [
+            "baseline",
+            "fused"
+          ],
+          "baseline": 44.67668756842613,
+          "candidate": 35.88339552516118,
+          "baseline_p95": 46.435443084919825,
+          "candidate_p95": 39.805235486710444,
+          "reduction_pct": 19.682059082373293,
+          "peak_delta_bytes": {
+            "rss_bytes": 0,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        },
+        {
+          "order": [
+            "fused",
+            "baseline"
+          ],
+          "baseline": 45.08433293085545,
+          "candidate": 38.28808304388076,
+          "baseline_p95": 46.87630682019517,
+          "candidate_p95": 39.58080006414093,
+          "reduction_pct": 15.074526881428866,
+          "peak_delta_bytes": {
+            "rss_bytes": -425984,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        }
+      ],
+      "passed": true,
+      "fallback": false,
+      "stages": {
+        "baseline": {
+          "build": 1.9627920119091868,
+          "raster": 6.370000075548887,
+          "sorting": 1.1,
+          "colors": 9.66,
+          "renderer": 55.4921249859035,
+          "normals": 7.8628340270370245,
+          "raster_gpu": 6.1420416459441185,
+          "sync_nested": 41.30775236990303
+        },
+        "fused": {
+          "build": 1.9120000069960952,
+          "raster": 6.05708290822804,
+          "sorting": 1.075,
+          "colors": 1.181,
+          "renderer": 45.370457926765084,
+          "normals": 6.604624912142754,
+          "raster_gpu": 5.7266250951215625,
+          "sync_nested": 34.17270351201296
+        }
+      }
+    },
+    "DSCF5618_780x520": {
+      "spread": 2.727292012423277,
+      "blocks": [
+        {
+          "order": [
+            "baseline",
+            "fused"
+          ],
+          "baseline": 50.759833538904786,
+          "candidate": 37.57781250169501,
+          "baseline_p95": 54.82476070174016,
+          "candidate_p95": 40.728391986340284,
+          "reduction_pct": 25.96939374733458,
+          "peak_delta_bytes": {
+            "rss_bytes": 16384,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        },
+        {
+          "order": [
+            "fused",
+            "baseline"
+          ],
+          "baseline": 48.03254152648151,
+          "candidate": 38.090833462774754,
+          "baseline_p95": 52.0334402739536,
+          "candidate_p95": 42.66270246589556,
+          "reduction_pct": 20.69785971709544,
+          "peak_delta_bytes": {
+            "rss_bytes": -688128,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        }
+      ],
+      "passed": true,
+      "fallback": false,
+      "stages": {
+        "baseline": {
+          "build": 2.216084045358002,
+          "raster": 7.799665909260511,
+          "sorting": 1.28,
+          "colors": 10.396,
+          "renderer": 58.205333072692156,
+          "normals": 7.408292032778263,
+          "raster_gpu": 7.560125086456537,
+          "sync_nested": 43.72967220842838
+        },
+        "fused": {
+          "build": 2.118124975822866,
+          "raster": 7.057207985781133,
+          "sorting": 1.185,
+          "colors": 1.144,
+          "renderer": 49.416374997235835,
+          "normals": 6.578416912816465,
+          "raster_gpu": 6.6582500003278255,
+          "sync_nested": 36.98358975816518
+        }
+      }
+    },
+    "DSCF5697_780x520": {
+      "spread": 4.963000596035272,
+      "blocks": [
+        {
+          "order": [
+            "baseline",
+            "fused"
+          ],
+          "baseline": 47.61968698585406,
+          "candidate": 42.53954201703891,
+          "baseline_p95": 49.66005382593721,
+          "candidate_p95": 49.93838101509027,
+          "reduction_pct": 10.668161196280563,
+          "peak_delta_bytes": {
+            "rss_bytes": 4882432,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        },
+        {
+          "order": [
+            "fused",
+            "baseline"
+          ],
+          "baseline": 52.58268758188933,
+          "candidate": 42.95000049751252,
+          "baseline_p95": 58.121947571635246,
+          "candidate_p95": 46.96527294581756,
+          "reduction_pct": 18.319122751904615,
+          "peak_delta_bytes": {
+            "rss_bytes": -475136,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        }
+      ],
+      "passed": true,
+      "fallback": false,
+      "stages": {
+        "baseline": {
+          "build": 2.375833922997117,
+          "raster": 8.243874995969236,
+          "sorting": 1.604,
+          "colors": 11.687,
+          "renderer": 71.7326250160113,
+          "normals": 9.106292040087283,
+          "raster_gpu": 7.978791603818536,
+          "sync_nested": 50.74070335831493
+        },
+        "fused": {
+          "build": 2.788166981190443,
+          "raster": 7.861749967560172,
+          "sorting": 1.253,
+          "colors": 1.197,
+          "renderer": 57.343582971952856,
+          "normals": 8.867874974384904,
+          "raster_gpu": 7.591291680000722,
+          "sync_nested": 41.54554125852883
+        }
+      }
+    },
+    "DSCF5776_780x520": {
+      "spread": 2.234562474768609,
+      "blocks": [
+        {
+          "order": [
+            "baseline",
+            "fused"
+          ],
+          "baseline": 48.99556253803894,
+          "candidate": 37.67770854756236,
+          "baseline_p95": 54.72116845776327,
+          "candidate_p95": 47.050906205549836,
+          "reduction_pct": 23.09975312905057,
+          "peak_delta_bytes": {
+            "rss_bytes": 49152,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        },
+        {
+          "order": [
+            "fused",
+            "baseline"
+          ],
+          "baseline": 46.76100006327033,
+          "candidate": 36.475041473750025,
+          "baseline_p95": 59.97753190458752,
+          "candidate_p95": 39.324966340791434,
+          "reduction_pct": 21.996874693874833,
+          "peak_delta_bytes": {
+            "rss_bytes": -458752,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        }
+      ],
+      "passed": true,
+      "fallback": false,
+      "stages": {
+        "baseline": {
+          "build": 2.131458022631705,
+          "raster": 4.906791029497981,
+          "sorting": 1.269,
+          "colors": 10.03,
+          "renderer": 58.29637497663498,
+          "normals": 8.92241601832211,
+          "raster_gpu": 4.679625038988888,
+          "sync_nested": 40.57266504969448
+        },
+        "fused": {
+          "build": 2.1704999962821603,
+          "raster": 5.025416030548513,
+          "sorting": 1.329,
+          "colors": 1.229,
+          "renderer": 49.840499996207654,
+          "normals": 8.682209067046642,
+          "raster_gpu": 4.775875015184283,
+          "sync_nested": 35.006329766474664
+        }
+      }
+    },
+    "DSCF5811_585x390": {
+      "spread": 3.676457970868796,
+      "blocks": [
+        {
+          "order": [
+            "baseline",
+            "fused"
+          ],
+          "baseline": 42.644457949791104,
+          "candidate": 34.20887503307313,
+          "baseline_p95": 43.794555857311934,
+          "candidate_p95": 37.68595210276544,
+          "reduction_pct": 19.78119390484432,
+          "peak_delta_bytes": {
+            "rss_bytes": 0,
+            "tensor_bytes": 1105920,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        },
+        {
+          "order": [
+            "fused",
+            "baseline"
+          ],
+          "baseline": 38.96799997892231,
+          "candidate": 35.5940000154078,
+          "baseline_p95": 41.96042913245037,
+          "candidate_p95": 50.02879110397771,
+          "reduction_pct": 8.658386279356126,
+          "peak_delta_bytes": {
+            "rss_bytes": -606208,
+            "tensor_bytes": 1105920,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": false,
+            "tail": false,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": false
+        }
+      ],
+      "passed": false,
+      "fallback": false,
+      "stages": {
+        "baseline": {
+          "build": 1.8976250430569053,
+          "raster": 4.49862505774945,
+          "sorting": 1.146,
+          "colors": 9.523,
+          "renderer": 51.72233295161277,
+          "normals": 5.966707947663963,
+          "raster_gpu": 4.013999947346747,
+          "sync_nested": 34.98245100490749
+        },
+        "fused": {
+          "build": 2.1857499377802014,
+          "raster": 4.807125078514218,
+          "sorting": 1.414,
+          "colors": 1.323,
+          "renderer": 51.17425008211285,
+          "normals": 6.28279207739979,
+          "raster_gpu": 4.101000027731061,
+          "sync_nested": 32.604250591248274
+        }
+      }
+    },
+    "DSCF5634_585x390": {
+      "spread": 1.1555845849215984,
+      "blocks": [
+        {
+          "order": [
+            "baseline",
+            "fused"
+          ],
+          "baseline": 44.30791595950723,
+          "candidate": 35.36581248044968,
+          "baseline_p95": 45.61125003383495,
+          "candidate_p95": 39.1831666638609,
+          "reduction_pct": 20.181728897449595,
+          "peak_delta_bytes": {
+            "rss_bytes": 32768,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        },
+        {
+          "order": [
+            "fused",
+            "baseline"
+          ],
+          "baseline": 45.463500544428825,
+          "candidate": 35.014604043681175,
+          "baseline_p95": 49.48349189362489,
+          "candidate_p95": 37.892725015990436,
+          "reduction_pct": 22.983044366626707,
+          "peak_delta_bytes": {
+            "rss_bytes": -983040,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        }
+      ],
+      "passed": true,
+      "fallback": false,
+      "stages": {
+        "baseline": {
+          "build": 2.24154198076576,
+          "raster": 5.010041990317404,
+          "sorting": 1.216,
+          "colors": 10.377,
+          "renderer": 56.871541077271104,
+          "normals": 5.3837079321965575,
+          "raster_gpu": 4.790666629560292,
+          "sync_nested": 39.70900131389499
+        },
+        "fused": {
+          "build": 2.7659169863909483,
+          "raster": 5.257750046439469,
+          "sorting": 1.685,
+          "colors": 1.152,
+          "renderer": 48.35275001823902,
+          "normals": 5.854082992300391,
+          "raster_gpu": 4.889875068329275,
+          "sync_nested": 33.877461683005095
+        }
+      }
+    },
+    "DSCF5566_585x390": {
+      "spread": 1.6142289387062192,
+      "blocks": [
+        {
+          "order": [
+            "baseline",
+            "fused"
+          ],
+          "baseline": 45.350917032919824,
+          "candidate": 33.57222903287038,
+          "baseline_p95": 50.7301690930035,
+          "candidate_p95": 35.125599429011345,
+          "reduction_pct": 25.972325965314877,
+          "peak_delta_bytes": {
+            "rss_bytes": 0,
+            "tensor_bytes": 1105920,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        },
+        {
+          "order": [
+            "fused",
+            "baseline"
+          ],
+          "baseline": 46.96514597162604,
+          "candidate": 35.026000055950135,
+          "baseline_p95": 51.338660722831264,
+          "candidate_p95": 40.68701039068401,
+          "reduction_pct": 25.421289913351774,
+          "peak_delta_bytes": {
+            "rss_bytes": -425984,
+            "tensor_bytes": 1105920,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        }
+      ],
+      "passed": true,
+      "fallback": false,
+      "stages": {
+        "baseline": {
+          "build": 1.826500054448843,
+          "raster": 4.958666977472603,
+          "sorting": 1.74,
+          "colors": 9.911,
+          "renderer": 58.403125032782555,
+          "normals": 6.066250032745302,
+          "raster_gpu": 4.465166595764458,
+          "sync_nested": 41.35962889995426
+        },
+        "fused": {
+          "build": 1.7049999441951513,
+          "raster": 4.789208061993122,
+          "sorting": 1.083,
+          "colors": 1.194,
+          "renderer": 46.70495807658881,
+          "normals": 5.027416977100074,
+          "raster_gpu": 4.4908333802595735,
+          "sync_nested": 33.52108190301806
+        }
+      }
+    },
+    "DSCF5618_585x390": {
+      "spread": 1.9243130227550864,
+      "blocks": [
+        {
+          "order": [
+            "baseline",
+            "fused"
+          ],
+          "baseline": 48.2235630042851,
+          "candidate": 36.625833017751575,
+          "baseline_p95": 52.17997347936034,
+          "candidate_p95": 42.40983927738853,
+          "reduction_pct": 24.049923448217545,
+          "peak_delta_bytes": {
+            "rss_bytes": 0,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        },
+        {
+          "order": [
+            "fused",
+            "baseline"
+          ],
+          "baseline": 46.29924998153001,
+          "candidate": 38.02931297104806,
+          "baseline_p95": 48.51410890114494,
+          "candidate_p95": 40.81409090431407,
+          "reduction_pct": 17.86192435899296,
+          "peak_delta_bytes": {
+            "rss_bytes": -507904,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        }
+      ],
+      "passed": true,
+      "fallback": false,
+      "stages": {
+        "baseline": {
+          "build": 1.9905000226572156,
+          "raster": 5.517957964912057,
+          "sorting": 1.962,
+          "colors": 9.593,
+          "renderer": 57.15924990363419,
+          "normals": 6.436708034016192,
+          "raster_gpu": 5.2819999400526285,
+          "sync_nested": 40.513709536753595
+        },
+        "fused": {
+          "build": 2.2357909474521875,
+          "raster": 5.5420000571757555,
+          "sorting": 1.238,
+          "colors": 1.209,
+          "renderer": 49.85004209447652,
+          "normals": 5.462208995595574,
+          "raster_gpu": 5.259583354927599,
+          "sync_nested": 33.656123792752624
+        }
+      }
+    },
+    "DSCF5697_585x390": {
+      "spread": 0.37431204691529274,
+      "blocks": [
+        {
+          "order": [
+            "baseline",
+            "fused"
+          ],
+          "baseline": 49.31335448054597,
+          "candidate": 42.21141699235886,
+          "baseline_p95": 52.07166185718961,
+          "candidate_p95": 52.32679976616055,
+          "reduction_pct": 14.401651566795778,
+          "peak_delta_bytes": {
+            "rss_bytes": 16384,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": false
+        },
+        {
+          "order": [
+            "fused",
+            "baseline"
+          ],
+          "baseline": 49.68766652746126,
+          "candidate": 36.39941703295335,
+          "baseline_p95": 51.90553481807001,
+          "candidate_p95": 44.23613119870424,
+          "reduction_pct": 26.743557150472725,
+          "peak_delta_bytes": {
+            "rss_bytes": -294912,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        }
+      ],
+      "passed": true,
+      "fallback": false,
+      "stages": {
+        "baseline": {
+          "build": 1.9685830920934677,
+          "raster": 6.641541956923902,
+          "sorting": 1.216,
+          "colors": 11.679,
+          "renderer": 62.76420794893056,
+          "normals": 5.189124960452318,
+          "raster_gpu": 6.041874992661178,
+          "sync_nested": 44.898425112478435
+        },
+        "fused": {
+          "build": 1.9813749240711331,
+          "raster": 6.357666105031967,
+          "sorting": 1.167,
+          "colors": 1.278,
+          "renderer": 51.670458051376045,
+          "normals": 6.751624983735383,
+          "raster_gpu": 5.991875077597797,
+          "sync_nested": 35.95416829921305
+        }
+      }
+    },
+    "DSCF5776_585x390": {
+      "spread": 0.8706869557499886,
+      "blocks": [
+        {
+          "order": [
+            "baseline",
+            "fused"
+          ],
+          "baseline": 44.843104551546276,
+          "candidate": 35.49247945193201,
+          "baseline_p95": 47.80269518960267,
+          "candidate_p95": 37.11855349247344,
+          "reduction_pct": 20.851868293074805,
+          "peak_delta_bytes": {
+            "rss_bytes": 0,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        },
+        {
+          "order": [
+            "fused",
+            "baseline"
+          ],
+          "baseline": 45.713791507296264,
+          "candidate": 33.347499498631805,
+          "baseline_p95": 47.61870625661686,
+          "candidate_p95": 36.09546104562469,
+          "reduction_pct": 27.05155621731946,
+          "peak_delta_bytes": {
+            "rss_bytes": -638976,
+            "tensor_bytes": 0,
+            "driver_bytes": 0
+          },
+          "tests": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          },
+          "median_50": true,
+          "median_33": false,
+          "p95_33": false,
+          "p95_50": true
+        }
+      ],
+      "passed": true,
+      "fallback": false,
+      "stages": {
+        "baseline": {
+          "build": 2.216416993178427,
+          "raster": 3.487708978354931,
+          "sorting": 1.246,
+          "colors": 10.644,
+          "renderer": 53.71399992145598,
+          "normals": 5.477958009578288,
+          "raster_gpu": 3.2399999909102917,
+          "sync_nested": 37.89662313647568
+        },
+        "fused": {
+          "build": 1.945959054864943,
+          "raster": 3.640208044089377,
+          "sorting": 1.873,
+          "colors": 1.238,
+          "renderer": 44.7968749795109,
+          "normals": 5.714374943636358,
+          "raster_gpu": 3.345958306454122,
+          "sync_nested": 32.28524618316442
+        }
+      }
+    }
+  },
+  "parity_sha256": "243ddccdb81bf05818fdac4b6dda9e16a6b770ac16f378c9c7c54609cd4a9612",
+  "review_sha256": "8a1e0a2aa25a9412b4d6608d108c42bcb8438d8e4e70e67d9a5a872b07d32c4b",
+  "decisions": {
+    "780x520": {
+      "relative": true,
+      "fallback": false,
+      "median_50ms": true,
+      "median_33_33ms": false,
+      "p95_33_33ms": false,
+      "p95_50ms": true
+    },
+    "585x390": {
+      "relative": false,
+      "fallback": false,
+      "median_50ms": true,
+      "median_33_33ms": false,
+      "p95_33_33ms": false,
+      "p95_50ms": false
+    }
+  },
+  "scope": "CPU verification of 960 timings and 72 instrumented profiles. Stage medians overlap. Timing verdict covers the relative screen only.",
+  "status": "FAIL"
+}
