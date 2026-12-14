@@ -2,7 +2,8 @@
 
 | Date | Experiment | Result |
 |---|---|---|
-| 2026-12-14 | [TS-T319, Tile-major raster dispatch](../Testing/TS-T319_tile-major-raster/PROTOCOL.md) | Test a single change to thread assignment against a rebuilt control. |
+| 2026-12-14 | [TS-T320, Fused spherical harmonic color evaluation](../Testing/TS-T320_fused-sh-color/PROTOCOL.md) | Require exact raw color words before native timing. |
+| 2026-12-14 | [TS-T319, Tile-major raster dispatch](../Testing/TS-T319_tile-major-raster/PROTOCOL.md) | [Tile-major](../Testing/TS-T319_tile-major-raster/RESULT.md) passed all 24 paired comparisons. Reference p95 missed 50 ms in one block. |
 | 2026-12-14 | [TS-T318, Broader private forward workload screen](../Testing/TS-T318_forward-workload-screen/PROTOCOL.md) | [Results](../Testing/TS-T318_forward-workload-screen/RESULT.md) matched all views and passed 24 relative comparisons. Only 2/12 full-size medians reached 50 ms. |
 | 2026-12-14 | [TS-T317, half-power parity](../Testing/TS-T317_half-power-parity/PROTOCOL.md) | [Runtime FAIL](../Testing/TS-T317_half-power-parity/attempt-02-report.md). All 27 half-power cases passed. Two other exponents failed exact zero. |
 | 2026-12-14 | [TS-T316, conservative emission](../Testing/TS-T316_conservative-rectangle-emission/PROTOCOL.md) | [Original](../Testing/TS-T316_conservative-rectangle-emission/RESULT.md) and [replica](../Testing/TS-T316_conservative-rectangle-emission/REPLICATION.md) matched exact outputs. Paired median reductions 15.7–25.0% and 14.3–21.7%. No promotion. |

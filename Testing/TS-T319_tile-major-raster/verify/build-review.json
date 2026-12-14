@@ -1,0 +1,18 @@
+{
+  "experiment_id": "TS-T319",
+  "status": "PASS",
+  "manifest_sha256": "32187651eb5a715dabaf6e12e3e849ccd9549e35b64b04d008a3df943c14fd9a",
+  "protocol_sha256": "b524d1247c386519ee6222c7b9aa3f21925b60c7d52ea603dd4c15b8c28aeec2",
+  "base": "26812f955bf2432a4be7f649a78a5ac9b582fac5",
+  "build_source_base": "9adf19408b7b11d2f8b6ecb33d81543ecaccccfe",
+  "mapping_cases": 104,
+  "pixel_checks": 2464294,
+  "padding": {
+    "780x520": 8352,
+    "585x390": 8650
+  },
+  "control": "ddf7691872e6b836528ad81e34124470a12c5c5c57448bfe8f53d520ba7fe64a",
+  "tile": "d33c85e833c62387abe940961015f7354d4aa661216f7d4ac1a4e67f58ef9097",
+  "compile_link_flags_match": true,
+  "scope": "CPU audit of generated source diff, module identities, embedded MSL and dispatch inverse. No GPU compilation or measurements."
+}
