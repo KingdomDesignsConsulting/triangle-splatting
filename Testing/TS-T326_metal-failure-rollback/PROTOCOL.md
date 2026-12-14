@@ -1,0 +1,9 @@
+# TS-T326 · Standalone Metal error handling and explicit rollback
+
+December 14, 2026 Pacific. Private diagnostic from 4ae590e. Require TS-T325 offline PASS before GPU work. Use its staged input identities and offline library. Keep the unmodified executable as an independent entry point control.
+
+Under physical TS-T326 only, derive one test host from pinned Forward.mm with narrowly enumerated substitutions. Simulate nil geometry buffer, output buffer, queue, command buffer and encoder, failed status after a real completed command and missing readback. Never induce pressure, device loss or an actual driver fault. Preserve existing error handlers. Record patch scope and source, flags and binary hashes. Compare fault-disabled behavior with the original executable on an identical nonempty visible packet. Include forced device unavailability.
+
+For each injected fault require normal failure exit 1, correct diagnostic, zero stdout and no automatic CPU substitution. Immediately invoke explicit CPU recovery and a fresh offline Metal draw and compare complete response bytes with their respective pre-fault controls, checking backend identity, visible output and CPU oracle parity. End by rerunning unmodified controls, verify source and binaries unchanged. This tests separate CLI invocations. No claims about in-process recovery, general hardware faults, training or app behavior.
+
+Use Testing/run.py with confined caches, 512 MiB evidence cap, 150 s build, 500 s readiness and 240 s worker. No builds during timed work. Require the [exclusive project lock and GPU-only 35% gates](../TS-T315_stock-round-attribution/READINESS.md), a pinned controller and independent review. Preserve failures and deferrals. Abort on unexpected identity, safety or execution error. No release or source export.

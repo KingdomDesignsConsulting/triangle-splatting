@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T326",
+  "next_id": "TS-T327",
   "entries": [
     {
       "id": "TS-T001",
@@ -4058,6 +4058,24 @@
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
         "TS-T323"
+      ]
+    },
+    {
+      "id": "TS-T326",
+      "original_path": "Testing/TS-T326_metal-failure-rollback",
+      "new_path": "Testing/TS-T326_metal-failure-rollback",
+      "proposed_path": "Testing/TS-T326_metal-failure-rollback",
+      "experiment": "Standalone Metal error handling and explicit rollback",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Pending TS-T325 offline pass. Private fault injection and explicit CPU recovery.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T325"
       ]
     }
   ]
