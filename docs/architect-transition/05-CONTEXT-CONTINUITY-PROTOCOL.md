@@ -39,6 +39,7 @@ These decisions survive a change of lead. Record subsequent amendments below or 
 | ADR-016 | Hold TS-T310 pending peer-bound quality/resource GO and live restart | Both 4K lineages missed the frozen gates | [Campaign checkpoint](checkpoints/26-2026-12-11_TRIANGLE_SPLATTING_CAMPAIGN_CHECKPOINT.md) |
 | ADR-017 | Maintain this complete package at `docs/multi-agent-engineering/` on the fork's `main` | Owner directed a stable path and future per-file updates | [Handoff index](README.md) |
 | ADR-018 | Rename the durable handoff path to `docs/architect-transition/` and collect dated documents in `checkpoints/` | Owner requested parity with other projects. This supersedes the path in ADR-017. | [Handoff index](README.md) |
+| ADR-019 | Preserve stock pruning and observe round endpoints before intervention | Both DSCF5566 trajectories cleared narrowly at 3,061. Other views recovered from transient misses. | [December 13 campaign checkpoint](checkpoints/27-2026-12-13_ARCHITECT_CAMPAIGN.md) |
 
 ADR-006/007/011 are operating architectural decisions, not authorization to weaken release constraints. Permanent policy amendments need explicit owner authorization; include date, prior/new rule, rationale and commit. Preserve contradictory or superseded findings with links.
 
@@ -79,4 +80,4 @@ Attach actual evidence references and link to the experiment manifest. Separate 
 
 New lead first reports the last independently verifiable milestone, open blockers, existing worker ownership and next action. Use a source-specific question only if an essential detail is genuinely missing after reading records. If branches diverge, inspect ancestry and coordinate with owners rather than resetting. If GPU or local source inaccessible, delegate to a worker with actual access; do not claim a test ran or promise background work. Continue independent CPU work and mark blocked gates. Do not restart the full roadmap or reassign existing IDs.
 
-Use the [current campaign checkpoint](checkpoints/26-2026-12-11_TRIANGLE_SPLATTING_CAMPAIGN_CHECKPOINT.md) and [first work packages](STARTUP-PROMPT.md#first-work-packages). Publish individual package updates to the same path on the fork’s `main` and pin the commit for a reproducible handoff.
+Use the [December 13 campaign checkpoint](checkpoints/27-2026-12-13_ARCHITECT_CAMPAIGN.md) and [first work packages](STARTUP-PROMPT.md#first-work-packages). Publish individual package updates to the same path on the fork’s `main` and pin the commit for a reproducible handoff.

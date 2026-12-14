@@ -1,16 +1,16 @@
 # Current technical state
 
-Evidence reviewed December 13, 2026 Pacific. Latest published campaign evidence is [`81e09cf`](https://github.com/KingdomDesignsConsulting/triangle-splatting/commit/81e09cfeef8be125765aec55c34edce5ff1ae27b). The local campaign worktree was also inspected read-only.
+Evidence reviewed December 13, 2026 Pacific. See the [December 13 campaign checkpoint](checkpoints/27-2026-12-13_ARCHITECT_CAMPAIGN.md) and [published evidence](https://github.com/KingdomDesignsConsulting/triangle-splatting/commit/7c2b594f45a4ad33a33c5cc24adef394a88f7f98).
 
 | Track | Current decision |
 |---|---|
-| Bonsai 4K | Both TS-T309 lineages reached 4,000 and missed the frozen detail and worst-camera gates. TS-T311 reproduced the sealed endpoint metrics exactly. Before the final prune, DSCF5566 had already lost 0.5013/0.5161 dB and accumulated 99.27%/99.30% of the excess MSE. Keep stock pruning fixed. TS-T314 is the prepared zero-update step-3,061 localization. |
+| Bonsai 4K | Both TS-T309 lineages reached 4,000 and missed the frozen detail and worst-camera gates. TS-T311 reproduced the sealed endpoint metrics exactly. Before the final prune, DSCF5566 had already lost 0.5013/0.5161 dB and accumulated 99.27%/99.30% of the excess MSE. Keep stock pruning fixed. TS-T314 passed. DSCF5566 cleared narrowly at 3,061 in both lineages. TS-T315 stock round plan passed CPU checks. |
 | Bonsai 6K | TS-T310 HOLD. Require a peer-bound post-prune 4,000 quality/resource GO, nominal-6001 boundary transfer and step-4,081 atomic restart/refill smoke. Keep the 37 final views sealed. |
-| Public Metal inference | TS-T300 historical source quarantine stands. TS-T308 GPU-independent CPU oracle passed 20 fixtures. TS-T312 passed CPU parity and packing canaries. Offline shader build, native execution, independent fixture parity and representative qualification remain open. |
-| Performance | TS-T313 CPU preflight passed. Measure original and SIMD tile stages on the M4 before choosing conservative rectangle emission or count/prefix/readback work. |
+| Public Metal inference | TS-T300 historical source quarantine stands. TS-T308 GPU-independent CPU oracle passed 20 fixtures. TS-T312 reproduced on CPU but failed exact-zero cutoff parity on runtime Metal. Offline Metal Toolchain missing. Source review open. |
+| Performance | TS-T313 passed six diagnostic pairs on two views. SIMD medians were 61.73 and 69.04 ms. Test conservative emission next. |
 | Training and resume | TS-T303/305 passed bounded development windows. TS-T306 passed exact saved-state restore and refill. TS-T307 passed bounded atomic resume. Structural SIMD coverage, wider recovery/fault coverage and production integration remain open. |
 
-[Campaign checkpoint](checkpoints/26-2026-12-11_TRIANGLE_SPLATTING_CAMPAIGN_CHECKPOINT.md) · [Startup and commands](STARTUP-PROMPT.md)
+[Campaign checkpoint](checkpoints/27-2026-12-13_ARCHITECT_CAMPAIGN.md) · [Startup and commands](STARTUP-PROMPT.md)
 
 ## Evidence chronology
 
@@ -43,7 +43,7 @@ The [December 11 overnight closeout](checkpoints/22-2026-12-11_4K_TO_6K_OVERNIGH
 | 7d53742518d61ca4a1da96ada4a1df3c5d20f2af | Reported local runtime main used for December 8 experiments; not assumed published |
 | 4699df9d93a26013de03b03c2491443f1dd73cd5 | GitHub main parent before this documentation publication |
 
-Public fork: KingdomDesignsConsulting/triangle-splatting; upstream: trianglesplatting/triangle-splatting. Fresh public layout clone resolved nine compatibility links and initialized pinned rasterizer, GLM and simple-knn submodules. Private native build is not a public GPU qualification. Version migration assigned 295 permanent IDs, renamed 294 folders (TS-T271 retained nested checkout), and reportedly verified 16,352 files, five checkpoints, 294 new aliases and 279 existing symlinks. The published campaign map reaches TS-T311. The host worktree reserves TS-T312–314. Reconcile both before allocating TS-T315 or any later ID. See [map](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/81e09cfeef8be125765aec55c34edce5ff1ae27b/docs/TESTING_VERSION_MAP.json) and [maintenance](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/81e09cfeef8be125765aec55c34edce5ff1ae27b/docs/TESTING_VERSION_MAINTENANCE.md).
+Public fork: KingdomDesignsConsulting/triangle-splatting; upstream: trianglesplatting/triangle-splatting. Fresh public layout clone resolved nine compatibility links and initialized pinned rasterizer, GLM and simple-knn submodules. Private native build is not a public GPU qualification. Version migration assigned 295 permanent IDs, renamed 294 folders (TS-T271 retained nested checkout), and reportedly verified 16,352 files, five checkpoints, 294 new aliases and 279 existing symlinks. The campaign register and map reach TS-T315. Reconcile live reservations before allocating another ID. See [map](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/7c2b594f45a4ad33a33c5cc24adef394a88f7f98/docs/TESTING_VERSION_MAP.json) and [maintenance](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/7c2b594f45a4ad33a33c5cc24adef394a88f7f98/docs/TESTING_VERSION_MAINTENANCE.md).
 
 ## Qualified evidence, by scope
 
@@ -84,6 +84,6 @@ Do not repeat global sharpening, global translation, local subpixel correction, 
 - [December 8 backward isolation report](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/9052813a6b4e8d85d9461b0c254e379063fc7535/docs/reports/2026-12-08_SIMD_BACKWARD_ISOLATION.md) — numerical controls, provenance, commands.
 - [December 7 first divergence report](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/d215d886b5e4ef603f1191381795959235b826b6/docs/reports/2026-12-07_SIMD_FIRST_DIVERGENCE.md).
 - [Published SIMD qualification note](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/81e09cfeef8be125765aec55c34edce5ff1ae27b/docs/METAL_SIMD_QUALIFICATION_2026-12-07.md).
-- [Experiment ledger](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/81e09cfeef8be125765aec55c34edce5ff1ae27b/docs/EXPERIMENT_LEDGER.md), [register](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/81e09cfeef8be125765aec55c34edce5ff1ae27b/docs/TESTING_VERSION_REGISTER.md), [JSON map](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/81e09cfeef8be125765aec55c34edce5ff1ae27b/docs/TESTING_VERSION_MAP.json).
+- [Experiment ledger](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/7c2b594f45a4ad33a33c5cc24adef394a88f7f98/docs/EXPERIMENT_LEDGER.md), [register](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/7c2b594f45a4ad33a33c5cc24adef394a88f7f98/docs/TESTING_VERSION_REGISTER.md), [JSON map](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/7c2b594f45a4ad33a33c5cc24adef394a88f7f98/docs/TESTING_VERSION_MAP.json).
 - Historical local reports referenced by ledger (including held-out, attribution and subdivision reports) may not be published; worker must verify archive paths and evidence before claiming independent reproduction.
 - [Technology assessment](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/2a504762f551705d9ba7fff35c596e93fa910587/docs/reports/2026-12-11_TRIANGLE_SPLATTING_TECHNOLOGY_ASSESSMENT.md) and [survey](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/c5cefd65397da33aab885b1a94605798d314786b/docs/reports/2026-12-11_TRIANGLE_SPLATTING_TECHNOLOGY_RESEARCH.md).
