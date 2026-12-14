@@ -1,0 +1,44 @@
+{
+  "benchmark": "a07b8f5e481e6109dbfb2552c1689531b17c5bd2996ab12dd44b38df746023fe",
+  "build_s": 3.454787250026129,
+  "build_script": "225df57f8569cc6dd6d6c81ef904877902c3109b0688ff3e6cebbb665e8d23cc",
+  "command": [
+    "$DEVELOPER/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+    "-swift-version",
+    "5",
+    "-target",
+    "arm64-apple-macosx14",
+    "-sdk",
+    "$DEVELOPER/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk",
+    "-module-cache-path",
+    "$ROOT/Testing/TS-T331_native-density-screen/renderer/benchmark-01/cache",
+    "-O",
+    "-whole-module-optimization",
+    "-I",
+    "$ROOT/Testing/TS-T330_native-ordered-tiles/renderer/modules-01",
+    "$ROOT/Testing/TS-T331_native-density-screen/profile/main.swift",
+    "$ROOT/Testing/TS-T330_native-ordered-tiles/renderer/modules-01/TriangleKit.o",
+    "$ROOT/Testing/TS-T330_native-ordered-tiles/renderer/modules-01/TriangleMetal.o",
+    "-o",
+    "$ROOT/Testing/TS-T331_native-density-screen/renderer/benchmark-01/render331"
+  ],
+  "elapsed_s": 4.460701459087431,
+  "experiment_id": "TS-T331",
+  "files": {
+    "compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "compile.log.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cpu.json": "5c0b53a3309df033ea69f3bc22288eb37b5cf127131051f59c152b7a0e2fe070",
+    "cpu.json.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "render331": "096d6ce34b3f2a45937951c39bed6a9d32bea46fb59425c43cb0b487a272c816"
+  },
+  "inputs": "8f24c7b0420a88b547a6da4a414543670631ca14ba47eaff3cd1d74b5616575b",
+  "prior_preflight": "2630a4da0caf3d226cab8a0465f172e3a87bb39817caa43be947db3af7781e5c",
+  "protocol": "80aed69927c06b350350d7949b7d58abc64e94149faa7d964d013cc20bf8510a",
+  "toolchain": {
+    "SDKSettings.json": "82165b15ee21419d4cffaba8895797391b908ac9499ba70f561f3e1bd16758d6",
+    "ld": "7f7041b1bb30e5e6a815a55edf374065d5c82e1ab93f84d5b6ed5656ded24bcf",
+    "metal": "b5a27d6aa4f412e7e1a15ee8a6da1f0c02f5fad66203398ac0368cc580c4cc0a",
+    "swift-frontend": "448457da9a8a56741f2c8c4b8931e85b7377fc009c16918cd8ac1a8a3210ea1f",
+    "swiftc": "448457da9a8a56741f2c8c4b8931e85b7377fc009c16918cd8ac1a8a3210ea1f"
+  }
+}

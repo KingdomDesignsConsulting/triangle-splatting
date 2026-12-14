@@ -397,7 +397,7 @@ Of the 331 dated rows, 205 use run records or reports and 126 use file timestamp
 | `TS-T328` | 2026-12-14 | Native macOS viewer and Swift engine | — | `Testing/TS-T328_native-viewer` | `Testing/TS-T328_native-viewer` | Registered · PASS | Experiment protocol |
 | `TS-T329` | 2026-12-14 | Native progress and completed snapshots | — | `Testing/TS-T329_native-monitor` | `Testing/TS-T329_native-monitor` | Registered · PASS | Experiment protocol |
 | `TS-T330` | 2026-12-14 | Native Metal ordered tile experiment | — | `Testing/TS-T330_native-ordered-tiles` | `Testing/TS-T330_native-ordered-tiles` | Registered · PASS | Experiment protocol |
-| `TS-T331` | 2026-12-14 | Native mixed density screen | — | `Testing/TS-T331_native-density-screen` | `Testing/TS-T331_native-density-screen` | Registered · INCOMPLETE | Experiment protocol |
+| `TS-T331` | 2026-12-14 | Native mixed density screen | — | `Testing/TS-T331_native-density-screen` | `Testing/TS-T331_native-density-screen` | Registered · FAIL | Experiment protocol |
 
 ## Containers and shared resources
 

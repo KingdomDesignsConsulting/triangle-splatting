@@ -4162,8 +4162,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Test sparse, demo, overlap and overflow costs.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "Image parity PASS. Unconditional tile performance MISS. Preserve dense app route.",
+      "phase_status": "FAIL",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
