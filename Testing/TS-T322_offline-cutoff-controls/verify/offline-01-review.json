@@ -1,0 +1,53 @@
+{
+  "experiment_id": "TS-T322",
+  "backend": "offline",
+  "summary_sha256": "f29428b262a6e6504b3d2f86b149a3112af66ce6d137c89766759b876c45b073",
+  "status": "VERIFIED",
+  "runner_sha256": "045b0b7d5b7bcb61784dfd2ce155eb8752026a058ee9ae5624da631c350ffcff",
+  "reviewer_sha256": "7cce9e873df4e4c3fdebe225a4af039ec920f5dd58b20da2cc7049f94e4dc814",
+  "cases": 11,
+  "reviewed_builds": "96d4501ff68281f1d7a86b059e0ee3d1c98c0bf22e92eb736a566e346eb877a8",
+  "failures": {
+    "original": [
+      "3f000000/3bb5baae",
+      "3effffff/3bb5baae",
+      "3f400000/3bd81d19",
+      "3f400000/3bd81d1a"
+    ],
+    "probe": [
+      "3f000000/3bb5baae",
+      "3effffff/3bb5baae",
+      "3f400000/3bd81d19",
+      "3f400000/3bd81d1a"
+    ]
+  },
+  "classifications": {},
+  "parity": "FAIL",
+  "endpoints": true,
+  "historical": null,
+  "counts": {
+    "original": 7,
+    "probe": 7
+  },
+  "run": "offline-01",
+  "slow": [
+    [
+      12,
+      15,
+      13,
+      11
+    ]
+  ],
+  "fast": [
+    7,
+    22,
+    10,
+    9,
+    23,
+    19,
+    10,
+    25
+  ],
+  "controller": "6cb144decfb61f47d31361aade030078596d5c6348ab7be6c7ab8edd3197e173",
+  "gate_verifier": "da8ff6643f84e9eb7c7c3c274c9e29e05b2f6d9500a11e480d9e32d6cb0a84de"
+}

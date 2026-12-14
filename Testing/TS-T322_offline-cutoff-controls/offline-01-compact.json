@@ -1,0 +1,646 @@
+{
+  "artifacts": {
+    "original": {
+      "air": "646088e2669b46a7bf3aa6fa685a2f6e249354d2013e01d6c9e24c4f144bcff7",
+      "arm": "original",
+      "elapsed_s": 0.5875722500495613,
+      "flags": [
+        "-std=metal3.1",
+        "-fno-fast-math",
+        "-ffp-contract=off"
+      ],
+      "host_sha256": "d9919d3d2672e1ac17e820817538cacfc6d1a5c92b1f972573547d331dfc5631",
+      "metallib": "3738afd20823f60f328164b88ec7b8fb419d859dae2a0948f79691f449e3b1c2",
+      "sdk": "MacOSX 27.2",
+      "sdk_settings": "82165b15ee21419d4cffaba8895797391b908ac9499ba70f561f3e1bd16758d6",
+      "source": {
+        "Blend.h": "68dba8a7919fa422ebcfa45def14cc6b49a31a6ef315fe17586f88539615e882",
+        "Forward.metal": "7f757488db38400715c24bae6eff8d41409f9fece84b7270e1c9a3b81832d8bd",
+        "Forward.mm": "81d3eee35b025314cccedc48c96672cf1701b4e76e8b76dce839fcf46fe520d9"
+      },
+      "status": "BUILT",
+      "tool_sha256": {
+        "metal": "3902a53efd3c6d41959355f17273138b83e28593aca0b89c20df2acb2b4a3fe2",
+        "metallib": "b99f1bc9c7d9f727759baa1b2dc0dc8021ee83a5f4277d40735c66ba263291a2"
+      },
+      "versions": {
+        "metal": "Apple metal version 32023.922 (metalfe-32023.922.4)",
+        "metallib": "AIR-LLD 32023.922 (metalfe-32023.922.4) (compatible with legacy metallib linker)"
+      }
+    },
+    "probe": {
+      "air": "003f27418a055a90787aef4c0eeea3c84290186953fae9e1682aff31b119b67b",
+      "arm": "probe",
+      "elapsed_s": 0.06818725005723536,
+      "flags": [
+        "-std=metal3.1",
+        "-fno-fast-math",
+        "-ffp-contract=off"
+      ],
+      "host_sha256": "0ec5d4528fb3b28d3d23930b4b72c12516879aaadb5b8d9bdbcaf1bfc2a9b3eb",
+      "metallib": "31be580ede8d02fb4923bc5482b36cd2f1bd39f94787acb98d59e5298ff95cf6",
+      "sdk": "MacOSX 27.2",
+      "sdk_settings": "82165b15ee21419d4cffaba8895797391b908ac9499ba70f561f3e1bd16758d6",
+      "source": {
+        "Blend.h": "41aa267002c3344288f12e80ff72cc46359f4234368dd83e4670cda2d67a5862",
+        "Forward.metal": "7f757488db38400715c24bae6eff8d41409f9fece84b7270e1c9a3b81832d8bd",
+        "Forward.mm": "145153890b7f748eced44d8e4a40a11ff3261a3b8aec5552ad3d01f80c8fbcae"
+      },
+      "status": "BUILT",
+      "tool_sha256": {
+        "metal": "3902a53efd3c6d41959355f17273138b83e28593aca0b89c20df2acb2b4a3fe2",
+        "metallib": "b99f1bc9c7d9f727759baa1b2dc0dc8021ee83a5f4277d40735c66ba263291a2"
+      },
+      "versions": {
+        "metal": "Apple metal version 32023.922 (metalfe-32023.922.4)",
+        "metallib": "AIR-LLD 32023.922 (metalfe-32023.922.4) (compatible with legacy metallib linker)"
+      }
+    }
+  },
+  "backend": "offline",
+  "backend_id": 1,
+  "captured": [
+    "coverage",
+    "product",
+    "contributes"
+  ],
+  "controller": {
+    "elapsed_s": 99.1304030000465,
+    "local_bytes": 11582074,
+    "parity": "FAIL",
+    "pass_counts": {
+      "original": 7,
+      "probe": 7
+    },
+    "phase": "offline",
+    "status": "COMPLETED",
+    "summary_sha256": "f29428b262a6e6504b3d2f86b149a3112af66ce6d137c89766759b876c45b073",
+    "worker_s": 1.7206384158926085
+  },
+  "controller_sha256": "6cb144decfb61f47d31361aade030078596d5c6348ab7be6c7ab8edd3197e173",
+  "cpu_sha256": "09817712ec8007c501fbe214ef19869b93363dcda2bf812ebc3a9695b04fc36b",
+  "device": "Apple M4",
+  "endpoint_match": true,
+  "experiment_id": "TS-T322",
+  "gates": {
+    "gpu_gate.json": "d0eba7ab0080ff1841d5d9b3c15e0bdd71709cdc9f4d20c4be4353d7b2e8d924",
+    "gpu_slow_gate.json": "147286ed731c0e8add79c54d177a4876c38ece2be3618819fd6391d69f1a4269"
+  },
+  "historical_replay": null,
+  "hosts": {
+    "original": "d9919d3d2672e1ac17e820817538cacfc6d1a5c92b1f972573547d331dfc5631",
+    "probe": "0ec5d4528fb3b28d3d23930b4b72c12516879aaadb5b8d9bdbcaf1bfc2a9b3eb"
+  },
+  "inputs_sha256": "1c5f901254164f5a18311a802e71bb885fabfb047d5a8624832e2d6176f42b27",
+  "output_order": [
+    "R",
+    "G",
+    "B",
+    "alpha",
+    "trace"
+  ],
+  "rows": [
+    {
+      "attribution": null,
+      "cpu": [
+        "3f3504f3",
+        "3b808080",
+        "00000000"
+      ],
+      "differences": [
+        "coverage"
+      ],
+      "endpoint_match": true,
+      "group": "half_replay",
+      "opacity": "3bb5baad",
+      "oracle": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "050c5d1f"
+      ],
+      "outputs": {
+        "original": [
+          "00000000",
+          "00000000",
+          "00000000",
+          "00000000",
+          "050c5d1f"
+        ],
+        "probe": [
+          "00000000",
+          "00000000",
+          "00000000",
+          "00000000",
+          "050c5d1f"
+        ]
+      },
+      "packet": "6efa0828bb2ea6df024f7afef03d1c7808c6531d99be0ec3ef5226f042b11543",
+      "passes": {
+        "original": true,
+        "probe": true
+      },
+      "probe": [
+        "3f3504f4",
+        "3b808080",
+        "00000000"
+      ],
+      "sigma": "3f000000"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f3504f3",
+        "3b808080",
+        "00000000"
+      ],
+      "differences": [
+        "coverage",
+        "product",
+        "contributes"
+      ],
+      "endpoint_match": true,
+      "group": "half_replay",
+      "opacity": "3bb5baae",
+      "oracle": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "050c5d1f"
+      ],
+      "outputs": {
+        "original": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "b200f86636cd70197b560d619283f74671feb058f11ae36f899b906f73afe143",
+      "passes": {
+        "original": false,
+        "probe": false
+      },
+      "probe": [
+        "3f3504f4",
+        "3b808081",
+        "3f800000"
+      ],
+      "sigma": "3f000000"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f3504f3",
+        "3b808081",
+        "3f800000"
+      ],
+      "differences": [
+        "coverage",
+        "product"
+      ],
+      "endpoint_match": true,
+      "group": "half_replay",
+      "opacity": "3bb5baaf",
+      "oracle": [
+        "3b808081",
+        "00000000",
+        "00000000",
+        "3b808080",
+        "070c6045"
+      ],
+      "outputs": {
+        "original": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "a1a8616a188b77be33e099c47ed2f395dca5cce66e4cb2d71ed4bda2f4f62907",
+      "passes": {
+        "original": true,
+        "probe": true
+      },
+      "probe": [
+        "3f3504f4",
+        "3b808082",
+        "3f800000"
+      ],
+      "sigma": "3f000000"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f3504f3",
+        "3b808080",
+        "00000000"
+      ],
+      "differences": [
+        "coverage"
+      ],
+      "endpoint_match": true,
+      "group": "new_lower",
+      "opacity": "3bb5baad",
+      "oracle": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "050c5d1f"
+      ],
+      "outputs": {
+        "original": [
+          "00000000",
+          "00000000",
+          "00000000",
+          "00000000",
+          "050c5d1f"
+        ],
+        "probe": [
+          "00000000",
+          "00000000",
+          "00000000",
+          "00000000",
+          "050c5d1f"
+        ]
+      },
+      "packet": "b0070710f08ea0c5edd38d1c1b8cf627e49c535676579ecf3f5b114ef4ba85ff",
+      "passes": {
+        "original": true,
+        "probe": true
+      },
+      "probe": [
+        "3f3504f4",
+        "3b808080",
+        "00000000"
+      ],
+      "sigma": "3effffff"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f3504f3",
+        "3b808080",
+        "00000000"
+      ],
+      "differences": [
+        "coverage",
+        "product",
+        "contributes"
+      ],
+      "endpoint_match": true,
+      "group": "nonhalf_replay",
+      "opacity": "3bb5baae",
+      "oracle": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "050c5d1f"
+      ],
+      "outputs": {
+        "original": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "3a8289259ecccb399e81daa5f73a46f5c9ab43ea5a408c2aa118ef1355c10bc9",
+      "passes": {
+        "original": false,
+        "probe": false
+      },
+      "probe": [
+        "3f3504f4",
+        "3b808081",
+        "3f800000"
+      ],
+      "sigma": "3effffff"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f3504f3",
+        "3b808081",
+        "3f800000"
+      ],
+      "differences": [
+        "coverage",
+        "product"
+      ],
+      "endpoint_match": true,
+      "group": "nonhalf_replay",
+      "opacity": "3bb5baaf",
+      "oracle": [
+        "3b808081",
+        "00000000",
+        "00000000",
+        "3b808080",
+        "070c6045"
+      ],
+      "outputs": {
+        "original": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "89de574e38046431d6b63e0169e265c00b01f79ca30a300d9818a934cee9e46f",
+      "passes": {
+        "original": true,
+        "probe": true
+      },
+      "probe": [
+        "3f3504f4",
+        "3b808082",
+        "3f800000"
+      ],
+      "sigma": "3effffff"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f3504f3",
+        "3b808082",
+        "3f800000"
+      ],
+      "differences": [
+        "coverage",
+        "product"
+      ],
+      "endpoint_match": true,
+      "group": "nonhalf_replay",
+      "opacity": "3bb5bab0",
+      "oracle": [
+        "3b808082",
+        "00000000",
+        "00000000",
+        "3b808080",
+        "070c6045"
+      ],
+      "outputs": {
+        "original": [
+          "3b808083",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808083",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "5e388332f12add6e432334362c0deb532b7a3a3a787375c1ce43eba0f310f590",
+      "passes": {
+        "original": true,
+        "probe": true
+      },
+      "probe": [
+        "3f3504f4",
+        "3b808083",
+        "3f800000"
+      ],
+      "sigma": "3effffff"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f1837f0",
+        "3b808080",
+        "00000000"
+      ],
+      "differences": [
+        "coverage",
+        "product",
+        "contributes"
+      ],
+      "endpoint_match": true,
+      "group": "new_lower",
+      "opacity": "3bd81d19",
+      "oracle": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "050c5d1f"
+      ],
+      "outputs": {
+        "original": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "5a3a80fe47727bb2f1af33c0cea160c2928f1d243814231e218e1f9246087d33",
+      "passes": {
+        "original": false,
+        "probe": false
+      },
+      "probe": [
+        "3f1837f1",
+        "3b808081",
+        "3f800000"
+      ],
+      "sigma": "3f400000"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f1837f0",
+        "3b808080",
+        "00000000"
+      ],
+      "differences": [
+        "coverage",
+        "product",
+        "contributes"
+      ],
+      "endpoint_match": true,
+      "group": "nonhalf_replay",
+      "opacity": "3bd81d1a",
+      "oracle": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "050c5d1f"
+      ],
+      "outputs": {
+        "original": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "107d19c3f2a7674d946dcfae948b3f3ea309c42c206181c0abb07d3589805e7a",
+      "passes": {
+        "original": false,
+        "probe": false
+      },
+      "probe": [
+        "3f1837f1",
+        "3b808081",
+        "3f800000"
+      ],
+      "sigma": "3f400000"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f1837f0",
+        "3b808081",
+        "3f800000"
+      ],
+      "differences": [
+        "coverage",
+        "product"
+      ],
+      "endpoint_match": true,
+      "group": "nonhalf_replay",
+      "opacity": "3bd81d1b",
+      "oracle": [
+        "3b808081",
+        "00000000",
+        "00000000",
+        "3b808080",
+        "070c6045"
+      ],
+      "outputs": {
+        "original": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "7f375c016995e49e98d7a57dfa05fd0f96fc0a70497a102fdcf77401e094c097",
+      "passes": {
+        "original": true,
+        "probe": true
+      },
+      "probe": [
+        "3f1837f1",
+        "3b808082",
+        "3f800000"
+      ],
+      "sigma": "3f400000"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f1837f0",
+        "3b808081",
+        "3f800000"
+      ],
+      "differences": [
+        "coverage",
+        "product"
+      ],
+      "endpoint_match": true,
+      "group": "nonhalf_replay",
+      "opacity": "3bd81d1c",
+      "oracle": [
+        "3b808081",
+        "00000000",
+        "00000000",
+        "3b808080",
+        "070c6045"
+      ],
+      "outputs": {
+        "original": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "cf85978551b29addcf8c79b95c9a474a3c0708cd362cab05996e7722a7a010bc",
+      "passes": {
+        "original": true,
+        "probe": true
+      },
+      "probe": [
+        "3f1837f1",
+        "3b808082",
+        "3f800000"
+      ],
+      "sigma": "3f400000"
+    }
+  ],
+  "run": "offline-01"
+}

@@ -2,14 +2,14 @@
 
 **Architect-approved and assigned · December 7, 2026**
 
-This register covers 322 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
+This register covers 323 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
 
-- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T323`.
+- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T324`.
 - **Current revision** records an explicit `v1`, `v2`, or similar suffix already present in the folder name. A dash means the folder has no such suffix.
 - **Date** uses the run record when available, shown in America/Los_Angeles. Approximate dates come from named result files or matching logs. Undated rows require architect review. A folder's name can carry a campaign date while its recorded run occurred on another date.
 - **Experiment** comes from the run name and the linked research reports. Run numbers, native build tags, and variant suffixes retain their existing meanings.
 
-Of the 322 dated rows, 196 use run records or reports and 126 use file timestamps.
+Of the 323 dated rows, 197 use run records or reports and 126 use file timestamps.
 
 ## Review sources
 
@@ -388,7 +388,8 @@ Of the 322 dated rows, 196 use run records or reports and 126 use file timestamp
 | `TS-T319` | 2026-12-14 | Tile-major raster dispatch | — | `Testing/TS-T319_tile-major-raster` | `Testing/TS-T319_tile-major-raster` | Registered · PASS (private screen) | Experiment protocol |
 | `TS-T320` | 2026-12-14 | Fused spherical harmonic color evaluation | — | `Testing/TS-T320_fused-sh-color` | `Testing/TS-T320_fused-sh-color` | Registered · FAIL (relative timing) | Experiment protocol |
 | `TS-T321` | 2026-12-14 | Sustained private forward comparisons | — | `Testing/TS-T321_sustained-forward` | `Testing/TS-T321_sustained-forward` | Registered · INCOMPLETE | Experiment protocol |
-| `TS-T322` | 2026-12-14 | Fractional coverage and offline Metal controls | — | `Testing/TS-T322_offline-cutoff-controls` | `Testing/TS-T322_offline-cutoff-controls` | Registered · INCOMPLETE | Experiment protocol |
+| `TS-T322` | 2026-12-14 | Fractional coverage and offline Metal controls | — | `Testing/TS-T322_offline-cutoff-controls` | `Testing/TS-T322_offline-cutoff-controls` | Registered · PASS diagnostic · FAIL parity | Experiment protocol |
+| `TS-T323` | 2026-12-14 | Compensated powered coverage | — | `Testing/TS-T323_compensated-coverage` | `Testing/TS-T323_compensated-coverage` | Registered · INCOMPLETE | Experiment protocol |
 
 ## Containers and shared resources
 

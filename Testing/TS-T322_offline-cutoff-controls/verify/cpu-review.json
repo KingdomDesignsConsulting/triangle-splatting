@@ -1,0 +1,24 @@
+{
+  "experiment_id": "TS-T322",
+  "backend": "cpu",
+  "summary_sha256": "09817712ec8007c501fbe214ef19869b93363dcda2bf812ebc3a9695b04fc36b",
+  "status": "VERIFIED",
+  "runner_sha256": "045b0b7d5b7bcb61784dfd2ce155eb8752026a058ee9ae5624da631c350ffcff",
+  "reviewer_sha256": "7cce9e873df4e4c3fdebe225a4af039ec920f5dd58b20da2cc7049f94e4dc814",
+  "cases": 11,
+  "reviewed_builds": "96d4501ff68281f1d7a86b059e0ee3d1c98c0bf22e92eb736a566e346eb877a8",
+  "failures": {
+    "original": [],
+    "probe": [],
+    "half": []
+  },
+  "classifications": {},
+  "parity": "PASS",
+  "endpoints": true,
+  "historical": true,
+  "counts": {
+    "half": 11,
+    "original": 11,
+    "probe": 11
+  }
+}

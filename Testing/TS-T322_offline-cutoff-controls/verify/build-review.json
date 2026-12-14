@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "experiment_id": "TS-T322",
+  "protocol": "53be820cb8f46e953455548ac556b9537c38523076c7c5efbed305b1e23d6c00",
+  "modules": {
+    "original": {
+      "build": "97ee8ec39d77607598eba28d9d72dfa4cd181780f59670be9c3bf6b8ed83ca44",
+      "air": "646088e2669b46a7bf3aa6fa685a2f6e249354d2013e01d6c9e24c4f144bcff7",
+      "metallib": "3738afd20823f60f328164b88ec7b8fb419d859dae2a0948f79691f449e3b1c2",
+      "host": "d9919d3d2672e1ac17e820817538cacfc6d1a5c92b1f972573547d331dfc5631"
+    },
+    "probe": {
+      "build": "d89e183894d55925a4289c4f3cf6313e0a1c23b79f37274f747d68be71b39dc2",
+      "air": "003f27418a055a90787aef4c0eeea3c84290186953fae9e1682aff31b119b67b",
+      "metallib": "31be580ede8d02fb4923bc5482b36cd2f1bd39f94787acb98d59e5298ff95cf6",
+      "host": "0ec5d4528fb3b28d3d23930b4b72c12516879aaadb5b8d9bdbcaf1bfc2a9b3eb"
+    }
+  },
+  "verifier": "f3c2036b5ea9f49218b3c3995d091b690e3231636e07cc8156f7da4af3576927",
+  "historical_cases": 9,
+  "scope": "Artifact digest, SDK, recorded tool pins, source, flags, binary headers and 85-digit decimal scalar replay. No device invocation or compiler rerun."
+}

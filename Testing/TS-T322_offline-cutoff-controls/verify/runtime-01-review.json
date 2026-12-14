@@ -1,0 +1,62 @@
+{
+  "experiment_id": "TS-T322",
+  "backend": "runtime",
+  "summary_sha256": "3ccb49511dab1be2a26eed4954a039780d23f4b3d3155beaecaad41d0428ea47",
+  "status": "VERIFIED",
+  "runner_sha256": "045b0b7d5b7bcb61784dfd2ce155eb8752026a058ee9ae5624da631c350ffcff",
+  "reviewer_sha256": "7cce9e873df4e4c3fdebe225a4af039ec920f5dd58b20da2cc7049f94e4dc814",
+  "cases": 11,
+  "reviewed_builds": "96d4501ff68281f1d7a86b059e0ee3d1c98c0bf22e92eb736a566e346eb877a8",
+  "failures": {
+    "original": [
+      "3f000000/3bb5baae",
+      "3effffff/3bb5baae",
+      "3f400000/3bd81d19",
+      "3f400000/3bd81d1a"
+    ],
+    "probe": [
+      "3f000000/3bb5baae",
+      "3effffff/3bb5baae",
+      "3f400000/3bd81d19",
+      "3f400000/3bd81d1a"
+    ],
+    "half": [
+      "3effffff/3bb5baae",
+      "3f400000/3bd81d19",
+      "3f400000/3bd81d1a"
+    ]
+  },
+  "classifications": {
+    "3effffff/3bb5baae": "SHARED_FAILURE",
+    "3f400000/3bd81d1a": "SHARED_FAILURE"
+  },
+  "parity": "FAIL",
+  "endpoints": true,
+  "historical": true,
+  "counts": {
+    "half": 8,
+    "original": 7,
+    "probe": 7
+  },
+  "run": "runtime-01",
+  "slow": [
+    [
+      21,
+      12,
+      28,
+      17
+    ]
+  ],
+  "fast": [
+    0,
+    10,
+    10,
+    10,
+    11,
+    9,
+    10,
+    10
+  ],
+  "controller": "6bc0ed89f948eab8bacd15ed1d8f20703147c27e4c9ce1a7d4ff273ff55f75f8",
+  "gate_verifier": "da8ff6643f84e9eb7c7c3c274c9e29e05b2f6d9500a11e480d9e32d6cb0a84de"
+}

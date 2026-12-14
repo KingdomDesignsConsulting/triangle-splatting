@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T323",
+  "next_id": "TS-T324",
   "entries": [
     {
       "id": "TS-T001",
@@ -3995,13 +3995,33 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Compare original, diagnostic and half-power runtime endpoints. Verify offline tooling.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "PASS for attribution, FAIL for runtime and offline branch parity. Original reproduced all four false blends.",
+      "phase_status": "FAIL",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
         "TS-T312",
         "TS-T317"
+      ]
+    },
+    {
+      "id": "TS-T323",
+      "original_path": "Testing/TS-T323_compensated-coverage",
+      "new_path": "Testing/TS-T323_compensated-coverage",
+      "proposed_path": "Testing/TS-T323_compensated-coverage",
+      "experiment": "Compensated powered coverage",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Check unchanged fixture gates in runtime and offline modes.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T312",
+        "TS-T317",
+        "TS-T322"
       ]
     }
   ]

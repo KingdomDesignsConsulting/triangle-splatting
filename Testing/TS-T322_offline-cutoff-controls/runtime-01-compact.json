@@ -1,0 +1,678 @@
+{
+  "backend": "runtime",
+  "backend_id": 2,
+  "captured": [
+    "coverage",
+    "product",
+    "contributes"
+  ],
+  "controller": {
+    "elapsed_s": 99.46870675007813,
+    "local_bytes": 11535166,
+    "parity": "FAIL",
+    "pass_counts": {
+      "half": 8,
+      "original": 7,
+      "probe": 7
+    },
+    "phase": "runtime",
+    "status": "COMPLETED",
+    "summary_sha256": "3ccb49511dab1be2a26eed4954a039780d23f4b3d3155beaecaad41d0428ea47",
+    "worker_s": 1.9868816250236705
+  },
+  "controller_sha256": "6bc0ed89f948eab8bacd15ed1d8f20703147c27e4c9ce1a7d4ff273ff55f75f8",
+  "cpu_sha256": "09817712ec8007c501fbe214ef19869b93363dcda2bf812ebc3a9695b04fc36b",
+  "device": "Apple M4",
+  "endpoint_match": true,
+  "experiment_id": "TS-T322",
+  "gates": {
+    "gpu_gate.json": "060b714649d7a5f1c72df49d95f837e9db416544a5c23bef3f6fc2e99cadb774",
+    "gpu_slow_gate.json": "bcea8f4d8d4f330567c010e8dba9a2342326b117d2ba15225403be8857494bda"
+  },
+  "historical_replay": true,
+  "hosts": {
+    "half": "2692881b469bf48f23ede077d693a0887f0256a8b33ab66f27dd89b4661e332c",
+    "original": "d9919d3d2672e1ac17e820817538cacfc6d1a5c92b1f972573547d331dfc5631",
+    "probe": "0ec5d4528fb3b28d3d23930b4b72c12516879aaadb5b8d9bdbcaf1bfc2a9b3eb"
+  },
+  "inputs_sha256": "1c5f901254164f5a18311a802e71bb885fabfb047d5a8624832e2d6176f42b27",
+  "output_order": [
+    "R",
+    "G",
+    "B",
+    "alpha",
+    "trace"
+  ],
+  "rows": [
+    {
+      "attribution": null,
+      "cpu": [
+        "3f3504f3",
+        "3b808080",
+        "00000000"
+      ],
+      "differences": [
+        "coverage"
+      ],
+      "endpoint_match": true,
+      "group": "half_replay",
+      "opacity": "3bb5baad",
+      "oracle": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "050c5d1f"
+      ],
+      "outputs": {
+        "half": [
+          "00000000",
+          "00000000",
+          "00000000",
+          "00000000",
+          "050c5d1f"
+        ],
+        "original": [
+          "00000000",
+          "00000000",
+          "00000000",
+          "00000000",
+          "050c5d1f"
+        ],
+        "probe": [
+          "00000000",
+          "00000000",
+          "00000000",
+          "00000000",
+          "050c5d1f"
+        ]
+      },
+      "packet": "6efa0828bb2ea6df024f7afef03d1c7808c6531d99be0ec3ef5226f042b11543",
+      "passes": {
+        "half": true,
+        "original": true,
+        "probe": true
+      },
+      "probe": [
+        "3f3504f4",
+        "3b808080",
+        "00000000"
+      ],
+      "sigma": "3f000000"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f3504f3",
+        "3b808080",
+        "00000000"
+      ],
+      "differences": [
+        "coverage",
+        "product",
+        "contributes"
+      ],
+      "endpoint_match": true,
+      "group": "half_replay",
+      "opacity": "3bb5baae",
+      "oracle": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "050c5d1f"
+      ],
+      "outputs": {
+        "half": [
+          "00000000",
+          "00000000",
+          "00000000",
+          "00000000",
+          "050c5d1f"
+        ],
+        "original": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "b200f86636cd70197b560d619283f74671feb058f11ae36f899b906f73afe143",
+      "passes": {
+        "half": true,
+        "original": false,
+        "probe": false
+      },
+      "probe": [
+        "3f3504f4",
+        "3b808081",
+        "3f800000"
+      ],
+      "sigma": "3f000000"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f3504f3",
+        "3b808081",
+        "3f800000"
+      ],
+      "differences": [
+        "coverage",
+        "product"
+      ],
+      "endpoint_match": true,
+      "group": "half_replay",
+      "opacity": "3bb5baaf",
+      "oracle": [
+        "3b808081",
+        "00000000",
+        "00000000",
+        "3b808080",
+        "070c6045"
+      ],
+      "outputs": {
+        "half": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "original": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "a1a8616a188b77be33e099c47ed2f395dca5cce66e4cb2d71ed4bda2f4f62907",
+      "passes": {
+        "half": true,
+        "original": true,
+        "probe": true
+      },
+      "probe": [
+        "3f3504f4",
+        "3b808082",
+        "3f800000"
+      ],
+      "sigma": "3f000000"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f3504f3",
+        "3b808080",
+        "00000000"
+      ],
+      "differences": [
+        "coverage"
+      ],
+      "endpoint_match": true,
+      "group": "new_lower",
+      "opacity": "3bb5baad",
+      "oracle": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "050c5d1f"
+      ],
+      "outputs": {
+        "half": [
+          "00000000",
+          "00000000",
+          "00000000",
+          "00000000",
+          "050c5d1f"
+        ],
+        "original": [
+          "00000000",
+          "00000000",
+          "00000000",
+          "00000000",
+          "050c5d1f"
+        ],
+        "probe": [
+          "00000000",
+          "00000000",
+          "00000000",
+          "00000000",
+          "050c5d1f"
+        ]
+      },
+      "packet": "b0070710f08ea0c5edd38d1c1b8cf627e49c535676579ecf3f5b114ef4ba85ff",
+      "passes": {
+        "half": true,
+        "original": true,
+        "probe": true
+      },
+      "probe": [
+        "3f3504f4",
+        "3b808080",
+        "00000000"
+      ],
+      "sigma": "3effffff"
+    },
+    {
+      "attribution": "SHARED_FAILURE",
+      "cpu": [
+        "3f3504f3",
+        "3b808080",
+        "00000000"
+      ],
+      "differences": [
+        "coverage",
+        "product",
+        "contributes"
+      ],
+      "endpoint_match": true,
+      "group": "nonhalf_replay",
+      "opacity": "3bb5baae",
+      "oracle": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "050c5d1f"
+      ],
+      "outputs": {
+        "half": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "original": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "3a8289259ecccb399e81daa5f73a46f5c9ab43ea5a408c2aa118ef1355c10bc9",
+      "passes": {
+        "half": false,
+        "original": false,
+        "probe": false
+      },
+      "probe": [
+        "3f3504f4",
+        "3b808081",
+        "3f800000"
+      ],
+      "sigma": "3effffff"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f3504f3",
+        "3b808081",
+        "3f800000"
+      ],
+      "differences": [
+        "coverage",
+        "product"
+      ],
+      "endpoint_match": true,
+      "group": "nonhalf_replay",
+      "opacity": "3bb5baaf",
+      "oracle": [
+        "3b808081",
+        "00000000",
+        "00000000",
+        "3b808080",
+        "070c6045"
+      ],
+      "outputs": {
+        "half": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "original": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "89de574e38046431d6b63e0169e265c00b01f79ca30a300d9818a934cee9e46f",
+      "passes": {
+        "half": true,
+        "original": true,
+        "probe": true
+      },
+      "probe": [
+        "3f3504f4",
+        "3b808082",
+        "3f800000"
+      ],
+      "sigma": "3effffff"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f3504f3",
+        "3b808082",
+        "3f800000"
+      ],
+      "differences": [
+        "coverage",
+        "product"
+      ],
+      "endpoint_match": true,
+      "group": "nonhalf_replay",
+      "opacity": "3bb5bab0",
+      "oracle": [
+        "3b808082",
+        "00000000",
+        "00000000",
+        "3b808080",
+        "070c6045"
+      ],
+      "outputs": {
+        "half": [
+          "3b808083",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "original": [
+          "3b808083",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808083",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "5e388332f12add6e432334362c0deb532b7a3a3a787375c1ce43eba0f310f590",
+      "passes": {
+        "half": true,
+        "original": true,
+        "probe": true
+      },
+      "probe": [
+        "3f3504f4",
+        "3b808083",
+        "3f800000"
+      ],
+      "sigma": "3effffff"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f1837f0",
+        "3b808080",
+        "00000000"
+      ],
+      "differences": [
+        "coverage",
+        "product",
+        "contributes"
+      ],
+      "endpoint_match": true,
+      "group": "new_lower",
+      "opacity": "3bd81d19",
+      "oracle": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "050c5d1f"
+      ],
+      "outputs": {
+        "half": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "original": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "5a3a80fe47727bb2f1af33c0cea160c2928f1d243814231e218e1f9246087d33",
+      "passes": {
+        "half": false,
+        "original": false,
+        "probe": false
+      },
+      "probe": [
+        "3f1837f1",
+        "3b808081",
+        "3f800000"
+      ],
+      "sigma": "3f400000"
+    },
+    {
+      "attribution": "SHARED_FAILURE",
+      "cpu": [
+        "3f1837f0",
+        "3b808080",
+        "00000000"
+      ],
+      "differences": [
+        "coverage",
+        "product",
+        "contributes"
+      ],
+      "endpoint_match": true,
+      "group": "nonhalf_replay",
+      "opacity": "3bd81d1a",
+      "oracle": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "050c5d1f"
+      ],
+      "outputs": {
+        "half": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "original": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808081",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "107d19c3f2a7674d946dcfae948b3f3ea309c42c206181c0abb07d3589805e7a",
+      "passes": {
+        "half": false,
+        "original": false,
+        "probe": false
+      },
+      "probe": [
+        "3f1837f1",
+        "3b808081",
+        "3f800000"
+      ],
+      "sigma": "3f400000"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f1837f0",
+        "3b808081",
+        "3f800000"
+      ],
+      "differences": [
+        "coverage",
+        "product"
+      ],
+      "endpoint_match": true,
+      "group": "nonhalf_replay",
+      "opacity": "3bd81d1b",
+      "oracle": [
+        "3b808081",
+        "00000000",
+        "00000000",
+        "3b808080",
+        "070c6045"
+      ],
+      "outputs": {
+        "half": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "original": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "7f375c016995e49e98d7a57dfa05fd0f96fc0a70497a102fdcf77401e094c097",
+      "passes": {
+        "half": true,
+        "original": true,
+        "probe": true
+      },
+      "probe": [
+        "3f1837f1",
+        "3b808082",
+        "3f800000"
+      ],
+      "sigma": "3f400000"
+    },
+    {
+      "attribution": null,
+      "cpu": [
+        "3f1837f0",
+        "3b808081",
+        "3f800000"
+      ],
+      "differences": [
+        "coverage",
+        "product"
+      ],
+      "endpoint_match": true,
+      "group": "nonhalf_replay",
+      "opacity": "3bd81d1c",
+      "oracle": [
+        "3b808081",
+        "00000000",
+        "00000000",
+        "3b808080",
+        "070c6045"
+      ],
+      "outputs": {
+        "half": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "original": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ],
+        "probe": [
+          "3b808082",
+          "00000000",
+          "00000000",
+          "3b808080",
+          "070c6045"
+        ]
+      },
+      "packet": "cf85978551b29addcf8c79b95c9a474a3c0708cd362cab05996e7722a7a010bc",
+      "passes": {
+        "half": true,
+        "original": true,
+        "probe": true
+      },
+      "probe": [
+        "3f1837f1",
+        "3b808082",
+        "3f800000"
+      ],
+      "sigma": "3f400000"
+    }
+  ],
+  "run": "runtime-01"
+}
