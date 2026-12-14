@@ -2,8 +2,9 @@
 
 | Date | Experiment | Result |
 |---|---|---|
+| 2026-12-14 | [TS-T325, Isolated offline rebuild and boundary controls](../Testing/TS-T325_clean-metal-fixture/PROTOCOL.md) | Fresh allowlisted source staging and offline verification. |
 | 2026-12-14 | [TS-T324, Prepared immutable inference scene](../Testing/TS-T324_prepared-inference-scene/PROTOCOL.md) | Test camera-independent preparation with full outputs and memory charged. |
-| 2026-12-14 | [TS-T323, Compensated powered coverage](../Testing/TS-T323_compensated-coverage/PROTOCOL.md) | Check unchanged fixture gates in runtime and offline modes. |
+| 2026-12-14 | [TS-T323, Compensated powered coverage](../Testing/TS-T323_compensated-coverage/PROTOCOL.md) | [Compensated power](../Testing/TS-T323_compensated-coverage/RESULT.md) passed both Metal modes and 53 tagged extra checks. |
 | 2026-12-14 | [TS-T322, Fractional coverage and offline Metal controls](../Testing/TS-T322_offline-cutoff-controls/PROTOCOL.md) | [Cutoff comparison](../Testing/TS-T322_offline-cutoff-controls/RESULT.md) matched probes across compilation modes. Four false blends in eleven cases. |
 | 2026-12-14 | [TS-T321, Sustained private forward comparisons](../Testing/TS-T321_sustained-forward/PROTOCOL.md) | [Independent builds](../Testing/TS-T321_sustained-forward/RESULT.md) passed both sustained relative comparisons. Motion medians 32.41/32.34 ms. 30 FPS tail target open. |
 | 2026-12-14 | [TS-T320, Fused spherical harmonic color evaluation](../Testing/TS-T320_fused-sh-color/PROTOCOL.md) | [Color fusion](../Testing/TS-T320_fused-sh-color/RESULT.md) exact, 23 of 24 relative blocks passed. DSCF5811 reduced block 2 failed spread and p95. |

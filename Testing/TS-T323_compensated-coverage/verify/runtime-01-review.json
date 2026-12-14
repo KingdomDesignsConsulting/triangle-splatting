@@ -1,0 +1,45 @@
+{
+  "experiment_id": "TS-T323",
+  "runner_sha256": "9d092847906a1ed31c65fe70fcc66cab7f9ac3ca79b30ecc0cc85eb954f7276d",
+  "run": "runtime-01",
+  "phase": "runtime",
+  "controller_sha256": "ef028d4e93b689677e99ce707113ae4f26da3b108766a6ee79bf88b8868c7c63",
+  "files_rehashed": 106,
+  "cpu_sha256": "cd280b53db070d653cd52fc1eb8aecda24fcf70c3034b897de35a0c5a35c3656",
+  "build_manifest_sha256": "a16021a8a0ddbf70dcbb76c72dd0f274d87c9326f176a3561ff49af404e1a756",
+  "scope": "CPU verification of sealed host and controller evidence. No new Metal dispatch. Primary planes and canary assertions rely on recorded checks. Recomputed 53 tagged packets from retained RGBA words and CPU oracle.",
+  "spaced": [
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "immediate": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "status": "PASS",
+  "review": "PASS",
+  "summary_sha256": "e2e5adfc43f0561165e61a1b89ba9c82dfe880b6813265a678f9cc1e3e5224dc",
+  "backend_id": 2,
+  "tag_passes": {
+    "TS317": 39,
+    "TS322": 11,
+    "TS323": 3
+  },
+  "tag_misses": [],
+  "unique": 42,
+  "canaries": true,
+  "forced_unavailable": true,
+  "numerics": 32,
+  "errors": 13,
+  "max_primary_abs": 5.960464477539063e-08
+}
