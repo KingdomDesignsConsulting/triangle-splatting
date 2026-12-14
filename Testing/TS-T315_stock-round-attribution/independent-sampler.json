@@ -1,0 +1,98 @@
+{
+  "continuous": {
+    "start_sha256": "21a87dd375ef97371f9c44e6b410fac19de9904f206ae0d09b7caff2a4f33014",
+    "trace_sha256": "e3f73391bb25643643145f54747f62658fde2fb5c98be4965a56252e324e9ee0",
+    "samples": {
+      "3315": {
+        "view": "DSCF5678",
+        "pending": 0,
+        "refill": false
+      },
+      "3316": {
+        "view": "DSCF5726",
+        "pending": 254,
+        "refill": true
+      },
+      "3570": {
+        "view": "DSCF5604",
+        "pending": 0,
+        "refill": false
+      },
+      "3571": {
+        "view": "DSCF5824",
+        "pending": 254,
+        "refill": true
+      },
+      "3825": {
+        "view": "DSCF5598",
+        "pending": 0,
+        "refill": false
+      },
+      "3826": {
+        "view": "DSCF5775",
+        "pending": 254,
+        "refill": true
+      },
+      "4000": {
+        "view": "DSCF5834",
+        "pending": 80,
+        "refill": false
+      }
+    },
+    "observations_of_DSCF5566": [
+      3099,
+      3416,
+      3766,
+      3947
+    ],
+    "n_matched": 939
+  },
+  "resumed": {
+    "start_sha256": "b6875981d60d0912f7afe4b40b4e2898cc5a2033e4e5c098f2ac0ce5d4458fa7",
+    "trace_sha256": "48cbc61d7d76435796c03b873eac070f806d5c4e849bdb4e155e3e96789c709e",
+    "samples": {
+      "3315": {
+        "view": "DSCF5678",
+        "pending": 0,
+        "refill": false
+      },
+      "3316": {
+        "view": "DSCF5726",
+        "pending": 254,
+        "refill": true
+      },
+      "3570": {
+        "view": "DSCF5604",
+        "pending": 0,
+        "refill": false
+      },
+      "3571": {
+        "view": "DSCF5824",
+        "pending": 254,
+        "refill": true
+      },
+      "3825": {
+        "view": "DSCF5598",
+        "pending": 0,
+        "refill": false
+      },
+      "3826": {
+        "view": "DSCF5775",
+        "pending": 254,
+        "refill": true
+      },
+      "4000": {
+        "view": "DSCF5834",
+        "pending": 80,
+        "refill": false
+      }
+    },
+    "observations_of_DSCF5566": [
+      3099,
+      3416,
+      3766,
+      3947
+    ],
+    "n_matched": 939
+  }
+}
