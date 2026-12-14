@@ -25,10 +25,10 @@ Verify Metal with one small MLX calculation in the existing `personaplex-mlx` en
 
 ## First work packages
 
-Read the [Phase B checkpoint](checkpoints/29-2026-12-14_PHASE_B_PRIORITY.md) and the [December 14 campaign checkpoint](checkpoints/28-2026-12-14_STOCK_REPLAY_AND_METAL.md) and verify the [research head](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/a462db1d16df9a2c5f76c8f8a99d85e0d3458b55/docs/EXPERIMENT_LEDGER.md). Check reservations through TS-T322 and reconcile newer work before assigning a fresh ID. Preserve every deferral and completed run. Keep TS-T310 on HOLD and all 37 final views sealed.
+Read the [overnight Phase B evidence](checkpoints/31-2026-12-14_OVERNIGHT_PHASE_B.md), the [Phase B checkpoint](checkpoints/29-2026-12-14_PHASE_B_PRIORITY.md) and the [December 14 campaign checkpoint](checkpoints/28-2026-12-14_STOCK_REPLAY_AND_METAL.md) and verify the [research head](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/5295937d22032696eaa53f2c5e94bf8b3aef4434/docs/EXPERIMENT_LEDGER.md). Check reservations through TS-T327 and reconcile newer work before assigning a fresh ID. Preserve every deferral and completed run. Keep TS-T310 on HOLD and all 37 final views sealed.
 
-1. Prioritize Phase B real-time Metal rendering. Review TS-T318 through TS-T322 results and any open leases before launching further work. Follow the [active roadmap](04-ADAPTIVE-PHASES-ROADMAP.md). Preserve the same GPU-only policy and all numerical gates.
-2. Compare both TS-T317 failures against the unchanged shader. Keep source review and offline build qualification separate from private timing.
+1. Prioritize Phase B real-time Metal rendering. Review TS-T318 through TS-T327 results and any open leases before launching further work. Follow the [active roadmap](04-ADAPTIVE-PHASES-ROADMAP.md). Preserve the same GPU-only policy and all numerical gates.
+2. Check the TS-T312 and TS-T323 file provenance decision. Preserve the bounded cutoff and failure controls. Require a reviewed scalable endpoint, independent clean build and representative parity before qualifying public performance.
 3. After Phase B is complete, start [native Apple application integration](checkpoints/30-2026-12-14_NATIVE_APP_INTEGRATION.md) before resuming Phase A. Preserve the Phase A observations planned around 3,099 and 3,416.
 
 Publish only audited source and compact allowed evidence to the fork. Verify remote readback and update affected handoff documents on main.
