@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T334",
+  "next_id": "TS-T335",
   "entries": [
     {
       "id": "TS-T001",
@@ -4201,13 +4201,32 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Fresh paired controls pending.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "Diagnostic execution passed. Dense control drift blocked aggregate attribution. Neither dense pose showed a consistent median effect.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
         "TS-T332",
         "TS-T330"
+      ]
+    },
+    {
+      "id": "TS-T334",
+      "original_path": "Testing/TS-T334_interleaved-selector",
+      "new_path": "Testing/TS-T334_interleaved-selector",
+      "proposed_path": "Testing/TS-T334_interleaved-selector",
+      "experiment": "Interleaved selector controls",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Interleaved controls pending.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T333",
+        "TS-T332"
       ]
     }
   ]
