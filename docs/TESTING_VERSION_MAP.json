@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T328",
+  "next_id": "TS-T329",
   "entries": [
     {
       "id": "TS-T001",
@@ -4094,6 +4094,24 @@
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
         "TS-T325"
+      ]
+    },
+    {
+      "id": "TS-T328",
+      "original_path": "Testing/TS-T328_native-viewer",
+      "new_path": "Testing/TS-T328_native-viewer",
+      "proposed_path": "Testing/TS-T328_native-viewer",
+      "experiment": "Native macOS viewer and Swift engine",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Native integration first per owner. Private trainer unavailable to native viewer.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T308"
       ]
     }
   ]
