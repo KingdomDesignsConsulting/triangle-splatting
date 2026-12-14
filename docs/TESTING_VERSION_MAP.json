@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T322",
+  "next_id": "TS-T323",
   "entries": [
     {
       "id": "TS-T001",
@@ -3983,6 +3983,25 @@
         "TS-T316",
         "TS-T319",
         "TS-T320"
+      ]
+    },
+    {
+      "id": "TS-T322",
+      "original_path": "Testing/TS-T322_offline-cutoff-controls",
+      "new_path": "Testing/TS-T322_offline-cutoff-controls",
+      "proposed_path": "Testing/TS-T322_offline-cutoff-controls",
+      "experiment": "Fractional coverage and offline Metal controls",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Compare original, diagnostic and half-power runtime endpoints. Verify offline tooling.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T312",
+        "TS-T317"
       ]
     }
   ]

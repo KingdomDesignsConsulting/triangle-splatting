@@ -2,6 +2,7 @@
 
 | Date | Experiment | Result |
 |---|---|---|
+| 2026-12-14 | [TS-T322, Fractional coverage and offline Metal controls](../Testing/TS-T322_offline-cutoff-controls/PROTOCOL.md) | Compare original, diagnostic and half-power runtime endpoints. Verify offline tooling. |
 | 2026-12-14 | [TS-T321, Sustained private forward comparisons](../Testing/TS-T321_sustained-forward/PROTOCOL.md) | Independent rebuild and parity before two sustained workloads. |
 | 2026-12-14 | [TS-T320, Fused spherical harmonic color evaluation](../Testing/TS-T320_fused-sh-color/PROTOCOL.md) | [Color fusion](../Testing/TS-T320_fused-sh-color/RESULT.md) exact, 23 of 24 relative blocks passed. DSCF5811 reduced block 2 failed spread and p95. |
 | 2026-12-14 | [TS-T319, Tile-major raster dispatch](../Testing/TS-T319_tile-major-raster/PROTOCOL.md) | [Tile-major](../Testing/TS-T319_tile-major-raster/RESULT.md) passed all 24 paired comparisons. Reference p95 missed 50 ms in one block. |
