@@ -3,7 +3,7 @@
 | Date | Experiment | Result |
 |---|---|---|
 | 2026-12-14 | [TS-T340, Stock image loss acceleration screen](../Testing/TS-T340_image-loss-acceleration/PROTOCOL.md) | Conditional on TS-T339 training profile. |
-| 2026-12-14 | [TS-T339, Stock training stage profile](../Testing/TS-T339_training-stage-profile/PROTOCOL.md) | Stock timing pending. |
+| 2026-12-14 | [TS-T339, Stock training stage profile](../Testing/TS-T339_training-stage-profile/PROTOCOL.md) | [Result](../Testing/TS-T339_training-stage-profile/RESULT.md) Stock Bonsai training sustained 6.18 updates per second. Basic profiling measured 91.23 ms backward, 63.98 ms forward with loss and 5.63 ms optimizer per update. |
 | 2026-12-14 | [TS-T338, Bonsai stock update replay](../Testing/TS-T338_bonsai-update-replay/PROTOCOL.md) | [Result](../Testing/TS-T338_bonsai-update-replay/RESULT.md) Continuous replay completed and missed repeatability. DSCF5566 was below the quality floor at 3,098 and improved at both sampled visits. Resumed and TS-T310 remain on hold. |
 | 2026-12-14 | [TS-T337, Projection reuse across densities](../Testing/TS-T337_reuse-density/PROTOCOL.md) | [Result](../Testing/TS-T337_reuse-density/RESULT.md) Correctness passed. Reuse missed the wider timing gates. Sparse median time fell 3.09% and 4.27% versus adaptive. Broad p95 rose 10.64% in one matched adaptive comparison. |
 | 2026-12-14 | [TS-T336, Single projection adaptive rendering](../Testing/TS-T336_projection-reuse/PROTOCOL.md) | [Result](../Testing/TS-T336_projection-reuse/RESULT.md) Correctness passed. Reuse reduced p95 by 0.50% and 0.72% versus the original adaptive path. Median changes were inconclusive. |

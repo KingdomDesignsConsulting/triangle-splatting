@@ -4316,8 +4316,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Stock timing pending.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "Stock Bonsai training sustained 6.18 updates per second. Basic profiling measured 91.23 ms backward, 63.98 ms forward with loss and 5.63 ms optimizer per update.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [

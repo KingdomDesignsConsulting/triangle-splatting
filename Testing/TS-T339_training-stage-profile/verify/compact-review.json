@@ -1,0 +1,42 @@
+{
+  "compact_sha256": "4e84dbbd5c00d3ba66996609b2e18a4cd620e8c506a1cf216caa9748cc80b847",
+  "status": "VERIFIED",
+  "roles": {
+    "none": {
+      "review_sha256": "7b406adc084ca855f750700ab600a78fa90b72f1c47a8124e390b269b777f897",
+      "end_sha256": "f7a50c22f22e703d7eac228c1a82ead5166a921541a4e59c18f6a9e37e1fa832"
+    },
+    "basic": {
+      "review_sha256": "3ff568381c38c5b6b817a26615fa19e27d5ea18204aeb94700160a4a6bb2b75f",
+      "end_sha256": "83336b5251cecf9fee261f083f47a2edd91658b8a9c6752f9e2de1f8999e80f6",
+      "zero_counters": [
+        "simd_active_groups",
+        "simd_atomic_compression_max",
+        "simd_avg_active_lanes",
+        "simd_candidate_groups",
+        "simd_cas_retries",
+        "simd_cas_retries_per_update",
+        "simd_direct_atomic_max",
+        "simd_lane_pairs",
+        "simd_reduced_updates"
+      ]
+    },
+    "deep": {
+      "review_sha256": "43e091924b7a1b2c7a1368d3e972032d9821a57bd861515adbe3b750065731ca",
+      "end_sha256": "6ba08188e6402f91eaa12728b509728d9624c203ca3b86b2739b46a6d1245c67",
+      "zero_counters": [
+        "simd_active_groups",
+        "simd_atomic_compression_max",
+        "simd_avg_active_lanes",
+        "simd_candidate_groups",
+        "simd_cas_retries",
+        "simd_cas_retries_per_update",
+        "simd_direct_atomic_max",
+        "simd_lane_pairs",
+        "simd_reduced_updates"
+      ],
+      "model_keys": []
+    }
+  },
+  "statistics_recomputed": 939
+}
