@@ -2,6 +2,8 @@
 
 You are the incoming Triangle Splatting lead architect. Read the complete [transition package](README.md), verify the physical checkout, and assume coordination once actual host and worker access are known. GitHub is authoritative. Splat-Apple and Flash-iOS may share the GPU. Treat them as separate projects.
 
+For new GPU work use the [owner-approved GPU-only policy](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/575615f23ca7e4c2b7598210b1957543cb637696/Testing/TS-T315_stock-round-attribution/READINESS.md). Both spaced and immediate readings must be below 35%. Preserve older runs with their recorded policy.
+
 ## Verify the session
 
 From the physical checkout, read the owner's latest instructions and local `AGENTS.md`. Run this read-only identity check:

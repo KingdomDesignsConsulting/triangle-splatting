@@ -40,6 +40,7 @@ These decisions survive a change of lead. Record subsequent amendments below or 
 | ADR-017 | Maintain this complete package at `docs/multi-agent-engineering/` on the fork's `main` | Owner directed a stable path and future per-file updates | [Handoff index](README.md) |
 | ADR-018 | Rename the durable handoff path to `docs/architect-transition/` and collect dated documents in `checkpoints/` | Owner requested parity with other projects. This supersedes the path in ADR-017. | [Handoff index](README.md) |
 | ADR-019 | Preserve stock pruning and observe round endpoints before intervention | Both DSCF5566 trajectories cleared narrowly at 3,061. Other views recovered from transient misses. | [December 13 campaign checkpoint](checkpoints/27-2026-12-13_ARCHITECT_CAMPAIGN.md) |
+| ADR-020 | Use GPU utilization alone below 35% for new runs | December 14, 2026 owner instructions supersede the 30% threshold and competing process watch. Spacing, streak length and the shared project lease remain. | [Implementation 575615f](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/575615f23ca7e4c2b7598210b1957543cb637696/Testing/TS-T315_stock-round-attribution/READINESS.md) |
 
 ADR-006/007/011 are operating architectural decisions, not authorization to weaken release constraints. Permanent policy amendments need explicit owner authorization; include date, prior/new rule, rationale and commit. Preserve contradictory or superseded findings with links.
 
