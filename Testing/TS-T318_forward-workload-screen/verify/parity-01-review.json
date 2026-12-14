@@ -1,0 +1,135 @@
+{
+  "experiment_id": "TS-T318",
+  "run": "parity-01",
+  "summary_sha256": "600660579d42a711d7290bf82707c48e9a2e0abaaa0c4224e4159509c5e1a321",
+  "runner_sha256": "e06ec7d4d816e94526da0ab5d450971d3db394c878a387e3c618739ab38ff083",
+  "controller_result_sha256": "5da5661412769742af566688d03f9e6946c28c0ba50ffa1cd14acd008ac329f9",
+  "candidate_sha256": "aab409687a72a9baab93f9981a81950ab41c38c57306f07e77c21b378b8d6772",
+  "gpu": {
+    "spaced": [
+      19,
+      26,
+      31,
+      29
+    ],
+    "immediate": [
+      28,
+      33,
+      23,
+      28,
+      26,
+      28,
+      32,
+      31
+    ],
+    "first": "2026-12-14T10:07:08.715197+00:00",
+    "last": "2026-12-14T10:08:46.471282+00:00"
+  },
+  "observed_status": "PASS",
+  "workloads": {
+    "DSCF5811_780x520": {
+      "associations": 615743,
+      "max_candidates": 2515,
+      "fallback": false,
+      "max_trace_error": 0.0,
+      "rgb_sha256": "d3916689e01dcf6fafa24a0aff5ed427c64a5b9032086b7ac3fe50db9eceddd1",
+      "three_arm_digest_match": true
+    },
+    "DSCF5634_780x520": {
+      "associations": 761172,
+      "max_candidates": 2153,
+      "fallback": false,
+      "max_trace_error": 0.0,
+      "rgb_sha256": "f2b53f78e8c62fb2386ecb6975a9b924226ff06342968223b990cf02409741ea",
+      "three_arm_digest_match": true
+    },
+    "DSCF5566_780x520": {
+      "associations": 675781,
+      "max_candidates": 2448,
+      "fallback": false,
+      "max_trace_error": 0.0,
+      "rgb_sha256": "a961a1ff6c39c5e2e68216b20dbbcb8ab6237e0903581db57de80768dda797b0",
+      "three_arm_digest_match": true
+    },
+    "DSCF5618_780x520": {
+      "associations": 759710,
+      "max_candidates": 2839,
+      "fallback": false,
+      "max_trace_error": 0.0,
+      "rgb_sha256": "6b2072d14530a7b8aa5110162ab584dfba0218b61ac5c46ef16f7238ab6366a7",
+      "three_arm_digest_match": true
+    },
+    "DSCF5697_780x520": {
+      "associations": 846974,
+      "max_candidates": 2794,
+      "fallback": false,
+      "max_trace_error": 0.0,
+      "rgb_sha256": "72b998abd614e4b6497c5c7f087de6617ec31f063847e852143156f782f96467",
+      "three_arm_digest_match": true
+    },
+    "DSCF5776_780x520": {
+      "associations": 566189,
+      "max_candidates": 2943,
+      "fallback": false,
+      "max_trace_error": 0.0,
+      "rgb_sha256": "9f14c084cd884d5b4f4dd8862cdf0bbcb54f58eb0d6bdbb57a44f841a9fda049",
+      "three_arm_digest_match": true
+    },
+    "DSCF5811_585x390": {
+      "associations": 417294,
+      "max_candidates": 2983,
+      "fallback": false,
+      "max_trace_error": 0.0,
+      "rgb_sha256": "1c060d7d402c1407deb62ef6c6b9950cad7e8a489c5dbf2ab2a12d944c6d94f7",
+      "three_arm_digest_match": true
+    },
+    "DSCF5634_585x390": {
+      "associations": 527944,
+      "max_candidates": 2447,
+      "fallback": false,
+      "max_trace_error": 0.0,
+      "rgb_sha256": "92e7f69a7570bc8ad963f8ad6a45487d8c620eddfe515df0c0a61d58cdb7234c",
+      "three_arm_digest_match": true
+    },
+    "DSCF5566_585x390": {
+      "associations": 462327,
+      "max_candidates": 2857,
+      "fallback": false,
+      "max_trace_error": 0.0,
+      "rgb_sha256": "2959e2e05db9ef6667fdad8d7ba79af0cbe1000b488ef7eb5ad001cfe48a3d96",
+      "three_arm_digest_match": true
+    },
+    "DSCF5618_585x390": {
+      "associations": 536495,
+      "max_candidates": 3395,
+      "fallback": false,
+      "max_trace_error": 0.0,
+      "rgb_sha256": "8f4a4ecc04509b70e493a78c1299b5064bee04ca3f36b241876f461daa2b6fe2",
+      "three_arm_digest_match": true
+    },
+    "DSCF5697_585x390": {
+      "associations": 598785,
+      "max_candidates": 3394,
+      "fallback": false,
+      "max_trace_error": 0.0,
+      "rgb_sha256": "391350821e6b9a8f26ea38b5d0ed5da8a69aecd069d1f890fee27987d53ececa",
+      "three_arm_digest_match": true
+    },
+    "DSCF5776_585x390": {
+      "associations": 384353,
+      "max_candidates": 3307,
+      "fallback": false,
+      "max_trace_error": 0.0,
+      "rgb_sha256": "31a7fbf0d734d5b71ef1958b333d47af3a8d5be91c1a01e1f4555b9be2ee3f48",
+      "three_arm_digest_match": true
+    }
+  },
+  "synthetic_count": 11,
+  "dense_fallback_counts": [
+    4097,
+    1114112
+  ],
+  "motion_rgb_checks": 72,
+  "scope": "Independent CPU digest and gate review. Dense fallback ranges and IDs and trace-pixel coordinates recomputed. No raw image readback or independent GPU dispatch.",
+  "status": "PASS"
+}

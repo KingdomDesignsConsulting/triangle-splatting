@@ -2,14 +2,14 @@
 
 **Architect-approved and assigned · December 7, 2026**
 
-This register covers 318 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
+This register covers 319 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
 
-- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T319`.
+- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T320`.
 - **Current revision** records an explicit `v1`, `v2`, or similar suffix already present in the folder name. A dash means the folder has no such suffix.
 - **Date** uses the run record when available, shown in America/Los_Angeles. Approximate dates come from named result files or matching logs. Undated rows require architect review. A folder's name can carry a campaign date while its recorded run occurred on another date.
 - **Experiment** comes from the run name and the linked research reports. Run numbers, native build tags, and variant suffixes retain their existing meanings.
 
-Of the 318 dated rows, 192 use run records or reports and 126 use file timestamps.
+Of the 319 dated rows, 193 use run records or reports and 126 use file timestamps.
 
 ## Review sources
 
@@ -384,7 +384,8 @@ Of the 318 dated rows, 192 use run records or reports and 126 use file timestamp
 | `TS-T315` | 2026-12-13 | Stock Bonsai camera-round attribution after step 3061 | — | `Testing/TS-T315_stock-round-attribution` | `Testing/TS-T315_stock-round-attribution` | Registered · PASS (diagnostic only) | Experiment protocol |
 | `TS-T316` | 2026-12-14 | Private conservative rectangle emission and stable tile ordering | — | `Testing/TS-T316_conservative-rectangle-emission` | `Testing/TS-T316_conservative-rectangle-emission` | Registered · PASS (two-view replication) | Experiment protocol |
 | `TS-T317` | 2026-12-14 | Bounded half-power coverage parity on Metal | — | `Testing/TS-T317_half-power-parity` | `Testing/TS-T317_half-power-parity` | Registered · FAIL (runtime parity) | Experiment protocol |
-| `TS-T318` | 2026-12-14 | Broader private forward workload screen | — | `Testing/TS-T318_forward-workload-screen` | `Testing/TS-T318_forward-workload-screen` | Registered · INCOMPLETE | Experiment protocol |
+| `TS-T318` | 2026-12-14 | Broader private forward workload screen | — | `Testing/TS-T318_forward-workload-screen` | `Testing/TS-T318_forward-workload-screen` | Registered · PASS parity and relative · FAIL 50 ms | Experiment protocol |
+| `TS-T319` | 2026-12-14 | Tile-major raster dispatch | — | `Testing/TS-T319_tile-major-raster` | `Testing/TS-T319_tile-major-raster` | Registered · INCOMPLETE | Experiment protocol |
 
 ## Containers and shared resources
 

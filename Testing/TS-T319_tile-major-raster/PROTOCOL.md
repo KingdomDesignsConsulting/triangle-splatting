@@ -1,0 +1,17 @@
+# TS-T319 · Tile-major raster dispatch
+
+December 14, 2026 Pacific. Existing experiment/ts-t301-backward-isolation after TS-T318. [Broader screen](../TS-T318_forward-workload-screen/RESULT.md) parity 600660579d42a711d7290bf82707c48e9a2e0abaaa0c4224e4159509c5e1a321, timing cccf7a7d8cacff6fb2d9f9e0288ee6119c9f7def125428299f8fa5778f167d9a. Recheck all input identities. Private M4 inference research only. No training, final images, redistribution or integration.
+
+## Single change
+
+In the compact-list forward kernel test mapping one 256-thread group to a 16×16 tile. A row-major group crosses several lists. The proposed grouping might reduce divergence and improve list locality. Padding, dispatch costs and per-pixel work may erase the gain. Reject out-of-frame lanes before memory access and preserve the row-major output address. Keep the full arithmetic and store sequence and primitive order unchanged. Reject unsupported launch sizes. No new reductions.
+
+Pin Production/diff_triangle_rasterization/metal_raster_tilelist_tmp.mm SHA-256 8fb7a924377d2760dc19efa3b453b3742b8c4f72cee49b2ff102f63d11f4fd6b. Rebuild a private unchanged control and modified candidate in isolated fresh directories with matching compiler options. Compare generated source and verify both module identities. Use the TS-T316 build-03 rectangle list builder aab409687a72a9baab93f9981a81950ab41c38c57306f07e77c21b378b8d6772 throughout. Prove CPU pixel coverage, uniqueness and tile association on the two workload sizes and edge cases. Bind build and runner hashes before native work.
+
+## Gates
+
+Inherit [TS-T318](../TS-T318_forward-workload-screen/PROTOCOL.md) six cameras, resolution order, inputs, discrete camera changes, trace samples, thermal and memory checks and all performance criteria. Recheck dense rejection and fallback. Compare the original binary, rebuilt control and candidate with identical lists. Require exact ranges, IDs, full RGB, all returned native tensors including auxiliaries, hidden outputs and maximum blending, and sampled traces across twelve static cases. Match the prior RGB pins. Compare all motion RGB frames. No actual workload fallback or missing evidence. Require independent review before timing. If the control fails, mark the comparison inconclusive. Preserve all attempts.
+
+Compare rebuilt row-major control and tile-major candidate in reversed paired order. Five warmups then 20 synchronized draws per arm in each of two blocks per case, 960 samples. Separately collect three diagnostic draws per arm per case. Require every paired full-forward median gain ≥5% and greater than the absolute difference between control medians for that case, linear p95 regression ≤5%, peak sampled RSS and driver growth each ≤64 MiB. Score the 50 ms target separately for each resolution on every candidate block median, with p95 reported separately. Report isolated raster effects without substituting them for end-to-end performance. Retain the control if any required promotion check fails.
+
+Use the physical TS-T319 directory, triangle_splatting Python via Testing/run.py, confined caches, existing exclusive lease and [GPU-only 35% rule](../TS-T315_stock-round-attribution/READINESS.md). Allow 150 s per build, 500 s readiness and 240 s worker per fresh gated phase, 1 GiB local total. Stop on identity drift, unsafe capacity, nonfinite results, unexpected errors, incomplete outputs or budget violation. Preserve deferrals. Report compact audited evidence only.

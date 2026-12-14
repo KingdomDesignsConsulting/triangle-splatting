@@ -1,0 +1,84 @@
+{
+  "experiment_id": "TS-T318",
+  "run": "timing-01",
+  "status": "DEFERRED",
+  "controller_sha256": "334a59523711ad87c875c09dfb456cfd32b2a5ece29889023190e8a2ed0dc780",
+  "runner_sha256": "e06ec7d4d816e94526da0ab5d450971d3db394c878a387e3c618739ab38ff083",
+  "windows": [
+    {
+      "window": "timing-window-001.json",
+      "percent": [
+        42
+      ],
+      "sha256": "e4a3ecb836c86ead3ea55b96016fb662d480674d9d7d8493ebc131aea7deb789"
+    },
+    {
+      "window": "timing-window-002.json",
+      "percent": [
+        39
+      ],
+      "sha256": "83468dc60bcd6fe5fe55fea1d4b8724ae8d771f5b0e76ebf6a991fbc9cdad5a3"
+    },
+    {
+      "window": "timing-window-003.json",
+      "percent": [
+        22,
+        30,
+        30,
+        34
+      ],
+      "sha256": "ea2288ce30b0ebd3c38feca402d921813ce3cfbc9c312fd3c2f73ba7865d4edd"
+    }
+  ],
+  "scientific_result": null,
+  "worker_launch": true,
+  "immediate": [
+    33,
+    33,
+    36,
+    42,
+    52,
+    36,
+    40,
+    36,
+    35,
+    34,
+    36,
+    34,
+    29,
+    28,
+    47,
+    43,
+    41,
+    48,
+    48,
+    45,
+    44,
+    43,
+    43,
+    42,
+    45,
+    47,
+    43,
+    46,
+    37,
+    40,
+    46,
+    40,
+    37,
+    48,
+    45,
+    45,
+    39,
+    41,
+    49,
+    33
+  ],
+  "longest_streak": 3,
+  "hashes": {
+    "gpu_gate.json": "f76688f42bae189f7729e4334c173273aa4cff3962c18600bfc5203344e1f316",
+    "gpu_slow_gate.json": "ea2288ce30b0ebd3c38feca402d921813ce3cfbc9c312fd3c2f73ba7865d4edd",
+    "manifest.json": "aea0269f43fe453f96a979a382231de0ad5d1e864b70bec7745e3e5150570118",
+    "completion.json": "46769457cacda73441d0199bea2fb3341af3c3ce5c335695d22ca9b39e1397f1"
+  }
+}

@@ -1,0 +1,1397 @@
+{
+  "experiment_id": "TS-T318",
+  "base": "92fe7aad8d49a5868b71c4550fff1b5b1c303143",
+  "policy": "gpu-utilization-only-lt35-20261214",
+  "runner_sha256": "e06ec7d4d816e94526da0ab5d450971d3db394c878a387e3c618739ab38ff083",
+  "candidate_sha256": "aab409687a72a9baab93f9981a81950ab41c38c57306f07e77c21b378b8d6772",
+  "protocol_sha256": "3275fbaae65ebdb35c0f47ed1dfd972b9a32bc185b32c2bdd2f4ecce3c8305a4",
+  "parity": {
+    "phase": "parity",
+    "run": "parity-01",
+    "status": "PASS",
+    "gates": {
+      "gpu_slow_gate.json": "483a74eb57a705874fd4b1250adb31233906784d61adbf18fae03bd3633d7201",
+      "gpu_gate.json": "73211739537f331678f8c08878c8b144bd2dd975b0643d7067f8c0adcf6c3f8a"
+    },
+    "thermal_before": {
+      "status": 0,
+      "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+    },
+    "thermal_after": {
+      "status": 0,
+      "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+    },
+    "memory_before": {
+      "rss_bytes": 316637184,
+      "tensor_bytes": 0,
+      "driver_bytes": 475136
+    },
+    "memory_after": {
+      "rss_bytes": 778633216,
+      "tensor_bytes": 436150528,
+      "driver_bytes": 1200537600
+    },
+    "controller_sha256": "5da5661412769742af566688d03f9e6946c28c0ba50ffa1cd14acd008ac329f9",
+    "summary_sha256": "600660579d42a711d7290bf82707c48e9a2e0abaaa0c4224e4159509c5e1a321",
+    "elapsed_s": 121.866,
+    "worker_s": 30.928,
+    "local_bytes": 934109,
+    "spaced_windows": [
+      [
+        19,
+        26,
+        31,
+        29
+      ]
+    ],
+    "immediate": [
+      28,
+      33,
+      23,
+      28,
+      26,
+      28,
+      32,
+      31
+    ],
+    "review_sha256": "705c17286cd66e09c2d964dc167292ff69b8f3c7bd7a7a52f71915625208cef5",
+    "synthetic": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        20
+      ],
+      [
+        31,
+        84
+      ],
+      [
+        32,
+        83
+      ],
+      [
+        33,
+        85
+      ],
+      [
+        63,
+        212
+      ],
+      [
+        64,
+        185
+      ],
+      [
+        65,
+        163
+      ],
+      [
+        1024,
+        2566
+      ],
+      [
+        2049,
+        4657
+      ],
+      [
+        4096,
+        81920
+      ]
+    ],
+    "capacity_fallback": [
+      {
+        "n": 4097,
+        "width": 1,
+        "height": 1,
+        "total": 4097,
+        "hashes": {
+          "original": [
+            "793f695cbb1e6006702d0ba0ce09adf7e9ce36368ae4a5bdfa5c0b75aecd1f8e",
+            "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7"
+          ],
+          "simd": [
+            "793f695cbb1e6006702d0ba0ce09adf7e9ce36368ae4a5bdfa5c0b75aecd1f8e",
+            "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7"
+          ],
+          "fallback": [
+            "793f695cbb1e6006702d0ba0ce09adf7e9ce36368ae4a5bdfa5c0b75aecd1f8e",
+            "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7"
+          ]
+        },
+        "exact": true
+      },
+      {
+        "n": 4096,
+        "width": 257,
+        "height": 256,
+        "total": 1114112,
+        "hashes": {
+          "original": [
+            "6e79a97a7a0e017743dc0de4b4f7fe3923740c302763e8135e244c1209269bb3",
+            "5e8dd1ccefdb89c5887ec64ba15ad3f0931153368e6d772e80e45cfc3a977d23"
+          ],
+          "simd": [
+            "6e79a97a7a0e017743dc0de4b4f7fe3923740c302763e8135e244c1209269bb3",
+            "5e8dd1ccefdb89c5887ec64ba15ad3f0931153368e6d772e80e45cfc3a977d23"
+          ],
+          "fallback": [
+            "6e79a97a7a0e017743dc0de4b4f7fe3923740c302763e8135e244c1209269bb3",
+            "5e8dd1ccefdb89c5887ec64ba15ad3f0931153368e6d772e80e45cfc3a977d23"
+          ]
+        },
+        "exact": true
+      }
+    ],
+    "motion_frames": 24,
+    "motion_arms": [
+      "original",
+      "simd",
+      "rectangle"
+    ],
+    "trace_pixels": 2048,
+    "trace_capacity": 64
+  },
+  "timing": {
+    "phase": "timing",
+    "run": "timing-02",
+    "status": "PASS",
+    "gates": {
+      "gpu_slow_gate.json": "d960838a275e54e085c5c5f479e2d323d9a99a86f96c7094f09b35f8b3d9cae8",
+      "gpu_gate.json": "3d12821f09772026fef5dfa7d89c8c78571f564c1a3e90e887447661e447c653"
+    },
+    "thermal_before": {
+      "status": 0,
+      "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+    },
+    "thermal_after": {
+      "status": 0,
+      "reading": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+    },
+    "memory_before": {
+      "rss_bytes": 320061440,
+      "tensor_bytes": 0,
+      "driver_bytes": 475136
+    },
+    "memory_after": {
+      "rss_bytes": 494518272,
+      "tensor_bytes": 126523392,
+      "driver_bytes": 1150271488
+    },
+    "controller_sha256": "9ab5798397eed0682e840e5e6aec8ab29e71b073da866da32ec6c1b835c392e5",
+    "summary_sha256": "cccf7a7d8cacff6fb2d9f9e0288ee6119c9f7def125428299f8fa5778f167d9a",
+    "elapsed_s": 237.531,
+    "worker_s": 101.669,
+    "local_bytes": 2205507,
+    "spaced_windows": [
+      [
+        37
+      ],
+      [
+        15,
+        16,
+        15,
+        21
+      ]
+    ],
+    "immediate": [
+      13,
+      12,
+      14,
+      11,
+      12,
+      11,
+      12,
+      12
+    ]
+  },
+  "decisions": {
+    "780x520": {
+      "relative": true,
+      "fallback": false,
+      "median_50ms": false,
+      "p95_50ms": false
+    },
+    "585x390": {
+      "relative": true,
+      "fallback": false,
+      "median_50ms": false,
+      "p95_50ms": false
+    }
+  },
+  "workloads": {
+    "DSCF5811_780x520": {
+      "associations": 615743,
+      "max_candidates": 2515,
+      "trace_max_error": 0.0,
+      "valid_ids": 180212,
+      "sh_degree": 3,
+      "exact": true,
+      "fallback": false,
+      "actual_builder": "rectangle",
+      "budget_50ms": {
+        "median": false,
+        "p95": false
+      },
+      "relative": true,
+      "diagnostic_medians_ms": {
+        "simd": {
+          "setup": 40.113,
+          "colors": 12.463,
+          "depth_sort": 2.02,
+          "list_wrapper": 15.250958,
+          "raster_wrapper": 13.319959,
+          "count_gpu": 5.682583,
+          "fill_gpu": 7.650083,
+          "raster_gpu": 12.610583,
+          "output": 15.339375,
+          "sync": 61.065167,
+          "final_sync": 0.000416,
+          "wall": 95.080584
+        },
+        "rectangle": {
+          "setup": 41.407,
+          "colors": 12.316,
+          "depth_sort": 1.47,
+          "list_wrapper": 2.670791,
+          "raster_wrapper": 12.536292,
+          "count_gpu": 0.338375,
+          "fill_gpu": 0.606125,
+          "raster_gpu": 12.094208,
+          "output": 15.728333,
+          "sync": 49.190628,
+          "final_sync": 0.001209,
+          "wall": 83.779625
+        }
+      },
+      "blocks": [
+        {
+          "simd": {
+            "median_ms": 68.701354,
+            "p95_ms": 72.672624
+          },
+          "rectangle": {
+            "median_ms": 61.709853,
+            "p95_ms": 74.665796
+          },
+          "median_reduction_percent": 10.176657,
+          "peak_delta": {
+            "rss_bytes": -208650240,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        },
+        {
+          "rectangle": {
+            "median_ms": 59.404812,
+            "p95_ms": 65.913921
+          },
+          "simd": {
+            "median_ms": 70.640563,
+            "p95_ms": 73.964638
+          },
+          "median_reduction_percent": 15.905522,
+          "peak_delta": {
+            "rss_bytes": -5881856,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        }
+      ],
+      "simd_spread_ms": 1.939208
+    },
+    "DSCF5634_780x520": {
+      "associations": 761172,
+      "max_candidates": 2153,
+      "trace_max_error": 0.0,
+      "valid_ids": 241502,
+      "sh_degree": 3,
+      "exact": true,
+      "fallback": false,
+      "actual_builder": "rectangle",
+      "budget_50ms": {
+        "median": false,
+        "p95": false
+      },
+      "relative": true,
+      "diagnostic_medians_ms": {
+        "simd": {
+          "setup": 34.275,
+          "colors": 11.297,
+          "depth_sort": 1.186,
+          "list_wrapper": 17.627917,
+          "raster_wrapper": 15.708167,
+          "count_gpu": 6.529292,
+          "fill_gpu": 9.58125,
+          "raster_gpu": 15.382375,
+          "output": 12.893416,
+          "sync": 65.504834,
+          "final_sync": 0.000208,
+          "wall": 86.561083
+        },
+        "rectangle": {
+          "setup": 30.759,
+          "colors": 10.056,
+          "depth_sort": 1.205,
+          "list_wrapper": 2.230292,
+          "raster_wrapper": 16.436333,
+          "count_gpu": 0.39725,
+          "fill_gpu": 0.688,
+          "raster_gpu": 15.99675,
+          "output": 11.397375,
+          "sync": 54.32938,
+          "final_sync": 0.000166,
+          "wall": 69.601458
+        }
+      },
+      "blocks": [
+        {
+          "simd": {
+            "median_ms": 81.143688,
+            "p95_ms": 91.590217
+          },
+          "rectangle": {
+            "median_ms": 57.555459,
+            "p95_ms": 68.245981
+          },
+          "median_reduction_percent": 29.069703,
+          "peak_delta": {
+            "rss_bytes": 2883584,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        },
+        {
+          "rectangle": {
+            "median_ms": 58.326063,
+            "p95_ms": 61.916534
+          },
+          "simd": {
+            "median_ms": 74.611876,
+            "p95_ms": 85.266581
+          },
+          "median_reduction_percent": 21.827374,
+          "peak_delta": {
+            "rss_bytes": -589824,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        }
+      ],
+      "simd_spread_ms": 6.531812
+    },
+    "DSCF5566_780x520": {
+      "associations": 675781,
+      "max_candidates": 2448,
+      "trace_max_error": 0.0,
+      "valid_ids": 197182,
+      "sh_degree": 3,
+      "exact": true,
+      "fallback": false,
+      "actual_builder": "rectangle",
+      "budget_50ms": {
+        "median": false,
+        "p95": false
+      },
+      "relative": true,
+      "diagnostic_medians_ms": {
+        "simd": {
+          "setup": 38.842,
+          "colors": 12.271,
+          "depth_sort": 2.456,
+          "list_wrapper": 15.563625,
+          "raster_wrapper": 14.65525,
+          "count_gpu": 6.341375,
+          "fill_gpu": 8.230917,
+          "raster_gpu": 13.746292,
+          "output": 17.07725,
+          "sync": 61.571833,
+          "final_sync": 0.000417,
+          "wall": 97.632042
+        },
+        "rectangle": {
+          "setup": 32.399,
+          "colors": 11.024,
+          "depth_sort": 1.279,
+          "list_wrapper": 2.517583,
+          "raster_wrapper": 12.996166,
+          "count_gpu": 0.33575,
+          "fill_gpu": 0.6475,
+          "raster_gpu": 12.768,
+          "output": 13.559792,
+          "sync": 47.880625,
+          "final_sync": 0.000125,
+          "wall": 69.96275
+        }
+      },
+      "blocks": [
+        {
+          "simd": {
+            "median_ms": 66.681438,
+            "p95_ms": 73.748687
+          },
+          "rectangle": {
+            "median_ms": 56.236875,
+            "p95_ms": 59.521631
+          },
+          "median_reduction_percent": 15.663373,
+          "peak_delta": {
+            "rss_bytes": 4702208,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        },
+        {
+          "rectangle": {
+            "median_ms": 54.954916,
+            "p95_ms": 59.889777
+          },
+          "simd": {
+            "median_ms": 67.408604,
+            "p95_ms": 72.405771
+          },
+          "median_reduction_percent": 18.474923,
+          "peak_delta": {
+            "rss_bytes": -1540096,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        }
+      ],
+      "simd_spread_ms": 0.727166
+    },
+    "DSCF5618_780x520": {
+      "associations": 759710,
+      "max_candidates": 2839,
+      "trace_max_error": 0.0,
+      "valid_ids": 246608,
+      "sh_degree": 3,
+      "exact": true,
+      "fallback": false,
+      "actual_builder": "rectangle",
+      "budget_50ms": {
+        "median": false,
+        "p95": false
+      },
+      "relative": true,
+      "diagnostic_medians_ms": {
+        "simd": {
+          "setup": 35.732,
+          "colors": 10.918,
+          "depth_sort": 1.546,
+          "list_wrapper": 16.858875,
+          "raster_wrapper": 16.039125,
+          "count_gpu": 6.871667,
+          "fill_gpu": 9.230333,
+          "raster_gpu": 15.583833,
+          "output": 12.513666,
+          "sync": 60.730339,
+          "final_sync": 0.000166,
+          "wall": 91.965708
+        },
+        "rectangle": {
+          "setup": 33.174,
+          "colors": 10.762,
+          "depth_sort": 1.403,
+          "list_wrapper": 3.80625,
+          "raster_wrapper": 15.595,
+          "count_gpu": 0.400042,
+          "fill_gpu": 0.6865,
+          "raster_gpu": 14.973875,
+          "output": 13.564875,
+          "sync": 51.514206,
+          "final_sync": 0.000375,
+          "wall": 74.642083
+        }
+      },
+      "blocks": [
+        {
+          "simd": {
+            "median_ms": 75.576792,
+            "p95_ms": 80.82028
+          },
+          "rectangle": {
+            "median_ms": 58.722208,
+            "p95_ms": 62.513548
+          },
+          "median_reduction_percent": 22.301268,
+          "peak_delta": {
+            "rss_bytes": 81920,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        },
+        {
+          "rectangle": {
+            "median_ms": 58.386771,
+            "p95_ms": 63.144679
+          },
+          "simd": {
+            "median_ms": 73.551459,
+            "p95_ms": 79.099117
+          },
+          "median_reduction_percent": 20.617793,
+          "peak_delta": {
+            "rss_bytes": -98304,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        }
+      ],
+      "simd_spread_ms": 2.025333
+    },
+    "DSCF5697_780x520": {
+      "associations": 846974,
+      "max_candidates": 2794,
+      "trace_max_error": 0.0,
+      "valid_ids": 239025,
+      "sh_degree": 3,
+      "exact": true,
+      "fallback": false,
+      "actual_builder": "rectangle",
+      "budget_50ms": {
+        "median": false,
+        "p95": false
+      },
+      "relative": true,
+      "diagnostic_medians_ms": {
+        "simd": {
+          "setup": 32.38,
+          "colors": 10.891,
+          "depth_sort": 1.199,
+          "list_wrapper": 18.417417,
+          "raster_wrapper": 19.001209,
+          "count_gpu": 6.219875,
+          "fill_gpu": 11.066792,
+          "raster_gpu": 18.718625,
+          "output": 11.251125,
+          "sync": 68.098086,
+          "final_sync": 0.000208,
+          "wall": 88.600458
+        },
+        "rectangle": {
+          "setup": 31.137,
+          "colors": 9.625,
+          "depth_sort": 1.154,
+          "list_wrapper": 2.347458,
+          "raster_wrapper": 18.92075,
+          "count_gpu": 0.390667,
+          "fill_gpu": 0.825,
+          "raster_gpu": 18.296125,
+          "output": 9.443541,
+          "sync": 53.703417,
+          "final_sync": 0.000166,
+          "wall": 68.249542
+        }
+      },
+      "blocks": [
+        {
+          "simd": {
+            "median_ms": 73.758521,
+            "p95_ms": 77.928237
+          },
+          "rectangle": {
+            "median_ms": 61.141583,
+            "p95_ms": 63.389787
+          },
+          "median_reduction_percent": 17.105737,
+          "peak_delta": {
+            "rss_bytes": 114688,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        },
+        {
+          "rectangle": {
+            "median_ms": 58.832354,
+            "p95_ms": 60.299657
+          },
+          "simd": {
+            "median_ms": 74.034896,
+            "p95_ms": 77.401458
+          },
+          "median_reduction_percent": 20.534292,
+          "peak_delta": {
+            "rss_bytes": -278528,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        }
+      ],
+      "simd_spread_ms": 0.276375
+    },
+    "DSCF5776_780x520": {
+      "associations": 566189,
+      "max_candidates": 2943,
+      "trace_max_error": 0.0,
+      "valid_ids": 238793,
+      "sh_degree": 3,
+      "exact": true,
+      "fallback": false,
+      "actual_builder": "rectangle",
+      "budget_50ms": {
+        "median": true,
+        "p95": false
+      },
+      "relative": true,
+      "diagnostic_medians_ms": {
+        "simd": {
+          "setup": 31.112,
+          "colors": 9.194,
+          "depth_sort": 1.681,
+          "list_wrapper": 16.377833,
+          "raster_wrapper": 9.13525,
+          "count_gpu": 6.757,
+          "fill_gpu": 9.245375,
+          "raster_gpu": 8.826417,
+          "output": 10.020625,
+          "sync": 52.034838,
+          "final_sync": 0.000167,
+          "wall": 72.855958
+        },
+        "rectangle": {
+          "setup": 32.23,
+          "colors": 10.969,
+          "depth_sort": 1.193,
+          "list_wrapper": 2.183458,
+          "raster_wrapper": 10.755792,
+          "count_gpu": 0.39025,
+          "fill_gpu": 0.67975,
+          "raster_gpu": 9.793125,
+          "output": 11.389125,
+          "sync": 48.351673,
+          "final_sync": 0.000166,
+          "wall": 62.086417
+        }
+      },
+      "blocks": [
+        {
+          "simd": {
+            "median_ms": 64.373084,
+            "p95_ms": 67.673342
+          },
+          "rectangle": {
+            "median_ms": 49.846646,
+            "p95_ms": 51.182117
+          },
+          "median_reduction_percent": 22.566012,
+          "peak_delta": {
+            "rss_bytes": 802816,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        },
+        {
+          "rectangle": {
+            "median_ms": 49.311916,
+            "p95_ms": 51.508133
+          },
+          "simd": {
+            "median_ms": 65.102875,
+            "p95_ms": 67.894077
+          },
+          "median_reduction_percent": 24.255394,
+          "peak_delta": {
+            "rss_bytes": -212992,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        }
+      ],
+      "simd_spread_ms": 0.729791
+    },
+    "DSCF5811_585x390": {
+      "associations": 417294,
+      "max_candidates": 2983,
+      "trace_max_error": 0.0,
+      "valid_ids": 177928,
+      "sh_degree": 3,
+      "exact": true,
+      "fallback": false,
+      "actual_builder": "rectangle",
+      "budget_50ms": {
+        "median": true,
+        "p95": true
+      },
+      "relative": true,
+      "diagnostic_medians_ms": {
+        "simd": {
+          "setup": 34.485,
+          "colors": 10.581,
+          "depth_sort": 1.253,
+          "list_wrapper": 8.159625,
+          "raster_wrapper": 9.101667,
+          "count_gpu": 3.016417,
+          "fill_gpu": 4.542333,
+          "raster_gpu": 8.47675,
+          "output": 9.981416,
+          "sync": 46.966965,
+          "final_sync": 0.000167,
+          "wall": 70.574
+        },
+        "rectangle": {
+          "setup": 33.821,
+          "colors": 11.16,
+          "depth_sort": 1.304,
+          "list_wrapper": 1.878917,
+          "raster_wrapper": 9.023958,
+          "count_gpu": 0.28075,
+          "fill_gpu": 0.418,
+          "raster_gpu": 8.764042,
+          "output": 7.795292,
+          "sync": 44.503877,
+          "final_sync": 0.000166,
+          "wall": 59.44075
+        }
+      },
+      "blocks": [
+        {
+          "simd": {
+            "median_ms": 52.144271,
+            "p95_ms": 54.746869
+          },
+          "rectangle": {
+            "median_ms": 45.9045,
+            "p95_ms": 48.020975
+          },
+          "median_reduction_percent": 11.96636,
+          "peak_delta": {
+            "rss_bytes": 688128,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        },
+        {
+          "rectangle": {
+            "median_ms": 45.108291,
+            "p95_ms": 46.439058
+          },
+          "simd": {
+            "median_ms": 51.148542,
+            "p95_ms": 53.592609
+          },
+          "median_reduction_percent": 11.809233,
+          "peak_delta": {
+            "rss_bytes": -229376,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        }
+      ],
+      "simd_spread_ms": 0.995729
+    },
+    "DSCF5634_585x390": {
+      "associations": 527944,
+      "max_candidates": 2447,
+      "trace_max_error": 0.0,
+      "valid_ids": 237135,
+      "sh_degree": 3,
+      "exact": true,
+      "fallback": false,
+      "actual_builder": "rectangle",
+      "budget_50ms": {
+        "median": false,
+        "p95": false
+      },
+      "relative": true,
+      "diagnostic_medians_ms": {
+        "simd": {
+          "setup": 33.072,
+          "colors": 10.277,
+          "depth_sort": 1.211,
+          "list_wrapper": 10.926667,
+          "raster_wrapper": 12.483542,
+          "count_gpu": 4.157625,
+          "fill_gpu": 5.514458,
+          "raster_gpu": 11.80625,
+          "output": 8.63825,
+          "sync": 51.569044,
+          "final_sync": 0.000125,
+          "wall": 70.608583
+        },
+        "rectangle": {
+          "setup": 32.381,
+          "colors": 10.983,
+          "depth_sort": 1.191,
+          "list_wrapper": 1.994042,
+          "raster_wrapper": 13.037792,
+          "count_gpu": 0.360375,
+          "fill_gpu": 0.467708,
+          "raster_gpu": 12.814167,
+          "output": 8.138375,
+          "sync": 46.862838,
+          "final_sync": 0.000125,
+          "wall": 61.628042
+        }
+      },
+      "blocks": [
+        {
+          "simd": {
+            "median_ms": 58.547292,
+            "p95_ms": 59.980437
+          },
+          "rectangle": {
+            "median_ms": 50.810813,
+            "p95_ms": 52.71234
+          },
+          "median_reduction_percent": 13.214069,
+          "peak_delta": {
+            "rss_bytes": 49152,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        },
+        {
+          "rectangle": {
+            "median_ms": 49.141479,
+            "p95_ms": 54.526121
+          },
+          "simd": {
+            "median_ms": 57.983999,
+            "p95_ms": 59.895878
+          },
+          "median_reduction_percent": 15.249932,
+          "peak_delta": {
+            "rss_bytes": -393216,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        }
+      ],
+      "simd_spread_ms": 0.563293
+    },
+    "DSCF5566_585x390": {
+      "associations": 462327,
+      "max_candidates": 2857,
+      "trace_max_error": 0.0,
+      "valid_ids": 194295,
+      "sh_degree": 3,
+      "exact": true,
+      "fallback": false,
+      "actual_builder": "rectangle",
+      "budget_50ms": {
+        "median": true,
+        "p95": false
+      },
+      "relative": true,
+      "diagnostic_medians_ms": {
+        "simd": {
+          "setup": 30.419,
+          "colors": 9.454,
+          "depth_sort": 1.258,
+          "list_wrapper": 9.398208,
+          "raster_wrapper": 9.90625,
+          "count_gpu": 3.202875,
+          "fill_gpu": 4.949125,
+          "raster_gpu": 9.667,
+          "output": 6.850875,
+          "sync": 46.814036,
+          "final_sync": 0.000208,
+          "wall": 62.951167
+        },
+        "rectangle": {
+          "setup": 30.547,
+          "colors": 10.115,
+          "depth_sort": 1.14,
+          "list_wrapper": 1.982291,
+          "raster_wrapper": 9.361875,
+          "count_gpu": 0.30375,
+          "fill_gpu": 0.442542,
+          "raster_gpu": 8.810375,
+          "output": 7.93525,
+          "sync": 41.52783,
+          "final_sync": 0.000167,
+          "wall": 55.695417
+        }
+      },
+      "blocks": [
+        {
+          "simd": {
+            "median_ms": 53.087063,
+            "p95_ms": 55.951029
+          },
+          "rectangle": {
+            "median_ms": 46.447604,
+            "p95_ms": 49.156062
+          },
+          "median_reduction_percent": 12.506736,
+          "peak_delta": {
+            "rss_bytes": 507904,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        },
+        {
+          "rectangle": {
+            "median_ms": 46.874584,
+            "p95_ms": 50.105279
+          },
+          "simd": {
+            "median_ms": 53.511333,
+            "p95_ms": 55.938606
+          },
+          "median_reduction_percent": 12.402511,
+          "peak_delta": {
+            "rss_bytes": -81920,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        }
+      ],
+      "simd_spread_ms": 0.42427
+    },
+    "DSCF5618_585x390": {
+      "associations": 536495,
+      "max_candidates": 3395,
+      "trace_max_error": 0.0,
+      "valid_ids": 241352,
+      "sh_degree": 3,
+      "exact": true,
+      "fallback": false,
+      "actual_builder": "rectangle",
+      "budget_50ms": {
+        "median": false,
+        "p95": false
+      },
+      "relative": true,
+      "diagnostic_medians_ms": {
+        "simd": {
+          "setup": 35.94,
+          "colors": 11.437,
+          "depth_sort": 1.314,
+          "list_wrapper": 12.261625,
+          "raster_wrapper": 13.705958,
+          "count_gpu": 4.72475,
+          "fill_gpu": 6.3415,
+          "raster_gpu": 13.43575,
+          "output": 10.1305,
+          "sync": 55.218421,
+          "final_sync": 0.000125,
+          "wall": 80.434708
+        },
+        "rectangle": {
+          "setup": 31.77,
+          "colors": 11.064,
+          "depth_sort": 1.243,
+          "list_wrapper": 1.887084,
+          "raster_wrapper": 12.6555,
+          "count_gpu": 0.359625,
+          "fill_gpu": 0.480958,
+          "raster_gpu": 12.0525,
+          "output": 7.0855,
+          "sync": 44.592791,
+          "final_sync": 0.000209,
+          "wall": 59.934584
+        }
+      },
+      "blocks": [
+        {
+          "simd": {
+            "median_ms": 58.876125,
+            "p95_ms": 61.531745
+          },
+          "rectangle": {
+            "median_ms": 50.019229,
+            "p95_ms": 55.613673
+          },
+          "median_reduction_percent": 15.043273,
+          "peak_delta": {
+            "rss_bytes": 262144,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        },
+        {
+          "rectangle": {
+            "median_ms": 51.441646,
+            "p95_ms": 55.128952
+          },
+          "simd": {
+            "median_ms": 59.236209,
+            "p95_ms": 61.837477
+          },
+          "median_reduction_percent": 13.158443,
+          "peak_delta": {
+            "rss_bytes": -81920,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        }
+      ],
+      "simd_spread_ms": 0.360083
+    },
+    "DSCF5697_585x390": {
+      "associations": 598785,
+      "max_candidates": 3394,
+      "trace_max_error": 0.0,
+      "valid_ids": 235368,
+      "sh_degree": 3,
+      "exact": true,
+      "fallback": false,
+      "actual_builder": "rectangle",
+      "budget_50ms": {
+        "median": false,
+        "p95": false
+      },
+      "relative": true,
+      "diagnostic_medians_ms": {
+        "simd": {
+          "setup": 32.504,
+          "colors": 10.156,
+          "depth_sort": 1.22,
+          "list_wrapper": 11.287083,
+          "raster_wrapper": 13.726208,
+          "count_gpu": 3.904542,
+          "fill_gpu": 6.338917,
+          "raster_gpu": 13.43,
+          "output": 7.45325,
+          "sync": 53.410245,
+          "final_sync": 0.000125,
+          "wall": 71.906084
+        },
+        "rectangle": {
+          "setup": 30.506,
+          "colors": 9.145,
+          "depth_sort": 1.238,
+          "list_wrapper": 2.133166,
+          "raster_wrapper": 15.064708,
+          "count_gpu": 0.363333,
+          "fill_gpu": 0.563875,
+          "raster_gpu": 14.740667,
+          "output": 8.554459,
+          "sync": 48.552538,
+          "final_sync": 0.000166,
+          "wall": 62.456583
+        }
+      },
+      "blocks": [
+        {
+          "simd": {
+            "median_ms": 60.657959,
+            "p95_ms": 63.34874
+          },
+          "rectangle": {
+            "median_ms": 51.896437,
+            "p95_ms": 54.485221
+          },
+          "median_reduction_percent": 14.444141,
+          "peak_delta": {
+            "rss_bytes": 147456,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        },
+        {
+          "rectangle": {
+            "median_ms": 52.053021,
+            "p95_ms": 54.427319
+          },
+          "simd": {
+            "median_ms": 61.025375,
+            "p95_ms": 63.92734
+          },
+          "median_reduction_percent": 14.702661,
+          "peak_delta": {
+            "rss_bytes": -278528,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        }
+      ],
+      "simd_spread_ms": 0.367416
+    },
+    "DSCF5776_585x390": {
+      "associations": 384353,
+      "max_candidates": 3307,
+      "trace_max_error": 0.0,
+      "valid_ids": 235941,
+      "sh_degree": 3,
+      "exact": true,
+      "fallback": false,
+      "actual_builder": "rectangle",
+      "budget_50ms": {
+        "median": true,
+        "p95": true
+      },
+      "relative": true,
+      "diagnostic_medians_ms": {
+        "simd": {
+          "setup": 33.54,
+          "colors": 10.477,
+          "depth_sort": 1.565,
+          "list_wrapper": 12.045584,
+          "raster_wrapper": 7.424625,
+          "count_gpu": 4.936375,
+          "fill_gpu": 6.241125,
+          "raster_gpu": 6.77325,
+          "output": 8.274917,
+          "sync": 48.319083,
+          "final_sync": 0.000166,
+          "wall": 69.189291
+        },
+        "rectangle": {
+          "setup": 32.377,
+          "colors": 11.108,
+          "depth_sort": 1.243,
+          "list_wrapper": 1.93475,
+          "raster_wrapper": 7.159667,
+          "count_gpu": 0.35675,
+          "fill_gpu": 0.449917,
+          "raster_gpu": 6.90975,
+          "output": 7.048375,
+          "sync": 40.785423,
+          "final_sync": 0.000208,
+          "wall": 55.61275
+        }
+      },
+      "blocks": [
+        {
+          "simd": {
+            "median_ms": 51.98198,
+            "p95_ms": 54.6963
+          },
+          "rectangle": {
+            "median_ms": 41.846209,
+            "p95_ms": 48.488592
+          },
+          "median_reduction_percent": 19.498625,
+          "peak_delta": {
+            "rss_bytes": 49152,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        },
+        {
+          "rectangle": {
+            "median_ms": 43.768438,
+            "p95_ms": 45.422523
+          },
+          "simd": {
+            "median_ms": 54.278416,
+            "p95_ms": 67.62146
+          },
+          "median_reduction_percent": 19.36309,
+          "peak_delta": {
+            "rss_bytes": -245760,
+            "driver_bytes": 0,
+            "tensor_bytes": 0
+          },
+          "checks": {
+            "speed": true,
+            "spread": true,
+            "tail": true,
+            "memory": true
+          }
+        }
+      ],
+      "simd_spread_ms": 2.296437
+    }
+  },
+  "scope": "Six training poses at two raster sizes on one refined state. No training or sustained application throughput claim.",
+  "method": "Pairs are SIMD then rectangle and rectangle then SIMD. Five warmups then 20 synchronized draws per arm per pair. Exact RGB sampled at 1, 10 and 20. Linear p95. Peaks sampled at 0, 1, 10 and 20.",
+  "diagnostic_note": "Three separate deep draws per arm. Setup includes colors and excludes sort. GPU spans and Python synchronization overlap wrapper timings. Output includes renderer work after rasterizer return. Diagnostic times include instrumentation and cannot be subtracted from plain draws.",
+  "prior_attempts": [
+    {
+      "run": "timing-01",
+      "controller_sha256": "334a59523711ad87c875c09dfb456cfd32b2a5ece29889023190e8a2ed0dc780",
+      "status": "DEFERRED",
+      "reason": "Immediate gate deferred",
+      "spaced_windows": [
+        [
+          42
+        ],
+        [
+          39
+        ],
+        [
+          22,
+          30,
+          30,
+          34
+        ]
+      ],
+      "immediate": [
+        33,
+        33,
+        36,
+        42,
+        52,
+        36,
+        40,
+        36,
+        35,
+        34,
+        36,
+        34,
+        29,
+        28,
+        47,
+        43,
+        41,
+        48,
+        48,
+        45,
+        44,
+        43,
+        43,
+        42,
+        45,
+        47,
+        43,
+        46,
+        37,
+        40,
+        46,
+        40,
+        37,
+        48,
+        45,
+        45,
+        39,
+        41,
+        49,
+        33
+      ]
+    }
+  ]
+}
