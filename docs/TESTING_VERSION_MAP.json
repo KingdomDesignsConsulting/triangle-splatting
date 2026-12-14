@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T338",
+  "next_id": "TS-T339",
   "entries": [
     {
       "id": "TS-T001",
@@ -4285,6 +4285,25 @@
       "parent_ids": [
         "TS-T336",
         "TS-T332"
+      ]
+    },
+    {
+      "id": "TS-T338",
+      "original_path": "Testing/TS-T338_bonsai-update-replay",
+      "new_path": "Testing/TS-T338_bonsai-update-replay",
+      "proposed_path": "Testing/TS-T338_bonsai-update-replay",
+      "experiment": "Bonsai stock update replay",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Paired stock replay pending.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T315",
+        "TS-T310"
       ]
     }
   ]

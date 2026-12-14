@@ -2,14 +2,14 @@
 
 **Architect-approved and assigned · December 7, 2026**
 
-This register covers 337 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
+This register covers 338 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
 
-- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T338`.
+- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T339`.
 - **Current revision** records an explicit `v1`, `v2`, or similar suffix already present in the folder name. A dash means the folder has no such suffix.
 - **Date** uses the run record when available, shown in America/Los_Angeles. Approximate dates come from named result files or matching logs. Undated rows require architect review. A folder's name can carry a campaign date while its recorded run occurred on another date.
 - **Experiment** comes from the run name and the linked research reports. Run numbers, native build tags, and variant suffixes retain their existing meanings.
 
-Of the 337 dated rows, 211 use run records or reports and 126 use file timestamps.
+Of the 338 dated rows, 212 use run records or reports and 126 use file timestamps.
 
 ## Review sources
 
@@ -404,6 +404,7 @@ Of the 337 dated rows, 211 use run records or reports and 126 use file timestamp
 | `TS-T335` | 2026-12-14 | Conditioned selector controls | — | `Testing/TS-T335_conditioned-selector` | `Testing/TS-T335_conditioned-selector` | Registered · PASS | Experiment protocol |
 | `TS-T336` | 2026-12-14 | Single projection adaptive rendering | — | `Testing/TS-T336_projection-reuse` | `Testing/TS-T336_projection-reuse` | Registered · PASS | Experiment protocol |
 | `TS-T337` | 2026-12-14 | Projection reuse across densities | — | `Testing/TS-T337_reuse-density` | `Testing/TS-T337_reuse-density` | Registered · FAIL | Experiment protocol |
+| `TS-T338` | 2026-12-14 | Bonsai stock update replay | — | `Testing/TS-T338_bonsai-update-replay` | `Testing/TS-T338_bonsai-update-replay` | Registered · INCOMPLETE | Experiment protocol |
 
 ## Containers and shared resources
 
