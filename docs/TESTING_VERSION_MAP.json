@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T335",
+  "next_id": "TS-T336",
   "entries": [
     {
       "id": "TS-T001",
@@ -4227,6 +4227,25 @@
       "parent_ids": [
         "TS-T333",
         "TS-T332"
+      ]
+    },
+    {
+      "id": "TS-T335",
+      "original_path": "Testing/TS-T335_conditioned-selector",
+      "new_path": "Testing/TS-T335_conditioned-selector",
+      "proposed_path": "Testing/TS-T335_conditioned-selector",
+      "experiment": "Conditioned selector controls",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Conditioned controls pending.",
+      "phase_status": "INCOMPLETE",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T334",
+        "TS-T333"
       ]
     }
   ]
