@@ -2,14 +2,14 @@
 
 **Architect-approved and assigned · December 7, 2026**
 
-This register covers 342 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
+This register covers 343 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
 
-- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T343`.
+- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T344`.
 - **Current revision** records an explicit `v1`, `v2`, or similar suffix already present in the folder name. A dash means the folder has no such suffix.
 - **Date** uses the run record when available, shown in America/Los_Angeles. Approximate dates come from named result files or matching logs. Undated rows require architect review. A folder's name can carry a campaign date while its recorded run occurred on another date.
 - **Experiment** comes from the run name and the linked research reports. Run numbers, native build tags, and variant suffixes retain their existing meanings.
 
-Of the 342 dated rows, 216 use run records or reports and 126 use file timestamps.
+Of the 343 dated rows, 217 use run records or reports and 126 use file timestamps.
 
 ## Review sources
 
@@ -409,6 +409,7 @@ Of the 342 dated rows, 216 use run records or reports and 126 use file timestamp
 | `TS-T340` | 2026-12-14 | Stock image loss acceleration screen | — | `Testing/TS-T340_image-loss-acceleration` | `Testing/TS-T340_image-loss-acceleration` | Registered · PASS | Experiment protocol |
 | `TS-T341` | 2026-12-14 | Custom SSIM full-step training screen | — | `Testing/TS-T341_custom-ssim-training` | `Testing/TS-T341_custom-ssim-training` | Registered · FAIL | Experiment protocol |
 | `TS-T342` | 2026-12-14 | Bonsai fidelity audit | — | `Testing/TS-T342_bonsai-fidelity-audit` | `Testing/TS-T342_bonsai-fidelity-audit` | Registered · PASS | CPU evidence audit |
+| `TS-T343` | 2026-12-14 | Bonsai first divergence | — | `Testing/TS-T343_bonsai_first_divergence` | `Testing/TS-T343_bonsai_first_divergence` | Registered · INCOMPLETE | Experiment protocol |
 
 ## Containers and shared resources
 
