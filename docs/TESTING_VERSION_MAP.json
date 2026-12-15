@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T342",
+  "next_id": "TS-T343",
   "entries": [
     {
       "id": "TS-T001",
@@ -4363,6 +4363,25 @@
       "parent_ids": [
         "TS-T340",
         "TS-T339",
+        "TS-T338"
+      ]
+    },
+    {
+      "id": "TS-T342",
+      "original_path": "Testing/TS-T342_bonsai-fidelity-audit",
+      "new_path": "Testing/TS-T342_bonsai-fidelity-audit",
+      "proposed_path": "Testing/TS-T342_bonsai-fidelity-audit",
+      "experiment": "Bonsai fidelity audit",
+      "date": "2026-12-14",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Step 3,825 led mean detail and fine-band scores. Both lineages missed the worst-camera gate. Signed-edge objective passed CPU image-gradient checks.",
+      "phase_status": "PASS",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T315",
         "TS-T338"
       ]
     }

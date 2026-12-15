@@ -1,0 +1,23 @@
+{
+  "source_sha256": "2aca866086fe73578757ff0ca487a34db47991ec9eabf65b523f16b6bde9e5aa",
+  "fixture_sha256": "452d23d29100e4b314c196497c84c580a96e0b1ae582ba5c721e39fcc027dab6",
+  "checks": "exact, displaced and reversed edges",
+  "method": "CPU float32 image gradients, original loss plus proposed 0.1 signed edge term",
+  "measurements": {
+    "3000": {
+      "signed_edge_loss": 0.036167725920677185,
+      "finite_gradient": true,
+      "weighted_grad_rms_to_l1_rms": 0.1522657573223114
+    },
+    "3825": {
+      "signed_edge_loss": 0.03665396198630333,
+      "finite_gradient": true,
+      "weighted_grad_rms_to_l1_rms": 0.15203244984149933
+    },
+    "post_4000": {
+      "signed_edge_loss": 0.03682208061218262,
+      "finite_gradient": true,
+      "weighted_grad_rms_to_l1_rms": 0.15216217935085297
+    }
+  }
+}

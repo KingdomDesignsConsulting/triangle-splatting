@@ -2,6 +2,7 @@
 
 | Date | Experiment | Result |
 |---|---|---|
+| 2026-12-14 | [TS-T342, Bonsai fidelity audit](../Testing/TS-T342_bonsai-fidelity-audit/RESULT.md) | Step 3,825 led mean detail and fine-band scores. Both lineages missed the worst-camera gate. Signed-edge objective passed CPU image-gradient checks. |
 | 2026-12-14 | [TS-T341, Custom SSIM full-step training screen](../Testing/TS-T341_custom-ssim-training/PROTOCOL.md) | [Result](../Testing/TS-T341_custom-ssim-training/RESULT.md) Custom SSIM reduced median full-step time by 5.66% and 3.12%. The second pair missed the 5% gate. Loss, p95 and memory checks passed. |
 | 2026-12-14 | [TS-T340, Stock image loss acceleration screen](../Testing/TS-T340_image-loss-acceleration/PROTOCOL.md) | [Result](../Testing/TS-T340_image-loss-acceleration/RESULT.md) Custom SSIM reduced median isolated image loss and backward time by 38.53% and 38.65%. Packed SSIM missed timing and memory gates. |
 | 2026-12-14 | [TS-T339, Stock training stage profile](../Testing/TS-T339_training-stage-profile/PROTOCOL.md) | [Result](../Testing/TS-T339_training-stage-profile/RESULT.md) Stock Bonsai training sustained 6.18 updates per second. Basic profiling measured 91.23 ms backward, 63.98 ms forward with loss and 5.63 ms optimizer per update. |
