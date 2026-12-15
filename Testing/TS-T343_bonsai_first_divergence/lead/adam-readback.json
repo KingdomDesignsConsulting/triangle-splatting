@@ -1,0 +1,89 @@
+{
+  "index": [
+    55486,
+    1,
+    2
+  ],
+  "indexing": "zero-based triangle, vertex, coordinate",
+  "camera": "DSCF5835",
+  "rows": [
+    {
+      "step": 3062,
+      "A1": {
+        "coordinate": 1.2773475646972656,
+        "first_moment": -3.429491925999173e-06,
+        "second_moment": 6.16392714647418e-10,
+        "learning_rate": 0.0011249654168269342
+      },
+      "A2": {
+        "coordinate": 1.2773475646972656,
+        "first_moment": -3.429491925999173e-06,
+        "second_moment": 6.16392714647418e-10,
+        "learning_rate": 0.0011249654168269342
+      }
+    },
+    {
+      "step": 3063,
+      "A1": {
+        "coordinate": 1.2773528099060059,
+        "first_moment": -1.1941688171646092e-07,
+        "second_moment": 6.166567256826738e-10,
+        "learning_rate": 0.0011247927415073324
+      },
+      "A2": {
+        "coordinate": 1.2773528099060059,
+        "first_moment": -1.194241576740751e-07,
+        "second_moment": 6.166567256826738e-10,
+        "learning_rate": 0.0011247927415073324
+      }
+    },
+    {
+      "step": 3064,
+      "A1": {
+        "coordinate": 1.277357578277588,
+        "first_moment": -1.0820247098308755e-07,
+        "second_moment": 6.160400523036458e-10,
+        "learning_rate": 0.0011246200926923367
+      },
+      "A2": {
+        "coordinate": 1.277357578277588,
+        "first_moment": -1.082090150816839e-07,
+        "second_moment": 6.160400523036458e-10,
+        "learning_rate": 0.0011246200926923367
+      }
+    },
+    {
+      "step": 3065,
+      "A1": {
+        "coordinate": 1.2775273323059082,
+        "first_moment": -3.841195848508505e-06,
+        "second_moment": 6.168256461158705e-10,
+        "learning_rate": 0.0011244474703778812
+      },
+      "A2": {
+        "coordinate": 1.2774834632873535,
+        "first_moment": -2.84665929939365e-06,
+        "second_moment": 6.161798848935973e-10,
+        "learning_rate": 0.0011244474703778812
+      }
+    }
+  ],
+  "cpu_readback": {
+    "method": "Infer gradient from saved first moments, reconstruct Adam update from saved moments. No gradient captured.",
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "adam_counter": 3062,
+    "arms": {
+      "A1": {
+        "inferred_gradient": -3.743813624623727e-05,
+        "adam_predicted_update": 0.0001697986020020343,
+        "observed_update": 0.0001697540283203125
+      },
+      "A2": {
+        "inferred_gradient": -2.7492711858201353e-05,
+        "adam_predicted_update": 0.0001259014129974873,
+        "observed_update": 0.000125885009765625
+      }
+    }
+  }
+}

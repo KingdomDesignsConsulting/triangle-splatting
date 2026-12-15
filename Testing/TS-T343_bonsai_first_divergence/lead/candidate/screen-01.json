@@ -1,0 +1,192 @@
+{
+  "status": "CPU_VERIFIED",
+  "scope": "Image objective and input gradients only",
+  "source_sha256": {
+    "train.py": "9756c14451478f2be37013f47b31a3dc6e5397b3d9685592d68972d10b6b8570",
+    "loss_utils.py": "22fe01b659e7f7515ac08014b776a11018c4e9392c920521b7ebb6bfe96f7848",
+    "triangle_geometry_appearance_ablation.py": "2aca866086fe73578757ff0ca487a34db47991ec9eabf65b523f16b6bde9e5aa",
+    "train_run.py": "167bc0280d7b6b0718abebe332a12817a1d6faf0344610b7aae40226ce77070c"
+  },
+  "fixture_sha256": "452d23d29100e4b314c196497c84c580a96e0b1ae582ba5c721e39fcc027dab6",
+  "adapter_sha256": "3963a91e2bf1ad2bcf6877f9d61c296adb369e335867f0fa4f616d286169ed5c",
+  "test_sha256": "a8169d6f536a52c4e1f4c953a898ce2c3e6c8963e267cb81efe91b3729660256",
+  "torch": "2.4.0",
+  "rejects": [
+    "wrong_channels",
+    "missing_width",
+    "missing_height",
+    "wrong_rank",
+    "wrong_type",
+    "target_size",
+    "target_grad",
+    "detached_prediction",
+    "edge_shape",
+    "edge_type",
+    "edge_graph"
+  ],
+  "target_grad": false,
+  "reporting_unchanged": true,
+  "states": {
+    "3000": {
+      "stock": {
+        "value": 0.10770435631275177,
+        "reference": 0.10770435631275177,
+        "loss_abs": 0.0,
+        "gradient_max_abs": 0.0,
+        "gradient_relative_l2": 0.0,
+        "gradient_unequal": 0,
+        "scalar_bits_exact": true,
+        "gradient_bits_exact": true
+      },
+      "edge": {
+        "value": 0.11132113635540009,
+        "reference": 0.11132112890481949,
+        "loss_abs": 7.450580596923828e-09,
+        "gradient_max_abs": 0.0,
+        "gradient_relative_l2": 0.0,
+        "gradient_unequal": 0,
+        "scalar_bits_exact": false,
+        "gradient_bits_exact": true
+      },
+      "raw_signed_edge": 0.036167729645967484
+    },
+    "3061": {
+      "stock": {
+        "value": 0.11039125919342041,
+        "reference": 0.11039125919342041,
+        "loss_abs": 0.0,
+        "gradient_max_abs": 0.0,
+        "gradient_relative_l2": 0.0,
+        "gradient_unequal": 0,
+        "scalar_bits_exact": true,
+        "gradient_bits_exact": true
+      },
+      "edge": {
+        "value": 0.11402761936187744,
+        "reference": 0.11402761936187744,
+        "loss_abs": 0.0,
+        "gradient_max_abs": 0.0,
+        "gradient_relative_l2": 0.0,
+        "gradient_unequal": 0,
+        "scalar_bits_exact": true,
+        "gradient_bits_exact": true
+      },
+      "raw_signed_edge": 0.036363620311021805
+    },
+    "3315": {
+      "stock": {
+        "value": 0.10906822979450226,
+        "reference": 0.10906822979450226,
+        "loss_abs": 0.0,
+        "gradient_max_abs": 0.0,
+        "gradient_relative_l2": 0.0,
+        "gradient_unequal": 0,
+        "scalar_bits_exact": true,
+        "gradient_bits_exact": true
+      },
+      "edge": {
+        "value": 0.11266014724969864,
+        "reference": 0.11266013979911804,
+        "loss_abs": 7.450580596923828e-09,
+        "gradient_max_abs": 0.0,
+        "gradient_relative_l2": 0.0,
+        "gradient_unequal": 0,
+        "scalar_bits_exact": false,
+        "gradient_bits_exact": true
+      },
+      "raw_signed_edge": 0.03591913729906082
+    },
+    "3570": {
+      "stock": {
+        "value": 0.1151626780629158,
+        "reference": 0.1151626780629158,
+        "loss_abs": 0.0,
+        "gradient_max_abs": 0.0,
+        "gradient_relative_l2": 0.0,
+        "gradient_unequal": 0,
+        "scalar_bits_exact": true,
+        "gradient_bits_exact": true
+      },
+      "edge": {
+        "value": 0.11883396655321121,
+        "reference": 0.11883396655321121,
+        "loss_abs": 0.0,
+        "gradient_max_abs": 0.0,
+        "gradient_relative_l2": 0.0,
+        "gradient_unequal": 0,
+        "scalar_bits_exact": true,
+        "gradient_bits_exact": true
+      },
+      "raw_signed_edge": 0.0367128923535347
+    },
+    "3825": {
+      "stock": {
+        "value": 0.11371327936649323,
+        "reference": 0.11371327936649323,
+        "loss_abs": 0.0,
+        "gradient_max_abs": 0.0,
+        "gradient_relative_l2": 0.0,
+        "gradient_unequal": 0,
+        "scalar_bits_exact": true,
+        "gradient_bits_exact": true
+      },
+      "edge": {
+        "value": 0.11737868189811707,
+        "reference": 0.11737867444753647,
+        "loss_abs": 7.450580596923828e-09,
+        "gradient_max_abs": 0.0,
+        "gradient_relative_l2": 0.0,
+        "gradient_unequal": 0,
+        "scalar_bits_exact": false,
+        "gradient_bits_exact": true
+      },
+      "raw_signed_edge": 0.03665395826101303
+    },
+    "pre_4000": {
+      "stock": {
+        "value": 0.11313311755657196,
+        "reference": 0.11313311755657196,
+        "loss_abs": 0.0,
+        "gradient_max_abs": 0.0,
+        "gradient_relative_l2": 0.0,
+        "gradient_unequal": 0,
+        "scalar_bits_exact": true,
+        "gradient_bits_exact": true
+      },
+      "edge": {
+        "value": 0.11681503057479858,
+        "reference": 0.11681503057479858,
+        "loss_abs": 0.0,
+        "gradient_max_abs": 0.0,
+        "gradient_relative_l2": 0.0,
+        "gradient_unequal": 0,
+        "scalar_bits_exact": true,
+        "gradient_bits_exact": true
+      },
+      "raw_signed_edge": 0.03681909292936325
+    },
+    "post_4000": {
+      "stock": {
+        "value": 0.11336782574653625,
+        "reference": 0.11336782574653625,
+        "loss_abs": 0.0,
+        "gradient_max_abs": 0.0,
+        "gradient_relative_l2": 0.0,
+        "gradient_unequal": 0,
+        "scalar_bits_exact": true,
+        "gradient_bits_exact": true
+      },
+      "edge": {
+        "value": 0.11705003678798676,
+        "reference": 0.11705003678798676,
+        "loss_abs": 0.0,
+        "gradient_max_abs": 0.0,
+        "gradient_relative_l2": 0.0,
+        "gradient_unequal": 0,
+        "scalar_bits_exact": true,
+        "gradient_bits_exact": true
+      },
+      "raw_signed_edge": 0.03682208061218262
+    }
+  }
+}

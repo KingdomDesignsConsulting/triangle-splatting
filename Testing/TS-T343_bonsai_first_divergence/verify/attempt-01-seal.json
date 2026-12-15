@@ -1,0 +1,8 @@
+{
+  "experiment_id": "TS-T343",
+  "run": "attempt-01",
+  "status": "VERIFIED",
+  "verdict": "MISS",
+  "compact_sha256": "57949f52fee9cd9db8b3d5b725a0249eb3e64f3c9521fe73c0f726ead5fde347",
+  "independent_sha256": "1deaac5cca755412442462f21a0501cc7421963d9d572b4e57afccac7254aafa"
+}

@@ -1,0 +1,1562 @@
+{
+  "experiment_id": "TS-T343",
+  "attempt": "attempt-01",
+  "review_pins": {
+    "A1": "5c0c819560f704b18389c416ec8a51db2f0f48569200e334ca9b4f7fe4bd5a94",
+    "A2": "9a2d411253616cc140404e1f3f39be4563802f9a3d24b3597410582d21f134ee"
+  },
+  "gradients": "Unavailable. Loss and optimizer states cannot establish gradient parity.",
+  "forward": "Only logged scalar loss available.",
+  "reference": "A1",
+  "atol": 2e-06,
+  "rtol": 2e-05,
+  "first_bits": {
+    "parameter/_triangles_points": 3062,
+    "parameter/_sigma": 3062,
+    "parameter/_features_dc": 3062,
+    "parameter/_features_rest": 3062,
+    "parameter/_opacity": 3062,
+    "Adam/f_dc/exp_avg": 3062,
+    "Adam/f_dc/exp_avg_sq": 3062,
+    "Adam/f_rest/exp_avg": 3062,
+    "Adam/f_rest/exp_avg_sq": 3062,
+    "Adam/opacity/exp_avg": 3062,
+    "Adam/opacity/exp_avg_sq": 3062,
+    "Adam/triangles_points/exp_avg": 3062,
+    "Adam/triangles_points/exp_avg_sq": 3062,
+    "Adam/sigma/exp_avg": 3062,
+    "Adam/sigma/exp_avg_sq": 3062,
+    "Adam/mask/exp_avg": 3062,
+    "Adam/mask/exp_avg_sq": 3062,
+    "buffer/importance_score": 3063,
+    "loop/ema_loss_for_log": 3064,
+    "loss": 3064
+  },
+  "first_breach": {
+    "parameter/_triangles_points": 3065
+  },
+  "steps": {
+    "3062": {
+      "camera": "DSCF5771",
+      "groups": {
+        "loop/ema_loss_for_log": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/spatial_lr_scale": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/split_size": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/lr_sigma": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/max_noise_factor": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/add_shape": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "parameter/_triangles_points": {
+          "values": 1151271,
+          "different_bits": 2402,
+          "different_values": 2402,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 9.5367431640625e-07,
+          "first_bit_index": 23403,
+          "largest_index": 1043278
+        },
+        "parameter/_sigma": {
+          "values": 127919,
+          "different_bits": 89,
+          "different_values": 89,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.4901161193847656e-08,
+          "first_bit_index": 625,
+          "largest_index": 11218
+        },
+        "parameter/_features_dc": {
+          "values": 383757,
+          "different_bits": 69,
+          "different_values": 69,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.1920928955078125e-07,
+          "first_bit_index": 8029,
+          "largest_index": 61159
+        },
+        "parameter/_features_rest": {
+          "values": 5756355,
+          "different_bits": 13090,
+          "different_values": 13090,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 7.450580596923828e-09,
+          "first_bit_index": 32,
+          "largest_index": 1238905
+        },
+        "parameter/_opacity": {
+          "values": 127919,
+          "different_bits": 117,
+          "different_values": 117,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 2.384185791015625e-07,
+          "first_bit_index": 252,
+          "largest_index": 18285
+        },
+        "buffer/max_radii2D": {
+          "values": 207330,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/max_density_factor": {
+          "values": 207330,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/denom": {
+          "values": 207330,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "parameter/_mask": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/max_scaling": {
+          "values": 207330,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/_num_points_per_triangle": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/_cumsum_of_points_per_triangle": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/triangle_area": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/image_size": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/importance_score": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/f_dc/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/f_dc/exp_avg": {
+          "values": 383757,
+          "different_bits": 19014,
+          "different_values": 19014,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.4551915228366852e-11,
+          "first_bit_index": 0,
+          "largest_index": 41954
+        },
+        "Adam/f_dc/exp_avg_sq": {
+          "values": 383757,
+          "different_bits": 404,
+          "different_values": 404,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.7763568394002505e-15,
+          "first_bit_index": 1119,
+          "largest_index": 25519
+        },
+        "Adam/f_rest/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/f_rest/exp_avg": {
+          "values": 5756355,
+          "different_bits": 246974,
+          "different_values": 246974,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 3.637978807091713e-11,
+          "first_bit_index": 0,
+          "largest_index": 819999
+        },
+        "Adam/f_rest/exp_avg_sq": {
+          "values": 5756355,
+          "different_bits": 36386,
+          "different_values": 36386,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.7763568394002505e-15,
+          "first_bit_index": 16,
+          "largest_index": 382786
+        },
+        "Adam/opacity/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/opacity/exp_avg": {
+          "values": 127919,
+          "different_bits": 8368,
+          "different_values": 8368,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.4551915228366852e-11,
+          "first_bit_index": 0,
+          "largest_index": 57540
+        },
+        "Adam/opacity/exp_avg_sq": {
+          "values": 127919,
+          "different_bits": 143,
+          "different_values": 143,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.1102230246251565e-16,
+          "first_bit_index": 124,
+          "largest_index": 267
+        },
+        "Adam/triangles_points/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/triangles_points/exp_avg": {
+          "values": 1151271,
+          "different_bits": 209030,
+          "different_values": 209030,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.57160684466362e-09,
+          "first_bit_index": 0,
+          "largest_index": 118091
+        },
+        "Adam/triangles_points/exp_avg_sq": {
+          "values": 1151271,
+          "different_bits": 23800,
+          "different_values": 23800,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 5.684341886080802e-14,
+          "first_bit_index": 17,
+          "largest_index": 128105
+        },
+        "Adam/sigma/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/sigma/exp_avg": {
+          "values": 127919,
+          "different_bits": 8742,
+          "different_values": 8742,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 4.3655745685100555e-11,
+          "first_bit_index": 0,
+          "largest_index": 55856
+        },
+        "Adam/sigma/exp_avg_sq": {
+          "values": 127919,
+          "different_bits": 157,
+          "different_values": 157,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 5.551115123125783e-17,
+          "first_bit_index": 441,
+          "largest_index": 104668
+        },
+        "Adam/mask/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/mask/exp_avg": {
+          "values": 127919,
+          "different_bits": 8081,
+          "different_values": 8081,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 7.275957614183426e-12,
+          "first_bit_index": 0,
+          "largest_index": 914
+        },
+        "Adam/mask/exp_avg_sq": {
+          "values": 127919,
+          "different_bits": 166,
+          "different_values": 166,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 6.938893903907228e-18,
+          "first_bit_index": 228,
+          "largest_index": 689
+        },
+        "loss": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        }
+      },
+      "loss": [
+        0.05498240143060684,
+        0.05498240143060684
+      ],
+      "historical_deltas": {
+        "TS309": [
+          0.0,
+          0.0
+        ],
+        "TS315": [
+          0.0,
+          0.0
+        ],
+        "TS338": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "3063": {
+      "camera": "DSCF5826",
+      "groups": {
+        "loop/ema_loss_for_log": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/spatial_lr_scale": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/split_size": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/lr_sigma": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/max_noise_factor": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/add_shape": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "parameter/_triangles_points": {
+          "values": 1151271,
+          "different_bits": 6096,
+          "different_values": 6096,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 9.5367431640625e-07,
+          "first_bit_index": 23337,
+          "largest_index": 28996
+        },
+        "parameter/_sigma": {
+          "values": 127919,
+          "different_bits": 418,
+          "different_values": 418,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.4901161193847656e-08,
+          "first_bit_index": 625,
+          "largest_index": 3808
+        },
+        "parameter/_features_dc": {
+          "values": 383757,
+          "different_bits": 599,
+          "different_values": 599,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.1920928955078125e-07,
+          "first_bit_index": 8029,
+          "largest_index": 43199
+        },
+        "parameter/_features_rest": {
+          "values": 5756355,
+          "different_bits": 75341,
+          "different_values": 75341,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.548323780298233e-08,
+          "first_bit_index": 32,
+          "largest_index": 495434
+        },
+        "parameter/_opacity": {
+          "values": 127919,
+          "different_bits": 630,
+          "different_values": 630,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 2.384185791015625e-07,
+          "first_bit_index": 252,
+          "largest_index": 11009
+        },
+        "buffer/max_radii2D": {
+          "values": 207330,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/max_density_factor": {
+          "values": 207330,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/denom": {
+          "values": 207330,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "parameter/_mask": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/max_scaling": {
+          "values": 207330,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/_num_points_per_triangle": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/_cumsum_of_points_per_triangle": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/triangle_area": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/image_size": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/importance_score": {
+          "values": 127919,
+          "different_bits": 15,
+          "different_values": 15,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 3.3676624298095703e-06,
+          "first_bit_index": 4632,
+          "largest_index": 23194
+        },
+        "Adam/f_dc/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/f_dc/exp_avg": {
+          "values": 383757,
+          "different_bits": 52570,
+          "different_values": 52570,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 9.458744898438454e-11,
+          "first_bit_index": 0,
+          "largest_index": 242005
+        },
+        "Adam/f_dc/exp_avg_sq": {
+          "values": 383757,
+          "different_bits": 1536,
+          "different_values": 1536,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.7763568394002505e-15,
+          "first_bit_index": 1119,
+          "largest_index": 25519
+        },
+        "Adam/f_rest/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/f_rest/exp_avg": {
+          "values": 5756355,
+          "different_bits": 742125,
+          "different_values": 742125,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.7462298274040222e-10,
+          "first_bit_index": 0,
+          "largest_index": 3630067
+        },
+        "Adam/f_rest/exp_avg_sq": {
+          "values": 5756355,
+          "different_bits": 123066,
+          "different_values": 123066,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.4210854715202004e-14,
+          "first_bit_index": 16,
+          "largest_index": 3630076
+        },
+        "Adam/opacity/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/opacity/exp_avg": {
+          "values": 127919,
+          "different_bits": 22534,
+          "different_values": 22534,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.4551915228366852e-11,
+          "first_bit_index": 0,
+          "largest_index": 57540
+        },
+        "Adam/opacity/exp_avg_sq": {
+          "values": 127919,
+          "different_bits": 569,
+          "different_values": 569,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.1102230246251565e-16,
+          "first_bit_index": 124,
+          "largest_index": 267
+        },
+        "Adam/triangles_points/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/triangles_points/exp_avg": {
+          "values": 1151271,
+          "different_bits": 365605,
+          "different_values": 365605,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 4.831235855817795e-09,
+          "first_bit_index": 0,
+          "largest_index": 117402
+        },
+        "Adam/triangles_points/exp_avg_sq": {
+          "values": 1151271,
+          "different_bits": 55413,
+          "different_values": 55413,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.1368683772161603e-13,
+          "first_bit_index": 17,
+          "largest_index": 128105
+        },
+        "Adam/sigma/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/sigma/exp_avg": {
+          "values": 127919,
+          "different_bits": 23275,
+          "different_values": 23275,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 3.637978807091713e-11,
+          "first_bit_index": 0,
+          "largest_index": 55856
+        },
+        "Adam/sigma/exp_avg_sq": {
+          "values": 127919,
+          "different_bits": 602,
+          "different_values": 602,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 5.551115123125783e-17,
+          "first_bit_index": 441,
+          "largest_index": 104668
+        },
+        "Adam/mask/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/mask/exp_avg": {
+          "values": 127919,
+          "different_bits": 22157,
+          "different_values": 22157,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 7.275957614183426e-12,
+          "first_bit_index": 0,
+          "largest_index": 914
+        },
+        "Adam/mask/exp_avg_sq": {
+          "values": 127919,
+          "different_bits": 583,
+          "different_values": 583,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.1102230246251565e-16,
+          "first_bit_index": 228,
+          "largest_index": 92033
+        },
+        "loss": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        }
+      },
+      "loss": [
+        0.04552062600851059,
+        0.04552062600851059
+      ],
+      "historical_deltas": {
+        "TS309": [
+          0.0,
+          0.0
+        ],
+        "TS315": [
+          0.0,
+          0.0
+        ],
+        "TS338": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "3064": {
+      "camera": "DSCF5736",
+      "groups": {
+        "loop/ema_loss_for_log": {
+          "values": 1,
+          "different_bits": 1,
+          "different_values": 1,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.4901161207725444e-09,
+          "first_bit_index": 0,
+          "largest_index": 0
+        },
+        "scalars/spatial_lr_scale": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/split_size": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/lr_sigma": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/max_noise_factor": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/add_shape": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "parameter/_triangles_points": {
+          "values": 1151271,
+          "different_bits": 10553,
+          "different_values": 10553,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 9.5367431640625e-07,
+          "first_bit_index": 1578,
+          "largest_index": 12430
+        },
+        "parameter/_sigma": {
+          "values": 127919,
+          "different_bits": 1187,
+          "different_values": 1187,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 2.123415470123291e-07,
+          "first_bit_index": 591,
+          "largest_index": 9642
+        },
+        "parameter/_features_dc": {
+          "values": 383757,
+          "different_bits": 1603,
+          "different_values": 1603,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 3.8743019104003906e-07,
+          "first_bit_index": 7822,
+          "largest_index": 372150
+        },
+        "parameter/_features_rest": {
+          "values": 5756355,
+          "different_bits": 164586,
+          "different_values": 164586,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.0314397513866425e-07,
+          "first_bit_index": 29,
+          "largest_index": 5582292
+        },
+        "parameter/_opacity": {
+          "values": 127919,
+          "different_bits": 1701,
+          "different_values": 1701,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.9073486328125e-06,
+          "first_bit_index": 252,
+          "largest_index": 9642
+        },
+        "buffer/max_radii2D": {
+          "values": 207330,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/max_density_factor": {
+          "values": 207330,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/denom": {
+          "values": 207330,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "parameter/_mask": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/max_scaling": {
+          "values": 207330,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/_num_points_per_triangle": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/_cumsum_of_points_per_triangle": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/triangle_area": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/image_size": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/importance_score": {
+          "values": 127919,
+          "different_bits": 114,
+          "different_values": 114,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 7.599592208862305e-06,
+          "first_bit_index": 3452,
+          "largest_index": 31767
+        },
+        "Adam/f_dc/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/f_dc/exp_avg": {
+          "values": 383757,
+          "different_bits": 77933,
+          "different_values": 77933,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 8.731149137020111e-11,
+          "first_bit_index": 0,
+          "largest_index": 242005
+        },
+        "Adam/f_dc/exp_avg_sq": {
+          "values": 383757,
+          "different_bits": 3011,
+          "different_values": 3011,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.7763568394002505e-15,
+          "first_bit_index": 288,
+          "largest_index": 25519
+        },
+        "Adam/f_rest/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/f_rest/exp_avg": {
+          "values": 5756355,
+          "different_bits": 1126754,
+          "different_values": 1126754,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.6007106751203537e-10,
+          "first_bit_index": 1,
+          "largest_index": 3630070
+        },
+        "Adam/f_rest/exp_avg_sq": {
+          "values": 5756355,
+          "different_bits": 210818,
+          "different_values": 210818,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.4210854715202004e-14,
+          "first_bit_index": 16,
+          "largest_index": 3630076
+        },
+        "Adam/opacity/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/opacity/exp_avg": {
+          "values": 127919,
+          "different_bits": 33779,
+          "different_values": 33779,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 9.78843672783114e-11,
+          "first_bit_index": 0,
+          "largest_index": 124050
+        },
+        "Adam/opacity/exp_avg_sq": {
+          "values": 127919,
+          "different_bits": 1317,
+          "different_values": 1317,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.1102230246251565e-16,
+          "first_bit_index": 124,
+          "largest_index": 267
+        },
+        "Adam/triangles_points/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/triangles_points/exp_avg": {
+          "values": 1151271,
+          "different_bits": 457652,
+          "different_values": 457652,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.9929757399950176e-08,
+          "first_bit_index": 0,
+          "largest_index": 86784
+        },
+        "Adam/triangles_points/exp_avg_sq": {
+          "values": 1151271,
+          "different_bits": 85323,
+          "different_values": 85323,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.1368683772161603e-13,
+          "first_bit_index": 17,
+          "largest_index": 128105
+        },
+        "Adam/sigma/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/sigma/exp_avg": {
+          "values": 127919,
+          "different_bits": 34658,
+          "different_values": 34658,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.8610535335028544e-10,
+          "first_bit_index": 0,
+          "largest_index": 9642
+        },
+        "Adam/sigma/exp_avg_sq": {
+          "values": 127919,
+          "different_bits": 1371,
+          "different_values": 1371,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 2.220446049250313e-16,
+          "first_bit_index": 308,
+          "largest_index": 568
+        },
+        "Adam/mask/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/mask/exp_avg": {
+          "values": 127919,
+          "different_bits": 33498,
+          "different_values": 33498,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 2.9814373192493804e-11,
+          "first_bit_index": 0,
+          "largest_index": 124050
+        },
+        "Adam/mask/exp_avg_sq": {
+          "values": 127919,
+          "different_bits": 1331,
+          "different_values": 1331,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.1102230246251565e-16,
+          "first_bit_index": 219,
+          "largest_index": 92033
+        },
+        "loss": {
+          "values": 1,
+          "different_bits": 1,
+          "different_values": 1,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 3.725290298461914e-09,
+          "first_bit_index": 0,
+          "largest_index": 0
+        }
+      },
+      "loss": [
+        0.051832426339387894,
+        0.051832422614097595
+      ],
+      "historical_deltas": {
+        "TS309": [
+          3.725290298461914e-09,
+          0.0
+        ],
+        "TS315": [
+          3.725290298461914e-09,
+          0.0
+        ],
+        "TS338": [
+          0.0,
+          -3.725290298461914e-09
+        ]
+      }
+    },
+    "3065": {
+      "camera": "DSCF5835",
+      "groups": {
+        "loop/ema_loss_for_log": {
+          "values": 1,
+          "different_bits": 1,
+          "different_values": 1,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 8.940696655246327e-10,
+          "first_bit_index": 0,
+          "largest_index": 0
+        },
+        "scalars/spatial_lr_scale": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/split_size": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/lr_sigma": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/max_noise_factor": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "scalars/add_shape": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "parameter/_triangles_points": {
+          "values": 1151271,
+          "different_bits": 16265,
+          "different_values": 16265,
+          "outside": 1,
+          "reverse_outside": 1,
+          "max_abs": 4.38690185546875e-05,
+          "first_bit_index": 1578,
+          "largest_index": 499379,
+          "first_breach_index": 499379
+        },
+        "parameter/_sigma": {
+          "values": 127919,
+          "different_bits": 2667,
+          "different_values": 2667,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 4.0605664253234863e-07,
+          "first_bit_index": 502,
+          "largest_index": 9642
+        },
+        "parameter/_features_dc": {
+          "values": 383757,
+          "different_bits": 3579,
+          "different_values": 3579,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 7.152557373046875e-07,
+          "first_bit_index": 4957,
+          "largest_index": 372150
+        },
+        "parameter/_features_rest": {
+          "values": 5756355,
+          "different_bits": 310474,
+          "different_values": 310474,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.9418075680732727e-07,
+          "first_bit_index": 29,
+          "largest_index": 5582292
+        },
+        "parameter/_opacity": {
+          "values": 127919,
+          "different_bits": 3699,
+          "different_values": 3699,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 3.606081008911133e-06,
+          "first_bit_index": 136,
+          "largest_index": 9642
+        },
+        "buffer/max_radii2D": {
+          "values": 207330,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/max_density_factor": {
+          "values": 207330,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/denom": {
+          "values": 207330,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "parameter/_mask": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/max_scaling": {
+          "values": 207330,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/_num_points_per_triangle": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/_cumsum_of_points_per_triangle": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/triangle_area": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/image_size": {
+          "values": 127919,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "buffer/importance_score": {
+          "values": 127919,
+          "different_bits": 289,
+          "different_values": 289,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 8.434057235717773e-06,
+          "first_bit_index": 1475,
+          "largest_index": 49952
+        },
+        "Adam/f_dc/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/f_dc/exp_avg": {
+          "values": 383757,
+          "different_bits": 99325,
+          "different_values": 99325,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.2369127944111824e-10,
+          "first_bit_index": 0,
+          "largest_index": 333247
+        },
+        "Adam/f_dc/exp_avg_sq": {
+          "values": 383757,
+          "different_bits": 9067,
+          "different_values": 9067,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.7763568394002505e-15,
+          "first_bit_index": 288,
+          "largest_index": 25519
+        },
+        "Adam/f_rest/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/f_rest/exp_avg": {
+          "values": 5756355,
+          "different_bits": 1448871,
+          "different_values": 1448871,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 2.3646862246096134e-10,
+          "first_bit_index": 1,
+          "largest_index": 4998733
+        },
+        "Adam/f_rest/exp_avg_sq": {
+          "values": 5756355,
+          "different_bits": 411064,
+          "different_values": 411064,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.4210854715202004e-14,
+          "first_bit_index": 16,
+          "largest_index": 3630076
+        },
+        "Adam/opacity/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/opacity/exp_avg": {
+          "values": 127919,
+          "different_bits": 43453,
+          "different_values": 43453,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 8.262190931418445e-11,
+          "first_bit_index": 0,
+          "largest_index": 124050
+        },
+        "Adam/opacity/exp_avg_sq": {
+          "values": 127919,
+          "different_bits": 3764,
+          "different_values": 3764,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.1102230246251565e-16,
+          "first_bit_index": 124,
+          "largest_index": 267
+        },
+        "Adam/triangles_points/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/triangles_points/exp_avg": {
+          "values": 1151271,
+          "different_bits": 504072,
+          "different_values": 504072,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 9.94536549114855e-07,
+          "first_bit_index": 0,
+          "largest_index": 499379
+        },
+        "Adam/triangles_points/exp_avg_sq": {
+          "values": 1151271,
+          "different_bits": 129823,
+          "different_values": 129823,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 6.457612222732223e-13,
+          "first_bit_index": 17,
+          "largest_index": 499379
+        },
+        "Adam/sigma/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/sigma/exp_avg": {
+          "values": 127919,
+          "different_bits": 44268,
+          "different_values": 44268,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.6748913367337082e-10,
+          "first_bit_index": 0,
+          "largest_index": 9642
+        },
+        "Adam/sigma/exp_avg_sq": {
+          "values": 127919,
+          "different_bits": 3882,
+          "different_values": 3882,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 2.220446049250313e-16,
+          "first_bit_index": 308,
+          "largest_index": 568
+        },
+        "Adam/mask/step": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        },
+        "Adam/mask/exp_avg": {
+          "values": 127919,
+          "different_bits": 43273,
+          "different_values": 43273,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 2.5153212845907547e-11,
+          "first_bit_index": 0,
+          "largest_index": 124050
+        },
+        "Adam/mask/exp_avg_sq": {
+          "values": 127919,
+          "different_bits": 3845,
+          "different_values": 3845,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 1.1102230246251565e-16,
+          "first_bit_index": 219,
+          "largest_index": 92033
+        },
+        "loss": {
+          "values": 1,
+          "different_bits": 0,
+          "different_values": 0,
+          "outside": 0,
+          "reverse_outside": 0,
+          "max_abs": 0.0
+        }
+      },
+      "loss": [
+        0.07160620391368866,
+        0.07160620391368866
+      ],
+      "historical_deltas": {
+        "TS309": [
+          0.0,
+          0.0
+        ],
+        "TS315": [
+          0.0,
+          0.0
+        ],
+        "TS338": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "status": "MISS"
+}

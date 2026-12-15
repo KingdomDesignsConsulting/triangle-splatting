@@ -4395,8 +4395,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Paired stock checkpoint comparison pending.",
-      "phase_status": "INCOMPLETE",
+      "dependency_status": "Stock states differed bitwise after 3,062 and one vertex coordinate exceeded tolerance at 3,065. Signed-edge adapter passed CPU checks. GPU candidate stayed pending.",
+      "phase_status": "FAIL",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [

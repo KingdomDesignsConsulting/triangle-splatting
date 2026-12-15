@@ -409,7 +409,7 @@ Of the 343 dated rows, 217 use run records or reports and 126 use file timestamp
 | `TS-T340` | 2026-12-14 | Stock image loss acceleration screen | — | `Testing/TS-T340_image-loss-acceleration` | `Testing/TS-T340_image-loss-acceleration` | Registered · PASS | Experiment protocol |
 | `TS-T341` | 2026-12-14 | Custom SSIM full-step training screen | — | `Testing/TS-T341_custom-ssim-training` | `Testing/TS-T341_custom-ssim-training` | Registered · FAIL | Experiment protocol |
 | `TS-T342` | 2026-12-14 | Bonsai fidelity audit | — | `Testing/TS-T342_bonsai-fidelity-audit` | `Testing/TS-T342_bonsai-fidelity-audit` | Registered · PASS | CPU evidence audit |
-| `TS-T343` | 2026-12-14 | Bonsai first divergence | — | `Testing/TS-T343_bonsai_first_divergence` | `Testing/TS-T343_bonsai_first_divergence` | Registered · INCOMPLETE | Experiment protocol |
+| `TS-T343` | 2026-12-14 | Bonsai first divergence | — | `Testing/TS-T343_bonsai_first_divergence` | `Testing/TS-T343_bonsai_first_divergence` | Registered · FAIL | Experiment protocol |
 
 ## Containers and shared resources
 
