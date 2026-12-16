@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T352",
+  "next_id": "TS-T353",
   "entries": [
     {
       "id": "TS-T001",
@@ -4560,6 +4560,26 @@
       "parent_ids": [
         "TS-T350",
         "TS-T348"
+      ]
+    },
+    {
+      "id": "TS-T352",
+      "original_path": "Testing/TS-T352_living_room_smear",
+      "new_path": "Testing/TS-T352_living_room_smear",
+      "proposed_path": "Testing/TS-T352_living_room_smear",
+      "experiment": "Private indoor capture smearing test",
+      "date": "2026-12-15",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Diagnose and test a targeted intervention against the sealed step-4,000 comparison before optional step 5,000.",
+      "phase_status": "PLANNED",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T351",
+        "TS-T350",
+        "TS-T349"
       ]
     }
   ]

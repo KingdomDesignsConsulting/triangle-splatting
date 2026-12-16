@@ -2,6 +2,7 @@
 
 | Date | Experiment | Result |
 |---|---|---|
+| 2026-12-15 | [TS-T352, Private indoor capture smearing test](../Testing/TS-T352_living_room_smear/PROTOCOL.md) | Registered a mechanism screen and same-view 4,000 comparison before any conditional extension. |
 | 2026-12-15 | [TS-T351, Private indoor capture coverage replay](../Testing/TS-T351_living_room_coverage/PROTOCOL.md) | [Result](../Testing/TS-T351_living_room_coverage/RESULT.md) Training coverage rose by 54 photos. Five walkthrough samples remained testable. The matched replay found no consistent reduction in smearing. |
 | 2026-12-15 | [TS-T350, Private indoor video reconstruction](../Testing/TS-T350_living_room_capture/PROTOCOL.md) | [Result](../Testing/TS-T350_living_room_capture/RESULT.md) Local model reached 4,000 and passed export verification. Five of twelve separate walkthrough views were scored. |
 | 2026-12-15 | [TS-T349, Kitchen 6,000-step continuation](../Testing/TS-T349_kitchen_continuation/PROTOCOL.md) | [Result](../Testing/TS-T349_kitchen_continuation/RESULT.md) Kitchen passed continuation gates and reached 6,000. Neither later endpoint qualified for fidelity promotion. |
