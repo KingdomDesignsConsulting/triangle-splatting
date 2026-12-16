@@ -1,0 +1,58 @@
+{
+  "experiment_id": "TS-T349",
+  "scene": "kitchen",
+  "mode": "cold",
+  "run": "cold-train-01",
+  "status": "PASS",
+  "source_sha256": "e61e4c547c66adf6814b123631ccdb7ff11ee6b57008dec3d2a2c9200308053a",
+  "controller_sha256": "3273b247373b54c33e66076fdd3cdd7db0011ecc2745a42eb048c52bb887207b",
+  "protocol_sha256": "25c70770c52c0a7e0c1f24752e7deb63f341a36d0b1595b07eed0ed75192bd25",
+  "readiness_sha256": "5acc322c88036ed26d266577c15d049dcf03469ed6dce5ec1849bfee134bc303",
+  "campaign_sha256": "46e901657688510f1321084aef56dc08ce0ce75d96e910077469cbe44744bc65",
+  "summary_sha256": "f54c9a093fc36a94bacd02dc4ef4c59ef9cb849505ef6a412859bb1fcfbdf3c6",
+  "split_sha256": "9f760656aba8b8851e0c13cac08fa04375157d5fbec32fc61370e92dad285939",
+  "forecast_sha256": "1b780b98293b725472e5c2ba525bdbfa005baa3c54cb17a0c0e8a3d8d3f68fe2",
+  "producer_receipt_sha256": "0308d4e10d3b6dc880680259f5cb90b83c283ed2d1cb9f47844f15db5a1ee125",
+  "producer_run": "producer-train-01",
+  "files_sha256": {
+    "completion.json": "0424b5fd3d35317f282399a9453449e531ffff926a2be5c07ae72167dcd10a53",
+    "gpu_gate.json": "6fc57e35fe270352e6c32e9d1a95fe37a7cc30c44f5c1568905aa25cbc9f29f0",
+    "gpu_slow_gate.json": "f907eca2cbb8067ba685f36071e093c9aaafd2433447c48edb932169867b2cec",
+    "loader.json": "6217cdfd84b9ef9a360450d6aed4201ad794fa246d2043e337082dda0624b579",
+    "manifest.json": "17cfd3d4c037f035a16b1e296158cb0dec24644f5b750b53d7c45e5fa6d47b2b",
+    "protocol.json": "f2c3429138ccedf092f002a9a47c07493129d6ef1e168c890513b8474c992d78",
+    "restore_exact.json": "48919dc213c1e6a3335d976b2798f8a9bd92c58428e9059d7f45d7e24118494b",
+    "resume_4149.json": "c3ad1f9e33c3309755d69353f67956e68a7d224451a1ee52734e05336af43cd5",
+    "resume_4149.pt": "fc75e37f7937e32484f3633daa37866fd9c7ad19e27c8639fd7e60090098cb17",
+    "steps.jsonl": "718d94af8ee52da5533a86613388d3ad12fe33cc059e8606879cd604f563cee4",
+    "steps_complete.json": "d1a625dd4fafcb70de50bc0278ed728ada45f979739c25a92410ea024a62dbc3",
+    "steps_through_4149.json": "d1a625dd4fafcb70de50bc0278ed728ada45f979739c25a92410ea024a62dbc3",
+    "summary.json": "79de69e94a961c338bb50c5c10265229eb05125f1113822f67939e290080c032",
+    "trace.json": "81d0ba35361038344e4aa9673e7062ec8634b4a72720d3f9c3bf1a2005e6e775",
+    "worker.json": "b43b7a663c6333bd980244385c3fd3ed521e98dd7aa801bdff12cb723c6d2d3e"
+  },
+  "step": 4149,
+  "optimizer_calls": 1,
+  "atomic": {},
+  "exact_fields": {
+    "schema": true,
+    "iteration": true,
+    "binding": true,
+    "parameters": true,
+    "arrays": false,
+    "scalars": true,
+    "optimizer": false,
+    "cameras": true,
+    "loop": true,
+    "rng": true
+  },
+  "prune": {},
+  "resources": {
+    "wall_seconds": 7.722477041999809,
+    "rss_peak_bytes": 1370865664,
+    "sampled_max": {
+      "mps_tensor_bytes": 1320227328,
+      "mps_driver_bytes": 2550349824
+    }
+  }
+}

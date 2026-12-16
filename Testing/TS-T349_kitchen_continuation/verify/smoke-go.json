@@ -1,0 +1,46 @@
+{
+  "experiment_id": "TS-T349",
+  "scene": "kitchen",
+  "status": "GO",
+  "producer_run": "producer-train-01",
+  "cold_run": "cold-train-01",
+  "producer_receipt_sha256": "0308d4e10d3b6dc880680259f5cb90b83c283ed2d1cb9f47844f15db5a1ee125",
+  "cold_receipt_sha256": "888319e1e1588cdba77a3c7b53e195ce0c7f7eb12e1d83fee576138893f74742",
+  "campaign_sha256": "46e901657688510f1321084aef56dc08ce0ce75d96e910077469cbe44744bc65",
+  "controller_sha256": "3273b247373b54c33e66076fdd3cdd7db0011ecc2745a42eb048c52bb887207b",
+  "estimated_remaining_seconds": 386.56819372495556,
+  "free_disk_bytes": 365958238208,
+  "atomic_4148_sha256": "e61e4c547c66adf6814b123631ccdb7ff11ee6b57008dec3d2a2c9200308053a",
+  "first_refill": {
+    "iteration": 4149,
+    "camera": "DSCF0703",
+    "refill": true,
+    "pending": 243,
+    "queue_sha256": "eca5342905cac1af88a9812ac93b840aa19cf2423d9d94ca69c8487010e66151",
+    "rng_sha256": "07ff010d510cf8e7977f34c6bf7289f855424f40c8f53ebfc5d0b7308b87f3d4",
+    "flags": {
+      "new_round": 1,
+      "removed_them": 0,
+      "has_densified": 1
+    },
+    "adam_counter": 4145,
+    "normal_weight": 0.0,
+    "population": 79719,
+    "adam_calls": 1
+  },
+  "model_max_absolute_delta": {
+    "_triangles_points": 1.9073486328125e-06,
+    "_sigma": 1.4901161193847656e-08,
+    "_features_dc": 2.384185791015625e-07,
+    "_features_rest": 7.450580596923828e-09,
+    "_opacity": 2.384185791015625e-07,
+    "max_radii2D": 0.0,
+    "max_density_factor": 0.0,
+    "denom": 0.0,
+    "_mask": 0.0,
+    "max_scaling": 0.0,
+    "triangle_area": 0.0,
+    "image_size": 0.0,
+    "importance_score": 0.0
+  }
+}

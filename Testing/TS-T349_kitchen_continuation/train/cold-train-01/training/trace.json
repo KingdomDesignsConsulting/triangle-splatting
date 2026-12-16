@@ -1,0 +1,19 @@
+[
+  {
+    "iteration": 4149,
+    "camera": "DSCF0703",
+    "refill": true,
+    "pending": 243,
+    "queue_sha256": "eca5342905cac1af88a9812ac93b840aa19cf2423d9d94ca69c8487010e66151",
+    "rng_sha256": "07ff010d510cf8e7977f34c6bf7289f855424f40c8f53ebfc5d0b7308b87f3d4",
+    "flags": {
+      "new_round": 1,
+      "removed_them": 0,
+      "has_densified": 1
+    },
+    "adam_counter": 4145,
+    "normal_weight": 0.0,
+    "population": 79719,
+    "adam_calls": 1
+  }
+]
