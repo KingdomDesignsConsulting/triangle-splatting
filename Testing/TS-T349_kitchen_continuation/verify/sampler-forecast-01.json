@@ -1,0 +1,34 @@
+{
+  "experiment_id": "TS-T349",
+  "baseline_sha256": "e118027e855825dcd1ba61ecdaf4fead8c80ad912f656da8c2ea50b3b5a1de0f",
+  "pending_at_4000": 148,
+  "milestones": {
+    "4148": {
+      "camera": "DSCF0713",
+      "pending": 0,
+      "refill": false
+    },
+    "4149": {
+      "camera": "DSCF0703",
+      "pending": 243,
+      "refill": true
+    },
+    "5000": {
+      "camera": "DSCF0858",
+      "pending": 124,
+      "refill": false
+    },
+    "5001": {
+      "camera": "DSCF0818",
+      "pending": 123,
+      "refill": false
+    },
+    "6000": {
+      "camera": "DSCF0919",
+      "pending": 100,
+      "refill": false
+    }
+  },
+  "free_disk_bytes": 368298954752,
+  "forecast_2000_seconds": 316.74082133406773
+}

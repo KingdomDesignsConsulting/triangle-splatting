@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "experiment_id": "TS-T349",
+  "scope": "CPU retention supplement only. Surviving moments inverse-scattered from sealed output. Discarded moments and old gradients synthetic.",
+  "training_receipt_sha256": "a8aab225826dcfe05e50a87e90f8eca1effa1154d209b2f18b743ce6a068eceb",
+  "source_sha256": "e8e6d38ca580727bcca59d01b8c9ab3805f9883c9b663f946698abbfd55c1246",
+  "runs": [
+    {
+      "nominal": 4000,
+      "adam_calls": 0,
+      "sentinel": 0.25,
+      "positive_control": true
+    },
+    {
+      "nominal": 6001,
+      "adam_calls": 1,
+      "sentinel": 0.25,
+      "positive_control": true
+    },
+    {
+      "nominal": 4000,
+      "adam_calls": 0,
+      "sentinel": 0.75,
+      "positive_control": true
+    },
+    {
+      "nominal": 6001,
+      "adam_calls": 1,
+      "sentinel": 0.75,
+      "positive_control": true
+    }
+  ],
+  "survivors": 79719,
+  "discarded": 5043,
+  "matched": [
+    "all model arrays",
+    "six Adam states",
+    "RNG and sampler identity across sealed prune"
+  ]
+}

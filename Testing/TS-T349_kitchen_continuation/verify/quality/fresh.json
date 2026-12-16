@@ -1,0 +1,175 @@
+{
+  "experiment_id": "TS-T349",
+  "scene": "kitchen",
+  "status": "PASS",
+  "scope": "fresh training and scoring only",
+  "resources": {
+    "wall_seconds": 581.0158913329942,
+    "segment_seconds": 158.37041066703387,
+    "rss_peak_bytes": 2846244864,
+    "sampled_max": {
+      "mps_tensor_bytes": 1425056000,
+      "mps_driver_bytes": 2597142528
+    }
+  },
+  "worker_seconds": 601.3455191249959,
+  "score_seconds": 30.51975808304269,
+  "training_receipt_sha256": "a8aab225826dcfe05e50a87e90f8eca1effa1154d209b2f18b743ce6a068eceb",
+  "score_receipt_sha256": "3c20f7fcea2bf4df1249b10e2f07c0a473b4cab8112817b862a6e98d0acbae5f",
+  "source_sha256": "e118027e855825dcd1ba61ecdaf4fead8c80ad912f656da8c2ea50b3b5a1de0f",
+  "development": [
+    "DSCF0657.JPG",
+    "DSCF0682.JPG",
+    "DSCF0707.JPG",
+    "DSCF0732.JPG",
+    "DSCF0757.JPG",
+    "DSCF0782.JPG",
+    "DSCF0807.JPG",
+    "DSCF0833.JPG",
+    "DSCF0858.JPG",
+    "DSCF0883.JPG",
+    "DSCF0908.JPG",
+    "DSCF0934.JPG"
+  ],
+  "metrics": {
+    "detail_reduction": 0.07266430568230066,
+    "fine_reduction": 0.10394945055369102,
+    "views": 11,
+    "mean_psnr": 0.7316100781729343,
+    "worst_psnr": -0.06965881003571184,
+    "worst_camera": "DSCF0934.JPG",
+    "ssim": 0.021187833038296956,
+    "lpips": -0.019908670336008072,
+    "worst_detail": 0.01392265475274379
+  },
+  "quality": {
+    "checks": {
+      "detail": true,
+      "fine": true,
+      "views": true,
+      "mean_psnr": true,
+      "worst_psnr": true,
+      "ssim": true,
+      "lpips": true,
+      "worst_detail": true
+    },
+    "worst_detail_increase": 0.01392265475274379,
+    "passed": true
+  },
+  "plan": {
+    "3000": {
+      "camera": "DSCF0690",
+      "pending": 172,
+      "counter": 2997,
+      "normal_weight": 0
+    },
+    "3999": {
+      "camera": "DSCF0812",
+      "pending": 149,
+      "counter": 3996,
+      "normal_weight": 0
+    },
+    "4000": {
+      "camera": "DSCF0709",
+      "pending": 148,
+      "counter": 3996,
+      "normal_weight": 0
+    },
+    "4001": {
+      "camera": "DSCF0868",
+      "pending": 147,
+      "counter": 3997,
+      "normal_weight": 0
+    },
+    "4148": {
+      "camera": "DSCF0713",
+      "pending": 0,
+      "counter": 4144,
+      "normal_weight": 0
+    },
+    "4149": {
+      "camera": "DSCF0703",
+      "pending": 243,
+      "counter": 4145,
+      "normal_weight": 0
+    },
+    "4150": {
+      "camera": "DSCF0857",
+      "pending": 242,
+      "counter": 4146,
+      "normal_weight": 0
+    },
+    "5000": {
+      "camera": "DSCF0858",
+      "pending": 124,
+      "counter": 4995,
+      "normal_weight": 0
+    },
+    "5001": {
+      "camera": "DSCF0818",
+      "pending": 123,
+      "counter": 4996,
+      "normal_weight": 0.0001
+    },
+    "6000": {
+      "camera": "DSCF0919",
+      "pending": 100,
+      "counter": 5994,
+      "normal_weight": 0.0001
+    }
+  },
+  "refills": [
+    4149,
+    4393,
+    4637,
+    4881,
+    5125,
+    5369,
+    5613,
+    5857
+  ],
+  "training_gate": [
+    [
+      0,
+      9,
+      9,
+      5
+    ],
+    [
+      6,
+      17,
+      17,
+      8,
+      19,
+      13,
+      13,
+      0
+    ]
+  ],
+  "scoring_gate": [
+    [
+      23,
+      11,
+      7,
+      20
+    ],
+    [
+      6,
+      11,
+      8,
+      8,
+      8,
+      9,
+      9,
+      8
+    ]
+  ],
+  "prune": [
+    84762,
+    79719
+  ],
+  "draws": 4000,
+  "adam_calls": 3999,
+  "free_bytes": 368295575552,
+  "live_restore": false
+}
