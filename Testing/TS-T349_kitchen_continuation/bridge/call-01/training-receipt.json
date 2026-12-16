@@ -1,0 +1,119 @@
+{
+  "experiment_id": "TS-T349",
+  "status": "PASS",
+  "scene": "kitchen",
+  "role": "call",
+  "run": "call-01",
+  "step": 4000,
+  "files_sha256": {
+    "completion.json": "a71d257a444d54e44c5098999b221a8b360e7226fef4c1e99873fa5fcc0577bb",
+    "gpu_gate.json": "23dbca4c209b4c57d1b8c90f3441f81b660273f9d9ae191751d707b4602775b2",
+    "gpu_slow_gate.json": "3238cb63e7c8e865faf53a34cbe397aaea8faafd08a84fda130d9ec993f12d75",
+    "loader.json": "6217cdfd84b9ef9a360450d6aed4201ad794fa246d2043e337082dda0624b579",
+    "manifest.json": "1b0a2082c4a97d6964379eb9450f0c750a5a6f0e239764159152744402e7666f",
+    "optimizer-calls.json": "506522e5328ce08a5e17ee47320050c91764907b39ed1c98de863333bcdd2b17",
+    "preprune_4000.json": "038e16d7bb35a57beeed26094185e5ead2dc2b7b0981ec2f38de4291706b2b28",
+    "preprune_4000.pt": "58023dadd9bc49c2a7fd524292b853f291b0809ff041d47fa12e535845a799de",
+    "protocol.json": "82cb57bf93578c5d322d206033f37dba56d09a1b1351df53b151b2f8109fb1e6",
+    "restore_exact.json": "717f5451ec64254fee094cf9c69512db7e94f49a22786ccce09f91832934823f",
+    "resume_4000.json": "e3c90697704c97297a3ddad284b9784104010d94ccf1ed9962bbb8c3feea4c70",
+    "resume_4000.pt": "ed488ae4dfb0b231ed4f875cb4f0a69895554f48fe86f6410d339cb04721a10e",
+    "steps.jsonl": "37b658e3dcc9821730bdb9ec72845ecc620317f3e65365a4997b6df6ff83c8d0",
+    "steps_complete.json": "d73cc62b0608e01b9511fd85826c3d025e0061638da912bfd094dbecb83c2ae6",
+    "steps_through_4000.json": "d73cc62b0608e01b9511fd85826c3d025e0061638da912bfd094dbecb83c2ae6",
+    "summary.json": "d9b0a64dc66a12f93e9e7264d14097e6f7bde4f4f0490615ab73c7ba7da6803a"
+  },
+  "controller_sha256": "321e3d9ddcf7fd20906a8ea0d670b6a9fbf2a5763758d65a8e5115db28712842",
+  "protocol_sha256": "25c70770c52c0a7e0c1f24752e7deb63f341a36d0b1595b07eed0ed75192bd25",
+  "predecessor_run": "replay-01",
+  "predecessor_sha256": "e7917033d77ea575ce5918fce7f5787dd5edb8da4dd94a3697e199e75137ef28",
+  "source_sha256": "ed9c4e5d71b9166aeefaadaaf6b57b631975c2a4471d551c030410b5dd8f81fb",
+  "active_source_sha256": "12a045bd1a12fcefdf475e8d85ecb3f5f34f82589a91a6dd451243133db68072",
+  "nominal": 6001,
+  "readiness_sha256": "5acc322c88036ed26d266577c15d049dcf03469ed6dce5ec1849bfee134bc303",
+  "summary_sha256": "f54c9a093fc36a94bacd02dc4ef4c59ef9cb849505ef6a412859bb1fcfbdf3c6",
+  "split_sha256": "9f760656aba8b8851e0c13cac08fa04375157d5fbec32fc61370e92dad285939",
+  "prune": {
+    "inputs_sha256": {
+      "protocol.json": "82cb57bf93578c5d322d206033f37dba56d09a1b1351df53b151b2f8109fb1e6",
+      "preprune_4000.pt": "58023dadd9bc49c2a7fd524292b853f291b0809ff041d47fa12e535845a799de",
+      "resume_4000.pt": "ed488ae4dfb0b231ed4f875cb4f0a69895554f48fe86f6410d339cb04721a10e"
+    },
+    "population_before": 84762,
+    "population_after": 79739,
+    "keep_sha256": "f3db82dd5d60dcdc2e5beddf808363df2106d34f60c3ca1bb455f338402db15c",
+    "removed_by_exclusive_reason": {
+      "importance": 2075,
+      "opacity": 19,
+      "importance+opacity": 161,
+      "area": 432,
+      "importance+area": 2319,
+      "opacity+area": 0,
+      "importance+opacity+area": 17
+    },
+    "exact_survivor_tensors": [
+      "_triangles_points",
+      "_features_dc",
+      "_features_rest",
+      "_opacity",
+      "_sigma",
+      "_mask"
+    ],
+    "exact_gathered_vertex_counts": true,
+    "exact_repacked_vertex_offsets": true,
+    "surviving_rows_with_shifted_offsets": 79723,
+    "changed_scalar": "_number_of_points",
+    "active_sh_degree": 3,
+    "reset_statistics": [
+      "importance_score",
+      "image_size",
+      "triangle_area"
+    ],
+    "unchanged_other_arrays": [
+      "denom",
+      "max_density_factor",
+      "max_radii2D",
+      "max_scaling"
+    ],
+    "optimizer_steps": {
+      "f_dc": 3996,
+      "f_rest": 3996,
+      "opacity": 3996,
+      "triangles_points": 3996,
+      "sigma": 3996,
+      "mask": 3996
+    }
+  },
+  "baseline": {
+    "population_delta": 20,
+    "loss_delta": -0.0003704056143760681,
+    "exact_fields": {
+      "schema": true,
+      "iteration": true,
+      "parameters": true,
+      "arrays": false,
+      "scalars": false,
+      "optimizer": false,
+      "cameras": true,
+      "loop": false,
+      "rng": true
+    }
+  },
+  "counters": {
+    "f_dc": 3996,
+    "f_rest": 3996,
+    "opacity": 3996,
+    "triangles_points": 3996,
+    "sigma": 3996,
+    "mask": 3996
+  },
+  "optimizer_calls": 1,
+  "resources": {
+    "wall_seconds": 6.953395499964245,
+    "rss_peak_bytes": 2381709312,
+    "sampled_max": {
+      "mps_tensor_bytes": 1368066816,
+      "mps_driver_bytes": 2558787584
+    }
+  }
+}

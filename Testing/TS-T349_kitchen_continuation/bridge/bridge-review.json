@@ -1,0 +1,63 @@
+{
+  "experiment_id": "TS-T349",
+  "scene": "kitchen",
+  "status": "PASS",
+  "all_exact": true,
+  "optimizer_calls": [
+    0,
+    1
+  ],
+  "runs": {
+    "replay": "replay-01",
+    "skip": "skip-01",
+    "call": "call-01"
+  },
+  "receipts": {
+    "replay": "e7917033d77ea575ce5918fce7f5787dd5edb8da4dd94a3697e199e75137ef28",
+    "skip": "e87207133225e797162b0bec780bd7dc205e9eb13ae63341a09e707bda375b10",
+    "call": "b30a730474e0c52517afe784f28414f4dce091441fcd33d0b4d1f197e155aea1"
+  },
+  "source_sha256": "e118027e855825dcd1ba61ecdaf4fead8c80ad912f656da8c2ea50b3b5a1de0f",
+  "training_receipt_sha256": "a8aab225826dcfe05e50a87e90f8eca1effa1154d209b2f18b743ce6a068eceb",
+  "controller_sha256": "321e3d9ddcf7fd20906a8ea0d670b6a9fbf2a5763758d65a8e5115db28712842",
+  "reader_sha256": "5b57069dcea844c564c2599863ca5a9299d9a667336e1864e45ad5d95f7edc63",
+  "protocol_sha256": "25c70770c52c0a7e0c1f24752e7deb63f341a36d0b1595b07eed0ed75192bd25",
+  "expected_binding_changes": [
+    "recipe.--iterations",
+    "resolved_options.iterations"
+  ],
+  "differing_fields": [],
+  "identical_keep_mask": true,
+  "baseline_comparison": {
+    "skip": {
+      "population_delta": 20,
+      "loss_delta": -0.0003704056143760681,
+      "exact_fields": {
+        "schema": true,
+        "iteration": true,
+        "parameters": true,
+        "arrays": false,
+        "scalars": false,
+        "optimizer": false,
+        "cameras": true,
+        "loop": false,
+        "rng": true
+      }
+    },
+    "call": {
+      "population_delta": 20,
+      "loss_delta": -0.0003704056143760681,
+      "exact_fields": {
+        "schema": true,
+        "iteration": true,
+        "parameters": true,
+        "arrays": false,
+        "scalars": false,
+        "optimizer": false,
+        "cameras": true,
+        "loop": false,
+        "rng": true
+      }
+    }
+  }
+}

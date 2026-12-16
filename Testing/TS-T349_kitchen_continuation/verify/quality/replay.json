@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "source_sha256": "b5cdc0743d4c594ca187dec072855a16d434fa5bbc5ce20df9b7bafb167d9d74",
+  "training_receipt_sha256": "e7917033d77ea575ce5918fce7f5787dd5edb8da4dd94a3697e199e75137ef28",
+  "endpoint": "ed9c4e5d71b9166aeefaadaaf6b57b631975c2a4471d551c030410b5dd8f81fb",
+  "gates": [
+    [
+      17,
+      17,
+      17,
+      17
+    ],
+    [
+      15,
+      28,
+      13,
+      20,
+      25,
+      12,
+      21,
+      29
+    ]
+  ],
+  "max_abs_loss_delta": 0.0005823522806167603,
+  "changed": 993,
+  "first_changed": 3004,
+  "draws": 999,
+  "pending": 149,
+  "next_camera": "DSCF0709"
+}

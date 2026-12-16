@@ -1,0 +1,53 @@
+{
+  "experiment_id": "TS-T349",
+  "status": "PASS",
+  "scene": "kitchen",
+  "role": "replay",
+  "run": "replay-01",
+  "step": 3999,
+  "files_sha256": {
+    "completion.json": "bd3b70bb456b7afd2d0235546af27e53a68f6dd2a857ff11869f8424a4f355b2",
+    "gpu_gate.json": "3118d97440f15b25ef529ca0836a60871283194b3d4285129c9ce6702c2da64a",
+    "gpu_slow_gate.json": "11b41d8877c32aa2340f912302651a88472ddedd4c8cd3de019d75ed68241158",
+    "loader.json": "6217cdfd84b9ef9a360450d6aed4201ad794fa246d2043e337082dda0624b579",
+    "manifest.json": "7417ceb87b95e0264bcec304a95263db135701aa51206c89cf85766dc88d81a9",
+    "optimizer-calls.json": "708cf34aa0b6eb5fcc64aea67bc929146f1aa5383048f0deffb05d67df8c4ac0",
+    "protocol.json": "413beb006375317ebec2f577d95672229f0213b48749540b5ba76f2a4d033e6c",
+    "restore_exact.json": "32d3d6ac51674abfddd44ee6eddf5effe0ce34160581a13407cc01048a72942f",
+    "resume_3999.json": "3cc2180c7c56900f1ed1df4e1088b780d851dbc34b1fb86aa53005975bccb558",
+    "resume_3999.pt": "ed9c4e5d71b9166aeefaadaaf6b57b631975c2a4471d551c030410b5dd8f81fb",
+    "steps.jsonl": "68884f86ca353e2b6d7be86fc7980cccad31da666773242a45da458e32afbf35",
+    "steps_complete.json": "880c45918054a7c846a9c4603bd0163ff013746099b067ae4ee3924accdcfa49",
+    "steps_through_3999.json": "880c45918054a7c846a9c4603bd0163ff013746099b067ae4ee3924accdcfa49",
+    "summary.json": "b02a03d99f2682284d766966ecf3fc31b23988a328e1ba70bbe52dad10c76bdd"
+  },
+  "controller_sha256": "321e3d9ddcf7fd20906a8ea0d670b6a9fbf2a5763758d65a8e5115db28712842",
+  "protocol_sha256": "25c70770c52c0a7e0c1f24752e7deb63f341a36d0b1595b07eed0ed75192bd25",
+  "predecessor_run": "kitchen-train-01",
+  "predecessor_sha256": "a8aab225826dcfe05e50a87e90f8eca1effa1154d209b2f18b743ce6a068eceb",
+  "source_sha256": "b5cdc0743d4c594ca187dec072855a16d434fa5bbc5ce20df9b7bafb167d9d74",
+  "active_source_sha256": "b5cdc0743d4c594ca187dec072855a16d434fa5bbc5ce20df9b7bafb167d9d74",
+  "nominal": 4000,
+  "readiness_sha256": "5acc322c88036ed26d266577c15d049dcf03469ed6dce5ec1849bfee134bc303",
+  "summary_sha256": "f54c9a093fc36a94bacd02dc4ef4c59ef9cb849505ef6a412859bb1fcfbdf3c6",
+  "split_sha256": "9f760656aba8b8851e0c13cac08fa04375157d5fbec32fc61370e92dad285939",
+  "prune": null,
+  "baseline": null,
+  "counters": {
+    "f_dc": 3996,
+    "f_rest": 3996,
+    "opacity": 3996,
+    "triangles_points": 3996,
+    "sigma": 3996,
+    "mask": 3996
+  },
+  "optimizer_calls": 999,
+  "resources": {
+    "wall_seconds": 163.98685245902743,
+    "rss_peak_bytes": 1586954240,
+    "sampled_max": {
+      "mps_tensor_bytes": 1323923712,
+      "mps_driver_bytes": 2575794176
+    }
+  }
+}
