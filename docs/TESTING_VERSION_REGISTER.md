@@ -2,14 +2,14 @@
 
 **Architect-approved and assigned · December 7, 2026**
 
-This register covers 350 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
+This register covers 351 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
 
-- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T351`.
+- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T352`.
 - **Current revision** records an explicit `v1`, `v2`, or similar suffix already present in the folder name. A dash means the folder has no such suffix.
 - **Date** uses the run record when available, shown in America/Los_Angeles. Approximate dates come from named result files or matching logs. Undated rows require architect review. A folder's name can carry a campaign date while its recorded run occurred on another date.
 - **Experiment** comes from the run name and the linked research reports. Run numbers, native build tags, and variant suffixes retain their existing meanings.
 
-Of the 350 dated rows, 224 use run records or reports and 126 use file timestamps.
+Of the 351 dated rows, 225 use run records or reports and 126 use file timestamps.
 
 ## Review sources
 
@@ -417,6 +417,7 @@ Of the 350 dated rows, 224 use run records or reports and 126 use file timestamp
 | `TS-T348` | 2026-12-15 | Three-scene indoor 4,000-step screen | — | `Testing/TS-T348_indoor_4000_screen` | `Testing/TS-T348_indoor_4000_screen` | Registered · FAIL | Experiment protocol |
 | `TS-T349` | 2026-12-15 | Kitchen 6,000-step continuation | — | `Testing/TS-T349_kitchen_continuation` | `Testing/TS-T349_kitchen_continuation` | Registered · FAIL | Experiment protocol |
 | `TS-T350` | 2026-12-15 | Private indoor video reconstruction | — | `Testing/TS-T350_living_room_capture` | `Testing/TS-T350_living_room_capture` | Registered · PASS | Experiment protocol |
+| `TS-T351` | 2026-12-15 | Private indoor capture coverage replay | — | `Testing/TS-T351_living_room_coverage` | `Testing/TS-T351_living_room_coverage` | Registered · PLANNED | Experiment protocol |
 
 ## Containers and shared resources
 

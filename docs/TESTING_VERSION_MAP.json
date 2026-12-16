@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T351",
+  "next_id": "TS-T352",
   "entries": [
     {
       "id": "TS-T001",
@@ -4541,6 +4541,25 @@
       "parent_ids": [
         "TS-T348",
         "TS-T309"
+      ]
+    },
+    {
+      "id": "TS-T351",
+      "original_path": "Testing/TS-T351_living_room_coverage",
+      "new_path": "Testing/TS-T351_living_room_coverage",
+      "proposed_path": "Testing/TS-T351_living_room_coverage",
+      "experiment": "Private indoor capture coverage replay",
+      "date": "2026-12-15",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Verify registration-loss evidence, improve the training camera map, and compare a matched 4,000-step rerun on the same independent walkthrough frames.",
+      "phase_status": "PLANNED",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T350",
+        "TS-T348"
       ]
     }
   ]
