@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "scenes": {
+    "counter": {
+      "summary_sha256": "62c6c7d362267ee66a19543e481567ba8561aaf3ab1f4b530d1eccfb8a921150",
+      "minimum_distinct_views_per_track": 2,
+      "max_coordinate_abs": 41.09651896522123,
+      "xyz_extent": [
+        36.31327772819217,
+        20.07674020831941,
+        49.913624558472655
+      ],
+      "seed_triangles_with_dome": 70487,
+      "points": 67131
+    },
+    "kitchen": {
+      "summary_sha256": "f54c9a093fc36a94bacd02dc4ef4c59ef9cb849505ef6a412859bb1fcfbdf3c6",
+      "minimum_distinct_views_per_track": 2,
+      "max_coordinate_abs": 39.96103889857092,
+      "xyz_extent": [
+        39.6522763970872,
+        39.52246906500348,
+        62.06917331366206
+      ],
+      "seed_triangles_with_dome": 97395,
+      "points": 92758
+    },
+    "room": {
+      "summary_sha256": "299cc0d2f819aa3d8bd81d4f017c08d51de28602a06db73d831b383107fb9dbf",
+      "minimum_distinct_views_per_track": 2,
+      "max_coordinate_abs": 41.76411337281915,
+      "xyz_extent": [
+        18.652493294725886,
+        35.09847251025728,
+        77.8456142532863
+      ],
+      "seed_triangles_with_dome": 51444,
+      "points": 48995
+    }
+  },
+  "loader_sha256": "afc907a95905b4a2b0be2e41fa27fd2def747db4c229ddc31bfb43265c6a898f"
+}

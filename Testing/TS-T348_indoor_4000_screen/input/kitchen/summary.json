@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "scene": "kitchen",
+  "registered": 244,
+  "points": 92758,
+  "training_dimensions": [
+    779,
+    520
+  ],
+  "model_hashes": {
+    "cameras.bin": "2c948396bdae5e0ab794fd27a7278ea5bed26257dd8972e90de3c4dd42c86baf",
+    "images.bin": "318ee2cb302490be6d11196eaafcf08c997aaa6f71f5ff07877271a0482efb50",
+    "points3D.bin": "73cfe27c05bcf3cd7e866e751255b56e71754f68590ee6e741f5747f3cbbd0bf",
+    "points3D.ply": "069465ea2995f6c2f11bdbe57d98ada748946c3d02a2c20f9492d31c2d266816"
+  },
+  "split_sha256": "9f760656aba8b8851e0c13cac08fa04375157d5fbec32fc61370e92dad285939",
+  "prepare_sha256": "d507b0482d47d6c81bb37a2b195f5763ee3b3ae8f437d733bab4e7409153ded0",
+  "source": "Mip-NeRF 360 published 360_v2/kitchen",
+  "source_model_hashes": {
+    "cameras.bin": "2c948396bdae5e0ab794fd27a7278ea5bed26257dd8972e90de3c4dd42c86baf",
+    "images.bin": "3d5f076e455e891a881d4e7f9af1b487e762408e601b062f3986dde88f3fca2a",
+    "points3D.bin": "99a549ee60d392a69d515a3d58ebdbc4e079efb43e3222931c003f31fb6e8cff"
+  },
+  "source_points": 241367,
+  "excluded_tracks_touching_reserved": 148609,
+  "retained_tracks_with_repeated_camera": 587,
+  "retained_observations": 377281,
+  "minimum_view_support": 236,
+  "calibration": "PINHOLE",
+  "provenance": "Published all-view poses, coordinates and colors. Retain only tracks observed exclusively by training cameras. Development screen only.",
+  "independent_holdout": false
+}

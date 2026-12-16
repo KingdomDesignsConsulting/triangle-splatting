@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "scene": "counter",
+  "registered": 210,
+  "points": 67131,
+  "training_dimensions": [
+    779,
+    519
+  ],
+  "model_hashes": {
+    "cameras.bin": "ab164f2053cca128cc86ddc5a44a7831238ba38c039e508ed9276a168a9db8da",
+    "images.bin": "9a142b4884b013c597f8df6cbd8ca0fc8aee0053ce3eb9c8ad8ea26f5ca2f5db",
+    "points3D.bin": "bbc612bec3c5e185adc54201186982ea932f3003145670080e106ec002644a97",
+    "points3D.ply": "ee9bd47143c1bd7852739b12d8cca37e896e8b9493be3d75618dead0ce806758"
+  },
+  "split_sha256": "9d9f332b9f933501a32a15f92f0903a583424c1bedf0f68ec786088d0e09892c",
+  "prepare_sha256": "d507b0482d47d6c81bb37a2b195f5763ee3b3ae8f437d733bab4e7409153ded0",
+  "source": "Mip-NeRF 360 published 360_v2/counter",
+  "source_model_hashes": {
+    "cameras.bin": "ab164f2053cca128cc86ddc5a44a7831238ba38c039e508ed9276a168a9db8da",
+    "images.bin": "b32fc828de395bb7f4445d82ead15c1f27067b479dfdd8338788ea2e541957fd",
+    "points3D.bin": "1554c1df3569ea8526e272247f4e55215e80dfeb2c34e31e4bff46f4287600e3"
+  },
+  "source_points": 155767,
+  "excluded_tracks_touching_reserved": 88636,
+  "retained_tracks_with_repeated_camera": 536,
+  "retained_observations": 257564,
+  "minimum_view_support": 198,
+  "calibration": "PINHOLE",
+  "provenance": "Published all-view poses, coordinates and colors. Retain only tracks observed exclusively by training cameras. Development screen only.",
+  "independent_holdout": false
+}

@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "scene": "room",
+  "registered": 272,
+  "points": 48995,
+  "training_dimensions": [
+    778,
+    519
+  ],
+  "model_hashes": {
+    "cameras.bin": "affcfac9e8af524b36c6acdffa6d0bb19a1c3c05833f40d2453e28083058b0ba",
+    "images.bin": "d5a02633585641410ea59b18908ba9c3a1a481d9f144f8b6a1cd76abbf01dd66",
+    "points3D.bin": "2ad101d3285d189688c99481312a5a601d14a546b7e6fb0ad5819604598e2677",
+    "points3D.ply": "f0dbe475493ce493dc710c50a5fa049e426791dedc0fb28d778383685454e043"
+  },
+  "split_sha256": "3c1854c6cb37d4a8b4d172beb111da9da0abb21dfbb535d267ba7ad09ea78f7c",
+  "prepare_sha256": "d507b0482d47d6c81bb37a2b195f5763ee3b3ae8f437d733bab4e7409153ded0",
+  "source": "Mip-NeRF 360 published 360_v2/room",
+  "source_model_hashes": {
+    "cameras.bin": "affcfac9e8af524b36c6acdffa6d0bb19a1c3c05833f40d2453e28083058b0ba",
+    "images.bin": "92833c78b3f0ddc41e7027b573e201f2527b9945a0d693f3e866f4769d6f03c4",
+    "points3D.bin": "4ea0421ea8c34430f594c5428d3673f3aabf5e4fb657695e9579faefe62f2c8d"
+  },
+  "source_points": 112627,
+  "excluded_tracks_touching_reserved": 63632,
+  "retained_tracks_with_repeated_camera": 615,
+  "retained_observations": 205129,
+  "minimum_view_support": 55,
+  "calibration": "PINHOLE",
+  "provenance": "Published all-view poses, coordinates and colors. Retain only tracks observed exclusively by training cameras. Development screen only.",
+  "independent_holdout": false
+}
