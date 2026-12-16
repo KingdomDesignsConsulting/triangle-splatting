@@ -4553,8 +4553,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Verify registration-loss evidence, improve the training camera map, and compare a matched 4,000-step rerun on the same independent walkthrough frames.",
-      "phase_status": "PLANNED",
+      "dependency_status": "Recovered from 185 to 239 registered original photos and verified a matched 4,000 comparison. Walkthrough acceptance stayed five of twelve. PSNR improved while fine and edge measures remained mixed.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [

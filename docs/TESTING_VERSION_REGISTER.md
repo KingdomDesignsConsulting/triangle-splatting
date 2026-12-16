@@ -417,7 +417,7 @@ Of the 351 dated rows, 225 use run records or reports and 126 use file timestamp
 | `TS-T348` | 2026-12-15 | Three-scene indoor 4,000-step screen | — | `Testing/TS-T348_indoor_4000_screen` | `Testing/TS-T348_indoor_4000_screen` | Registered · FAIL | Experiment protocol |
 | `TS-T349` | 2026-12-15 | Kitchen 6,000-step continuation | — | `Testing/TS-T349_kitchen_continuation` | `Testing/TS-T349_kitchen_continuation` | Registered · FAIL | Experiment protocol |
 | `TS-T350` | 2026-12-15 | Private indoor video reconstruction | — | `Testing/TS-T350_living_room_capture` | `Testing/TS-T350_living_room_capture` | Registered · PASS | Experiment protocol |
-| `TS-T351` | 2026-12-15 | Private indoor capture coverage replay | — | `Testing/TS-T351_living_room_coverage` | `Testing/TS-T351_living_room_coverage` | Registered · PLANNED | Experiment protocol |
+| `TS-T351` | 2026-12-15 | Private indoor capture coverage replay | — | `Testing/TS-T351_living_room_coverage` | `Testing/TS-T351_living_room_coverage` | Registered · PASS | Experiment protocol |
 
 ## Containers and shared resources
 
