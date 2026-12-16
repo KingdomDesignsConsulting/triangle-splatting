@@ -4572,8 +4572,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Diagnose and test a targeted intervention against the sealed step-4,000 comparison before optional step 5,000.",
-      "phase_status": "PLANNED",
+      "dependency_status": "Verified second-growth 4,000 test regressed PSNR and edge fidelity on fixed walkthrough views. Step 5,000 held after continuity gate miss; original 4,000 remains reference.",
+      "phase_status": "FAIL",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
