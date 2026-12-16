@@ -4495,8 +4495,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Fresh stock Counter, Kitchen and Room to nominal 4,000. Compare each against its own step-3,000 training-view development anchors. TS-T310 stays on hold.",
-      "phase_status": "PLANNED",
+      "dependency_status": "All three stock scenes reached 4,000 within structural and resource limits. Kitchen scored eight of eight on training-view fidelity; Counter and Room scored six of eight. TS-T310 stays on hold.",
+      "phase_status": "FAIL",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [

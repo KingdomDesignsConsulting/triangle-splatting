@@ -1,0 +1,30 @@
+{
+  "experiment_id": "TS-T348",
+  "status": "PASS",
+  "scene": "counter",
+  "run": "counter-score-01",
+  "training_run": "counter-train-02",
+  "training_receipt_sha256": "cb85d8abd4f5db60d09381f05d9a4ab8a6ee937b2c2bd2cdf42dee0ef9127f4d",
+  "scorer_sha256": "4d4097e52bb5888da9e8aee0633ec3bf71ed964236f13d660cea89292ae41d0d",
+  "trainer_sha256": "44235b2b86a921a68c3f21d4ff3ac2b7a4add8ef01707f32010c6e2a70b96088",
+  "protocol_sha256": "fe21fc95b305e8d0c13341d43174171e36f971189dc856732c4f451e71aba3e1",
+  "readiness_sha256": "5acc322c88036ed26d266577c15d049dcf03469ed6dce5ec1849bfee134bc303",
+  "worker_seconds": 31.251721166074276,
+  "evaluation_sha256": "565beb7119037c86f01c79e222b58dfe294ba8b707cc33b3deeb6aa28ac7d365",
+  "plan_sha256": "f6a42dbb61d486c412217b1cfdbb903efeb2522ccf6f80e2aa62aa839fc1d1cf",
+  "lineage_sha256": "c8756ed3dde2d62fdec433c12adf183f1bcaf76f990ccb71194167cc60ffd005",
+  "quality": {
+    "checks": {
+      "detail": true,
+      "fine": true,
+      "views": true,
+      "mean_psnr": true,
+      "worst_psnr": false,
+      "ssim": true,
+      "lpips": true,
+      "worst_detail": false
+    },
+    "worst_detail_increase": 0.11294175180176258,
+    "passed": false
+  }
+}

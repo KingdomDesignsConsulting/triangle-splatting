@@ -1,0 +1,30 @@
+{
+  "experiment_id": "TS-T348",
+  "status": "PASS",
+  "scene": "kitchen",
+  "run": "kitchen-score-01",
+  "training_run": "kitchen-train-01",
+  "training_receipt_sha256": "a8aab225826dcfe05e50a87e90f8eca1effa1154d209b2f18b743ce6a068eceb",
+  "scorer_sha256": "4d4097e52bb5888da9e8aee0633ec3bf71ed964236f13d660cea89292ae41d0d",
+  "trainer_sha256": "44235b2b86a921a68c3f21d4ff3ac2b7a4add8ef01707f32010c6e2a70b96088",
+  "protocol_sha256": "fe21fc95b305e8d0c13341d43174171e36f971189dc856732c4f451e71aba3e1",
+  "readiness_sha256": "5acc322c88036ed26d266577c15d049dcf03469ed6dce5ec1849bfee134bc303",
+  "worker_seconds": 30.51975808304269,
+  "evaluation_sha256": "f06fab4758e801a766ccc67dc954f5b5da8b6a9407ad82a98033f65599392ad2",
+  "plan_sha256": "e9cde2b11e956f71f1bb757733b1397d11b40785bb79064b154354e55bb1b36b",
+  "lineage_sha256": "2bdf86144c25429600c6c910174603cc3628625a52b7226c18d35cc92625f541",
+  "quality": {
+    "checks": {
+      "detail": true,
+      "fine": true,
+      "views": true,
+      "mean_psnr": true,
+      "worst_psnr": true,
+      "ssim": true,
+      "lpips": true,
+      "worst_detail": true
+    },
+    "worst_detail_increase": 0.01392265475274379,
+    "passed": true
+  }
+}
