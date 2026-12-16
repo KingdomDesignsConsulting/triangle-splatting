@@ -4591,8 +4591,8 @@
       "date": "2026-12-16",
       "date_confidence": "recorded",
       "assignment_status": "registered",
-      "dependency_status": "Selective step-2,000 size-mask intervention, same-view 4,000 comparison, conditional 5,000 continuation.",
-      "phase_status": "PLANNED",
+      "dependency_status": "Verified same-view 4,000 with the second-growth size rejection disabled. Most TS-T352 PSNR loss recovered, but edge contrast fell on both sets and the worst view missed the −0.25 dB floor. Step 5,000 held; TS-T351 remains reference.",
+      "phase_status": "FAIL",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
