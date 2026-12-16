@@ -1,0 +1,159 @@
+{
+  "experiment_id": "TS-T346",
+  "review": "VERIFIED",
+  "stock": {
+    "experiment_id": "TS-T346",
+    "mode": "stock",
+    "score_run": "stock-score-01",
+    "score_receipt_sha256": "5f6ff9a4bc5474abc6b8accc5c8bb6dfe16c54e89aad90addff9f796b50b8b04",
+    "training_receipt_sha256": "e5cbfbb82fc08e58d02d3573ffeea0396bd6594a00178b44dadeb7d732ee6bfa",
+    "phase": "post-prune-completed",
+    "population": 123712,
+    "review": "VERIFIED",
+    "quality": {
+      "checks": {
+        "detail": false,
+        "fine": true,
+        "views": true,
+        "mean_psnr": true,
+        "worst_psnr": false,
+        "ssim": true,
+        "lpips": true,
+        "worst_detail": true
+      },
+      "worst_detail_increase": 0.07341066835438892,
+      "passed": false
+    },
+    "metrics": {
+      "detail_reduction": 0.03836964096515416,
+      "fine_reduction": 0.03902215086815117,
+      "views": 8,
+      "mean_psnr": 0.404626213651705,
+      "worst_psnr": -0.5153327227353586,
+      "worst_camera": "DSCF5566.JPG",
+      "ssim": 0.010293146489663193,
+      "lpips": -0.01786790539820989,
+      "worst_detail": 0.07341066835438892
+    },
+    "gates": [
+      [
+        0,
+        23,
+        17,
+        5
+      ],
+      [
+        0,
+        2,
+        0,
+        3,
+        2,
+        2,
+        17,
+        11
+      ]
+    ],
+    "baseline_drift": {
+      "mae": 0.0,
+      "fine_relative_error": 0.0,
+      "fine_cosine": 0.0,
+      "detail_mae": 0.0,
+      "ssim": 0.0,
+      "lpips": 0.0,
+      "mid_relative_error": 0.0,
+      "coarse_cosine": 0.0,
+      "coarse_projection": 0.0,
+      "edge_amplitude_ratio": 0.0,
+      "edge_profile_mae": 0.0,
+      "coarse_relative_error": 0.0,
+      "mid_projection": 0.0,
+      "signed_directional_error": 0.0,
+      "mid_cosine": 0.0,
+      "psnr": 0.0,
+      "fine_projection": 0.0
+    }
+  },
+  "edge": {
+    "experiment_id": "TS-T346",
+    "mode": "edge",
+    "score_run": "edge-score-01",
+    "score_receipt_sha256": "ca2c031b708830249c378b01752cca879fd17dc25bea394f30af5ceb45922e60",
+    "training_receipt_sha256": "e50ce8314dac796b23a08ef015d6bc3cb7c290d50244b7946e40f65699047657",
+    "phase": "post-prune-completed",
+    "population": 123711,
+    "review": "VERIFIED",
+    "quality": {
+      "checks": {
+        "detail": false,
+        "fine": true,
+        "views": true,
+        "mean_psnr": true,
+        "worst_psnr": false,
+        "ssim": true,
+        "lpips": true,
+        "worst_detail": true
+      },
+      "worst_detail_increase": 0.07207132622889811,
+      "passed": false
+    },
+    "metrics": {
+      "detail_reduction": 0.03799320061260417,
+      "fine_reduction": 0.036514587852839155,
+      "views": 8,
+      "mean_psnr": 0.4002455481088223,
+      "worst_psnr": -0.49817019168618515,
+      "worst_camera": "DSCF5566.JPG",
+      "ssim": 0.009987984001462299,
+      "lpips": -0.017468775312105816,
+      "worst_detail": 0.07207132622889811
+    },
+    "gates": [
+      [
+        5,
+        15,
+        3,
+        2
+      ],
+      [
+        2,
+        0,
+        2,
+        0,
+        21,
+        18,
+        2,
+        20
+      ]
+    ],
+    "baseline_drift": {
+      "mae": 0.0,
+      "fine_relative_error": 0.0,
+      "fine_cosine": 0.0,
+      "detail_mae": 0.0,
+      "ssim": 0.0,
+      "lpips": 0.0,
+      "mid_relative_error": 0.0,
+      "coarse_cosine": 0.0,
+      "coarse_projection": 0.0,
+      "edge_amplitude_ratio": 0.0,
+      "edge_profile_mae": 0.0,
+      "coarse_relative_error": 0.0,
+      "mid_projection": 0.0,
+      "signed_directional_error": 0.0,
+      "mid_cosine": 0.0,
+      "psnr": 0.0,
+      "fine_projection": 0.0
+    }
+  },
+  "edge_relative_stock": {
+    "detail_reduction": -0.00033498159821064116,
+    "fine_reduction": -0.0025806406256994874,
+    "views": 6,
+    "mean_psnr": -0.004380665542882707,
+    "worst_psnr": -0.036401463847994364,
+    "worst_camera": "DSCF5802.JPG",
+    "ssim": -0.0003051624882008941,
+    "lpips": 0.00039913008610407513,
+    "worst_detail": 0.008262029951752625
+  }
+}

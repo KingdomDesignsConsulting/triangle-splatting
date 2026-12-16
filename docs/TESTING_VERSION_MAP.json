@@ -4455,8 +4455,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "First matched stock and signed-edge continuous screen through nominal 4,000. Requires TS-T345 live objective check. TS-T310 stays on hold.",
-      "phase_status": "PLANNED",
+      "dependency_status": "Both arms reached and structurally verified 4,000. Both scored six of eight, missing mean detail and worst-camera PSNR. Keep TS-T310 on hold.",
+      "phase_status": "FAIL",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [

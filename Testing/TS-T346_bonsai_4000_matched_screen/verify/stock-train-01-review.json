@@ -1,0 +1,65 @@
+{
+  "experiment_id": "TS-T346",
+  "status": "PASS",
+  "mode": "stock",
+  "training_run": "stock-train-01",
+  "training_receipt_sha256": "e5cbfbb82fc08e58d02d3573ffeea0396bd6594a00178b44dadeb7d732ee6bfa",
+  "training_gate_percent": [
+    [
+      11,
+      10,
+      19,
+      10
+    ],
+    [
+      10,
+      11,
+      19,
+      11,
+      12,
+      14,
+      10,
+      10
+    ]
+  ],
+  "states": {
+    "post_4000": "3a9d73076740a0c992aaef7119b9dd18ddb02b83c49b0e30a3d74e91d07d338e",
+    "pre_4000": "33056f5bfcbaf40e0da70cccbbc7be98f337474ad891d0babef8fbe4f83515d5"
+  },
+  "samples": {
+    "4000": {
+      "camera": "DSCF5834",
+      "pending": 80,
+      "adam": 3996
+    }
+  },
+  "views": [
+    "DSCF5566.JPG",
+    "DSCF5592.JPG",
+    "DSCF5618.JPG",
+    "DSCF5644.JPG",
+    "DSCF5671.JPG",
+    "DSCF5697.JPG",
+    "DSCF5723.JPG",
+    "DSCF5750.JPG",
+    "DSCF5776.JPG",
+    "DSCF5802.JPG",
+    "DSCF5828.JPG",
+    "DSCF5856.JPG"
+  ],
+  "adam_updates": 938,
+  "terminal_skip": true,
+  "restore_tensors": 35,
+  "verified_steps": 939,
+  "ordered_survivors": 123712,
+  "resources": {
+    "wall_seconds": 169.604088083026,
+    "rss_peak_bytes": 2628665344,
+    "sampled_max": {
+      "mps_tensor_bytes": 1468807936,
+      "mps_driver_bytes": 2611642368
+    }
+  },
+  "entry_sha256": "21a87dd375ef97371f9c44e6b410fac19de9904f206ae0d09b7caff2a4f33014",
+  "smoke": "a32d5168fe098aa91678146cf2ed1fc22830e267d6cb42fcf2b43b180c9feeb6"
+}

@@ -1,0 +1,72 @@
+{
+  "experiment_id": "TS-T346",
+  "mode": "edge",
+  "score_run": "edge-score-01",
+  "score_receipt_sha256": "ca2c031b708830249c378b01752cca879fd17dc25bea394f30af5ceb45922e60",
+  "training_receipt_sha256": "e50ce8314dac796b23a08ef015d6bc3cb7c290d50244b7946e40f65699047657",
+  "phase": "post-prune-completed",
+  "population": 123711,
+  "review": "VERIFIED",
+  "quality": {
+    "checks": {
+      "detail": false,
+      "fine": true,
+      "views": true,
+      "mean_psnr": true,
+      "worst_psnr": false,
+      "ssim": true,
+      "lpips": true,
+      "worst_detail": true
+    },
+    "worst_detail_increase": 0.07207132622889811,
+    "passed": false
+  },
+  "metrics": {
+    "detail_reduction": 0.03799320061260417,
+    "fine_reduction": 0.036514587852839155,
+    "views": 8,
+    "mean_psnr": 0.4002455481088223,
+    "worst_psnr": -0.49817019168618515,
+    "worst_camera": "DSCF5566.JPG",
+    "ssim": 0.009987984001462299,
+    "lpips": -0.017468775312105816,
+    "worst_detail": 0.07207132622889811
+  },
+  "gates": [
+    [
+      5,
+      15,
+      3,
+      2
+    ],
+    [
+      2,
+      0,
+      2,
+      0,
+      21,
+      18,
+      2,
+      20
+    ]
+  ],
+  "baseline_drift": {
+    "edge_profile_mae": 0.0,
+    "lpips": 0.0,
+    "edge_amplitude_ratio": 0.0,
+    "psnr": 0.0,
+    "signed_directional_error": 0.0,
+    "fine_relative_error": 0.0,
+    "fine_projection": 0.0,
+    "mae": 0.0,
+    "ssim": 0.0,
+    "mid_cosine": 0.0,
+    "coarse_cosine": 0.0,
+    "detail_mae": 0.0,
+    "mid_projection": 0.0,
+    "coarse_projection": 0.0,
+    "fine_cosine": 0.0,
+    "mid_relative_error": 0.0,
+    "coarse_relative_error": 0.0
+  }
+}
