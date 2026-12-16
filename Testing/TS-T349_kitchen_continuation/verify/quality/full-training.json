@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "scope": "sampler, restore, normal schedule, Adam and prune",
+  "evidence": {
+    "receipt_sha256": "9dd54d70f66c840188758bd4eabe76c55fad1af811499b9f1f1aae801795830c",
+    "worker_seconds": 316.04920804093126,
+    "resources": {
+      "wall_seconds": 294.2645493329037,
+      "rss_peak_bytes": 2481635328,
+      "sampled_max": {
+        "mps_tensor_bytes": 1359979776,
+        "mps_driver_bytes": 2584674304
+      }
+    },
+    "gates": [
+      [
+        21,
+        14,
+        14,
+        12
+      ],
+      [
+        16,
+        23,
+        14,
+        10,
+        21,
+        21,
+        9,
+        18
+      ]
+    ]
+  },
+  "endpoints": {
+    "5000": {
+      "before": 79719,
+      "after": 76468,
+      "camera": "DSCF0858",
+      "pending": 124,
+      "counter": 4995,
+      "sha256": "f5f8a36b16fd450e8fba30230e25cd2a624bbffdb13b9ab759e1a7ee3c9256d6"
+    },
+    "6000": {
+      "before": 76468,
+      "after": 74233,
+      "camera": "DSCF0919",
+      "pending": 100,
+      "counter": 5994,
+      "sha256": "2a250c66ec3ad1f9762c472aaa95a70e903385284c256066473469bcb42e4f83"
+    }
+  }
+}

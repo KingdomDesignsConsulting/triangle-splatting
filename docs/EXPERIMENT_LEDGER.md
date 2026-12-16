@@ -2,7 +2,7 @@
 
 | Date | Experiment | Result |
 |---|---|---|
-| 2026-12-15 | [TS-T349, Kitchen 6,000-step continuation](../Testing/TS-T349_kitchen_continuation/PROTOCOL.md) | Registered Kitchen-specific 4,000 eligibility, horizon bridge and first-refill gates. |
+| 2026-12-15 | [TS-T349, Kitchen 6,000-step continuation](../Testing/TS-T349_kitchen_continuation/PROTOCOL.md) | [Result](../Testing/TS-T349_kitchen_continuation/RESULT.md) Kitchen passed continuation gates and reached 6,000. Neither later endpoint qualified for fidelity promotion. |
 | 2026-12-15 | [TS-T348, Three-scene indoor 4,000-step screen](../Testing/TS-T348_indoor_4000_screen/PROTOCOL.md) | [Result](../Testing/TS-T348_indoor_4000_screen/RESULT.md) All three reached 4,000 within budget. Kitchen passed all eight development fidelity checks. Counter and Room missed two each. |
 | 2026-12-15 | [TS-T347, Bonsai first divergent update](../Testing/TS-T347_bonsai_initial_operation/PROTOCOL.md) | [Result](../Testing/TS-T347_bonsai_initial_operation/RESULT.md) The first historical split was reproduced at Metal SIMD backward under identical inputs. |
 | 2026-12-15 | [TS-T346, Bonsai matched 4,000-step screen](../Testing/TS-T346_bonsai_4000_matched_screen/PROTOCOL.md) | [Result](../Testing/TS-T346_bonsai_4000_matched_screen/RESULT.md) Both reached step 4,000 and missed two fidelity gates. Signed edge slightly improved the worst camera and slightly worsened mean detail. |

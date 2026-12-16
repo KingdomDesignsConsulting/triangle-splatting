@@ -415,7 +415,7 @@ Of the 349 dated rows, 223 use run records or reports and 126 use file timestamp
 | `TS-T346` | 2026-12-15 | Bonsai matched 4,000-step screen | — | `Testing/TS-T346_bonsai_4000_matched_screen` | `Testing/TS-T346_bonsai_4000_matched_screen` | Registered · FAIL | Experiment protocol |
 | `TS-T347` | 2026-12-15 | Bonsai first divergent update | — | `Testing/TS-T347_bonsai_initial_operation` | `Testing/TS-T347_bonsai_initial_operation` | Registered · PASS | Experiment protocol |
 | `TS-T348` | 2026-12-15 | Three-scene indoor 4,000-step screen | — | `Testing/TS-T348_indoor_4000_screen` | `Testing/TS-T348_indoor_4000_screen` | Registered · FAIL | Experiment protocol |
-| `TS-T349` | 2026-12-15 | Kitchen 6,000-step continuation | — | `Testing/TS-T349_kitchen_continuation` | `Testing/TS-T349_kitchen_continuation` | Registered · PLANNED | Experiment protocol |
+| `TS-T349` | 2026-12-15 | Kitchen 6,000-step continuation | — | `Testing/TS-T349_kitchen_continuation` | `Testing/TS-T349_kitchen_continuation` | Registered · FAIL | Experiment protocol |
 
 ## Containers and shared resources
 

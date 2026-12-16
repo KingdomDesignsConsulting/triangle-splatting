@@ -1,0 +1,101 @@
+{
+  "verified": true,
+  "score_receipt_sha256": "53a41d52461498ec4ea6552edb0eec4fa846bdd72632648c63642eeeb205724f",
+  "comparator_stable": true,
+  "comparator_drift": {
+    "coarse_projection": 0.0,
+    "detail_mae": 0.0,
+    "mid_cosine": 0.0,
+    "mid_projection": 0.0,
+    "fine_projection": 0.0,
+    "lpips": 0.0,
+    "ssim": 0.0,
+    "psnr": 0.0,
+    "edge_amplitude_ratio": 0.0,
+    "mid_relative_error": 0.0,
+    "signed_directional_error": 0.0,
+    "fine_cosine": 0.0,
+    "edge_profile_mae": 0.0,
+    "mae": 0.0,
+    "fine_relative_error": 0.0,
+    "coarse_relative_error": 0.0,
+    "coarse_cosine": 0.0
+  },
+  "quality": {
+    "5000": {
+      "measurements": {
+        "detail_reduction": -0.000690633805413852,
+        "fine_reduction": 0.04595033517388594,
+        "views": 7,
+        "mean_psnr": 0.18094279147776682,
+        "worst_psnr": -0.7999126319469134,
+        "worst_camera": "DSCF0833.JPG",
+        "ssim": 0.011200582209416868,
+        "lpips": -0.013259386022885641,
+        "worst_detail": 0.18046444293191222
+      },
+      "quality": {
+        "checks": {
+          "detail": false,
+          "fine": true,
+          "views": false,
+          "mean_psnr": true,
+          "worst_psnr": false,
+          "ssim": true,
+          "lpips": true,
+          "worst_detail": false
+        },
+        "worst_detail_increase": 0.18046444293191222,
+        "passed": false
+      }
+    },
+    "6000": {
+      "measurements": {
+        "detail_reduction": 0.043208452824158895,
+        "fine_reduction": 0.13400192785530052,
+        "views": 9,
+        "mean_psnr": 0.5574659003856836,
+        "worst_psnr": -0.4414226074478229,
+        "worst_camera": "DSCF0833.JPG",
+        "ssim": 0.032902709606803304,
+        "lpips": -0.03223790228366852,
+        "worst_detail": 0.09208228196998514
+      },
+      "quality": {
+        "checks": {
+          "detail": false,
+          "fine": true,
+          "views": true,
+          "mean_psnr": true,
+          "worst_psnr": false,
+          "ssim": true,
+          "lpips": true,
+          "worst_detail": true
+        },
+        "worst_detail_increase": 0.09208228196998514,
+        "passed": false
+      }
+    }
+  },
+  "overall": false,
+  "gates": [
+    [
+      11,
+      0,
+      0,
+      9
+    ],
+    [
+      13,
+      16,
+      18,
+      12,
+      0,
+      12,
+      0,
+      12
+    ]
+  ],
+  "scoring_seconds": 38.16138929105364,
+  "score_rss": 1856012288
+}

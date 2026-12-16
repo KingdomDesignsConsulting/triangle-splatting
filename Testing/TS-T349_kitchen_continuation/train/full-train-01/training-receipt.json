@@ -1,0 +1,160 @@
+{
+  "experiment_id": "TS-T349",
+  "scene": "kitchen",
+  "mode": "full",
+  "run": "full-train-01",
+  "status": "PASS",
+  "source_sha256": "1d4a0cec663c1890842aca0e6741dee58ea960351f28c27e70a664aaa401e50b",
+  "controller_sha256": "3273b247373b54c33e66076fdd3cdd7db0011ecc2745a42eb048c52bb887207b",
+  "protocol_sha256": "25c70770c52c0a7e0c1f24752e7deb63f341a36d0b1595b07eed0ed75192bd25",
+  "readiness_sha256": "5acc322c88036ed26d266577c15d049dcf03469ed6dce5ec1849bfee134bc303",
+  "campaign_sha256": "46e901657688510f1321084aef56dc08ce0ce75d96e910077469cbe44744bc65",
+  "summary_sha256": "f54c9a093fc36a94bacd02dc4ef4c59ef9cb849505ef6a412859bb1fcfbdf3c6",
+  "split_sha256": "9f760656aba8b8851e0c13cac08fa04375157d5fbec32fc61370e92dad285939",
+  "forecast_sha256": "13c2ac97876ac08226e8b2dea08c50be48c334c6eb29bff5b03a82c251206a1b",
+  "producer_receipt_sha256": "0308d4e10d3b6dc880680259f5cb90b83c283ed2d1cb9f47844f15db5a1ee125",
+  "producer_run": "producer-train-01",
+  "cold_receipt_sha256": "888319e1e1588cdba77a3c7b53e195ce0c7f7eb12e1d83fee576138893f74742",
+  "cold_run": "cold-train-01",
+  "smoke_sha256": "72fa4f30e830914bc0d2dc48988be1096590a5ac5aa5fafca83eebbe49e9e19b",
+  "files_sha256": {
+    "completion.json": "76bba6a9d35290747370c16215ceeb34d3dd47e76a8b27077d3b1b1ecd2a662d",
+    "gpu_gate.json": "df20c258c9e5d1a037365adf9cf2faa10fda8c611eb63fb25b14ed7a39c66503",
+    "gpu_slow_gate.json": "1b7f778b8375d3b376224278057850959c641fca6c1227fe4203b4fbd5c9a40b",
+    "loader.json": "6217cdfd84b9ef9a360450d6aed4201ad794fa246d2043e337082dda0624b579",
+    "manifest.json": "8044037312183a39598bd8612e4143c21f47b80526d7c613e5e38388358ca5fd",
+    "preprune_5000.json": "92bb8ea34ccd9799b663f8f3e8bf17d48e01c1004f3efceea6b99da2bdd5746e",
+    "preprune_5000.pt": "e32930e1a0d5865dbe3b26b4e18e6b5fa6ce24794450794cf1a0645635745198",
+    "preprune_6000.json": "d4ac9cd0db48f04a76bd09d29f0c91f768261ad5c0831c0b9123ac7d45572d6a",
+    "preprune_6000.pt": "180742467367e9451467eaddebf2bbb2d069f8a16e20090a937451099d9c662e",
+    "protocol.json": "600ff3a533f4feb896b698f65e86bcef7af8dbf6affc5518dd70dfd61b626eb9",
+    "restore_exact.json": "22a285552000d579c49f7c083e8485ba09dcc11d741397a7a3f6b6c398b1d2fb",
+    "resume_5000.json": "d734b033326cac1b9a6e104f4aeb720445fd3c30d8374da1a6e2dcda92dd5c9c",
+    "resume_5000.pt": "f5f8a36b16fd450e8fba30230e25cd2a624bbffdb13b9ab759e1a7ee3c9256d6",
+    "resume_6000.json": "2f306a6ab3327afe8a0a89a58e58ba26f95302ace8b1c3c09098f6c97fcc48e6",
+    "resume_6000.pt": "2a250c66ec3ad1f9762c472aaa95a70e903385284c256066473469bcb42e4f83",
+    "steps.jsonl": "c3f848a2d2df7e8ac1c75670b20fb1f126ad0d343e4d2f0dbcb29bd089904bdb",
+    "steps_complete.json": "1a7fbb3f047eb669aed1f03faf9f3fb394e77a48cb968cf6d211ad18515712ef",
+    "steps_through_5000.json": "4902e01daaa25e55ecf3edd8af558dc9fdb90f63320cc3bcfd337a77db1c643a",
+    "steps_through_6000.json": "1a7fbb3f047eb669aed1f03faf9f3fb394e77a48cb968cf6d211ad18515712ef",
+    "summary.json": "ed2fc986fa1e90b4d03bec4345e509fb81a96aeccb3ff94778c5e561868558df",
+    "trace.json": "0c46990dd0420ed7a48b748c885321281aa45e629d8692f26e9b368f09b6b7e5",
+    "worker.json": "c7fe4b26fb11a10f73eebcea0a773aaedb77d1f8933b2c39d1794e8dede73b55"
+  },
+  "step": 6000,
+  "optimizer_calls": 1851,
+  "atomic": {},
+  "exact_fields": null,
+  "prune": {
+    "5000": {
+      "inputs_sha256": {
+        "protocol.json": "600ff3a533f4feb896b698f65e86bcef7af8dbf6affc5518dd70dfd61b626eb9",
+        "preprune_5000.pt": "e32930e1a0d5865dbe3b26b4e18e6b5fa6ce24794450794cf1a0645635745198",
+        "resume_5000.pt": "f5f8a36b16fd450e8fba30230e25cd2a624bbffdb13b9ab759e1a7ee3c9256d6"
+      },
+      "population_before": 79719,
+      "population_after": 76468,
+      "keep_sha256": "22e3da2c5c991151c1bc7b8a5557226d5a215b44d3469897ffe7a45109a73c0c",
+      "removed_by_exclusive_reason": {
+        "importance": 1497,
+        "opacity": 14,
+        "importance+opacity": 104,
+        "area": 195,
+        "importance+area": 1431,
+        "opacity+area": 0,
+        "importance+opacity+area": 10
+      },
+      "exact_survivor_tensors": [
+        "_triangles_points",
+        "_features_dc",
+        "_features_rest",
+        "_opacity",
+        "_sigma",
+        "_mask"
+      ],
+      "exact_gathered_vertex_counts": true,
+      "exact_repacked_vertex_offsets": true,
+      "surviving_rows_with_shifted_offsets": 76460,
+      "changed_scalar": "_number_of_points",
+      "active_sh_degree": 3,
+      "reset_statistics": [
+        "importance_score",
+        "image_size",
+        "triangle_area"
+      ],
+      "unchanged_other_arrays": [
+        "denom",
+        "max_density_factor",
+        "max_radii2D",
+        "max_scaling"
+      ],
+      "optimizer_steps": {
+        "f_dc": 4995,
+        "f_rest": 4995,
+        "opacity": 4995,
+        "triangles_points": 4995,
+        "sigma": 4995,
+        "mask": 4995
+      }
+    },
+    "6000": {
+      "inputs_sha256": {
+        "protocol.json": "600ff3a533f4feb896b698f65e86bcef7af8dbf6affc5518dd70dfd61b626eb9",
+        "preprune_6000.pt": "180742467367e9451467eaddebf2bbb2d069f8a16e20090a937451099d9c662e",
+        "resume_6000.pt": "2a250c66ec3ad1f9762c472aaa95a70e903385284c256066473469bcb42e4f83"
+      },
+      "population_before": 76468,
+      "population_after": 74233,
+      "keep_sha256": "94686fc68720472adbd1a8b1cab64de6565c85fbe4292e2a8cdda2fa35167ff8",
+      "removed_by_exclusive_reason": {
+        "importance": 1049,
+        "opacity": 8,
+        "importance+opacity": 63,
+        "area": 125,
+        "importance+area": 989,
+        "opacity+area": 0,
+        "importance+opacity+area": 1
+      },
+      "exact_survivor_tensors": [
+        "_triangles_points",
+        "_features_dc",
+        "_features_rest",
+        "_opacity",
+        "_sigma",
+        "_mask"
+      ],
+      "exact_gathered_vertex_counts": true,
+      "exact_repacked_vertex_offsets": true,
+      "surviving_rows_with_shifted_offsets": 74219,
+      "changed_scalar": "_number_of_points",
+      "active_sh_degree": 3,
+      "reset_statistics": [
+        "importance_score",
+        "image_size",
+        "triangle_area"
+      ],
+      "unchanged_other_arrays": [
+        "denom",
+        "max_density_factor",
+        "max_radii2D",
+        "max_scaling"
+      ],
+      "optimizer_steps": {
+        "f_dc": 5994,
+        "f_rest": 5994,
+        "opacity": 5994,
+        "triangles_points": 5994,
+        "sigma": 5994,
+        "mask": 5994
+      }
+    }
+  },
+  "resources": {
+    "wall_seconds": 294.2645493329037,
+    "rss_peak_bytes": 2481635328,
+    "sampled_max": {
+      "mps_tensor_bytes": 1359979776,
+      "mps_driver_bytes": 2584674304
+    }
+  }
+}

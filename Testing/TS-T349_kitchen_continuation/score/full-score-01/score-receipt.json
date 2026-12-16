@@ -1,0 +1,51 @@
+{
+  "experiment_id": "TS-T349",
+  "status": "PASS",
+  "scene": "kitchen",
+  "run": "full-score-01",
+  "training_run": "full-train-01",
+  "training_receipt_sha256": "9dd54d70f66c840188758bd4eabe76c55fad1af811499b9f1f1aae801795830c",
+  "scorer_sha256": "c1a86845901b43de9f990f7daf159d0240d0402a4cbf4b79014a3c0de488fd47",
+  "trainer_sha256": "3273b247373b54c33e66076fdd3cdd7db0011ecc2745a42eb048c52bb887207b",
+  "protocol_sha256": "25c70770c52c0a7e0c1f24752e7deb63f341a36d0b1595b07eed0ed75192bd25",
+  "readiness_sha256": "5acc322c88036ed26d266577c15d049dcf03469ed6dce5ec1849bfee134bc303",
+  "worker_seconds": 38.16138929105364,
+  "evaluation_sha256": "65e0fb122816c5685dff12f42b52a1ce4faa750153c78878ef35d35e7c97f24f",
+  "plan_sha256": "b5ae06016f5980994958e87ec6d783474ef1817c452544cb620cc542a10d795d",
+  "lineage_sha256": "790ff8db4b47ec84148d377906591305d30a5fc0e4ca216026b2a54d09300c3b",
+  "quality": {
+    "5000": {
+      "checks": {
+        "detail": false,
+        "fine": true,
+        "views": false,
+        "mean_psnr": true,
+        "worst_psnr": false,
+        "ssim": true,
+        "lpips": true,
+        "worst_detail": false
+      },
+      "worst_detail_increase": 0.18046444293191222,
+      "passed": false
+    },
+    "6000": {
+      "checks": {
+        "detail": false,
+        "fine": true,
+        "views": true,
+        "mean_psnr": true,
+        "worst_psnr": false,
+        "ssim": true,
+        "lpips": true,
+        "worst_detail": true
+      },
+      "worst_detail_increase": 0.09208228196998514,
+      "passed": false
+    },
+    "passed": false
+  },
+  "comparator_passed": true,
+  "gate_sha256": "dd5f8fcf753393fa92b00140cdcd30d33e31024be223548dc0fba32eeb7bb1e8",
+  "rss_peak_bytes": 1856012288,
+  "repeat_sha256": "6f282369c8fa8c00dc48fef8272080ac03b9c5ffbb515e57b71ed1d1ffa749a4"
+}
