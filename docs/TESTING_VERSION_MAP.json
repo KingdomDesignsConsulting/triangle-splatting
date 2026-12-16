@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T347",
+  "next_id": "TS-T348",
   "entries": [
     {
       "id": "TS-T001",
@@ -4463,6 +4463,26 @@
         "TS-T345",
         "TS-T344",
         "TS-T309"
+      ]
+    },
+    {
+      "id": "TS-T347",
+      "original_path": "Testing/TS-T347_bonsai_initial_operation",
+      "new_path": "Testing/TS-T347_bonsai_initial_operation",
+      "proposed_path": "Testing/TS-T347_bonsai_initial_operation",
+      "experiment": "Bonsai first divergent update",
+      "date": "2026-12-15",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Replay the historical first bitwise split at 3,062 against the same sealed 3,061 checkpoint. The matched 4,000 run has completed. TS-T310 stays on hold.",
+      "phase_status": "PLANNED",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T346",
+        "TS-T344",
+        "TS-T343"
       ]
     }
   ]
