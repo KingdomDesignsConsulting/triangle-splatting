@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T346",
+  "next_id": "TS-T347",
   "entries": [
     {
       "id": "TS-T001",
@@ -4443,6 +4443,26 @@
         "TS-T344",
         "TS-T343",
         "TS-T342"
+      ]
+    },
+    {
+      "id": "TS-T346",
+      "original_path": "Testing/TS-T346_bonsai_4000_matched_screen",
+      "new_path": "Testing/TS-T346_bonsai_4000_matched_screen",
+      "proposed_path": "Testing/TS-T346_bonsai_4000_matched_screen",
+      "experiment": "Bonsai matched 4,000-step screen",
+      "date": "2026-12-15",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "First matched stock and signed-edge continuous screen through nominal 4,000. Requires TS-T345 live objective check. TS-T310 stays on hold.",
+      "phase_status": "PLANNED",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T345",
+        "TS-T344",
+        "TS-T309"
       ]
     }
   ]
