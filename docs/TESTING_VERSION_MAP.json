@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T353",
+  "next_id": "TS-T354",
   "entries": [
     {
       "id": "TS-T001",
@@ -4579,6 +4579,25 @@
       "parent_ids": [
         "TS-T351",
         "TS-T350",
+        "TS-T349"
+      ]
+    },
+    {
+      "id": "TS-T353",
+      "original_path": "Testing/TS-T353_living_room_broad_support",
+      "new_path": "Testing/TS-T353_living_room_broad_support",
+      "proposed_path": "Testing/TS-T353_living_room_broad_support",
+      "experiment": "Private indoor capture broad-splat preservation",
+      "date": "2026-12-16",
+      "date_confidence": "recorded",
+      "assignment_status": "registered",
+      "dependency_status": "Selective step-2,000 size-mask intervention, same-view 4,000 comparison, conditional 5,000 continuation.",
+      "phase_status": "PLANNED",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T352",
+        "TS-T351",
         "TS-T349"
       ]
     }

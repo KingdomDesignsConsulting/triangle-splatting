@@ -2,6 +2,7 @@
 
 | Date | Experiment | Result |
 |---|---|---|
+| 2026-12-16 | [TS-T353, Private indoor capture broad-splat preservation](../Testing/TS-T353_living_room_broad_support/PROTOCOL.md) | Registered the same-view second-growth test with the size-only rejection disabled. |
 | 2026-12-15 | [TS-T352, Private indoor capture smearing test](../Testing/TS-T352_living_room_smear/PROTOCOL.md) | [Result](../Testing/TS-T352_living_room_smear/RESULT.md) Second growth worsened edge fidelity and missed the 5,000 continuation floor. |
 | 2026-12-15 | [TS-T351, Private indoor capture coverage replay](../Testing/TS-T351_living_room_coverage/PROTOCOL.md) | [Result](../Testing/TS-T351_living_room_coverage/RESULT.md) Training coverage rose by 54 photos. Five walkthrough samples remained testable. The matched replay found no consistent reduction in smearing. |
 | 2026-12-15 | [TS-T350, Private indoor video reconstruction](../Testing/TS-T350_living_room_capture/PROTOCOL.md) | [Result](../Testing/TS-T350_living_room_capture/RESULT.md) Local model reached 4,000 and passed export verification. Five of twelve separate walkthrough views were scored. |
