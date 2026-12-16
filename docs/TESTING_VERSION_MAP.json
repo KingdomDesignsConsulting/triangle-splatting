@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T354",
+  "next_id": "TS-T355",
   "entries": [
     {
       "id": "TS-T001",
@@ -4597,6 +4597,25 @@
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
         "TS-T352",
+        "TS-T351",
+        "TS-T349"
+      ]
+    },
+    {
+      "id": "TS-T354",
+      "original_path": "Testing/TS-T354_living_room_size_regularizer",
+      "new_path": "Testing/TS-T354_living_room_size_regularizer",
+      "proposed_path": "Testing/TS-T354_living_room_size_regularizer",
+      "experiment": "Private indoor capture size regularizer cutoff",
+      "date": "2026-12-16",
+      "date_confidence": "recorded",
+      "assignment_status": "registered",
+      "dependency_status": "Size term active through step 1,000 only, second growth with projected-size rejection still disabled on step 2,000, same-view 4,000 comparison and gated 5,000 continuation.",
+      "phase_status": "PLANNED",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T353",
         "TS-T351",
         "TS-T349"
       ]

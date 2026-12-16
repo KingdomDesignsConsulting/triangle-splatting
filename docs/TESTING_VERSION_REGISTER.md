@@ -4,7 +4,7 @@
 
 This register covers 353 experiment, run, and verification folders under Testing. It records each original and final project-relative path.
 
-- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T354`.
+- **Version** is a permanent experiment ID. Future discoveries and experiments take the next unused ID, starting at `TS-T355`.
 - **Current revision** records an explicit `v1`, `v2`, or similar suffix already present in the folder name. A dash means the folder has no such suffix.
 - **Date** uses the run record when available, shown in America/Los_Angeles. Approximate dates come from named result files or matching logs. Undated rows require architect review. A folder's name can carry a campaign date while its recorded run occurred on another date.
 - **Experiment** comes from the run name and the linked research reports. Run numbers, native build tags, and variant suffixes retain their existing meanings.
@@ -420,6 +420,7 @@ Of the 353 dated rows, 227 use run records or reports and 126 use file timestamp
 | `TS-T351` | 2026-12-15 | Private indoor capture coverage replay | — | `Testing/TS-T351_living_room_coverage` | `Testing/TS-T351_living_room_coverage` | Registered · PASS | Experiment protocol |
 | `TS-T352` | 2026-12-15 | Private indoor capture smearing test | — | `Testing/TS-T352_living_room_smear` | `Testing/TS-T352_living_room_smear` | Registered · FAIL | Experiment protocol |
 | `TS-T353` | 2026-12-16 | Private indoor capture broad-splat preservation | — | `Testing/TS-T353_living_room_broad_support` | `Testing/TS-T353_living_room_broad_support` | Registered · FAIL | Experiment protocol |
+| `TS-T354` | 2026-12-16 | Private indoor capture size regularizer cutoff | — | `Testing/TS-T354_living_room_size_regularizer` | `Testing/TS-T354_living_room_size_regularizer` | Registered · PLANNED | Experiment protocol |
 
 ## Containers and shared resources
 
