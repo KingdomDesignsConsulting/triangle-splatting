@@ -1,0 +1,209 @@
+{
+  "experiment_id": "TS-T348",
+  "scenes": {
+    "counter": {
+      "training_receipt_sha256": "cb85d8abd4f5db60d09381f05d9a4ab8a6ee937b2c2bd2cdf42dee0ef9127f4d",
+      "resources": {
+        "wall_seconds": 531.5017172090011,
+        "segment_seconds": 149.30868266697507,
+        "rss_peak_bytes": 3267035136,
+        "sampled_max": {
+          "mps_tensor_bytes": 1201348608,
+          "mps_driver_bytes": 2426847232
+        }
+      },
+      "prune": {
+        "inputs_sha256": {
+          "protocol.json": "4ddd8a41672fc46dc7c53d7ddefe576a6ecb04d0698ef5599a5bdcd08bb567e6",
+          "preprune_4000.pt": "466bdaa8901b9428cec7bacc0ab83a561af89e7f1a27188c05d2c6d967746fa7",
+          "resume_4000.pt": "14b7ef6d77deb9fd7cd8f95b6c39dd8ea8cfa95833f8b8aa11defa6e93565f1a"
+        },
+        "population_before": 73653,
+        "population_after": 70949,
+        "keep_sha256": "9076f3ee51414d06dcba9d32a1d7752e8b7e6cce31c5d6fcfa8e0bd8ad5594d2",
+        "removed_by_exclusive_reason": {
+          "importance": 1273,
+          "opacity": 20,
+          "importance+opacity": 100,
+          "area": 164,
+          "importance+area": 1127,
+          "opacity+area": 0,
+          "importance+opacity+area": 20
+        },
+        "exact_survivor_tensors": [
+          "_triangles_points",
+          "_features_dc",
+          "_features_rest",
+          "_opacity",
+          "_sigma",
+          "_mask"
+        ],
+        "exact_gathered_vertex_counts": true,
+        "exact_repacked_vertex_offsets": true,
+        "surviving_rows_with_shifted_offsets": 70943,
+        "changed_scalar": "_number_of_points",
+        "active_sh_degree": 3,
+        "reset_statistics": [
+          "importance_score",
+          "image_size",
+          "triangle_area"
+        ],
+        "unchanged_other_arrays": [
+          "denom",
+          "max_density_factor",
+          "max_radii2D",
+          "max_scaling"
+        ],
+        "optimizer_steps": {
+          "f_dc": 3996,
+          "f_rest": 3996,
+          "opacity": 3996,
+          "triangles_points": 3996,
+          "sigma": 3996,
+          "mask": 3996
+        }
+      },
+      "endpoints": {
+        "resume_3000.pt": "53e14776e6632f21307ce6182e6e81438b4ebfc8dcfb72d136689b6966fe3c24",
+        "preprune_4000.pt": "466bdaa8901b9428cec7bacc0ab83a561af89e7f1a27188c05d2c6d967746fa7",
+        "resume_4000.pt": "14b7ef6d77deb9fd7cd8f95b6c39dd8ea8cfa95833f8b8aa11defa6e93565f1a"
+      }
+    },
+    "kitchen": {
+      "training_receipt_sha256": "a8aab225826dcfe05e50a87e90f8eca1effa1154d209b2f18b743ce6a068eceb",
+      "resources": {
+        "wall_seconds": 581.0158913329942,
+        "segment_seconds": 158.37041066703387,
+        "rss_peak_bytes": 2846244864,
+        "sampled_max": {
+          "mps_tensor_bytes": 1425056000,
+          "mps_driver_bytes": 2597142528
+        }
+      },
+      "prune": {
+        "inputs_sha256": {
+          "protocol.json": "b11c0257e06ec21d9c46dd5cfafaf1fc1a102b07f9efd5d15e5571954bdde95a",
+          "preprune_4000.pt": "d116de3c49f39d935688e17a0eed77a5589aff7245def99dc18525b5acfbf29f",
+          "resume_4000.pt": "e118027e855825dcd1ba61ecdaf4fead8c80ad912f656da8c2ea50b3b5a1de0f"
+        },
+        "population_before": 84762,
+        "population_after": 79719,
+        "keep_sha256": "c3e5280f10ed4f8e0223598aa6a0220426083b0381e9f80377e9195711c276c6",
+        "removed_by_exclusive_reason": {
+          "importance": 2063,
+          "opacity": 24,
+          "importance+opacity": 177,
+          "area": 443,
+          "importance+area": 2320,
+          "opacity+area": 0,
+          "importance+opacity+area": 16
+        },
+        "exact_survivor_tensors": [
+          "_triangles_points",
+          "_features_dc",
+          "_features_rest",
+          "_opacity",
+          "_sigma",
+          "_mask"
+        ],
+        "exact_gathered_vertex_counts": true,
+        "exact_repacked_vertex_offsets": true,
+        "surviving_rows_with_shifted_offsets": 79703,
+        "changed_scalar": "_number_of_points",
+        "active_sh_degree": 3,
+        "reset_statistics": [
+          "importance_score",
+          "image_size",
+          "triangle_area"
+        ],
+        "unchanged_other_arrays": [
+          "denom",
+          "max_density_factor",
+          "max_radii2D",
+          "max_scaling"
+        ],
+        "optimizer_steps": {
+          "f_dc": 3996,
+          "f_rest": 3996,
+          "opacity": 3996,
+          "triangles_points": 3996,
+          "sigma": 3996,
+          "mask": 3996
+        }
+      },
+      "endpoints": {
+        "resume_3000.pt": "b5cdc0743d4c594ca187dec072855a16d434fa5bbc5ce20df9b7bafb167d9d74",
+        "preprune_4000.pt": "d116de3c49f39d935688e17a0eed77a5589aff7245def99dc18525b5acfbf29f",
+        "resume_4000.pt": "e118027e855825dcd1ba61ecdaf4fead8c80ad912f656da8c2ea50b3b5a1de0f"
+      }
+    },
+    "room": {
+      "training_receipt_sha256": "d9c18b157ae230a486fe069fedb0c7b634781bf91f0cdf9f281b104593993546",
+      "resources": {
+        "wall_seconds": 433.7029298329726,
+        "segment_seconds": 121.28703758306801,
+        "rss_peak_bytes": 2818621440,
+        "sampled_max": {
+          "mps_tensor_bytes": 1464394496,
+          "mps_driver_bytes": 2904637440
+        }
+      },
+      "prune": {
+        "inputs_sha256": {
+          "protocol.json": "e53646d1b2b535a25515fb26b6f214650559c71d1fe9382ecaa82b1f68df947c",
+          "preprune_4000.pt": "7e90182956f4340c040eadeb0ff8284b8db37b404d3c4ce060426133174dafd1",
+          "resume_4000.pt": "3d10504d6c2f36849d9aa27f46bd93b07f6f76281b48d4050d3383502e0aafb3"
+        },
+        "population_before": 57247,
+        "population_after": 55676,
+        "keep_sha256": "d66328ccf7899f1c51d2e06aa25b7114965818d3b788ce88f2520c6cc6042cab",
+        "removed_by_exclusive_reason": {
+          "importance": 1378,
+          "opacity": 9,
+          "importance+opacity": 167,
+          "area": 3,
+          "importance+area": 13,
+          "opacity+area": 0,
+          "importance+opacity+area": 1
+        },
+        "exact_survivor_tensors": [
+          "_triangles_points",
+          "_features_dc",
+          "_features_rest",
+          "_opacity",
+          "_sigma",
+          "_mask"
+        ],
+        "exact_gathered_vertex_counts": true,
+        "exact_repacked_vertex_offsets": true,
+        "surviving_rows_with_shifted_offsets": 55675,
+        "changed_scalar": "_number_of_points",
+        "active_sh_degree": 3,
+        "reset_statistics": [
+          "importance_score",
+          "image_size",
+          "triangle_area"
+        ],
+        "unchanged_other_arrays": [
+          "denom",
+          "max_density_factor",
+          "max_radii2D",
+          "max_scaling"
+        ],
+        "optimizer_steps": {
+          "f_dc": 3996,
+          "f_rest": 3996,
+          "opacity": 3996,
+          "triangles_points": 3996,
+          "sigma": 3996,
+          "mask": 3996
+        }
+      },
+      "endpoints": {
+        "resume_3000.pt": "75a48991e7f00ac1715fa211cdb8e67af8939e810a31befd1de3d051332f1a23",
+        "preprune_4000.pt": "7e90182956f4340c040eadeb0ff8284b8db37b404d3c4ce060426133174dafd1",
+        "resume_4000.pt": "3d10504d6c2f36849d9aa27f46bd93b07f6f76281b48d4050d3383502e0aafb3"
+      }
+    }
+  }
+}

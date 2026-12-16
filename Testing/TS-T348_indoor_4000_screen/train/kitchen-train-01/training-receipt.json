@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "experiment_id": "TS-T348",
+  "run": "kitchen-train-01",
+  "scene": "kitchen",
+  "step": 4000,
+  "files_sha256": {
+    "completion.json": "6f9cb5a83d002c885d6f10895678ad51c488ce942f4204d3e36f2a8ce7d64043",
+    "gpu_gate.json": "1375ef3a48a80dfb90ff904118e8ca71a390182efc0623d1d90cb302c3801477",
+    "gpu_slow_gate.json": "76bbe853bba536e684e1ccd25e2d383a07f2e05b0e4a30e82dcbbec87dc5b9f0",
+    "loader.json": "6217cdfd84b9ef9a360450d6aed4201ad794fa246d2043e337082dda0624b579",
+    "manifest.json": "05b89a81a402a2bb746a61af4eca4d093e2655f0d3fddbed2da81dbf91f4b2b0",
+    "optimizer-calls.json": "0350e394ed0e34d415ee968f6326fbea47f4e48d561abb3e6a52d45d45fb1dd5",
+    "preprune_4000.json": "40ba5cf2ecc348ab100c8a5c9b7271513a7c0dce3cc4118260224e0d135c8999",
+    "preprune_4000.pt": "d116de3c49f39d935688e17a0eed77a5589aff7245def99dc18525b5acfbf29f",
+    "protocol.json": "b11c0257e06ec21d9c46dd5cfafaf1fc1a102b07f9efd5d15e5571954bdde95a",
+    "resume_3000.json": "cdce4193ac1cfe29c36a293798646ec1b28e66faa8c783332875104ffae3e02b",
+    "resume_3000.pt": "b5cdc0743d4c594ca187dec072855a16d434fa5bbc5ce20df9b7bafb167d9d74",
+    "resume_4000.json": "780749cbb2742ad45f35cbef6da5404585dd3cd25e3211b44db0d1160fbd1549",
+    "resume_4000.pt": "e118027e855825dcd1ba61ecdaf4fead8c80ad912f656da8c2ea50b3b5a1de0f",
+    "steps.jsonl": "1ca6d0198efde07d74b63bb8f081bd53de5cd6906402750f0c92499e38e2683a",
+    "steps_complete.json": "332ee95af058924b37c6bb5caedcc361bad8b033e567d2bf7f4c9ae204a45034",
+    "steps_through_3000.json": "79db6e30fd669e761c7110641b576660f896653102b5a4cef4ef1aecfd286279",
+    "steps_through_4000.json": "332ee95af058924b37c6bb5caedcc361bad8b033e567d2bf7f4c9ae204a45034",
+    "summary.json": "621bbe3c2d1d5528369602f6ca5fed8cdb6d7a9c505383a8a37eb0763688a3e5"
+  },
+  "controller_sha256": "44235b2b86a921a68c3f21d4ff3ac2b7a4add8ef01707f32010c6e2a70b96088",
+  "protocol_sha256": "fe21fc95b305e8d0c13341d43174171e36f971189dc856732c4f451e71aba3e1",
+  "readiness_sha256": "5acc322c88036ed26d266577c15d049dcf03469ed6dce5ec1849bfee134bc303",
+  "summary_sha256": "f54c9a093fc36a94bacd02dc4ef4c59ef9cb849505ef6a412859bb1fcfbdf3c6",
+  "split_sha256": "9f760656aba8b8851e0c13cac08fa04375157d5fbec32fc61370e92dad285939",
+  "optimizer_calls": 3999,
+  "counters": {
+    "3000": {
+      "f_dc": 2997,
+      "f_rest": 2997,
+      "opacity": 2997,
+      "triangles_points": 2997,
+      "sigma": 2997,
+      "mask": 2997
+    },
+    "4000": {
+      "f_dc": 3996,
+      "f_rest": 3996,
+      "opacity": 3996,
+      "triangles_points": 3996,
+      "sigma": 3996,
+      "mask": 3996
+    }
+  },
+  "prune": {
+    "inputs_sha256": {
+      "protocol.json": "b11c0257e06ec21d9c46dd5cfafaf1fc1a102b07f9efd5d15e5571954bdde95a",
+      "preprune_4000.pt": "d116de3c49f39d935688e17a0eed77a5589aff7245def99dc18525b5acfbf29f",
+      "resume_4000.pt": "e118027e855825dcd1ba61ecdaf4fead8c80ad912f656da8c2ea50b3b5a1de0f"
+    },
+    "population_before": 84762,
+    "population_after": 79719,
+    "keep_sha256": "c3e5280f10ed4f8e0223598aa6a0220426083b0381e9f80377e9195711c276c6",
+    "removed_by_exclusive_reason": {
+      "importance": 2063,
+      "opacity": 24,
+      "importance+opacity": 177,
+      "area": 443,
+      "importance+area": 2320,
+      "opacity+area": 0,
+      "importance+opacity+area": 16
+    },
+    "exact_survivor_tensors": [
+      "_triangles_points",
+      "_features_dc",
+      "_features_rest",
+      "_opacity",
+      "_sigma",
+      "_mask"
+    ],
+    "exact_gathered_vertex_counts": true,
+    "exact_repacked_vertex_offsets": true,
+    "surviving_rows_with_shifted_offsets": 79703,
+    "changed_scalar": "_number_of_points",
+    "active_sh_degree": 3,
+    "reset_statistics": [
+      "importance_score",
+      "image_size",
+      "triangle_area"
+    ],
+    "unchanged_other_arrays": [
+      "denom",
+      "max_density_factor",
+      "max_radii2D",
+      "max_scaling"
+    ],
+    "optimizer_steps": {
+      "f_dc": 3996,
+      "f_rest": 3996,
+      "opacity": 3996,
+      "triangles_points": 3996,
+      "sigma": 3996,
+      "mask": 3996
+    }
+  },
+  "resources": {
+    "wall_seconds": 581.0158913329942,
+    "segment_seconds": 158.37041066703387,
+    "rss_peak_bytes": 2846244864,
+    "sampled_max": {
+      "mps_tensor_bytes": 1425056000,
+      "mps_driver_bytes": 2597142528
+    }
+  }
+}
