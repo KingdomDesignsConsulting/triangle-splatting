@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "experiment_id": "TS-T349",
+  "scene": "kitchen",
+  "manifest_sha256": "7ef78fde6c849219fe8e07f82cfbadb4e9ed43afb496d149423f16c3f14611b7",
+  "payload_sha256": "ba43dc0983091b1fa9c2053850d532c297400f20d30abc85540803de93396705",
+  "plan_sha256": "ca560dc683b24bbff03815b84d1db54f65282444cee073e40dec501a9c33e17e",
+  "controller_sha256": "3273b247373b54c33e66076fdd3cdd7db0011ecc2745a42eb048c52bb887207b",
+  "source_sha256": "e118027e855825dcd1ba61ecdaf4fead8c80ad912f656da8c2ea50b3b5a1de0f"
+}

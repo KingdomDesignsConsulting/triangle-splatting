@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "exact": true,
+  "resources": {
+    "replay": {
+      "training": 163.98685245902743,
+      "worker": 184.5601459579775,
+      "peak": 1586954240
+    },
+    "skip": {
+      "training": 7.265615834039636,
+      "worker": 30.082480625016615,
+      "peak": 1680064512
+    },
+    "call": {
+      "training": 6.953395499964245,
+      "worker": 26.951453167013824,
+      "peak": 2381709312
+    }
+  },
+  "source": "e118027e855825dcd1ba61ecdaf4fead8c80ad912f656da8c2ea50b3b5a1de0f",
+  "training": "a8aab225826dcfe05e50a87e90f8eca1effa1154d209b2f18b743ce6a068eceb",
+  "skiphash": "6e43f17033270501ac84909739d1892e57eaadd18b83450fbfac535e3506bbfe",
+  "bridge_review_sha256": "32dd45fb4883d91f3e2922198908abe09cad19467dba0e27b8ebbc92bce9226b"
+}
