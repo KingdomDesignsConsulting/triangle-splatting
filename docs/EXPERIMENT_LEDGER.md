@@ -2,7 +2,7 @@
 
 | Date | Experiment | Result |
 |---|---|---|
-| 2026-12-15 | [TS-T350, Private indoor video reconstruction](../Testing/TS-T350_living_room_capture/PROTOCOL.md) | Registered local 4,000-step training and validation against a separate walkthrough. |
+| 2026-12-15 | [TS-T350, Private indoor video reconstruction](../Testing/TS-T350_living_room_capture/PROTOCOL.md) | [Result](../Testing/TS-T350_living_room_capture/RESULT.md) Local model reached 4,000 and passed export verification. Five of twelve separate walkthrough views were scored. |
 | 2026-12-15 | [TS-T349, Kitchen 6,000-step continuation](../Testing/TS-T349_kitchen_continuation/PROTOCOL.md) | [Result](../Testing/TS-T349_kitchen_continuation/RESULT.md) Kitchen passed continuation gates and reached 6,000. Neither later endpoint qualified for fidelity promotion. |
 | 2026-12-15 | [TS-T348, Three-scene indoor 4,000-step screen](../Testing/TS-T348_indoor_4000_screen/PROTOCOL.md) | [Result](../Testing/TS-T348_indoor_4000_screen/RESULT.md) All three reached 4,000 within budget. Kitchen passed all eight development fidelity checks. Counter and Room missed two each. |
 | 2026-12-15 | [TS-T347, Bonsai first divergent update](../Testing/TS-T347_bonsai_initial_operation/PROTOCOL.md) | [Result](../Testing/TS-T347_bonsai_initial_operation/RESULT.md) The first historical split was reproduced at Metal SIMD backward under identical inputs. |

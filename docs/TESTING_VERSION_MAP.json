@@ -4534,8 +4534,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Build a local stock 4,000-step model from extracted training photos and evaluate on a separate walkthrough registered to the frozen training map.",
-      "phase_status": "PLANNED",
+      "dependency_status": "Stock 4,000 model trained and verified local RGB PLY exported. Separate walkthrough registered five of twelve fixed samples. Full-route fidelity remains unverified.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
