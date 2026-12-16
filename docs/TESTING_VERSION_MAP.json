@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T344",
+  "next_id": "TS-T345",
   "entries": [
     {
       "id": "TS-T001",
@@ -4402,6 +4402,26 @@
       "parent_ids": [
         "TS-T342",
         "TS-T341",
+        "TS-T338"
+      ]
+    },
+    {
+      "id": "TS-T344",
+      "original_path": "Testing/TS-T344_bonsai_operation_isolation",
+      "new_path": "Testing/TS-T344_bonsai_operation_isolation",
+      "proposed_path": "Testing/TS-T344_bonsai_operation_isolation",
+      "experiment": "Bonsai operation isolation",
+      "date": "2026-12-15",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Fixed-state observation at 3,065. Qualify 4,000 steps before evaluation of 6,000.",
+      "phase_status": "PLANNED",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T343",
+        "TS-T342",
         "TS-T338"
       ]
     }

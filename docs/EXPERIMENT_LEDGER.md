@@ -2,6 +2,7 @@
 
 | Date | Experiment | Result |
 |---|---|---|
+| 2026-12-15 | [TS-T344, Bonsai operation isolation](../Testing/TS-T344_bonsai_operation_isolation/PROTOCOL.md) | Registered fixed-state replay at DSCF5835 before 4,000-step qualification. |
 | 2026-12-14 | [TS-T343, Bonsai first divergence](../Testing/TS-T343_bonsai_first_divergence/PROTOCOL.md) | [Result](../Testing/TS-T343_bonsai_first_divergence/RESULT.md) Stock states differed bitwise after 3,062 and one vertex coordinate exceeded tolerance at 3,065. Signed-edge adapter passed CPU checks. GPU candidate stayed pending. |
 | 2026-12-14 | [TS-T342, Bonsai fidelity audit](../Testing/TS-T342_bonsai-fidelity-audit/RESULT.md) | Step 3,825 led mean detail and fine-band scores. Both lineages missed the worst-camera gate. Signed-edge objective passed CPU image-gradient checks. |
 | 2026-12-14 | [TS-T341, Custom SSIM full-step training screen](../Testing/TS-T341_custom-ssim-training/PROTOCOL.md) | [Result](../Testing/TS-T341_custom-ssim-training/RESULT.md) Custom SSIM reduced median full-step time by 5.66% and 3.12%. The second pair missed the 5% gate. Loss, p95 and memory checks passed. |
