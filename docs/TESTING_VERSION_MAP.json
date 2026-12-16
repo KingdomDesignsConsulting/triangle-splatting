@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T350",
+  "next_id": "TS-T351",
   "entries": [
     {
       "id": "TS-T001",
@@ -4521,6 +4521,25 @@
       "parent_ids": [
         "TS-T348",
         "TS-T310",
+        "TS-T309"
+      ]
+    },
+    {
+      "id": "TS-T350",
+      "original_path": "Testing/TS-T350_living_room_capture",
+      "new_path": "Testing/TS-T350_living_room_capture",
+      "proposed_path": "Testing/TS-T350_living_room_capture",
+      "experiment": "Private indoor video reconstruction",
+      "date": "2026-12-15",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Build a local stock 4,000-step model from extracted training photos and evaluate on a separate walkthrough registered to the frozen training map.",
+      "phase_status": "PLANNED",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T348",
         "TS-T309"
       ]
     }

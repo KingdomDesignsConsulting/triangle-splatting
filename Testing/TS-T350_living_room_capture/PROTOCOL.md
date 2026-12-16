@@ -1,0 +1,11 @@
+# TS-T350 · Private indoor video reconstruction
+
+December 15, 2026 Pacific. Train a fresh stock Triangle Splatting model from the owner's extracted photo set. Freeze original bytes and ordered filenames locally. Stage RGB at half source dimensions and train with the stock resolution argument 2. Keep the provided originals read-only. Use a CPU-only training-camera solve and point initialization. Report registered coverage, rejected frames and sparse-map provenance. Select map and training inputs from the extracted training photos alone.
+
+The separate walkthrough supplies the validation views. Fix 12 temporal midpoint samples from this video before rendering. Calibrate or register queries to the frozen training map without adding query features, poses or point observations to the training model. Keep query images out of optimization. Record coverage, matching and pose acceptance for each query. Score the accepted views at the post-prune 4,000 state. Also score the sealed 3,000 comparator if usable with the same camera and render path. Preserve caveats from video exposure, conversion or unregistered frames. Any photometric comparisons cover the accepted samples from the separate walkthrough.
+
+Use the stock Metal renderer, Adam, seed 0 and nominal horizon 4,000. Verify camera order, finite state, 3,999 updates, the terminal Adam skip, and the 4,000 prune. Retain the 3,000 reference and the pre-prune and completed 4,000 states. Export a local indexed RGB PLY and preserve the appearance-bearing state for the renderer. Validate the PLY contents and canonical checkpoint. Keep visual comparisons local.
+
+Allow up to 1,200 seconds per training worker and 570 seconds for steps 3,001 through 4,000. Use one worker under the TS-T307 project GPU lock. Per worker, allow 500 seconds for four GPU-only observations at least 30 seconds apart followed by eight immediate consecutive observations, all strictly below 35%. Score under the same lock and threshold with a 300-second worker cap. Limit generated training and scoring output to 2 GiB, excluding the immutable inputs and CPU mapping assets. Preserve prior baselines. No 6,000 work.
+
+Keep the source photos and videos, scene geometry, per-view identifiers, camera poses, raw manifests, model bytes and renders in the local workspace. GitHub records the protocol and approved aggregate status only.
