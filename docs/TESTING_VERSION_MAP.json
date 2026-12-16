@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T349",
+  "next_id": "TS-T350",
   "entries": [
     {
       "id": "TS-T001",
@@ -4501,6 +4501,26 @@
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [
         "TS-T346",
+        "TS-T309"
+      ]
+    },
+    {
+      "id": "TS-T349",
+      "original_path": "Testing/TS-T349_kitchen_continuation",
+      "new_path": "Testing/TS-T349_kitchen_continuation",
+      "proposed_path": "Testing/TS-T349_kitchen_continuation",
+      "experiment": "Kitchen 6,000-step continuation",
+      "date": "2026-12-15",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Verify both Kitchen 4,000 lineages, fixed-input horizon bridge and exact cold first-refill smoke before optional nominal-6001 continuation.",
+      "phase_status": "PLANNED",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T348",
+        "TS-T310",
         "TS-T309"
       ]
     }
