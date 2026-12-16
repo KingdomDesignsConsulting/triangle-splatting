@@ -413,7 +413,7 @@ Of the 347 dated rows, 221 use run records or reports and 126 use file timestamp
 | `TS-T344` | 2026-12-15 | Bonsai operation isolation | — | `Testing/TS-T344_bonsai_operation_isolation` | `Testing/TS-T344_bonsai_operation_isolation` | Registered · PASS | Experiment protocol |
 | `TS-T345` | 2026-12-15 | Bonsai signed-edge live smoke | — | `Testing/TS-T345_bonsai_signed_edge_smoke` | `Testing/TS-T345_bonsai_signed_edge_smoke` | Registered · PASS | Experiment protocol |
 | `TS-T346` | 2026-12-15 | Bonsai matched 4,000-step screen | — | `Testing/TS-T346_bonsai_4000_matched_screen` | `Testing/TS-T346_bonsai_4000_matched_screen` | Registered · FAIL | Experiment protocol |
-| `TS-T347` | 2026-12-15 | Bonsai first divergent update | — | `Testing/TS-T347_bonsai_initial_operation` | `Testing/TS-T347_bonsai_initial_operation` | Registered · PLANNED | Experiment protocol |
+| `TS-T347` | 2026-12-15 | Bonsai first divergent update | — | `Testing/TS-T347_bonsai_initial_operation` | `Testing/TS-T347_bonsai_initial_operation` | Registered · PASS | Experiment protocol |
 
 ## Containers and shared resources
 
