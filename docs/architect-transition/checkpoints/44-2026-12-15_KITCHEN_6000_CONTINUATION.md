@@ -1,0 +1,7 @@
+# Checkpoint 44 · Kitchen continuation to 6,000
+
+December 15, 2026 Pacific. The owner authorized continuing Kitchen after verification of the continuation gates. [TS-T349](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/629cc5974f337123c1d97aea4c024af6b80b60ee/Testing/TS-T349_kitchen_continuation/RESULT.md) verified both fresh and resumed Kitchen 4,000 development scores, the bitwise same-input horizon bridge, and the exact two-field rebind of the qualified Kitchen checkpoint. A live cold restart reproduced the first refill at step 4,149 from an atomic step-4,148 generation.
+
+The stock nominal-6,001 continuation reached effective step 6,000 in 294.26 training-loop seconds after the refill. The 5,000 and 6,000 checkpoints passed structure, camera and prune checks. The fixed-view 4,000 comparator reproduced. Relative to that reference, 5,000 passed four of eight fidelity gates and 6,000 passed six. At 6,000, mean detail error fell 4.32% and fine-band error fell 13.40%. Worst-view PSNR declined 0.441 dB on DSCF0833. Mean detail and worst-view PSNR missed their targets.
+
+Keep the qualified Kitchen step-4,000 checkpoint as the reference and preserve the 5,000 and 6,000 experimental endpoints. The result covers this stock continuation on fixed training views. Keep the separate Bonsai TS-T310 hold and the strict shared under-35% GPU rule. Kitchen's 35 reserved views remained sealed.
