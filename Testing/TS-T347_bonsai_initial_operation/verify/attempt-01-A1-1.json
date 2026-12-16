@@ -1,0 +1,27 @@
+{
+  "status": "VERIFIED",
+  "mode": "A1-1",
+  "run": "attempt-01",
+  "receipt": "16779d5ca3d46d3eb7bb3cbc1252d2a794200a6177ba0a2fbd1450a8f022112f",
+  "observation": "108904734b65f726006670d22af76fd2ceb354fabea365faf13859ee96d65686",
+  "checkpoint": "c4093b09696e5b7d6ceb1a7503bea6151a10bdd92518b79d26240cc5de2982a0",
+  "gates": [
+    [
+      13,
+      10,
+      6,
+      8
+    ],
+    [
+      12,
+      16,
+      23,
+      11,
+      19,
+      21,
+      8,
+      15
+    ]
+  ],
+  "loss": 0.05498240143060684
+}
