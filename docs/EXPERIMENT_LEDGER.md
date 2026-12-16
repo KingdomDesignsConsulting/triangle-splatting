@@ -2,6 +2,7 @@
 
 | Date | Experiment | Result |
 |---|---|---|
+| 2026-12-15 | [TS-T345, Bonsai signed-edge live smoke](../Testing/TS-T345_bonsai_signed_edge_smoke/PROTOCOL.md) | Registered one-update objective check. Wait for both verified fixed-state A1 stock observations from TS-T344. |
 | 2026-12-15 | [TS-T344, Bonsai operation isolation](../Testing/TS-T344_bonsai_operation_isolation/PROTOCOL.md) | Registered fixed-state replay at DSCF5835 before 4,000-step qualification. |
 | 2026-12-14 | [TS-T343, Bonsai first divergence](../Testing/TS-T343_bonsai_first_divergence/PROTOCOL.md) | [Result](../Testing/TS-T343_bonsai_first_divergence/RESULT.md) Stock states differed bitwise after 3,062 and one vertex coordinate exceeded tolerance at 3,065. Signed-edge adapter passed CPU checks. GPU candidate stayed pending. |
 | 2026-12-14 | [TS-T342, Bonsai fidelity audit](../Testing/TS-T342_bonsai-fidelity-audit/RESULT.md) | Step 3,825 led mean detail and fine-band scores. Both lineages missed the worst-camera gate. Signed-edge objective passed CPU image-gradient checks. |

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T345",
+  "next_id": "TS-T346",
   "entries": [
     {
       "id": "TS-T001",
@@ -4423,6 +4423,26 @@
         "TS-T343",
         "TS-T342",
         "TS-T338"
+      ]
+    },
+    {
+      "id": "TS-T345",
+      "original_path": "Testing/TS-T345_bonsai_signed_edge_smoke",
+      "new_path": "Testing/TS-T345_bonsai_signed_edge_smoke",
+      "proposed_path": "Testing/TS-T345_bonsai_signed_edge_smoke",
+      "experiment": "Bonsai signed-edge live smoke",
+      "date": "2026-12-15",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Compare two one-update candidate repeats to sealed A1 stock observations before 4,000-step fidelity campaign.",
+      "phase_status": "PLANNED",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T344",
+        "TS-T343",
+        "TS-T342"
       ]
     }
   ]
