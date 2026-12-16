@@ -2,6 +2,7 @@
 
 | Date | Experiment | Result |
 |---|---|---|
+| 2026-12-15 | [TS-T348, Three-scene indoor 4,000-step screen](../Testing/TS-T348_indoor_4000_screen/PROTOCOL.md) | Registered fresh stock 4,000-step development checks for Counter, Kitchen and Room. |
 | 2026-12-15 | [TS-T347, Bonsai first divergent update](../Testing/TS-T347_bonsai_initial_operation/PROTOCOL.md) | [Result](../Testing/TS-T347_bonsai_initial_operation/RESULT.md) The first historical split was reproduced at Metal SIMD backward under identical inputs. |
 | 2026-12-15 | [TS-T346, Bonsai matched 4,000-step screen](../Testing/TS-T346_bonsai_4000_matched_screen/PROTOCOL.md) | [Result](../Testing/TS-T346_bonsai_4000_matched_screen/RESULT.md) Both reached step 4,000 and missed two fidelity gates. Signed edge slightly improved the worst camera and slightly worsened mean detail. |
 | 2026-12-15 | [TS-T345, Bonsai signed-edge live smoke](../Testing/TS-T345_bonsai_signed_edge_smoke/PROTOCOL.md) | [Result](../Testing/TS-T345_bonsai_signed_edge_smoke/RESULT.md) Both live Metal checks verified the signed-edge loss and image gradient. |

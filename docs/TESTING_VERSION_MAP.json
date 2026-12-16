@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "next_id": "TS-T348",
+  "next_id": "TS-T349",
   "entries": [
     {
       "id": "TS-T001",
@@ -4483,6 +4483,25 @@
         "TS-T346",
         "TS-T344",
         "TS-T343"
+      ]
+    },
+    {
+      "id": "TS-T348",
+      "original_path": "Testing/TS-T348_indoor_4000_screen",
+      "new_path": "Testing/TS-T348_indoor_4000_screen",
+      "proposed_path": "Testing/TS-T348_indoor_4000_screen",
+      "experiment": "Three-scene indoor 4,000-step screen",
+      "date": "2026-12-15",
+      "date_confidence": "recorded",
+      "original_revision": null,
+      "assignment_status": "registered",
+      "dependency_status": "Fresh stock Counter, Kitchen and Room to nominal 4,000. Compare each against its own step-3,000 training-view development anchors. TS-T310 stays on hold.",
+      "phase_status": "PLANNED",
+      "branch": "experiment/ts-t301-backward-isolation",
+      "latest_branch": "experiment/ts-t301-backward-isolation",
+      "parent_ids": [
+        "TS-T346",
+        "TS-T309"
       ]
     }
   ]
