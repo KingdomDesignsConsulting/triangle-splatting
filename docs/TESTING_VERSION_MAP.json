@@ -4435,8 +4435,8 @@
       "date_confidence": "recorded",
       "original_revision": null,
       "assignment_status": "registered",
-      "dependency_status": "Compare two one-update candidate repeats to sealed A1 stock observations before 4,000-step fidelity campaign.",
-      "phase_status": "PLANNED",
+      "dependency_status": "Two fresh same-input Metal workers matched the analytic signed-edge increment and passed available repeatability limits. The first 4,000-only fidelity screen can run.",
+      "phase_status": "PASS",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [

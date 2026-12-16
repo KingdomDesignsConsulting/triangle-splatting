@@ -1,0 +1,452 @@
+{
+  "experiment_id": "TS-T345",
+  "status": "PASS",
+  "objective_connected": true,
+  "candidate_run": "attempt-01",
+  "candidate_receipts": {
+    "A1-edge1": "a823be9faee2ed467ad4cf64aa7f0c550b25533ca066fa28733c9bcfb3146fd8",
+    "A1-edge2": "44d43076e043c8d2b8763d424db3964b18b66fa0bda3d97b1b0e0820586a8aef"
+  },
+  "stock_receipts": {
+    "A1-1": "eec8170a27218a9f84228ef3f979ca75e10fb9e7f9ab7a4cd344ce5798b9ae32",
+    "A1-2": "e6cc1ad58fec5a204a199465e0677d0d7d59c8a8b82ab97f752cf550d9076f94"
+  },
+  "repeatable_available": true,
+  "candidate": {
+    "same_state": true,
+    "same_native_inputs": true,
+    "hash_mismatches": {
+      "forward": [],
+      "native_inputs": [],
+      "native_outputs": [
+        "edge_normals",
+        "edge_offsets",
+        "phi_center",
+        "sigma",
+        "opacity",
+        "colors",
+        "background"
+      ],
+      "gradients": [
+        "f_dc",
+        "f_rest",
+        "opacity",
+        "triangles_points",
+        "sigma",
+        "mask"
+      ],
+      "parameters": [
+        "f_dc",
+        "f_rest",
+        "opacity",
+        "triangles_points",
+        "sigma"
+      ],
+      "before_parameters": []
+    },
+    "available": {
+      "rgb": {
+        "changed": 0,
+        "max_abs": 0.0,
+        "outside": 0
+      },
+      "image_gradient": {
+        "changed": 0,
+        "max_abs": 0.0,
+        "outside": 0
+      },
+      "edge_normals": {
+        "changed": 105410,
+        "max_abs": 2.7939677238464355e-09,
+        "outside": 0
+      },
+      "edge_offsets": {
+        "changed": 52582,
+        "max_abs": 7.275957614183426e-12,
+        "outside": 0
+      },
+      "phi_center": {
+        "changed": 23646,
+        "max_abs": 1.8189894035458565e-12,
+        "outside": 0
+      },
+      "triangles_points": {
+        "changed": 322426,
+        "max_abs": 2.5727786123752594e-08,
+        "outside": 0
+      }
+    },
+    "different_checkpoint": {
+      "arrays/_triangles_points": {
+        "changed": 2309,
+        "max_abs": 9.5367431640625e-07,
+        "outside": 0
+      },
+      "arrays/_sigma": {
+        "changed": 124,
+        "max_abs": 1.4901161193847656e-08,
+        "outside": 0
+      },
+      "arrays/_features_dc": {
+        "changed": 76,
+        "max_abs": 1.1920928955078125e-07,
+        "outside": 0
+      },
+      "arrays/_features_rest": {
+        "changed": 17710,
+        "max_abs": 7.450580596923828e-09,
+        "outside": 0
+      },
+      "arrays/_opacity": {
+        "changed": 141,
+        "max_abs": 2.384185791015625e-07,
+        "outside": 0
+      },
+      "adam/f_dc/exp_avg": {
+        "changed": 24115,
+        "max_abs": 2.1827872842550278e-11,
+        "outside": 0
+      },
+      "adam/f_dc/exp_avg_sq": {
+        "changed": 583,
+        "max_abs": 5.551115123125783e-17,
+        "outside": 0
+      },
+      "adam/f_rest/exp_avg": {
+        "changed": 319118,
+        "max_abs": 4.001776687800884e-11,
+        "outside": 0
+      },
+      "adam/f_rest/exp_avg_sq": {
+        "changed": 47006,
+        "max_abs": 3.552713678800501e-15,
+        "outside": 0
+      },
+      "adam/opacity/exp_avg": {
+        "changed": 10753,
+        "max_abs": 2.1827872842550278e-11,
+        "outside": 0
+      },
+      "adam/opacity/exp_avg_sq": {
+        "changed": 245,
+        "max_abs": 3.469446951953614e-18,
+        "outside": 0
+      },
+      "adam/triangles_points/exp_avg": {
+        "changed": 246771,
+        "max_abs": 2.5756889954209328e-09,
+        "outside": 0
+      },
+      "adam/triangles_points/exp_avg_sq": {
+        "changed": 37724,
+        "max_abs": 5.417888360170764e-14,
+        "outside": 0
+      },
+      "adam/sigma/exp_avg": {
+        "changed": 11245,
+        "max_abs": 1.7462298274040222e-10,
+        "outside": 0
+      },
+      "adam/sigma/exp_avg_sq": {
+        "changed": 290,
+        "max_abs": 5.551115123125783e-17,
+        "outside": 0
+      },
+      "adam/mask/exp_avg": {
+        "changed": 10252,
+        "max_abs": 5.002220859751105e-12,
+        "outside": 0
+      },
+      "adam/mask/exp_avg_sq": {
+        "changed": 248,
+        "max_abs": 3.469446951953614e-18,
+        "outside": 0
+      }
+    },
+    "coordinate": {
+      "before": {
+        "parameter": 0.0,
+        "step": 0.0,
+        "exp_avg": 0.0,
+        "exp_avg_sq": 0.0
+      },
+      "after": {
+        "parameter": 0.0,
+        "step": 0.0,
+        "exp_avg": 2.1827872842550278e-11,
+        "exp_avg_sq": 0.0
+      },
+      "gradient": 2.1464074961841106e-10,
+      "native": {
+        "edge_normals": 0.0,
+        "edge_offsets": 5.684341886080802e-14,
+        "phi_center": 0.0
+      },
+      "gradient_outside": false,
+      "parameter_outside": false
+    },
+    "loss_delta": 0.0,
+    "hash_only_unknown": {
+      "native_outputs": [
+        "background",
+        "colors",
+        "opacity",
+        "sigma"
+      ],
+      "gradients": [
+        "f_dc",
+        "f_rest",
+        "mask",
+        "opacity",
+        "sigma"
+      ]
+    }
+  },
+  "stock": {
+    "same_state": true,
+    "same_native_inputs": true,
+    "hash_mismatches": {
+      "forward": [],
+      "native_inputs": [],
+      "native_outputs": [
+        "edge_normals",
+        "edge_offsets",
+        "phi_center",
+        "sigma",
+        "opacity",
+        "colors",
+        "background"
+      ],
+      "gradients": [
+        "f_dc",
+        "f_rest",
+        "opacity",
+        "triangles_points",
+        "sigma",
+        "mask"
+      ],
+      "parameters": [
+        "f_dc",
+        "f_rest",
+        "opacity",
+        "triangles_points",
+        "sigma"
+      ],
+      "before_parameters": []
+    },
+    "available": {
+      "rgb": {
+        "changed": 0,
+        "max_abs": 0.0,
+        "outside": 0
+      },
+      "image_gradient": {
+        "changed": 0,
+        "max_abs": 0.0,
+        "outside": 0
+      },
+      "edge_normals": {
+        "changed": 105398,
+        "max_abs": 8.847564458847046e-09,
+        "outside": 0
+      },
+      "edge_offsets": {
+        "changed": 52736,
+        "max_abs": 9.094947017729282e-12,
+        "outside": 0
+      },
+      "phi_center": {
+        "changed": 23752,
+        "max_abs": 3.637978807091713e-12,
+        "outside": 0
+      },
+      "triangles_points": {
+        "changed": 321965,
+        "max_abs": 1.6239937394857407e-08,
+        "outside": 0
+      }
+    },
+    "different_checkpoint": {
+      "arrays/_triangles_points": {
+        "changed": 2290,
+        "max_abs": 9.5367431640625e-07,
+        "outside": 0
+      },
+      "arrays/_sigma": {
+        "changed": 121,
+        "max_abs": 1.4901161193847656e-08,
+        "outside": 0
+      },
+      "arrays/_features_dc": {
+        "changed": 119,
+        "max_abs": 1.1920928955078125e-07,
+        "outside": 0
+      },
+      "arrays/_features_rest": {
+        "changed": 17832,
+        "max_abs": 7.450580596923828e-09,
+        "outside": 0
+      },
+      "arrays/_opacity": {
+        "changed": 132,
+        "max_abs": 2.384185791015625e-07,
+        "outside": 0
+      },
+      "adam/f_dc/exp_avg": {
+        "changed": 24286,
+        "max_abs": 3.637978807091713e-11,
+        "outside": 0
+      },
+      "adam/f_dc/exp_avg_sq": {
+        "changed": 585,
+        "max_abs": 8.881784197001252e-16,
+        "outside": 0
+      },
+      "adam/f_rest/exp_avg": {
+        "changed": 321799,
+        "max_abs": 6.548361852765083e-11,
+        "outside": 0
+      },
+      "adam/f_rest/exp_avg_sq": {
+        "changed": 47372,
+        "max_abs": 3.552713678800501e-15,
+        "outside": 0
+      },
+      "adam/opacity/exp_avg": {
+        "changed": 10845,
+        "max_abs": 3.637978807091713e-11,
+        "outside": 0
+      },
+      "adam/opacity/exp_avg_sq": {
+        "changed": 247,
+        "max_abs": 6.938893903907228e-18,
+        "outside": 0
+      },
+      "adam/triangles_points/exp_avg": {
+        "changed": 247334,
+        "max_abs": 1.622538547962904e-09,
+        "outside": 0
+      },
+      "adam/triangles_points/exp_avg_sq": {
+        "changed": 37387,
+        "max_abs": 5.684341886080802e-14,
+        "outside": 0
+      },
+      "adam/sigma/exp_avg": {
+        "changed": 11253,
+        "max_abs": 5.820766091346741e-11,
+        "outside": 0
+      },
+      "adam/sigma/exp_avg_sq": {
+        "changed": 252,
+        "max_abs": 5.551115123125783e-17,
+        "outside": 0
+      },
+      "adam/mask/exp_avg": {
+        "changed": 10429,
+        "max_abs": 7.275957614183426e-12,
+        "outside": 0
+      },
+      "adam/mask/exp_avg_sq": {
+        "changed": 278,
+        "max_abs": 2.7755575615628914e-17,
+        "outside": 0
+      }
+    },
+    "coordinate": {
+      "before": {
+        "parameter": 0.0,
+        "step": 0.0,
+        "exp_avg": 0.0,
+        "exp_avg_sq": 0.0
+      },
+      "after": {
+        "parameter": 0.0,
+        "step": 0.0,
+        "exp_avg": -1.9554136088117957e-11,
+        "exp_avg_sq": 0.0
+      },
+      "gradient": -1.964508555829525e-10,
+      "native": {
+        "edge_normals": 5.820766091346741e-11,
+        "edge_offsets": 0.0,
+        "phi_center": 0.0
+      },
+      "gradient_outside": false,
+      "parameter_outside": false
+    },
+    "loss_delta": 0.0,
+    "hash_only_unknown": {
+      "native_outputs": [
+        "background",
+        "colors",
+        "opacity",
+        "sigma"
+      ],
+      "gradients": [
+        "f_dc",
+        "f_rest",
+        "mask",
+        "opacity",
+        "sigma"
+      ]
+    }
+  },
+  "cases": {
+    "A1-edge1": {
+      "loss": 0.07390443980693817,
+      "loss_delta": 0.0022982358932495117,
+      "expected": 0.002298231194926898,
+      "loss_residual": 4.698322613773398e-09,
+      "cosine": 0.9999999999061929,
+      "relative_l2": 1.3697412499415396e-05,
+      "max_abs": 2.8689968172201233e-11,
+      "l2_observed": 0.00013764680178534206,
+      "l2_expected": 0.000137646791976724,
+      "gradient_changed": 1205421,
+      "leaf_changed": [
+        "f_dc",
+        "f_rest",
+        "opacity",
+        "triangles_points",
+        "sigma",
+        "mask"
+      ],
+      "parameters_changed": [
+        "f_dc",
+        "f_rest",
+        "opacity",
+        "triangles_points",
+        "sigma"
+      ]
+    },
+    "A1-edge2": {
+      "loss": 0.07390443980693817,
+      "loss_delta": 0.0022982358932495117,
+      "expected": 0.002298231194926898,
+      "loss_residual": 4.698322613773398e-09,
+      "cosine": 0.9999999999061929,
+      "relative_l2": 1.3697412499415396e-05,
+      "max_abs": 2.8689968172201233e-11,
+      "l2_observed": 0.00013764680178534206,
+      "l2_expected": 0.000137646791976724,
+      "gradient_changed": 1205421,
+      "leaf_changed": [
+        "f_dc",
+        "f_rest",
+        "opacity",
+        "triangles_points",
+        "sigma",
+        "mask"
+      ],
+      "parameters_changed": [
+        "f_dc",
+        "f_rest",
+        "opacity",
+        "triangles_points",
+        "sigma"
+      ]
+    }
+  },
+  "scope": "Image gradient and signed loss connectivity only, available raw gradients and all checkpoint arrays. Hash-only tensor drift has no numeric bound. No fidelity claim."
+}

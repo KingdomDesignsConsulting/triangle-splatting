@@ -411,7 +411,7 @@ Of the 346 dated rows, 220 use run records or reports and 126 use file timestamp
 | `TS-T342` | 2026-12-14 | Bonsai fidelity audit | — | `Testing/TS-T342_bonsai-fidelity-audit` | `Testing/TS-T342_bonsai-fidelity-audit` | Registered · PASS | CPU evidence audit |
 | `TS-T343` | 2026-12-14 | Bonsai first divergence | — | `Testing/TS-T343_bonsai_first_divergence` | `Testing/TS-T343_bonsai_first_divergence` | Registered · FAIL | Experiment protocol |
 | `TS-T344` | 2026-12-15 | Bonsai operation isolation | — | `Testing/TS-T344_bonsai_operation_isolation` | `Testing/TS-T344_bonsai_operation_isolation` | Registered · PASS | Experiment protocol |
-| `TS-T345` | 2026-12-15 | Bonsai signed-edge live smoke | — | `Testing/TS-T345_bonsai_signed_edge_smoke` | `Testing/TS-T345_bonsai_signed_edge_smoke` | Registered · PLANNED | Experiment protocol |
+| `TS-T345` | 2026-12-15 | Bonsai signed-edge live smoke | — | `Testing/TS-T345_bonsai_signed_edge_smoke` | `Testing/TS-T345_bonsai_signed_edge_smoke` | Registered · PASS | Experiment protocol |
 | `TS-T346` | 2026-12-15 | Bonsai matched 4,000-step screen | — | `Testing/TS-T346_bonsai_4000_matched_screen` | `Testing/TS-T346_bonsai_4000_matched_screen` | Registered · PLANNED | Experiment protocol |
 
 ## Containers and shared resources
