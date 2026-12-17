@@ -4629,8 +4629,8 @@
       "date": "2026-12-16",
       "date_confidence": "recorded",
       "assignment_status": "registered",
-      "dependency_status": "Compare coverage and broad-splat evidence. Test normalized late edge-weighted pixel L1 at 4,000, with a conditional same-view 5,000 gate.",
-      "phase_status": "PLANNED",
+      "dependency_status": "Fixed-view coverage and splat audit found separate associations. The late edge-weighted L1 replay passed the 4,000 PSNR floor and missed the smear-reduction gate. Step 5,000 held; TS-T351 remains reference.",
+      "phase_status": "FAIL",
       "branch": "experiment/ts-t301-backward-isolation",
       "latest_branch": "experiment/ts-t301-backward-isolation",
       "parent_ids": [

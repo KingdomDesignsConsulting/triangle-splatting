@@ -421,7 +421,7 @@ Of the 353 dated rows, 227 use run records or reports and 126 use file timestamp
 | `TS-T352` | 2026-12-15 | Private indoor capture smearing test | — | `Testing/TS-T352_living_room_smear` | `Testing/TS-T352_living_room_smear` | Registered · FAIL | Experiment protocol |
 | `TS-T353` | 2026-12-16 | Private indoor capture broad-splat preservation | — | `Testing/TS-T353_living_room_broad_support` | `Testing/TS-T353_living_room_broad_support` | Registered · FAIL | Experiment protocol |
 | `TS-T354` | 2026-12-16 | Private indoor capture size regularizer cutoff | — | `Testing/TS-T354_living_room_size_regularizer` | `Testing/TS-T354_living_room_size_regularizer` | Registered · FAIL | Experiment protocol |
-| `TS-T355` | 2026-12-16 | Private indoor capture smear attribution and edge-weighted training | — | `Testing/TS-T355_living_room_smear_attribution` | `Testing/TS-T355_living_room_smear_attribution` | Registered · PLANNED | Experiment protocol |
+| `TS-T355` | 2026-12-16 | Private indoor capture smear attribution and edge-weighted training | — | `Testing/TS-T355_living_room_smear_attribution` | `Testing/TS-T355_living_room_smear_attribution` | Registered · FAIL | Experiment protocol |
 
 ## Containers and shared resources
 
