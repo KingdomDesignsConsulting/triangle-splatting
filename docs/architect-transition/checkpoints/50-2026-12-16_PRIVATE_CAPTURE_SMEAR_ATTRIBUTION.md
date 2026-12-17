@@ -1,0 +1,7 @@
+# December 16, 2026 Pacific · Private capture smear attribution
+
+The fixed-view diagnostics associated weak camera-to-map correspondence support with missing edges and low contrast. Broad splat dominance was associated with wider transitions even among edges with nearby verified landmarks. This does not isolate a causal share for either factor. Simple fixed-camera falloff and shading changes gave no reliable combined improvement in the CPU development probe. See the [aggregate research result](https://github.com/KingdomDesignsConsulting/triangle-splatting/blob/540aa3696427d13c0a579917315e7720df3247f1/Testing/TS-T355_living_room_smear_attribution/RESULT.md).
+
+TS-T355 kept the TS-T354 239-view inputs and growth recipe, and weighted the original pixel L1 loss near training-image edges after step 2,000. It reached 4,000. The held-out stock rerender exactly matched the archive. On the fixed five walkthrough poses and two stricter shared poses, the worst PSNR change was −0.13821 dB, within the −0.25 dB limit. The stricter poses had better edge alignment, but mean excess width increased by 0.034 and 0.195 pixels across the two pose sets. The run missed the smear-reduction criterion.
+
+Preserve the TS-T351 stock 4,000 checkpoint and hold step 5,000. Training and scoring used the shared TS-T307 lease and passed both under-35% readiness checks. Keep the camera data, media and checkpoints local. Reconcile reservations through TS-T355.
