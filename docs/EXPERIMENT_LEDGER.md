@@ -3,6 +3,7 @@
 | Date | Experiment | Result |
 |---|---|---|
 | 2026-12-16 | [TS-T354, Private indoor capture size regularizer cutoff](../Testing/TS-T354_living_room_size_regularizer/PROTOCOL.md) | [Result](../Testing/TS-T354_living_room_size_regularizer/RESULT.md) The size-term cutoff passed the PSNR floor but missed the smear-reduction criterion. Step 5,000 held. |
+| 2026-12-16 | [TS-T355, Private indoor capture smear attribution and edge-weighted training](../Testing/TS-T355_living_room_smear_attribution/PROTOCOL.md) | Registered coverage and splat attribution with a 4,000-step late edge-weighted L1 test on fixed views. |
 | 2026-12-16 | [TS-T353, Private indoor capture broad-splat preservation](../Testing/TS-T353_living_room_broad_support/PROTOCOL.md) | [Result](../Testing/TS-T353_living_room_broad_support/RESULT.md): retaining broad splats recovered most of the prior PSNR loss. Edge contrast fell on both sets and worst PSNR missed the −0.25 dB floor. Step 5,000 held. |
 | 2026-12-15 | [TS-T352, Private indoor capture smearing test](../Testing/TS-T352_living_room_smear/PROTOCOL.md) | [Result](../Testing/TS-T352_living_room_smear/RESULT.md) Second growth worsened edge fidelity and missed the 5,000 continuation floor. |
 | 2026-12-15 | [TS-T351, Private indoor capture coverage replay](../Testing/TS-T351_living_room_coverage/PROTOCOL.md) | [Result](../Testing/TS-T351_living_room_coverage/RESULT.md) Training coverage rose by 54 photos. Five walkthrough samples remained testable. The matched replay found no consistent reduction in smearing. |
